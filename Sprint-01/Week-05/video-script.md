@@ -82,13 +82,9 @@ And now we have to refund three customers because we sold the same piece twice?"
 "Look at Chioma's numbers. She generated two hundred thousand views.
 That is top-tier marketing.
 Her failure was operational.
-Here is the **DM-to-Sale Friction Metric**:
-
-$$Daily Typing Overhead (Hours) = (Comments + Inquiries) × (Typing Seconds ÷ 3600)$$
-
-When you receive five hundred comments and inquiries, and your team spends forty-five seconds copying, pasting, and customizing each reply:
-Five hundred times forty-five divided by thirty-six hundred equals **6.25 staff hours** burned on repetitive typing.
-Meanwhile, your conversion rate plummets because impulse buyers abandon after four minutes of silence.
+Here is the operational reality of manual chat selling:
+When a boutique receives five hundred comments and direct messages during a viral spike, your staff burns upwards of six to eight hours every single day simply copying account numbers, confirming sizes, and checking payment screenshots.
+Meanwhile, your conversion rate plummets because over sixty percent of mobile buyers abandon their cart when forced to wait more than fifteen minutes for a chat reply.
 Warning sign number one: Your DM queue is full, but your bank account is stagnant.
 Warning sign number two: You are terrified of going viral because you cannot handle the messages.
 Warning sign number three: You are double-selling inventory because paper tracking cannot keep up with traffic."
@@ -127,5 +123,5 @@ Go to **ofia.ng/products** right now and automate your checkout."
 ## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
 * **0:00 - 0:08 (Hook)**: "If your fingers hurt from typing 'Price is in the DM' five hundred times a day, your social store is broken."
 * **0:08 - 0:25 (The Skit)**: Boutique owner with ice pack on wrist exhausted by 500 DMs vs automated seller watching 75 orders clear effortlessly on an Ofia storefront.
-* **0:25 - 0:45 (The Math)**: Host: "500 inquiries times 45 seconds each equals 6.25 hours of manual typing daily. Meanwhile, 68% of buyers abandon before you reply."
+* **0:25 - 0:45 (Operational Benchmark)**: Host: "Handling five hundred inquiries manually burns over six hours of typing every single day. Meanwhile, over sixty percent of impulse buyers abandon before you even reply."
 * **0:45 - 0:60 (Product CTA)**: "Stop acting as a human order form. Put an automated 2-tap checkout in your bio at ofia.ng/products. Link in bio."

@@ -66,7 +66,7 @@ Anyone with the password can alter a student's grade from 24 to 75 directly in t
 
 With **ResultsPro ExamsPRO**:
 - Zero generic accounts: Individual biometric / hardware token 2FA for all faculty
-- SHA-256 cryptographic record hashing: Tampering breaks checksums and alerts the VC in &lt; 1s
+- SHA-256 cryptographic record hashing: Tampering breaks checksums and alerts the VC in < 1s
 - Dual-Key Post-Senate protocol: Adjustments require digital PKI signatures from both the Dean and Registrar
 
 Protect your university's degree integrity with sovereign technology.
@@ -93,8 +93,8 @@ Protect your university's degree integrity with sovereign technology.
   * NUC accreditation panels uncover alterations during routine audits.
 * **Footer**: ResultsPro Academic Security · Slide 2/6
 
-### **Slide 3: The Math: ₦130.2M Forensic Remediation**
-* **Visual**: Clean mathematical formula box breaking down institutional damage.
+### **Slide 3: The Cost of a Breach: ₦130.2M Institutional Exposure**
+* **Visual**: Clean executive breakdown card detailing institutional damage across four operational areas.
 * **Header**: The Cost of an Academic Integrity Breach
 * **Body Copy**:
   * **₦25.2M**: External cybersecurity forensic audit across 120,000 records.
@@ -272,7 +272,7 @@ When an accreditation audit uncovers grade tampering, the fallout is devastating
 
 With **ResultsPro ExamsPRO**:
 🛡 Zero generic accounts: Individual biometric / hardware 2FA for all 500+ faculty
-⚡️ SHA-256 Cryptographic hashing: Direct database edits alert the VC in **&lt; 1 second**
+⚡️ SHA-256 Cryptographic hashing: Direct database edits alert the VC in **< 1 second**
 🔑 Dual-Key Protocol: Post-Senate adjustments require Dean + Registrar PKI digital signatures
 🏛 Complete forensic audit trails with **100% tamper-evident records**
 

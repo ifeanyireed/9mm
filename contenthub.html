@@ -1194,7 +1194,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
           <span id="liveSyncText"><strong>Live Content Store:</strong> Verified deliverables loaded across Sprints 01 to 12.</span>
         </div>
         <div class="live-sync-actions">
-          <button class="sync-action-btn" onclick="fetchLiveDirectory()">
+          <button class="sync-action-btn" onclick="fetchLiveDirectory(true)">
             <span>Rescan Local Disk (api.php)</span>
           </button>
         </div>
@@ -1326,7 +1326,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
 </main>
 
 <!-- External Data Cache (Enables file:/// browsing with zero CORS restrictions & instant sync) -->
-<script src="content-data.js?v=20261107-1525"></script>
+<script src="content-data.js?v=20261124-1908"></script>
 <script>
 const INITIAL_FALLBACK_FILES = (typeof window !== 'undefined' && window.CONTENT_HUB_FILES) ? window.CONTENT_HUB_FILES : [];
 
@@ -1702,7 +1702,7 @@ function loadFilesArray(files) {
   renderHubView();
 }
 
-async function fetchLiveDirectory() {
+async function fetchLiveDirectory(forceRescan = false) {
   // 1. Attempt PHP server live scan (Hostinger, cPanel, local php -S)
   try {
     const res = await fetch('api.php?t=' + Date.now(), { cache: 'no-store' });
@@ -1713,7 +1713,7 @@ async function fetchLiveDirectory() {
     }
     const data = JSON.parse(text);
     const filesArray = Array.isArray(data) ? data : (data.files || []);
-    if (filesArray.length > 0) {
+    if (filesArray.length > 0 && (forceRescan || allDeliverables.length === 0 || filesArray.length >= allDeliverables.length)) {
       loadFilesArray(filesArray);
       const syncText = document.getElementById('liveSyncText');
       if (syncText) {
@@ -1723,6 +1723,9 @@ async function fetchLiveDirectory() {
       if (badge) {
         badge.textContent = 'Live Hostinger Disk Sync';
       }
+      return;
+    } else if (filesArray.length > 0 && filesArray.length < allDeliverables.length) {
+      console.warn(`api.php returned ${filesArray.length} files (< ${allDeliverables.length} cached in content-data.js); keeping content-data.js.`);
       return;
     }
   } catch (e) {
@@ -1735,7 +1738,7 @@ async function fetchLiveDirectory() {
     if (res.ok) {
       const data = await res.json();
       const filesArray = Array.isArray(data) ? data : (data.files || []);
-      if (filesArray.length > 0) {
+      if (filesArray.length > 0 && (forceRescan || allDeliverables.length === 0 || filesArray.length >= allDeliverables.length)) {
         loadFilesArray(filesArray);
         const syncText = document.getElementById('liveSyncText');
         if (syncText) {

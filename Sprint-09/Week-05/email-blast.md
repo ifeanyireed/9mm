@@ -1,168 +1,228 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #05
+# The ComplianceHub Regulatory Brief: Sprint 09 Week 05 (Edition #05)
 
-* **Sprint & Week**: Sprint 09 (CAC Governance) · Week 05 (The Warning Signs)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-05/email-blast.html) (Production-ready responsive HTML with inline CSS)
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Target Audience**: SME Founders, Managing Directors, Company Secretaries, Legal Advisers, Chief Financial Officers (`ch-group-a`, `ch-group-b`)
-* **Primary Brand CTA**: `https://www.compliancehub.ng/corporate-audit` ("Claim Corporate Compliance Audit at ComplianceHub.ng")
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
+## Part 1: Subject Line Matrix
 
----
-
-## Subject Line Matrix
-* **Option 1 (Warning Hook)**: 3 warning signs {{company}} is on the CAC inactive blacklist
-* **Option 2 (Curiosity Hook)**: Is {{company}} scheduled for Section 692 strike-off by the CAC?
-* **Option 3 (Metric Hook)**: 100,000 companies gazetted: How to protect {{company}}'s bank accounts today
-* **Preview Text**: How Nigerian companies identify CAC inactive status early, avoid commercial bank PND freezes, and restore good standing under CAMA 2020.
+* **Option 1 (Pain Hook):** 3 warning signs {{company}} is flagged INACTIVE on the CAC portal
+* **Option 2 (Curiosity / Warning Hook):** Is {{company}} exposed to Section 692 strike-off and bank PND freezes?
+* **Option 3 (Metric / SLA Hook):** How Crestview lifted a ₦140M bank KYC freeze in 24 hours at {{company}}
+* **Preview Text:** Over 100,000 Nigerian companies face CAC strike-off under CAMA 2020. Spot the 3 early warning signs before commercial bank KYC switches freeze corporate accounts.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Part 2: Cold Outreach Sequence
 
-* **To**: Managing Directors, Company Secretaries, Chief Financial Officers & Legal Counsel
-* **Subject**: Protecting {{company}} from the CAC Section 692 strike-off blacklist
+### Touchpoint 1 (Day 1: Pain Hook — The Silent "INACTIVE" Flag)
 
-```text
-Dear {{first_name|Valued Partner}},
+**Subject:** 3 warning signs {{company}} is flagged INACTIVE on the CAC portal
 
-I’ve followed {{company}}'s commercial leadership and reputable growth across Nigeria with great admiration.
+Hi {{first_name}},
 
-Quick operational question: when was the last time {{company}}'s corporate registry status was verified on the live Corporate Affairs Commission (CAC) Companies Registration Portal?
+I have followed {{company}}'s growth and institutional presence across Nigeria closely—protecting operating continuity as regulatory checks automate is critical right now.
 
-Over the past 18 months, the CAC has gazetted more than 100,000 corporate entities marked for involuntary dissolution and strike-off under Section 692 of CAMA 2020 for unfiled annual returns.
+One direct governance question: when did your legal or finance team last verify {{company}}'s live status on the Corporate Affairs Commission (CAC) Company Registration Portal—not from an old filing receipt, but from the live registry endpoint commercial banks query?
 
-For most businesses, the first indication of an "INACTIVE" status is not an official postal notice. It arrives as an operational crisis:
-1. Commercial Bank PND Notices: Banks query the live CAC API during periodic KYC audits. If your status reflects "Inactive", automated Post-No-Debit (PND) restrictions follow within 30 days.
-2. Immediate Tender Disqualification: Public procurement evaluation panels and enterprise vendor portals automatically disqualify bids submitted by inactive entities under PPA Section 16(6).
-3. Corporate Registry Lockout: Post-incorporation filings (appointing directors, expanding share capital, securing loans) are rejected until all arrears are resolved.
+Under Section 692 of CAMA 2020, companies with unfiled annual returns or unmapped Section 119 Persons with Significant Control (PSC) records flip to **"INACTIVE"** automatically—triggering 30-day bank Post-No-Debit (PND) warnings and instant federal tender disqualification.
 
-At ComplianceHub, we help Nigerian enterprises maintain unassailable corporate standing:
-• Instant Registry Status Diagnostic: We interrogate the live CAC database to verify active standing and pinpoint exact arrears.
-• Batch Annual Return Reconciliation: We settle multi-year filing backlogs and eliminate statutory penalty accumulations.
-• CAMA 2020 PSC Synchronization: We unmask and register Persons with Significant Control (5%+ equity) to remove portal queries.
-• Certified Good Standing Reports: We generate official CAC Status Reports with verifiable QR tokens to guarantee frictionless commercial banking.
+At ComplianceHub, we built the **ComplianceHub Corporate Governance Suite** (`/corporate-audit` and `/modules/cac-governance`) to audit live RC status in seconds, reconcile orphaned Remita RRR slips, synchronize Section 119 PSC filings, and deliver QR-verified Electronic Status Reports to your banks.
 
-Could we schedule a brief 10-minute briefing this week to run a complimentary corporate status audit for {{company}}?
+Would you be open to a confidential 10-minute status check tailored to {{company}}'s corporate entities this week?
 
-Best regards,
-
-Ifeanyi Felix
-Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
-Phone: +234 (0) 800-COMPLY | Email: enterprise@compliancehub.ng
-https://www.compliancehub.ng/corporate-audit
-
----
-Sent to {{name}} ({{email}}) at {{company}}
-Unsubscribe: {{unsubscribe_url}}
-```
+— Ifeanyi Felix  
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng  
+ComplianceHub Regulatory Technologies Limited · Abuja & Victoria Island, Lagos, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
 
 ---
 
-## Complete Newsletter Publication Edition
+### Touchpoint 2 (Day 4: Warning Signs & Operational Risk — Three Hidden CAC Triggers)
 
-### Header & Masthead
-<div class="brand-header" style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
-  <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="36" height="36" style="width: 36px !important; max-width: 36px !important; height: 36px !important; object-fit: contain !important; display: inline-block !important; margin: 0 !important; border: none !important; box-shadow: none !important; vertical-align: middle !important;" />
-  <div style="display: inline-block; vertical-align: middle;">
-    <span style="font-size: 11px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1.5px; display: block;">COMPLIANCEHUB · REGULATORY GOVERNANCE BRIEFING</span>
-    <strong style="font-size: 18px; color: #0D5C3A; display: block;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
-  </div>
-</div>
-*Edition #05 · CAC Inactive Blacklist & Strike-Off Prevention · December 07, 2026 · 4-min Regulatory Read · Published by [ComplianceHub.ng](https://www.compliancehub.ng)*
+**Subject:** Is {{company}} exposed to Section 692 strike-off and bank PND freezes?
+
+Hi {{first_name}},
+
+Most Nigerian Managing Directors assume a framed Certificate of Incorporation guarantees permanent legal standing. Under CAMA 2020 and automated CBN AML/KYC directives, commercial banks and procurement boards poll the live CAC registry dynamically.
+
+Boards relying on informal filing agents consistently miss three early warning signs:
+* **Orphaned Remita RRR Slips:** Fees are paid through Remita, but audited accounts never pass the CRP optical upload step—leaving annual returns legally unfiled while penalties compound daily.
+* **Missing Section 119 PSC Mappings:** Unmasked 5%+ beneficial ownership records lock post-incorporation changes (Form CAC 7A/2A/3) and keep portal status restricted.
+* **30-Day Bank KYC Remediation Alerts:** Deposit money banks querying the CAC API flag inactive RC numbers automatically before applying Post-No-Debit holds on operating cash.
+
+ComplianceHub connects `/corporate-audit` and `/modules/cac-governance` to catch all three gaps early and clear backlogged returns in 24 hours.
+
+Would Thursday at 11:00 AM work for a brief 10-minute governance review for {{company}}?
+
+— Ifeanyi Felix  
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng  
+ComplianceHub Regulatory Technologies Limited · Abuja & Victoria Island, Lagos, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
+
+---
+
+### Touchpoint 3 (Day 8: Case Study Proof & Complimentary Corporate Audit)
+
+**Subject:** How Crestview lifted a ₦140M bank KYC freeze in 24 hours at {{company}}
+
+Hi {{first_name}},
+
+When Crestview Energy & Logistics Limited (12 years in operation, ₦140M operating liquidity) received a commercial bank PND warning after an informal agent left two years of CAC filings stalled, deploying **ComplianceHub Corporate Governance Suite** resolved the crisis in 24 hours:
+
+1. **Orphaned RRR & Batch Reconciliation:** Recovered stuck Remita payments and submitted unified CAMA Sections 417–421 annual returns across all arrears.
+2. **Section 119 PSC & Form CAC 3 Sync:** Mapped 5%+ equity holders with verified NINs and updated the registered Ikoyi address on the live CRP.
+3. **QR-Verified Status Report Delivered:** Dispatched a timestamped CAC Electronic Status Report to the bank compliance desk—clearing a ₦25M supplier transfer the same day.
+
+We are offering a complimentary **60-Second Corporate Status Diagnostic** for {{company}}'s RC number and subsidiaries.
+
+Reply directly if you would like our regulatory team to run a confidential pre-check ahead of your next bank KYC cycle.
+
+— Ifeanyi Felix  
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng  
+ComplianceHub Regulatory Technologies Limited · Abuja & Victoria Island, Lagos, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
+
+---
+
+## Part 3: Executive Email Newsletter
+
+### Top Utility Bar & Executive Masthead
+
+* **EDITION #05** | December 7, 2026 | 4 Min Read | [www.compliancehub.ng](https://www.compliancehub.ng)
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 24px; border-bottom: 3px solid #D97706; padding-bottom: 16px;">
+  <tr>
+    <td valign="middle" style="width: 52px;">
+      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub Logo" width="44" height="44" referrerpolicy="no-referrer" style="display: block; border: 0; border-radius: 0px !important; object-fit: contain;" />
+    </td>
+    <td valign="middle" style="padding-left: 14px;">
+      <div style="font-size: 20px; font-weight: 800; color: #064E3B; letter-spacing: -0.5px; font-family: 'Dropa', sans-serif;">THE COMPLIANCEHUB REGULATORY BRIEF</div>
+      <div style="font-size: 12px; font-weight: 600; color: #64748B; text-transform: uppercase; letter-spacing: 0.5px;">Edition #05 · CAC Inactive Risk, Bank KYC &amp; CAMA 2020 Governance</div>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Editor's Opening Letter
+
 **Dear {{first_name|Valued Partner}},**
 
-In Nigerian commerce, corporate executives often assume that once a company is incorporated, its legal existence is guaranteed forever.
+In Nigerian commerce, corporate executives often assume that once a company is incorporated, its legal standing stays intact permanently.
 
-Inside the Corporate Affairs Commission (CAC), the reality is starkly different. Incorporation is an ongoing statutory contract.
+Inside the Corporate Affairs Commission (CAC), incorporation is a dynamic statutory contract. Under Section 692 of CAMA 2020, failing to file annual returns or complete Section 119 Persons with Significant Control (PSC) disclosures flips a company's public status to **"INACTIVE"**—exposing assets to delisting and triggering automated commercial bank KYC restrictions within weeks.
 
-Under Section 692 of the Companies and Allied Matters Act 2020 (CAMA 2020), where a company fails to file annual returns for two consecutive years, the Commission possesses full legal authority to strike its name off the register and dissolve the company.
-
-More than 100,000 Nigerian companies have been gazetted for strike-off. The real danger is not just dissolution—it is the operational paralysis that occurs long before the final strike-off notice: commercial bank account restrictions, tender disqualifications, and frozen corporate transactions.
-
-In this edition, we break down the three unmistakable warning signs that your enterprise is on the CAC blacklist and explain how to restore active standing in 24 hours.
+This week, we examine CAC's formalization enforcement across commercial operators, the federal MSME registration push, rising Nigerian bank accountability pressures, statutory corporate filings, and ten practical ways to protect your enterprise before a PND warning lands.
 
 ---
 
-### Cover Story: CAC Statutory Governance & CAMA 2020 Enforcement
-**HEADLINE: [CAC Gazettes 100,000 Delinquent Companies for Strike-Off Under CAMA Section 692](https://punchng.com/cac-gazettes-delinquent-companies-strike-off/)**
+### Lead News Cover Story
 
-* <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/24150114/WhatsApp-Image-2026-09-24-at-3.00.43-PM_1790258474.webp&w=800&output=jpg" alt="Corporate Affairs Commission Leadership and Digital Registry Engineering Briefing" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/cac-gazettes-delinquent-companies-strike-off/)
+**HEADLINE: [CAC Mandates PoS Registration by January 1, 2026](https://businessday.ng/news/article/cac-mandates-pos-registration-by-january-1-2026/)**
 
-**ABUJA** — The Corporate Affairs Commission (CAC) has published a gazetted list of over 100,000 corporate entities slated for mandatory delisting and strike-off under Section 692 of CAMA 2020. As documented in Punch Nigeria’s coverage of national corporate registry proceedings (featured photo above), the Commission has accelerated enforcement against entities failing to file statutory annual returns and maintain updated registers.
+<div style="max-width: 600px; margin: 16px 0; text-align: center;">
+  <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2025/12/POS-terminal-.jpg&w=800&output=jpg" alt="Commercial PoS terminal operations reflecting CAC mandatory registration and enterprise financial compliance enforcement in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">Mandatory registration deadlines enforced jointly by the CAC and financial regulators demonstrate that active registry standing now governs commercial payment access in Nigeria. (Photo: BusinessDay)</p>
+</div>
 
-The Registrar-General reiterated that operating under an inactive status carries immediate commercial consequences:
+* **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/news/article/cac-mandates-pos-registration-by-january-1-2026/)
 
-> "A company that fails to file statutory annual returns is legally presumed to have ceased operations. We are cleansing the national database. Beyond publication in the federal gazette, delinquent companies are flagged on our public portal, which directly integrates with commercial banking switches and public procurement portals. Businesses that ignore their statutory obligations will see their legal existence extinguished."
+**ABUJA** — As reported in BusinessDay's coverage of the Corporate Affairs Commission's strict registration mandate for commercial PoS terminal operators (payment terminal pictured above), Nigerian registry enforcement has moved decisively into real-time financial gating.
 
-👉 **[Read full story at Punch Nigeria →](https://punchng.com/cac-gazettes-delinquent-companies-strike-off/)**
+Financial institutions, fintech switches, and settlement banks now cross-check CAC registration and active status directly before allowing uninterrupted commercial activity. For established limited liability companies, an **"INACTIVE"** flag from unfiled annual returns or missing Section 119 PSC data triggers automated 30-day KYC remediation notices and potential Post-No-Debit holds.
 
-> **► WHAT THIS MEANS FOR DIRECTORS & OPERATORS:**
-> Being marked "INACTIVE" on the CAC portal is an operational emergency. Commercial banks actively query this registry to enforce Post-No-Debit restrictions, while federal procurement boards automatically disqualify inactive bidders. Settling outstanding annual returns, synchronizing your Persons with Significant Control (PSC) register, and securing an active Status Report immediately restores commercial continuity.
+> *"Incorporation is no longer a framed paper certificate on a boardroom wall—it is a live API credential checked continuously by commercial banks and procurement portals."*
+
+> **► WHAT THIS MEANS FOR MANAGING DIRECTORS & COMPANY SECRETARIES:**  
+> Do not wait for a bank relationship manager to flag your account. Poll your live CAC CRP status quarterly, reconcile orphaned Remita RRR slips, synchronize Section 119 PSC records, and deliver QR-verified Electronic Status Reports proactively.
 
 ---
 
 ### Section 5: Curated Industry Intelligence Briefs
 
-* **1. [Commercial Banks Restrict Corporate Accounts over "Inactive" CAC Status](https://nairametrics.com/2024/03/14/banks-tighten-kyc-requirements-for-corporate-accounts-over-cac-status/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/03/09021538/Smile-ID.png&w=800&output=jpg" alt="Identity Verification and Compliance Processing Rails in Nigeria" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com)
-  * **Operational Takeaway**: As revealed in Nairametrics' financial infrastructure analysis (thumbnail above), Nigerian deposit money banks have integrated automated API checks with the CAC database. Accounts flagged as "Inactive" receive automated 30-day compliance notices before Post-No-Debit (PND) restrictions are applied.
+* **1. [How to Apply for Free CAC Registration Under FG’s 250,000 MSME Programme](https://punchng.com/how-to-apply-for-free-cac-registration-under-fgs-250000-msme-programme/)**
+  <div style="max-width: 600px; margin: 12px 0;">
+    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/President-Bola-Ahmed-Tinubu-1-1200x630.webp&w=800&output=jpg" alt="President Bola Tinubu backing Nigeria's 250,000 MSME formalization and CAC business registration programme" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  </div>
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/how-to-apply-for-free-cac-registration-under-fgs-250000-msme-programme/)
+  * **Operational Takeaway:** As highlighted in Punch Nigeria's coverage of federal MSME formalization pictured above, hundreds of thousands of enterprises are entering the formal CAC register—increasing regulatory scrutiny on older companies whose annual returns have lapsed into arrears.
 
-* **2. [CAC Enforces Mandatory Persons with Significant Control (PSC) Disclosures](https://punchng.com/fg-mandates-strict-compliance-with-persons-with-significant-control-register/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/12/28025502/blockchain-technology.jpg&w=800&output=jpg" alt="Cloud Data Architecture and Cryptographic Corporate Governance" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com)
-  * **Operational Takeaway**: As highlighted in Punch Nigeria's corporate governance coverage (featured photo above), the CAC now mandates comprehensive PSC disclosures under Section 119 of CAMA 2020. Companies failing to register beneficial owners owning 5%+ equity face immediate portal restrictions, blocking corporate changes and share allotments.
+* **2. [Nigeria’s Banks Want Blind Trust, Not Public Accountability](https://businessday.ng/opinion/article/nigerias-banks-want-blind-trust-not-public-accountability/)**
+  <div style="max-width: 600px; margin: 12px 0;">
+    <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2026/11/Banks.jpg&w=800&output=jpg" alt="Nigerian commercial banking operations facing stricter regulatory transparency and customer KYC accountability standards" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  </div>
+  * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/opinion/article/nigerias-banks-want-blind-trust-not-public-accountability/)
+  * **Operational Takeaway:** As underscored by BusinessDay's banking accountability commentary pictured above, deposit money banks under intense supervisory scrutiny leave zero leeway for corporate customers with stale CAC director records or unverified RC status.
 
-* **3. [BPP Tightens Contractor Eligibility Verification on Federal Tenders](https://punchng.com)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2024/04/18143324/IMG-20240418-WA0037-e1713447204519-992x630.jpg&w=800&output=jpg" alt="Corporate Affairs Commission Regulatory Audit in Lagos" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com)
-  * **Operational Takeaway**: As documented in public procurement compliance dispatches, the Bureau of Public Procurement (BPP) automatically verifies contractor standing against the live CAC registry. Any bidder showing "Inactive" status is disqualified at preliminary technical opening under PPA Section 16(6).
+* **3. [Important Regulatory Requirements for Your Business](https://punchng.com/important-regulatory-requirements-for-your-business/?amp)**
+  <div style="max-width: 600px; margin: 12px 0;">
+    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2016/03/23221606/Ugodre-Obi-Chukwu.jpg&w=800&output=jpg" alt="Nigerian business governance analyst reviewing mandatory annual CAC returns and statutory corporate compliance" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  </div>
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/important-regulatory-requirements-for-your-business/?amp)
+  * **Operational Takeaway:** As outlined in Punch Nigeria's statutory checklist pictured above, Nigerian companies must file annual returns, Form CAC 7A board updates, and Form CAC 3 address changes consistently—since tax clearance alone never keeps CAC standing active.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Enterprise Registry Telemetry Safeguards Commercial Banking Operations](https://techcabal.com)
-* <img src="https://wsrv.nl/?url=https://techcabal.com/wp-content/uploads/tc/2023/10/Terminal-Poster-04-2-1024x682.jpg&w=800&output=jpg" alt="Automated AML Verification Architecture and Enterprise Banking Telemetry" referrerpolicy="no-referrer" width="100%" />
-* **Source**: TechCabal / Digital Economy & Enterprise Technology · [Read Full Report →](https://techcabal.com)
-* **Summary & Why It Matters**: Across Nigerian enterprise commerce, proactive corporate governance is emerging as a critical differentiator. Maintaining continuous synchronization with statutory registry engines protects corporate bank accounts, satisfies institutional due diligence, and guarantees uninterrupted trade.
+
+<div style="border: 1px solid #A7F3D0; border-top: 3px solid #D97706; padding: 20px; background-color: #D1FAE5; margin: 24px 0;">
+  <div style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">INDUSTRY NEWS SPOTLIGHT</div>
+  <div style="font-size: 16px; font-weight: 700; color: #14151F; margin-bottom: 12px;">
+    <a href="https://businessday.ng/banking-finance/article/29-banks-fined-n15bn-for-anti-money-laundering-counter-terrorism-violations/" style="color: #14151F; text-decoration: none;">29 Banks Fined ₦15bn for Anti-Money Laundering, Counter-Terrorism Violations</a>
+  </div>
+  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
+    <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2024/07/Olayemi-Cardoso.png&w=800&output=jpg" alt="CBN Governor Olayemi Cardoso as Nigerian banking regulators levy ₦15 billion in AML/CFT compliance penalties across 29 banks" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+  </div>
+  <p style="font-size: 13px; color: #1E293B; line-height: 1.6; margin-bottom: 10px;">
+    As reported in BusinessDay's coverage of regulatory enforcement under CBN Governor Olayemi Cardoso pictured above, 29 financial institutions were fined ₦15 billion over anti-money laundering and Know-Your-Customer compliance lapses—driving banks to enforce zero-tolerance account restrictions on delinquent corporate profiles.
+  </p>
+  <p style="font-size: 13px; color: #334155; line-height: 1.6; margin-bottom: 10px;">
+    <strong>Why It Matters to Managing Directors &amp; CFOs:</strong> Banks penalized billions for KYC failures pass compliance risk straight down to corporate accounts—freezing funds whenever CAC status shows "INACTIVE" or beneficial ownership data is missing.
+  </p>
+  <p style="font-size: 12px; color: #475569; margin-bottom: 0;">
+    <strong>Source:</strong> BusinessDay · <a href="https://businessday.ng/banking-finance/article/29-banks-fined-n15bn-for-anti-money-laundering-counter-terrorism-violations/" style="color: #064E3B; text-decoration: underline;">Read Full Report →</a>
+  </p>
+</div>
 
 ---
 
 ### Primary Call to Action
-**[RUN YOUR COMPLIMENTARY CORPORATE COMPLIANCE AUDIT →](https://www.compliancehub.ng/corporate-audit)**  
-*Instant 5-minute diagnostic verifying CAC active status, annual return arrears, PSC register alignment, and bank KYC readiness.*
 
-* Explore corporate governance modules: [`/modules`](https://www.compliancehub.ng/modules)
-* Review enterprise legal solutions: [`/solutions`](https://www.compliancehub.ng/solutions)
-* Download statutory CAMA 2020 checklists: [`/resources`](https://www.compliancehub.ng/resources)
+<div style="text-align: center; margin: 32px 0;">
+  <a href="https://www.compliancehub.ng/blog/3-warning-signs-cac-inactive-blacklist-10-ways-to-restore-standing" style="background-color: #064E3B; color: #FFFFFF; padding: 14px 28px; font-size: 14px; font-weight: 700; text-decoration: none; display: inline-block; letter-spacing: 0.4px; border-radius: 0px !important;">READ ALL 10 WAYS TO PREVENT CAC STRIKE-OFF &amp; PND FREEZES →</a>
+  <p style="margin: 10px 0 0 0; font-size: 11px; color: #64748B;">Complete 10-minute guide on live CRP audits, Remita RRR recovery, Section 119 PSC sync, and pre-emptive bank KYC packs.</p>
+</div>
 
 ---
 
-### Enterprise Spotlight & Founding Retainer
-**ComplianceHub Corporate Governance Infrastructure**  
-Built by **ComplianceHub** to give Nigerian companies, managing directors, and corporate legal advisers continuous statutory tracking, automated annual return batch filing, and permanent active good standing.
+### Product Spotlight & Founding Offer
 
-👉 **[Claim Corporate Governance Retainer at ComplianceHub.ng →](https://www.compliancehub.ng/pricing)**
+<div style="border-left: 4px solid #064E3B; padding: 18px 22px; background-color: #D1FAE5; border-top: 1px solid #A7F3D0; border-right: 1px solid #A7F3D0; border-bottom: 1px solid #A7F3D0; margin: 28px 0;">
+  <div style="font-size: 15px; font-weight: 800; color: #14151F; margin-bottom: 6px;">COMPLIANCEHUB CORPORATE GOVERNANCE SUITE</div>
+  <p style="font-size: 13px; color: #1E293B; line-height: 1.6; margin-bottom: 12px;">
+    Engineered by <strong>ComplianceHub</strong> for Nigerian MDs, CFOs, and Company Secretaries. Poll live CAC status via <code>/corporate-audit</code>, reconcile orphaned Remita receipts, synchronize Section 119 PSC registers and Form CAC 7A/2A/3 updates via <code>/modules/cac-governance</code>, and deliver QR-verified Status Reports before bank KYC deadlines hit.
+  </p>
+  <p style="font-size: 13px; color: #14151F; margin-bottom: 0;">
+    <strong>Complimentary 60-Second Corporate Audit:</strong> Instant RC standing check + arrears diagnostic for your group. <a href="https://www.compliancehub.ng/corporate-audit" style="color: #064E3B; font-weight: 700; text-decoration: underline;">Claim Your Corporate Audit at ComplianceHub.ng →</a>
+  </p>
+</div>
 
-— **Ifeanyi Felix**  
+**— Ifeanyi Felix**  
 Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
 
 ---
 
-### Footer & CAN-SPAM Compliance
-<div class="brand-footer" style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
-  <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="20" height="20" style="width: 20px !important; max-width: 20px !important; height: 20px !important; object-fit: contain !important; display: inline-block !important; margin: 0 !important; border: none !important; box-shadow: none !important; vertical-align: middle !important;" />
-  <strong style="font-size: 11px; color: #14151F;">ComplianceHub Regulatory Technologies Limited</strong>
-</div>
-**Corporate Affairs Commission (CAC) Statutory Governance**  
-*You are receiving this operational dispatch because your enterprise is registered in our corporate governance research network or requested regulatory briefings.*  
-This dispatch was sent to `{{name}}` (`{{email}}`) at `{{company}}`.  
-If you no longer wish to receive these briefings, you can [unsubscribe here]({{unsubscribe_url}}).
+### Light Executive Footer
 
-© 2026 ComplianceHub Regulatory Technologies Limited. All rights reserved.  
-Federal Capital Territory, Abuja & Victoria Island, Lagos, Nigeria.
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top: 1px solid #E7E4DC; padding-top: 20px; margin-top: 32px;">
+  <tr>
+    <td valign="middle" style="width: 32px;">
+      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub Icon" width="22" height="22" referrerpolicy="no-referrer" style="display: block; border: 0; border-radius: 0px !important;" />
+    </td>
+    <td valign="middle" style="padding-left: 10px; font-size: 11px; color: #64748B; font-family: 'Dropa', sans-serif;">
+      <strong>ComplianceHub Regulatory Technologies Limited</strong> · Abuja &amp; Victoria Island, Lagos, Nigeria
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding-top: 10px; font-size: 10px; color: #94A3B8; line-height: 1.5;">
+      Sent to {{name}} ({{email}}) as a corporate executive or governance partner at {{company}}. To manage your preferences or unsubscribe, please click <a href="{{unsubscribe_url}}" style="color: #64748B; text-decoration: underline;">here</a>.
+    </td>
+  </tr>
+</table>

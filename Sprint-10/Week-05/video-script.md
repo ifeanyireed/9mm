@@ -1,155 +1,116 @@
-# 🎬 Video Script: "The 65% Tender Trap"
+# 🎬 Video Script: "The 65% Tender Trap: 3 Signs Your Federal Bid Fails Stage 1"
 
-* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 05 (The Warning Signs)
-* **Format**: Talking Head (TH) cut with Corporate Real-Life Drama / Screen Action (DRAMA)
-* **Target Runtime**: ~4:30 (670 spoken words)
-* **Cast**: Host (TH), Engr. Babatunde (MD, Apex Infrastructure & Engineering), Mrs. Toyin (Head of Bids & Proposals), Dr. Usman (Director of Procurement & Tender Committee Chairman), Engr. Funke (Chief Procurement Systems Specialist, ComplianceHub)
-* **Brand in the Skit**: Apex Infrastructure & Engineering Limited
-* **Target Audience Focus**: EPC Contractors, Federal Suppliers, IT Systems Integrators, Defense Contractors, Public Sector Vendors (`ch-group-c`)
-* **Product Pitched in CTA**: **ComplianceHub HubTender & Statutory Quad Suite** (`https://www.compliancehub.ng/tender-audit`)
-
----
-
-## Script Breakdown
-
-### COLD OPEN: TH (0:00 – 0:35)
-
-**Visual**: Host in an executive Abuja procurement briefing suite. On the wall behind him, a massive split-screen displays a ₦2.4 Billion federal highway blueprint on the left, and a heavy rubber stamp slamming down on the right with blood-red ink: *"REJECTED: PRELIMINARY STATUTORY NON-RESPONSIVENESS"*.
-
-**HOST**:
-Last year, Nigerian engineering contractors and public suppliers spent over **₦12 billion** packaging bids for federal capital projects.
-
-They hired top consulting engineers. They surveyed terrain. They paid commercial banks millions for bid bonds.
-
-And yet, according to the Bureau of Public Procurement, **over 65% of those bids were disqualified at Stage 1 preliminary opening**.
-
-Their engineering proposals were never scored.
-Their bill of quantities was never calculated.
-Their sealed financial bid envelope was handed back across the table, completely unopened.
-
-Under Section 16(6) of the Public Procurement Act 2007, a single administrative defect across the Statutory Quad is an automatic death sentence.
-
-Today, we break down **The 65% Tender Trap: 3 Warning Signs Your Bid Will Be Disqualified**.
-
-**SFX**: Gavel strike; suspenseful brass undertone begins.
+* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 05 (Risk, Vulnerability & Churn Diagnostic)
+* **Topic**: Why 65% of Federal Bids Fail Preliminary Tender Screening — 3 Statutory Quad Traps & Payroll Audit Shield Protection
+* **Format**: Dual-Track Talking Head (TH) cut with Drama Scenes (DRAMA)
+* **Target Runtime**: ~4:15 (~625 spoken words at 140 WPM)
+* **Cast**: Host (@Ifeanyi Felix), Mrs. Toyin Adewale (CFO, Apex Infrastructure & Engineering), Engr. Funke Adebisi (Compliance Director), Engr. Babatunde (MD), Dr. Usman (Tender Committee Chairman)
+* **Brand in the Skit**: Apex Infrastructure & Engineering Limited (Wuse II, Abuja)
+* **Product Pitched**: **ComplianceHub HubCalendar & Payroll Audit Shield** (`https://www.compliancehub.ng/modules/hubcalendar`, `https://www.compliancehub.ng/onboarding?module=hubcalendar`)
 
 ---
 
-## SCENE 1: THE PUBLIC OPENING TRAGEDY (0:35 – 1:35)
+## Technical & Casting Notes
+* **Visual Style**: Tense ministerial tender-opening auditorium contrasting a returned sealed financial envelope (*"NON-RESPONSIVE: PPA 2007 SECTION 16(6)"*) with the light executive Sovereign Emerald (`#064E3B`) and Regulatory Gold (`#D97706`) **ComplianceHub 5-Year Forensic Inspection Vault** in Wuse II, Abuja.
+* **Casting**:
+  * **Host (@Ifeanyi Felix)**: Calm, authoritative public-procurement strategist in dark charcoal jacket.
+  * **Mrs. Toyin Adewale**: 45-year-old sharp engineering CFO confronting retroactive PenCom and TCC mismatches.
+  * **Engr. Funke Adebisi**: Decisive Compliance Director operating `/modules/hubcalendar` and `/onboarding?module=hubcalendar`.
+  * **Engr. Babatunde**: Veteran civil engineering MD holding a ₦36 million bid bond.
+  * **Dr. Usman**: Unyielding federal procurement evaluation chairman.
+* **Sound Design**: Heavy wooden gavel, quiet envelope slide across mahogany table, tense courtroom pause, crisp emerald vault verification chime.
 
-**Visual**: Federal Ministry of Works Conference Auditorium, Abuja. Packed with dozens of contractors. At the high table, Dr. Usman, an unyielding procurement director, presides over the microphone. Engr. Babatunde and Mrs. Toyin sit in the second row, beaming with confidence beside a thick, beautifully bound bid box.
+---
 
-**DR. USMAN** *(inspecting Apex's open folder)*:
-Bidder Number 04: Apex Infrastructure & Engineering Limited. 
+## Dual-Track Master Production Script
 
-Outer envelope sealed properly. Technical proposal submitted in triplicate. Bank bid security of ₦36 million verified.
+### [0:00 – 0:25] Cold Open: Returned Unopened at Stage 1 (TH)
+**[VISUAL]**: IFEANYI center-frame in an Abuja studio. Behind him, a massive ₦2.4 billion highway blueprint is stamped red: *"DISQUALIFIED: PRELIMINARY STATUTORY NON-RESPONSIVENESS"*.
 
-Now evaluating mandatory preliminary statutory clearances under Section 16(6) of the Public Procurement Act...
+**IFEANYI (Host)**:
+"Last year, Nigerian engineering contractors spent billions packaging federal tender submissions—retaining consultants, running geotechnical surveys, and paying banks for bid bonds. Yet according to the Bureau of Public Procurement, over sixty-five percent of those bids failed at Stage One preliminary opening. Nobody read their technical drawings or scored their price. Under Section 16 of the Public Procurement Act, one Statutory Quad discrepancy returns your financial envelope unopened. Today, we expose three silent traps ruining bids."
 
-FIRS Tax Clearance Certificate present. 
-ITF Compliance Certificate present. 
-NSITF Clearance present. 
+---
 
-*(Dr. Usman stops. His glasses slide down his nose. He stares at a document, then turns to the ministerial legal officer).*
+### [0:26 – 1:15] Skit Scene 1: The Three-Minute Disqualification (DRAMA)
+**[SCENE START: FEDERAL MINISTRY TENDER AUDITORIUM, ABUJA - MORNING]**
+DR. USMAN opens Apex Infrastructure's dossier while ENGR. BABATUNDE and CFO MRS. TOYIN ADEWALE watch from Row 2.
 
 **DR. USMAN**:
-Apex Infrastructure. Your PENCOM Pension Clearance Certificate expired on November 18th, 2026. Today is December 14th. 
-
-Furthermore, your 3-year Audited Financial Statement reflects a 2025 turnover of ₦750 million, but your FIRS Tax Clearance reflects ₦520 million.
-
-**ENGR. BABATUNDE** *(jumping up, voice cracking)*:
-Dr. Usman! Our PENCOM renewal was initiated weeks ago! We have the Remita RRR payment slip right here in the annexure! And the tax difference was an amended capital allowance assessment!
-
-**DR. USMAN** *(voice cold and unyielding)*:
-Engr. Babatunde, you are an experienced contractor. You know Section 16(6) of the Public Procurement Act is strictly non-discretionary. 
-
-Remita payment slips are not certificates. Discrepancies between audited accounts and TCC constitute material contradiction under BPP rules. 
-
-Apex Infrastructure is declared **non-responsive**. 
-
-Clerk, return their sealed financial envelope. Next bidder!
-
-*(Mrs. Toyin buries her face in her hands. The clerk slides the heavy sealed envelope back to Babatunde. Babatunde collapses into his chair in utter disbelief).*
-
-**SFX**: Dull thud of the returned envelope; somber cello note.
-
----
-
-## SCENE 2: THE 3 WARNING SIGNS & THE QUAD TELEMETRY FIX (1:35 – 2:50)
-
-**Visual**: Outside the auditorium in the marble ministerial lobby. Babatunde is trembling with rage and disbelief. Engr. Funke walks up, opening her tablet running ComplianceHub HubTender.
-
-**ENGR. FUNKE**:
-Babatunde, you didn't lose that ₦1.8 billion contract on price or engineering capacity. You lost it to poor compliance telemetry.
+"Bidder Four: Apex Infrastructure. Technical proposal bound, ₦36 million bid bond verified. Moving to Statutory Quad screening under Section 16: FIRS TCC, ITF, and NSITF present—Wait. Your PenCom certificate expired December 31st, and your audited accounts show ₦750 million turnover while your TCC shows ₦520 million. Non-responsive! Clerk, return their sealed financial envelope!"
 
 **ENGR. BABATUNDE**:
-Funke! Our highway bridge design scored 98% in our internal simulations! How can an administrative date stamp destroy four months of work?!
+*(Standing sharply)*
+"Dr. Usman, our Remita renewal receipt is attached, and our highway bridge scored ninety-eight percent!"
 
-**ENGR. FUNKE**:
-Because federal procurement is governed by algorithms and statutory checklists, not sympathy. Look at the screen.
+**MRS. TOYIN ADEWALE**:
+*(Whispering in shock)*
+"Four months of design and ₦6 million in bid prep—wiped out in three minutes without reading page one."
 
-*(Funke turns the tablet toward Babatunde and Toyin).*
-
-**ENGR. FUNKE**:
-Apex exhibited all three classic warning signs weeks before today:
-1. **The Expiring Quad Trailing Trap**: Your PENCOM certificate was valid when you started drafting the proposal in October, but expired while the 6-week tender advertising period was running.
-2. **The Turnover Mismatch**: Your external auditor and your tax consultant never reconciled your 2025 capital allowances with FIRS, leaving a ₦230 million discrepancy on the face of your TCC. Under BPP guidelines, evaluators treat this as fraudulent misrepresentation.
-3. **Unverified Personnel**: Your lead structural engineer included his 2024 COREN receipt instead of his active 2026 annual practicing seal.
-
-**MRS. TOYIN** *(in despair)*:
-We spent ₦6 million on bid packaging, printing, and legal notarization! How could we prevent this?
-
-**ENGR. FUNKE**:
-Watch how ComplianceHub HubTender engineers 100% responsiveness:
-1. **Automated 90-Day Quad Renewal**: ComplianceHub tracks your TCC, PENCOM, ITF, and NSITF simultaneously, initiating renewals in October so all new clearances land in your vault by January 15th.
-2. **Turnover Reconciliation Engine**: Our software cross-references FIRS, CAC, and audited statements down to the exact kobo before bids are printed.
-3. **Pre-Submission BPP Simulation**: We run your bid through the exact automated evaluation matrix used by federal procurement panels. If a single certificate or COREN stamp is missing, the bid is blocked from sealing.
-
-**ENGR. BABATUNDE** *(staring at the screen with deep conviction)*:
-If we had this software four weeks ago, we would be in that hall right now watching our financial bid win the award.
-
-**ENGR. FUNKE**:
-From today, Apex never submits an ad-hoc bid again.
+**[SCENE END]**
 
 ---
 
-## SCENE 3: HOST BREAKDOWN & SUMMARY (2:50 – 3:45)
+### [1:16 – 2:10] Host Deep Dive: The 3 Silent Quad Warning Signs (TH)
+**[VISUAL]**: Three Sovereign Emerald and Regulatory Gold compliance cards appear beside IFEANYI.
 
-**Visual**: Cut back to Host in the operations studio. The curved digital screen displays the 3 Golden Rules of Tender Readiness.
+**IFEANYI (Host)**:
+"Framed certificates on a boardroom wall will never survive a BPP database audit. Bid teams using spreadsheets consistently miss three fatal triggers:
 
-**HOST**:
-What happened to Engr. Babatunde happens to over 65% of Nigerian contractors every single week.
+**One: The December 31st Trailing Expiry Trap.** Both PenCom PCCs and FIRS TCCs expire December 31st. A certificate valid in October lapses while ministerial evaluation drags into January—turning your BPP Interim Registration Report non-responsive.
 
-In public sector procurement, **the best proposal cannot win if it is disqualified at Stage 1**.
+**Two: Basic-Salary Payroll Penalties.** Calculating eighteen percent pension or one percent ITF on Basic Salary instead of gross emoluments triggers retroactive two percent monthly PenCom penalties under PRA 2014 Section 4.
 
-The Statutory Quad is not an afterthought; it is the entry fee for federal capital projects.
-
-To guarantee your company's bids are never rejected:
-1. **Never Let Quad Certificates Trail**: Maintain 365-day continuous currency across TCC, PENCOM, ITF, and NSITF.
-2. **Reconcile Financial Turnover Programmatically**: Ensure your Audited Accounts, FIRS Tax Clearance, and CAC filings match perfectly.
-3. **Audit Key Personnel Seals**: Verify that every engineer, surveyor, and architect has an active annual council practicing license.
+**Three: Turnover and License Contradictions.** Unreconciled tax turnover or expired COREN annual practice seals cause instant disqualification."
 
 ---
 
-## SCENE 4: CTA & OUTRO (3:45 – 4:30)
+### [2:11 – 3:05] Skit Scene 2: The 5-Year Forensic Inspection Vault (DRAMA)
+**[SCENE START: WUSE II BOARDROOM, ABUJA - THREE MONTHS LATER]**
+MRS. TOYIN ADEWALE and ENGR. FUNKE ADEBISI review `/modules/hubcalendar` before sealing the next tender.
 
-**Visual**: Host stands center frame. Lower-third graphics display the URL and instant tender readiness audit offer. The screen showcases the ComplianceHub HubTender dashboard running automated Quad scans and BPP profile verification.
+**ENGR. FUNKE ADEBISI**:
+*(Pointing to tablet)*
+"Mrs. Toyin, HubCalendar initiated our ninety-day Quad renewal back on October 1st—so PenCom, FIRS TCC, ITF, NSITF, and Group Life Insurance all cleared by January 15th inside our 5-Year Forensic Inspection Vault."
 
-**HOST**:
-Are you preparing to submit a federal, state, or multinational tender?
+**MRS. TOYIN ADEWALE**:
+"And our pension and ITF payroll numbers?"
 
-Do not let an expired certificate or turnover discrepancy destroy your company's multi-million Naira bid.
+**ENGR. FUNKE ADEBISI**:
+"ComplianceHub's Payroll Audit Shield verified eighteen percent pension and one percent ITF across true monthly gross emoluments, matched audited turnover to our TCC down to the kobo, and confirmed current-year COREN seals. PPA Section 16 pre-check reads 100% Green."
 
-Go to **compliancehub.ng/tender-audit**.
+**ENGR. BABATUNDE**:
+*(Relieved)*
+"Now our engineers actually compete on technical merit."
 
-Run our free, confidential **Federal Tender Readiness Audit**. In less than 10 minutes, our software will audit your BPP database standing, check your Quad expiration dates, verify your turnover alignment, and ensure your submission is 100% pre-qualified.
+**[SCENE END]**
 
-Explore specialized procurement modules at **compliancehub.ng/modules**, review enterprise EPC solutions at **compliancehub.ng/solutions**, or download public procurement checklists at **compliancehub.ng/resources**.
+---
 
-Stop gambling with your company's bidding capital. Win on merit.
+### [3:06 – 3:45] Operational Economics Breakdown (TH)
+**[VISUAL]**: Clean ComplianceHub light executive comparison card (zero formulas): Ad-Hoc Bid Team (65% Stage 1 rejection, 2% monthly PenCom penalty exposure, ₦36M bond wasted) vs. HubCalendar Shield (Oct 1st 90-day renewal pipeline, gross-payroll symmetry, 100% Stage 1 pass).
 
-Claim your audit now at **compliancehub.ng/tender-audit**.
+**IFEANYI (Host)**:
+"Think about the operational cost. One Stage One disqualification wastes weeks of engineering hours, bid packaging fees, and millions in bank bid guarantees while exposing contractors to five-year PenCom and ITF forensic assessments. **ComplianceHub HubCalendar & Payroll Audit Shield** puts every Statutory Quad deadline, gross-emolument check, and BPP IRR sync inside one verifiable vault."
 
-**SFX**: Resonant outro sonic branding; screen displays ComplianceHub logo with URL and contact details.
+---
 
-*(Fade to Black)*
+### [3:46 – 4:15] Call to Action (TH)
+**[VISUAL]**: Clean light executive card with Sovereign Emerald (`#064E3B`) and Regulatory Gold (`#D97706`) accents displaying `compliancehub.ng/modules/hubcalendar` and `compliancehub.ng/onboarding?module=hubcalendar`.
+
+**IFEANYI (Host)**:
+"Stop gambling billion-Naira federal tenders on spreadsheet reminders. Audit your Statutory Quad, gross-payroll parity, and BPP database standing before your next submission. Visit **compliancehub.ng/onboarding?module=hubcalendar** to activate HubCalendar & Payroll Audit Shield today. ComplianceHub—built to win on merit."
+
+**[ON-SCREEN GRAPHIC]**:
+* `https://www.compliancehub.ng/modules/hubcalendar`
+* `https://www.compliancehub.ng/onboarding?module=hubcalendar`
+* ComplianceHub Regulatory Technologies Limited · Abuja & Victoria Island, Lagos, Nigeria
+
+---
+
+## 60-Second Short / Reel Cutdown
+
+* **[0:00 – 0:10] Hook**: "Over 65% of Nigerian federal tender bids fail in the first three minutes—before anyone opens the financial envelope."
+* **[0:11 – 0:25] The Crash**: "A December 31st PenCom expiry, Basic-Salary pension error triggering 2% monthly PRA 2014 penalties, or a TCC turnover mismatch causes instant PPA Section 16 disqualification."
+* **[0:26 – 0:45] The Fix**: "ComplianceHub HubCalendar runs a 5-Year Forensic Inspection Vault, triggers October 1st renewals automatically, and checks gross-emolument payroll symmetry monthly."
+* **[0:46 – 0:60] CTA**: "Make every bid 100% Stage 1 responsive at `compliancehub.ng/onboarding?module=hubcalendar`."

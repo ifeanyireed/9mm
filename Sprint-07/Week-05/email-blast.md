@@ -1,200 +1,230 @@
-# 📧 Email Blast Strategy & Full Copy: Edition #09
+# The ResultsPro Institutional Dispatch: Sprint 07 Week 05 (Edition #09)
 
-* **Sprint**: 07 — EdTech Scale & LMS Platforms
-* **Week**: 05 — Risk, Vulnerability & Churn Diagnostic
-* **Campaign Edition**: Edition #09
-* **Send Date**: Monday, November 09, 2026 at 08:30 AM WAT
-* **Target Audience**: Coding Bootcamp Founders, Chief Learning Officers (CLOs), Academic Directors, VPs of Engineering, and Student Success Leaders (`rp-group-e`, `rp-group-j`)
-* **Primary Topic**: Student retention telemetry, early-warning indicators, churn prevention engineering, and automated educational intervention pipelines.
-* **Featured Product**: **ResultsPro CoursesPRO & Early-Warning Telemetry Engine** (`https://www.resultspro.ng/coursespro`, `https://www.resultspro.ng/solutions`)
-* **Primary Brand CTA**: `https://www.resultspro.ng/coursespro` ("Deploy ResultsPro CoursesPRO at ResultsPro.ng")
+## Part 1: Subject Line Matrix
+
+* **Option 1 (Pain Hook):** Why your cohort channels went quiet this week at {{company}}
+* **Option 2 (Curiosity / Warning Hook):** 3 silent warning signs before 70% of students quit at {{company}}
+* **Option 3 (Metric / SLA Hook):** How AltCamp cut Week-6 dropout from 64% to 8.6% at {{company}}
+* **Preview Text:** It is not your curriculum—it is a 14-day LMS blind spot. See how early-warning telemetry catches stuck learners 12 days before tuition defaults.
 
 ---
 
-## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Why your cohort channels went dead this morning at {{company}}
-* **Option 2 (Curiosity Hook)**: 3 warning signs your academy is losing 70% of students
-* **Option 3 (Metric Hook)**: The ₦166M Week-6 tuition cliff: Eliminating the 14-day LMS blind spot
-* **Preview Text**: It’s not your curriculum. It’s the 14-day LMS blind spot. AltCamp Africa dropped Week-6 churn from 64% to 8.6% using predictive telemetry.
+## Part 2: Cold Outreach Sequence
+
+### Touchpoint 1 (Day 1: Pain Hook — The 14-Day LMS Blind Spot)
+
+**Subject:** Why your cohort channels went quiet this week at {{company}}
+
+Hi {{first_name}},
+
+I have been following {{company}}'s technical training cohorts—helping learners build practical engineering and digital skills across Africa is vital work.
+
+One quick operational question: when {{company}}'s cohorts move from introductory syntax into backend APIs and databases around Week 5, how early does your instructional team find out that a learner is quietly stuck?
+
+Across coding bootcamps we audit, over 80% of dropouts stall inside their editor—spending 35+ minutes idle or failing the same test three times in a row—two full weeks before an assignment deadline expires or a second tuition installment bounces. Because traditional LMS platforms only log passive logins, teams operate with a 14-day diagnostic blind spot.
+
+At ResultsPro, we built **ResultsPro CoursesPRO, TutorsPro & ClassroomPro** so academies spot idle terminal dwell, 3x identical test failures, and sudden community silence twelve days before learners quit.
+
+Would you be open to a quick 10-minute walkthrough tailored to {{company}}'s cohort retention workflows?
+
+— Ifeanyi Felix  
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng  
+ResultsPro Educational Support · Abuja & Victoria Island, Lagos, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+### Touchpoint 2 (Day 4: Warning Signs & Operational Risk — Three Silent Churn Triggers)
 
-* **To**: Coding Bootcamp Founders, Chief Learning Officers & Student Success Leaders
-* **Subject**: Preventing 70% cohort drop-off & 14-day LMS blind spots at {{company}}
+**Subject:** 3 silent warning signs before 70% of students quit at {{company}}
 
-```text
-Dear {{first_name|Valued Partner}},
+Hi {{first_name}},
 
-If you look at {{company}}'s cohort communication channels right now, there's a strong chance your early celebratory introductions have slowed to a trickle as courses deepen.
+Most academy founders assume Week-5 dropouts happen because the curriculum is too difficult or admissions were too lenient. In reality, learners quit because they hit cognitive deadlocks in silence.
 
-In most technical bootcamps, Weeks 4 through 6 are where 60% to 70% of students quietly abandon the course—right before tuition installment #2 is due.
+Fast-growing bootcamps relying on passive login tracking consistently miss three early warning signals:
+* **Terminal Dwell Paralysis:** Beginners sit idle on a coding lab for 35+ minutes without running a test or pushing a commit—62% close their laptop for the week if no hint arrives.
+* **The Ghost Channel Shift:** Struggling learners stop asking questions in public Discord or Slack channels out of imposter syndrome, causing a 70% participation drop days before they disengage.
+* **3x Identical Test-Failure Loops:** Failing an automated check three times on the exact same error signature pushes learners into learned helplessness unless a mentor or concept bridge intervenes.
 
-Most operators assume the curriculum is too difficult. But learning telemetry reveals that over 80% of dropouts are trapped in "terminal dwell paralysis" (spending 35+ minutes idle on an IDE page without running tests) two weeks before they quit. Because legacy LMS platforms only track passive logins, academic teams operate with a 14-day diagnostic blind spot until tuition debits bounce.
+ResultsPro CoursesPRO catches all three signals automatically—serving 3-minute concept bridges and dispatching WhatsApp/Slack alerts to teaching assistants via `/tutorspro` and `/coursespro`.
 
-We built ResultsPro CoursesPRO to eliminate this:
-1. Real-time IDE telemetry tracks terminal dwell time, syntax failure loops, and forum engagement drops.
-2. Automated predictive retention alarms trigger pedagogical concept bridges before learners despair.
-3. Teaching assistants receive real-time Slack/WhatsApp alerts with targeted intervention context across {{company}}.
-4. Restores student completion velocity and protects milestone installment cash flows.
+Would Thursday at 2:00 PM work for a brief 10-minute look at how {{company}} can protect mid-cohort retention?
 
-Could we schedule a 10-minute briefing this week to review {{company}}'s asynchronous assessment workflows and share our EdTech scale benchmarks?
-
-Best regards,
-
-Ifeanyi Felix
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
-Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
-https://www.resultspro.ng/coursespro
-
----
-Sent to {{name}} ({{email}}) at {{company}}
-Unsubscribe: {{unsubscribe_url}}
-```
+— Ifeanyi Felix  
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng  
+ResultsPro Educational Support · Abuja & Victoria Island, Lagos, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
 
 ---
 
-## 📰 Full Newsletter Editorial Copy: Edition #09
+### Touchpoint 3 (Day 8: Case Study Proof & EdTech Pilot Offer)
 
-### Utility Bar
-`RESULTSPRO EDTECH INTELLIGENCE BRIEF` · `EDITION #09` · `CIRCULATION: 14,800 ACADEMY EXECUTIVES`
+**Subject:** How AltCamp cut Week-6 dropout from 64% to 8.6% at {{company}}
+
+Hi {{first_name}},
+
+When AltCamp Africa (1,500 full-stack learners across Nigeria, Kenya, Rwanda, and Ghana) replaced passive LMS login logs with **ResultsPro CoursesPRO, TutorsPro & ClassroomPro**, three measurable outcomes arrived in one cohort:
+
+1. **12-Day Early-Warning Lead:** Behavioral telemetry flagged stalled learners 12 days ahead of assignment defaults instead of discovering churn after Week-6 card failures.
+2. **Week-6 Churn Dropped From 64.2% to 8.6%:** Automated 3-minute concept bridges and instant TA WhatsApp alerts rescued struggling students before imposter syndrome set in.
+3. **₦166.8M Tuition Recovered & +76 NPS:** AltCamp retained 1,371 active paying learners through graduation while lifting completion NPS from +12 to +76.
+
+We are onboarding select African coding bootcamps and 3MTT training partners into our **CoursesPRO Retention Telemetry Pilot** for {{company}}'s upcoming cohort.
+
+Reply to this email if you would like to preview a live cohort health dashboard for your team.
+
+— Ifeanyi Felix  
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng  
+ResultsPro Educational Support · Abuja & Victoria Island, Lagos, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
+
+---
+
+## Part 3: Executive Email Newsletter
+
+### Top Utility Bar & Executive Masthead
+
+* **EDITION #09** | November 9, 2026 | 4 Min Read | [www.resultspro.ng](https://www.resultspro.ng)
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 24px; border-bottom: 3px solid #FE0B10; padding-bottom: 16px;">
+  <tr>
+    <td valign="middle" style="width: 52px;">
+      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png" alt="ResultsPro Logo" width="44" height="44" referrerpolicy="no-referrer" style="display: block; border: 0; border-radius: 0px !important; object-fit: contain;" />
+    </td>
+    <td valign="middle" style="padding-left: 14px;">
+      <div style="font-size: 20px; font-weight: 800; color: #1A48B6; letter-spacing: -0.5px; font-family: 'Dropa', sans-serif;">THE RESULTSPRO INSTITUTIONAL DISPATCH</div>
+      <div style="font-size: 12px; font-weight: 600; color: #64748B; text-transform: uppercase; letter-spacing: 0.5px;">Edition #09 · Cohort Retention &amp; Early-Warning Learner Telemetry</div>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Editor's Opening Letter
+
 **Dear {{first_name|Valued Partner}},**
 
 Week One of any technical bootcamp is electric.
 
-Five hundred ambitious learners flood your onboarding orientation. They update their LinkedIn headlines to *"Aspiring Full-Stack Developer."* They share inspirational quotes in your Slack general channel.
+Five hundred eager learners introduce themselves in Discord, update their LinkedIn profiles, and breeze through opening syntax quizzes. Then Week 5 arrives—databases, authentication middleware, and asynchronous APIs hit—and community channels fall eerily silent.
 
-Then Week 5 arrives.
+Most academy founders blame curriculum difficulty or admissions quality when 60%+ of a cohort misses Installment 2 in Week 6. Both guesses are wrong. Because legacy LMS portals only log passive logins, instructors operate with a **14-day diagnostic blind spot**, missing the exact hours when beginners stall alone in their code editor.
 
-The curriculum shifts from basic syntax into relational databases, JWT authentication, and asynchronous state trees. Suddenly:
-* The lively community channels turn into ghost towns.
-* Assignment submissions plummet by 50%.
-* And when installment billing occurs at the end of Week 6, **over 60% of your cohort defaults, cancels their debit cards, or demands a refund.**
-
-When this happens, founders usually blame admissions (*"We enrolled the wrong people"*) or curriculum (*"The lessons are too hard"*).
-
-Both assumptions are dead wrong.
-
-Learners don't quit because code is hard. They quit because they hit cognitive micro-deadlocks in complete isolation. Because legacy LMS platforms like Moodle or Canvas only track passive compliance (*"User logged in on Tuesday"*), your instructional team operates with a **14-day diagnostic blind spot**.
-
-By the time you notice an empty assignment box, the student gave up two weeks ago.
+This week, we look at continent-wide AI learning initiatives, private-sector tech upskilling pipelines, Nigeria's remote engineering export push, and ten practical ways to catch cohort churn twelve days before tuition defaults.
 
 ---
 
-### Lead News Cover Story: Predictive Student Telemetry & Churn Prevention
-**HEADLINE: [UNILORIN, JABU, Chrisland produce 517 first-class graduates](https://punchng.com/unilorin-jabu-chrisland-produce-517-first-class-graduates/)**
-* <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/UNILORIN_1784451166.webp&w=800&output=jpg" alt="UNILORIN, JABU, Chrisland produce 517 first-class graduates" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/unilorin-jabu-chrisland-produce-517-first-class-graduates/)
+### Lead News Cover Story
 
-**ILORIN & LAGOS** — Leading Nigerian universities and tertiary training institutions graduated 517 first-class achievers across academic sessions, crediting structured curriculum benchmarks and continuous performance telemetry with identifying struggling students before milestone assessments.
+**HEADLINE: [AltSchool Africa Launches AI for 10M Africans to Expand AI Adoption Across the Continent](https://nairametrics.com/2025/03/28/altschool-africa-launches-ai-for-10m-africans-to-expand-ai-adoption-across-the-continent/)**
 
-As documented in Punch Nigeria's coverage of university academic milestones (featured photo above), academic directors noted that while top institutions celebrate graduation milestones, private academies and digital bootcamps face severe attrition without early intervention pipelines, losing up to 70% of enrolled learners before mid-cohort assessments when tracking is restricted to passive attendance logs. Pioneering EdTech platforms are deploying predictive early-warning radar systems that track live terminal dwell times and compiler error frequency, triggering automated pedagogical micro-interventions before students abandon courses and default on tuition installments.
+<div style="max-width: 600px; margin: 16px 0; text-align: center;">
+  <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/03/81B3A635-62B2-48BA-952E-6F876B0EDFAE.jpeg&w=800&output=jpg" alt="AltSchool Africa founders Adewale Yusuf and Akintunde Sultan launching continent-wide digital and AI education programs" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">Continental digital academies scaling toward millions of learners must pair broad enrollment with automated learner telemetry so beginners do not drop out silently mid-track. (Photo: Nairametrics)</p>
+</div>
 
-> **► WHAT THIS MEANS FOR EXAMINATION DIRECTORS & COMMISSIONERS:**  
-> Tracking passive logins on legacy LMS platforms hides student dropouts until tuition defaults occur. Deploy real-time behavioral telemetry: monitor terminal dwell paralysis and repetitive compiler failures to dispatch proactive coaching before at-risk learners quit your cohort.
+* **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2025/03/28/altschool-africa-launches-ai-for-10m-africans-to-expand-ai-adoption-across-the-continent/)
 
----
+**LAGOS** — As covered in Nairametrics' report on AltSchool Africa's continent-wide AI education expansion (founders pictured above), online technical academies are moving well beyond small neighborhood classrooms to onboard tens of thousands—and ultimately millions—of African learners simultaneously.
 
-### 1. The Ghost Town Cohort: Why Fast-Growing Academies Churn
+Yet as cohorts scale past a few hundred participants, traditional manual check-ins break down. When beginners hit complex backend or AI tooling modules without real-time editor telemetry, up to 70% disengage quietly before mid-cohort milestones. Academies deploying predictive retention telemetry catch 35-minute idle stalls and 3x repeated test failures immediately, lifting Week-6 completion to 91.4% and protecting installment revenues.
 
----
+> *"Students do not quit technical bootcamps overnight. They bleed out silently across two weeks of unmonitored editor stalls while passive LMS portals keep marking them 'Active'."*
 
-### 2. The 3 Silent Warning Signs of Imminent Cohort Churn
-
-Through granular behavioral telemetry across thousands of learners, ResultsPro has identified the three non-negotiable warning signals that precede 70% of student drop-offs:
-
-1. **Terminal Dwell Paralysis**: When a learner sits on a code editor page for 35+ minutes without executing a command or pushing a commit, they are trapped in cognitive overload. Without intervention, 62% will abandon the module.
-2. **The Ghost Channel Shift**: Thriving learners ask questions publicly. Struggling learners withdraw out of imposter syndrome. A sudden 70% decline in community questions is the single highest predictor of tuition default.
-3. **Asynchronous Micro-Deadlock**: When a student fails an automated test suite three consecutive times on the identical runtime exception, they have exhausted their mental models. Without contextual pedagogical nudges, despair sets in.
+> **► WHAT THIS MEANS FOR BOOTCAMP FOUNDERS & ACADEMIC DIRECTORS:**  
+> Passive login counts hide imminent dropouts until tuition debits bounce. Monitor idle editor dwell time, community participation drops, and repeated test failures in real time so mentors rescue struggling learners twelve days before they quit.
 
 ---
 
-### 3. Case Study Spotlight: AltCamp Africa
-* **Active Students**: 1,500 Software Engineering Learners across Nigeria, Kenya, Rwanda, and Ghana.
-* **The Crisis**: 64.2% drop-off at Week 6, resulting in ₦192,600,000 in uncollected tuition installment receivables.
-* **The Transformation**: Full deployment of the **ResultsPro CoursesPRO Early-Warning Telemetry Engine**.
-* **The Results**:
-  * Early-warning lead time increased from **0 days (post-mortem) to 12 days (predictive)**.
-  * Week-6 cohort drop-off collapsed from **64.2% down to 8.6%**.
-  * Total recovered tuition receivables: **₦166,800,000**.
-  * Student Course Completion NPS surged from **+12 to +76**.
+### Section 5: Curated Industry Intelligence Briefs
 
-> *"Before ResultsPro, we only found out a student was quitting when their bank card failed at Week 6. Now, our teaching assistants receive WhatsApp alerts the moment a student is stuck in a failure loop. It completely rescued our cohort economics."*  
-> — **Funke**, Founder & CEO, AltCamp Africa
+* **1. [How Cardtonic's Upskill 4.0 Is Opening New Doors for Tech Talent in Nigeria and Ghana](https://nairametrics.com/2026/07/30/how-cardtonics-upskill-4-0-is-opening-new-doors-for-tech-talent-in-nigeria-and-ghana/)**
+  <div style="max-width: 600px; margin: 12px 0;">
+    <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2026/07/cardtonic-feature.webp&w=800&output=jpg" alt="Participants and mentors during Cardtonic Upskill 4.0 regional technology training across Nigeria and Ghana" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  </div>
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/07/30/how-cardtonics-upskill-4-0-is-opening-new-doors-for-tech-talent-in-nigeria-and-ghana/)
+  * **Operational Takeaway:** As highlighted in Nairametrics' coverage of Cardtonic's Upskill 4.0 cohort pictured above, corporate-sponsored tech tracks expect clear graduation completion metrics—making early-warning dropout intervention essential for sustaining sponsor ROI.
 
----
+* **2. [Where is the Money & Fun in Tech? Learn the Top Tech Skills Companies Are Hiring For](https://nairametrics.com/2025/01/31/where-is-the-money-fun-in-tech-learn-the-top-tech-skills-companies-are-hiring-for/)**
+  <div style="max-width: 600px; margin: 12px 0;">
+    <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/01/undefined-65.jpeg&w=800&output=jpg" alt="Nigerian technology professionals collaborating on modern software and cloud engineering workloads" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  </div>
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2025/01/31/where-is-the-money-fun-in-tech-learn-the-top-tech-skills-companies-are-hiring-for/)
+  * **Operational Takeaway:** As reflected in Nairametrics' hiring skills breakdown pictured above, employers compete for graduates fluent in backend APIs, cloud systems, and security—precisely the Week-5 modules where unsupported beginners stall without instant coaching hints.
 
-### 4. The Operational Impact: Predictive Retention Telemetry
-
-* **Terminal Dwell Paralysis**: When a student sits on a code editor for 35+ minutes without executing a command, predictive telemetry flags cognitive deadlock 12 days before an assignment is missed.
-* **Proactive Micro-Interventions**: Automated concept bridge videos and targeted teaching assistant office hours reduce mid-cohort drop-off by over 85%.
-* **Tuition Receivable Protection**: Keeping learners unstuck preserves milestone installment collections and prevents the Week-6 churn cliff.
-
----
-
-### 5. Curated EdTech & Retention Intelligence Briefs
-
-* **1. [Alausa charges provosts to drive dual-mandate policy across colleges](https://punchng.com/alausa-charges-provosts-to-drive-dual-mandate-policy/)**  
-  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/The-Minister-of-Education-Dr-Maruf-Tunji-Alausa._1782728314.webp&w=800&output=jpg" alt="Alausa charges provosts to drive dual-mandate policy across colleges" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/alausa-charges-provosts-to-drive-dual-mandate-policy/)  
-  * **Operational Takeaway**: As captured in Punch Nigeria's policy briefing (thumbnail above), educational leadership is mandating competency-tied curriculum delivery and modern learner tracking to replace outdated static assessment frameworks across higher education.
-
-* **2. [ATBU VC urges biochemists to challenge outdated scientific assumptions](https://punchng.com/atbu-vc-urges-biochemists-to-challenge-outdated-scientific-assumptions/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/03010942/images-3_1793664582.webp&w=800&output=jpg" alt="ATBU VC urges biochemists to challenge outdated scientific assumptions" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/atbu-vc-urges-biochemists-to-challenge-outdated-scientific-assumptions/)  
-  * **Operational Takeaway**: As highlighted in the academic address (thumbnail above), university heads emphasize that modern academic rigor requires empirical telemetry and data-driven feedback loops rather than passive periodic testing.
-
-* **3. [10 teachers vie for N10m Maltina Teacher of the Year prize](https://punchng.com/10-teachers-vie-for-n10m-maltina-teacher-of-the-year-prize/)**  
-  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/IMG_8361_1784923383.webp&w=800&output=jpg" alt="10 teachers vie for N10m Maltina Teacher of the Year prize" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/10-teachers-vie-for-n10m-maltina-teacher-of-the-year-prize/)  
-  * **Operational Takeaway**: As shown in Punch Nigeria's coverage of instructional awards (thumbnail above), national teaching awards celebrate instructional excellence that identifies individual learning gaps early, proving that responsive pedagogy drives classroom retention.
-
----
-
-### 6. Take Action: Eliminate Your Academy's Blind Spots
-
-Stop letting silent drop-offs drain your cohort revenues. Give your academic team the predictive telemetry needed to see student struggles days before they become dropouts.
-
-👉 **[Schedule a Live Early-Warning Radar Demo](https://www.resultspro.ng/coursespro)**  
-👉 **[Explore ResultsPro Solutions Portfolio](https://www.resultspro.ng/solutions)**  
-
-*Want to review sample telemetry dashboards for your academy? Reply directly to this email to connect with our learning architecture team.*
+* **3. [Second Cohort of Moniepoint DreamDevs Bootcamp Set for Demo Day](https://nairametrics.com/2026/05/18/second-cohort-of-moniepoint-dreamdevs-bootcamp-set-for-demo-day/)**
+  <div style="max-width: 600px; margin: 12px 0;">
+    <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2026/05/Moniepoint.jpg&w=800&output=jpg" alt="Nigerian fintech engineering fellows preparing full-stack capstone projects for Moniepoint DreamDevs Demo Day" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  </div>
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/05/18/second-cohort-of-moniepoint-dreamdevs-bootcamp-set-for-demo-day/)
+  * **Operational Takeaway:** As captured ahead of Moniepoint's DreamDevs Demo Day pictured above, taking cohorts reliably to production-grade Demo Days requires mastery gating and fast mentor alerts whenever trainees stall mid-sprint.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Wellspring best graduating student battles autoimmune disease, earns 4.98 CGPA](https://punchng.com/wellspring-best-graduating-student-battles-autoimmune-disease-earns-4-98-cgpa/)
-* <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/images-26_1783477752.webp&w=800&output=jpg" alt="Wellspring best graduating student battles autoimmune disease, earns 4.98 CGPA" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/wellspring-best-graduating-student-battles-autoimmune-disease-earns-4-98-cgpa/)
-* **Summary & Why It Matters**: As documented in Punch Nigeria's graduation spotlight photo above, institutional resilience and proactive student support systems enable learners to overcome severe hurdles, demonstrating the value of compassionate, early pedagogical intervention. Organizations relying on disconnected manual records face immediate compliance penalties and severe operational drag. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
+
+<div style="border: 1px solid #E2E8F0; border-top: 3px solid #FE0B10; padding: 20px; background-color: #EFF6FF; margin: 24px 0;">
+  <div style="font-size: 11px; font-weight: 700; color: #FE0B10; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">INDUSTRY NEWS SPOTLIGHT</div>
+  <div style="font-size: 16px; font-weight: 700; color: #111827; margin-bottom: 12px;">
+    <a href="https://nairametrics.com/2026/09/24/nigeria-to-advance-services-exports-and-job-creation-through-hire-from-nigeria-engagement-at-unga-81/" style="color: #111827; text-decoration: none;">Nigeria to Advance Services Exports and Job Creation Through Hire From Nigeria Engagement at UNGA 81</a>
+  </div>
+  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
+    <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2026/09/UNGA.jpg&w=800&output=jpg" alt="Nigerian delegation and technology ecosystem stakeholders advancing global remote talent exports at UNGA 81" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+  </div>
+  <p style="font-size: 13px; color: #334155; line-height: 1.6; margin-bottom: 10px;">
+    As reported in Nairametrics' September 24, 2026 coverage of Nigeria's global services export drive at UNGA 81 pictured above, international employers increasingly look to Nigerian training institutions for verified remote engineering talent. Reaching global readiness requires keeping promising learners from dropping out when Week-5 architecture gets tough.
+  </p>
+  <p style="font-size: 13px; color: #475569; line-height: 1.6; margin-bottom: 10px;">
+    <strong>Why It Matters to EdTech Founders &amp; CLOs:</strong> Detecting stalled learners twelve days early protects tuition installments today and builds the verified graduate pipeline global employers trust.
+  </p>
+  <p style="font-size: 12px; color: #64748B; margin-bottom: 0;">
+    <strong>Source:</strong> Nairametrics · <a href="https://nairametrics.com/2026/09/24/nigeria-to-advance-services-exports-and-job-creation-through-hire-from-nigeria-engagement-at-unga-81/" style="color: #1A48B6; text-decoration: underline;">Read Full Report →</a>
+  </p>
+</div>
 
 ---
 
 ### Primary Call to Action
-* **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.resultspro.ng/blog/3-warning-signs-online-academy-cohort-churn-telemetry`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-05/blog-post.md)
+
+<div style="text-align: center; margin: 32px 0;">
+  <a href="https://www.resultspro.ng/blog/3-warning-signs-online-academy-cohort-churn-telemetry" style="background-color: #1A48B6; color: #FFFFFF; padding: 14px 28px; font-size: 14px; font-weight: 700; text-decoration: none; display: inline-block; letter-spacing: 0.4px; border-radius: 0px !important;">READ ALL 10 WAYS TO CATCH BOOTCAMP CHURN EARLY →</a>
+  <p style="margin: 10px 0 0 0; font-size: 11px; color: #64748B;">Complete 10-minute guide on terminal dwell telemetry, 3x error-loop detection, mastery gating, and WhatsApp TA alerts.</p>
+</div>
 
 ---
 
-### Enterprise Spotlight & Founding Offer
-**ResultsPro Unified Operating Infrastructure**  
-Built by **ResultsPro** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+### Product Spotlight & Founding Offer
 
-👉 **[Request Institutional Pilot at ResultsPro.ng →](https://www.resultspro.ng/pricing)**
+<div style="border-left: 4px solid #1A48B6; padding: 18px 22px; background-color: #EFF6FF; border-top: 1px solid #DBEAFE; border-right: 1px solid #DBEAFE; border-bottom: 1px solid #DBEAFE; margin: 28px 0;">
+  <div style="font-size: 15px; font-weight: 800; color: #111827; margin-bottom: 6px;">RESULTSPRO COURSESPRO, TUTORSPRO &amp; CLASSROOMPRO</div>
+  <p style="font-size: 13px; color: #334155; line-height: 1.6; margin-bottom: 12px;">
+    Built by <strong>ResultsPro</strong> for coding bootcamps, exam prep centers, and online academies. Catch 30-minute idle editor stalls and 3x identical test failures in real time via <code>/coursespro</code>, serve instant 3-minute concept bridges, and dispatch Slack or WhatsApp mentor alerts via <code>/tutorspro</code> twelve days before tuition defaults.
+  </p>
+  <p style="font-size: 13px; color: #111827; margin-bottom: 0;">
+    <strong>EdTech Retention Pilot:</strong> Live cohort telemetry setup + automated WhatsApp TA alert routing for your next cohort. <a href="https://www.resultspro.ng/coursespro" style="color: #1A48B6; font-weight: 700; text-decoration: underline;">Schedule Your Telemetry Demo at ResultsPro.ng →</a>
+  </p>
+</div>
 
-— **Ifeanyi Felix**  
+**— Ifeanyi Felix**  
 Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 
 ---
 
-### Footer & Compliance
-ResultsPro Educational Support · EdTech Scaling & Asynchronous Learning Infrastructure  
-Victoria Island, Lagos, Nigeria.
+### Light Executive Footer
 
-Sent to {{name}} ({{email}}) at {{company}}.  
-Unsubscribe: {{unsubscribe_url}}
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top: 1px solid #E2E8F0; padding-top: 20px; margin-top: 32px;">
+  <tr>
+    <td valign="middle" style="width: 32px;">
+      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png" alt="ResultsPro Icon" width="22" height="22" referrerpolicy="no-referrer" style="display: block; border: 0; border-radius: 0px !important;" />
+    </td>
+    <td valign="middle" style="padding-left: 10px; font-size: 11px; color: #64748B; font-family: 'Dropa', sans-serif;">
+      <strong>ResultsPro Educational Support</strong> · Abuja &amp; Victoria Island, Lagos, Nigeria
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding-top: 10px; font-size: 10px; color: #94A3B8; line-height: 1.5;">
+      Sent to {{name}} ({{email}}) as an EdTech leader or technical academy partner at {{company}}. To manage your preferences or unsubscribe, please click <a href="{{unsubscribe_url}}" style="color: #64748B; text-decoration: underline;">here</a>.
+    </td>
+  </tr>
+</table>

@@ -12,15 +12,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Could an off-campus cyber café alter a student's degree to First Class at {{company}}? 🚨
-* **Option 2 (Curiosity Hook)**: Lock your university broadsheets with cryptographic zero-trust security 🛡️
-* **Option 3 (Metric Hook)**: The ₦130M cost of a university grade-tampering scandal 📉
+* **Option 2 (Curiosity Hook)**: 3 signs your exam database is wide open to grade tampering at {{company}} 🛡️
+* **Option 3 (Metric Hook)**: The ₦130M cost of a university grade-tampering scandal at {{company}} 📉
 * **Preview Text**: 3 Warning Signs Your University Exam Database Is Vulnerable to Grade Tampering.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touchpoint Cadence: Days 1, 4, 8)
 
 * **To**: Vice-Chancellors, University Registrars, Chief Internal Auditors & Campus ICT Directors
+
+### Touchpoint 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing unauthorized grade tampering & broadsheet forgery at {{company}}
 
 ```text
@@ -34,20 +36,66 @@ If a faculty clerk, disgruntled contractor, or compromised account holder logged
 
 In our higher education security audits across public and private universities, we routinely uncover critical vulnerabilities: generic shared logins (admin/clerk), unencrypted database tables, and the absence of immutable cryptographic audit trails.
 
-At ResultsPro, we built ExamsPRO Sovereign Security Rails:
-1. Zero Generic Logins: Every faculty member and officer operates on dedicated, non-transferable accounts protected by biometric or hardware-token 2FA.
-2. Cryptographic Checksum Verification: Every score entry is sealed with an SHA-256 hash. Any unauthorized direct SQL database injection breaks the cryptographic checksum instantly.
-3. Dual-Key Post-Senate Sign-off: Post-Senate grade adjustments require dual cryptographic sign-off from both the Dean of Faculty and University Registrar with attached Senate minutes.
-
-Apex University of Technology (25,000 students across 8 faculties) deployed ResultsPro ExamsPRO to protect 180,000 semester grades, eliminate unauthorized grade alterations, and save ₦130 Million in forensic remediation and regulatory risks.
-
-Could we schedule a 15-minute executive briefing this week to review {{company}}'s campus examination and registry workflows and share our tertiary administration benchmarks?
+Could we schedule a 15-minute executive briefing this week to review {{company}}'s campus examination and registry workflows?
 
 Yours in institutional excellence,
 
 Ifeanyi Felix
-Head of Academic Intelligence, ResultsPro Educational Support
+Head of Institutional Governance / Public Sector Strategy, ResultsPro Educational Support
 Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+https://www.resultspro.ng/examspro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touchpoint 2 (Day 4 — Warning Signs & Accreditation Risk)
+* **Subject**: 3 exam database vulnerabilities NUC panels flag at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week—when NUC accreditation panels or external moderators audit {{company}}'s graduating broadsheets, three operational gaps trigger immediate scrutiny:
+
+1. Shared Generic Logins: Multiple clerks operating under `exams_officer` or `admin` leaves zero forensic accountability.
+2. Unencrypted SQL Tables: Plain-text grade tables allow direct backend edits without breaking any cryptographic seal.
+3. Unrestricted Post-Senate Edits: Results modified after Senate confirmation without dual-key Dean and Registrar authorization.
+
+At ResultsPro, we built ExamsPRO Sovereign Security Rails to close all three gaps before an audit exposes them.
+
+Would Tuesday or Thursday work for a brief 15-minute security walkthrough for {{company}}'s registry and ICT leadership?
+
+Yours in institutional excellence,
+
+Ifeanyi Felix
+Head of Institutional Governance / Public Sector Strategy, ResultsPro Educational Support
+https://www.resultspro.ng/examspro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touchpoint 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How Apex University sealed 180,000 grades — and how {{company}} can too
+
+```text
+Dear {{first_name|Valued Partner}},
+
+I will keep this brief. Apex University of Technology (25,000 students across 8 faculties) deployed ResultsPro ExamsPRO to protect 180,000 semester grades with:
+* Individual biometric and hardware-token 2FA (zero generic accounts)
+* SHA-256 cryptographic record hashing on every continuous assessment and exam score
+* Dual-Key Post-Senate PKI sign-off from both the Dean of Faculty and University Registrar
+
+The result: zero unauthorized grade modifications and ₦130 Million in forensic remediation and accreditation risks eliminated.
+
+We would be glad to run a complimentary Campus Examination Vulnerability Audit for {{company}}. Reply to this email or book directly at https://www.resultspro.ng/examspro.
+
+Yours in institutional excellence,
+
+Ifeanyi Felix
+Head of Institutional Governance / Public Sector Strategy, ResultsPro Educational Support
 https://www.resultspro.ng/examspro
 
 ---
@@ -61,7 +109,7 @@ Unsubscribe: {{unsubscribe_url}}
 
 ### Header & Masthead
 **THE RESULTSPRO INSTITUTIONAL DISPATCH**  
-*Edition #05 · Examination Database Integrity & Anti-Tampering Infrastructure · November 09, 2026 · 4-min institutional governance read · Published by [ResultsPro.ng](https://www.resultspro.ng)*  
+*Edition #07 · Examination Database Integrity & Anti-Tampering Infrastructure · November 09, 2026 · 4-min institutional governance read · Published by [ResultsPro.ng](https://www.resultspro.ng)*  
 <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png" alt="ResultsPro Logo" width="44" height="44" referrerpolicy="no-referrer" style="display:inline-block; vertical-align:middle; margin-right:12px;" />
 
 ### Editor's Opening Letter
@@ -119,15 +167,15 @@ Most university leaders dismiss this as cheap student extortion—until an exter
 
 ### Primary Call to Action
 **[READ ALL 10 SECURITY STANDARDS →](https://www.resultspro.ng/blog/warning-signs-university-exam-vulnerability)**  
-*Comprehensive 11-minute guide covering biometric 2FA, SHA-256 cryptographic record hashing, and dual-key post-Senate approval protocols.*
+*Comprehensive 10-minute guide covering biometric 2FA, SHA-256 cryptographic record hashing, and dual-key post-Senate approval protocols.*
 
 ---
 
 ### Enterprise Spotlight & Founding Offer
-**ResultsPro Unified Operating Infrastructure**  
-Built by **ResultsPro** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+**ResultsPro ExamsPRO & Campus ERP**  
+Built by **ResultsPro** to give Vice-Chancellors, Registrars, and Academic Senates tamper-evident broadsheets, SHA-256 grade hashing, and dual-key post-Senate authorization controls.
 
-👉 **[Request Institutional Pilot at ResultsPro.ng →](https://www.resultspro.ng/pricing)**
+👉 **[Schedule a Tertiary Security Audit at ResultsPro.ng →](https://www.resultspro.ng/examspro)**
 
 — **Ifeanyi Felix**  
 Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
@@ -135,8 +183,8 @@ Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 ---
 
 ### Footer & CAN-SPAM Compliance
-<img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139979/9mm/resultspro_logo_sm.png" alt="ResultsPro Logo" width="22" height="22" referrerpolicy="no-referrer" style="display:inline-block; vertical-align:middle; margin-right:8px;" />
-**ResultsPro Institutional Governance Limited · Higher Education Campus ERP Infrastructure**  
+<img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png" alt="ResultsPro Logo" width="22" height="22" referrerpolicy="no-referrer" style="display:inline-block; vertical-align:middle; margin-right:8px;" />
+**ResultsPro Educational Support · Higher Education Campus ERP Infrastructure**  
 *You are receiving this operational dispatch because you subscribed to The ResultsPro Institutional Dispatch or requested updates on university administration automation.*  
 This dispatch was sent to `{{name}}` (`{{email}}`) at `{{company}}`.  
 If you no longer wish to receive these briefings, you can [unsubscribe here]({{unsubscribe_url}}).

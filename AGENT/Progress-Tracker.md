@@ -10,8 +10,8 @@ This document tracks content generation and re-evaluation progress across all **
 * **Active Repository Scope**: 12 Sprints × 10 Weeks = **120 Production Weeks** (**600 Master Content Files** synced into [`content-data.js`](file:///Volumes/ReedBreedCC/9mm/content-data.js) & [`content-data.json`](file:///Volumes/ReedBreedCC/9mm/content-data.json))
 * **Content Units per Week**: 5 Files across 4 Streams (`blog-post.md`, `email-blast.html`, `email-blast.md`, `video-script.md`, `social-media-carousel.md`)
 * **Re-Evaluation Status (Full `AGENTS.md` + 8-Section Blueprint Standard)**:
-  - **Weeks 01–04 across Sprints 01–12**: `[x] Re-Evaluated & Delivered` (48 Weeks / 240 Files compliant with Cloudinary logos, 8-Section Blueprint, 3-touch cold outreach, unique Nigerian photojournalism, and Content Hub sync)
-  - **Weeks 05–10 across Sprints 01–12**: `[~] Drafted — Pending Re-Evaluation` (72 Weeks / 360 Files exist on disk in legacy format, awaiting full re-evaluation)
+  - **Weeks 01–04 across Sprints 01–12 & Week 05 across Sprints 01–05, 07–10**: `[x] Re-Evaluated & Delivered` (57 Weeks / 285 Files compliant with Cloudinary logos, 8-Section Blueprint, 3-touch cold outreach, unique Nigerian photojournalism, and Content Hub sync)
+  - **Remaining Weeks (Sprint 06 W05, Sprints 11–12 W05, & W06–W10 across Sprints 01–12)**: `[~] Drafted — Pending Re-Evaluation` (63 Weeks / 315 Files exist on disk in legacy format, awaiting full re-evaluation)
 
 ---
 
@@ -19,16 +19,16 @@ This document tracks content generation and re-evaluation progress across all **
 
 | Brand | Sprint ID | Focus Group | Target Audience & Leads | Active Scope | Re-Evaluation Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **OFIA** | `sprint01` | **Sprint 01: Impulse Buy** | Social sellers, Instagram boutiques (`shop-instagram`, `shop-ads`, `shop-tiktok`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
-| **OFIA** | `sprint02` | **Sprint 02: Supply Chain (B2B)** | Distributors, logistics fleets, manufacturers (`ofia-distributors`, `ofia-logistics`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
-| **OFIA** | `sprint03` | **Sprint 03: Marketplaces** | Multi-vendor markets, verified pros (`ofia-markets`, `shop-marketplaces`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
+| **OFIA** | `sprint01` | **Sprint 01: Impulse Buy** | Social sellers, Instagram boutiques (`shop-instagram`, `shop-ads`, `shop-tiktok`) | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
+| **OFIA** | `sprint02` | **Sprint 02: Supply Chain (B2B)** | Distributors, logistics fleets, manufacturers (`ofia-distributors`, `ofia-logistics`) | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
+| **OFIA** | `sprint03` | **Sprint 03: Marketplaces** | Multi-vendor markets, verified pros (`ofia-markets`, `shop-marketplaces`) | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
 | **OFIA** | `sprint04` | **Sprint 04: Omnichannel Retail** | Retail stores, multi-branch SMEs (`ofia-retail`, `ofia-midmarket`, `shop-maps`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
 | **RESULTSPRO** | `sprint05` | **Sprint 05: K-12 Admin** | Private schools, school networks (`rp-group-b`, `rp-group-c`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
 | **RESULTSPRO** | `sprint06` | **Sprint 06: Tertiary & Campus** | Universities, polytechnics, colleges (`rp-group-d`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
-| **RESULTSPRO** | `sprint07` | **Sprint 07: EdTech Scale** | Coding bootcamps, exam prep centers, course creators (`rp-group-e`, `rp-group-j`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
-| **RESULTSPRO** | `sprint08` | **Sprint 08: Gov & Corp Matrix** | Ministries of education, state boards, SUBEB (`rp-group-g`, `rp-group-h`) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
-| **COMPLIANCEHUB** | `sprint09` | **Sprint 09: CAC Corporate Governance** | SME founders, MDs, Company Secretaries, CFOs | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
-| **COMPLIANCEHUB** | `sprint10` | **Sprint 10: Statutory Quad & Tender Readiness** | Federal contractors, EPC firms, procurement CFOs | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
+| **RESULTSPRO** | `sprint07` | **Sprint 07: EdTech Scale** | Coding bootcamps, exam prep centers, course creators (`rp-group-e`, `rp-group-j`) | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
+| **RESULTSPRO** | `sprint08` | **Sprint 08: Gov & Corp Matrix** | Ministries of education, state boards, SUBEB (`rp-group-g`, `rp-group-h`) | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
+| **COMPLIANCEHUB** | `sprint09` | **Sprint 09: CAC Corporate Governance** | SME founders, MDs, Company Secretaries, CFOs | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
+| **COMPLIANCEHUB** | `sprint10` | **Sprint 10: Statutory Quad & Tender Readiness** | Federal contractors, EPC firms, procurement CFOs | Weeks 01–10 | `[x] W01–W05 Re-Evaluated` · `[~] W06–W10 Pending` |
 | **COMPLIANCEHUB** | `sprint11` | **Sprint 11: High-Scrutiny Sector Clearances (AML)** | Real estate developers, auto dealers, jewellers, DNFBPs | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
 | **COMPLIANCEHUB** | `sprint12` | **Sprint 12: Enterprise Governance & Data Privacy** | Fintech CTOs, scaleup founders, Data Protection Officers (DPOs) | Weeks 01–10 | `[x] W01–W04 Re-Evaluated` · `[~] W05–W10 Pending` |
 
@@ -51,7 +51,7 @@ This document tracks content generation and re-evaluation progress across all **
 ### 📅 Month 2
 | Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 5**: The Warning Signs | TOFU (Foundation) | 3 signs your Instagram brand needs che... | Are you dropping the ball on vir... | Skit/Narration: The exhaustion o... | Infographic: The 3 stages of soc... | `[ ] Queued` | `Sprint-01/Week-05/` |
+| **Week 5**: The Warning Signs | TOFU (Foundation) | Why Instagram Brands Struggle to Handl... | Are you losing 60% of viral sale... | Skit/Narration: The exhaustion o... | Carousel: 3 signs your Instagram... | `[x] Re-Evaluated` | [`Sprint-01/Week-05/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-05/) |
 | **Week 6**: Myth vs Fact | TOFU (Foundation) | Myth vs Fact: More social traffic mean... | Does scaling mean hiring 5 more ... | Whiteboard: How a 2-tap checkout... | Carousel: Myth vs Fact for Insta... | `[ ] Queued` | `Sprint-01/Week-06/` |
 | **Week 7**: The Solution Demo | MOFU (Authority) | Mini case study: Automating a 5,000-or... | See how [Brand] survived a viral... | Screen recording: Watch an escro... | Diagram: The viral traffic survi... | `[ ] Queued` | `Sprint-01/Week-07/` |
 | **Week 8**: The Executive Questions | MOFU (Authority) | 5 questions every social commerce foun... | Are you measuring your abandoned... | Founder Story: The questions tha... | Single Image: The Social Seller'... | `[ ] Queued` | `Sprint-01/Week-08/` |
@@ -120,7 +120,7 @@ This document tracks content generation and re-evaluation progress across all **
 * **Audience**: Wholesale distributors, FMCG suppliers, logistics
 * **Primary Product**: Ofia Inventory IMS & Logistics Command Center
 * **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–04 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-04/))
+* **Status**: `[x] Weeks 01–05 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-05/))
 | Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why heavy logistics and w... | Are your apex distributor... | Skit/Narration: The chaos... | Carousel: Paper quoting v... |
@@ -137,7 +137,7 @@ This document tracks content generation and re-evaluation progress across all **
 * **Audience**: Multi-merchant markets, local directory pros
 * **Primary Product**: Ofia Niche Marketplace & Escrow Booking
 * **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–04 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-04/))
+* **Status**: `[x] Weeks 01–05 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-05/))
 | Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why top independent selle... | Are you tired of renting ... | Skit/Narration: The margi... | Carousel: The math behind... |
@@ -154,7 +154,7 @@ This document tracks content generation and re-evaluation progress across all **
 * **Audience**: Multi-location retail, walk-in showrooms
 * **Primary Product**: Ofia POS Terminal & Enterprise ERP
 * **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–04 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-04/))
+* **Status**: `[x] Weeks 01–05 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-05/))
 | Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why massive physical show... | 500 Google reviews, but z... | Skit/Narration: The walk-... | Carousel: The disconnect ... |
@@ -171,7 +171,7 @@ This document tracks content generation and re-evaluation progress across all **
 * **Audience**: Private schools, school groups (e.g. Greensprings, Corona)
 * **Primary Product**: ResultsPro K-12 Suite & SchoolHub
 * **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–04 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-04/))
+* **Status**: `[x] Weeks 01–05 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-05/))
 | Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why elite multi-branch sc... | Is your bursar playing de... | Skit/Narration: The panic... | Carousel: The true cost o... |
@@ -205,7 +205,7 @@ This document tracks content generation and re-evaluation progress across all **
 * **Audience**: Independent tutors, exam prep centers, course creators
 * **Primary Product**: CoursesPro, TutorsPro, ClassroomPro
 * **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–04 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-04/))
+* **Status**: `[x] Weeks 01–05 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-05/))
 | Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why massive coding bootca... | Are you drowning in manua... | Skit/Narration: An instru... | Carousel: The scale limit... |
@@ -222,7 +222,7 @@ This document tracks content generation and re-evaluation progress across all **
 * **Audience**: Ministries of education, state boards, corporate learning
 * **Primary Product**: Institutional Compliance Matrix & Enterprise Ledger
 * **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–04 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-04/))
+* **Status**: `[x] Weeks 01–05 Re-Evaluated` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-05/))
 | Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why ministries of educati... | Are ghost workers drainin... | Skit/Narration: The panic... | Carousel: Manual reportin... |
@@ -241,10 +241,10 @@ This document tracks content generation and re-evaluation progress across all **
 
 | Sprint | Target Audience | Primary Product | Weeks 01–04 Status | Weeks 05–10 Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sprint 09: CAC Corporate Governance** | SME founders, MDs, Company Secretaries, CFOs | ComplianceHub Corporate Governance Suite | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-04/)) | `[~] Pending Re-Eval` (`Week-05`–`Week-10`) |
-| **Sprint 10: Statutory Quad & Tender Readiness** | Federal contractors, EPC firms, CFOs | ComplianceHub HubCalendar & Payroll Audit Shield | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-04/)) | `[~] Pending Re-Eval` (`Week-05`–`Week-10`) |
-| **Sprint 11: High-Scrutiny Sector Clearances (AML)** | Real estate developers, auto dealers, DNFBPs | ComplianceHub HubAML | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-04/)) | `[~] Pending Re-Eval` (`Week-05`–`Week-10`) |
-| **Sprint 12: Enterprise Data Privacy (NDPA 2023)** | Fintech CTOs, scaleup founders, DPOs | ComplianceHub HubPrivacy | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-04/)) | `[~] Pending Re-Eval` (`Week-05`–`Week-10`) |
+| **Sprint 09: CAC Corporate Governance** | SME founders, MDs, Company Secretaries, CFOs | ComplianceHub Corporate Governance Suite | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-05/)) | `[~] Pending Re-Eval` (`Week-06`–`Week-10`) |
+| **Sprint 10: Statutory Quad & Tender Readiness** | Federal contractors, EPC firms, CFOs | ComplianceHub HubCalendar & Payroll Audit Shield | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-05/)) | `[~] Pending Re-Eval` (`Week-06`–`Week-10`) |
+| **Sprint 11: High-Scrutiny Sector Clearances (AML)** | Real estate developers, auto dealers, DNFBPs | ComplianceHub HubAML | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-05/)) | `[~] Pending Re-Eval` (`Week-06`–`Week-10`) |
+| **Sprint 12: Enterprise Data Privacy (NDPA 2023)** | Fintech CTOs, scaleup founders, DPOs | ComplianceHub HubPrivacy | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-05/)) | `[~] Pending Re-Eval` (`Week-06`–`Week-10`) |
 
 ---
 

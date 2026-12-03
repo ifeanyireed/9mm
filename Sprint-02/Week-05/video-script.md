@@ -83,17 +83,14 @@ Today, I'm revealing the three unmistakable warning signs that your wholesale di
 
 ---
 
-### [2:30 – 3:20] TH Segment: The Mathematics of Paper Drag (TH)
-**[VISUAL]**: IFEANYI walks forward as digital supply chain formulas illuminate the screen.
+### [2:30 – 3:20] TH Segment: The Reality of the Paper Ceiling (TH)
+**[VISUAL]**: IFEANYI walks forward as analytical logistics telemetry illuminates the screen.
 
 **IFEANYI (Host)**:
-"What Alhaji Sanusi is experiencing is the mathematical reality of the **Paper Waybill Drag**:
-
-$$Daily Dispatch Drag (Hours) = (Truckloads Dispatched × Minutes per Carbon Waybill) ÷ 60$$
-
-At 20 truckloads a day, spending 8 minutes handwriting, stamping, and calculating freight surcharges on paper slips burns **2.67 staff hours daily** doing clerical data entry.
-Worse, manual transcription errors cause a **12.4% billing dispute rate** on corporate accounts, freezing millions in working capital for up to forty-five days.
-When high-volume B2B clients have capital allocated for procurement, they do not wait for clerks to locate carbon slips.
+"What Alhaji Sanusi is experiencing is the brutal operational reality of the **Paper Waybill Drag**:
+When a busy distribution depot moves twenty truckloads a day, spending up to ten minutes handwriting, stamping, and calculating freight details on paper slips burns nearly three hours every single morning doing repetitive clerical entry at the gate.
+Worse, manual transcription errors cause over twelve percent of commercial B2B invoices to face corporate payment freezes, locking up tens of millions in working capital for over forty days.
+When high-volume enterprise clients have capital allocated for procurement, they do not wait for clerks to locate paper slips.
 Paper does not protect your wholesale business; paper strangles it."
 
 ---
@@ -129,5 +126,5 @@ Visit **ofia.ng/products** right now and automate your supply chain."
 ## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
 * **0:00 - 0:08 (Hook)**: "If your wholesale distribution business still uses carbon-copy paper waybills, you have hit the paper ceiling."
 * **0:08 - 0:25 (The Skit)**: Four 30-ton trailers stuck at loading dock while clerk furiously handwrites paper slips vs digital tablet scanner clearing truck gate pass in 3 seconds.
-* **0:25 - 0:45 (The Math)**: Host: "Paper waybills cause a 12.4% billing dispute rate, freezing millions in corporate receivables for up to 45 days. Automated digital manifests clear dispatches in seconds."
+* **0:25 - 0:45 (Operational Benchmark)**: Host: "Paper waybills cause a 12.4% billing dispute rate, freezing millions in corporate receivables for up to 45 days. Automated digital manifests clear dispatches in seconds."
 * **0:45 - 0:60 (Product CTA)**: "Eliminate paper bottlenecks in your wholesale network. Deploy Ofia IMS at ofia.ng/products. Link in bio."

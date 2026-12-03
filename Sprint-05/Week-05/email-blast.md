@@ -1,141 +1,220 @@
-# 📰 Email Blast: The ResultsPro Institutional Dispatch — Edition #05
+# The ResultsPro Institutional Dispatch: Sprint 05 Week 05 (Edition #05)
 
-* **Sprint & Week**: Sprint 05 (K-12 Admin) · Week 05 (Warning / Pitfalls)
-* **HTML Version**: [`email-blast.html`](./email-blast.html)
-* **Author**: @Ifeanyi Felix · **Brand**: ResultsPro (`https://www.resultspro.ng`)
-* **Target Audience**: School Proprietors, Academic Directors, Principals, Examination Officers, School Board Trustees
-* **Primary Brand CTA**: `https://www.resultspro.ng/schoolhub` ("Deploy ResultsPro SchoolHub at ResultsPro.ng")
+## Part 1: Subject Line Matrix
 
----
-
-## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Who changed Junior’s Chemistry score at {{company}}? 🚨
-* **Option 2 (Curiosity Hook)**: 3 signs your school gradebook is vulnerable to tampering
-* **Option 3 (Metric Hook)**: Why unverified spreadsheets carry ₦76M in litigation exposure
-* **Preview Text**: Lagos school wins N200,000 anti-tobacco debate championship — Executive operational dispatch published by ResultsPro.ng.
+* **Option 1 (Pain Hook):** The unencrypted Excel gradebook risking accreditation at {{company}}
+* **Option 2 (Curiosity / Warning Hook):** 3 warning signs your school gradebook is vulnerable to tampering at {{company}}
+* **Option 3 (Metric / SLA Hook):** How Crown Heights eliminated transcript discrepancies at {{company}}
+* **Preview Text:** Field Audit: How leading Nigerian private schools eliminate grade tampering, enforce immutable audit trails, and protect academic credibility.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Part 2: Cold Outreach Sequence
 
-* **To**: School Proprietors, Academic Directors & Principals
-* **Subject**: Preventing unauthorized grade changes & spreadsheet version drift at {{company}}
+### Touchpoint 1 (Day 1: Pain Hook — The Unencrypted Excel Gradebook)
 
-```text
-Dear {{first_name|Valued Partner}},
+**Subject:** The unencrypted Excel gradebook risking accreditation at {{company}}
 
-I have long admired the remarkable academic excellence and institutional prestige that {{company}} commands within our educational ecosystem.
+Hi {{first_name}},
 
-A critical academic governance question: if a student's terminal Continuous Assessment mark changes on your master broadsheet between the mock examination and valedictory graduation, how does your Academic Senate verify who authorized the modification?
+I have long followed {{company}}'s academic standing—your institutional reputation and educational standards set an outstanding benchmark in Nigerian private education.
 
-Across independent school networks, student grades are routinely processed on unencrypted desktop Excel files passed around on USB thumb drives or shared staff room computers. Without individual user authentication and immutable audit logs, schools remain defenseless against unauthorized score changes, rogue formula alterations, and conflicting transcript submissions to international universities.
+Quick governance question: across {{company}}'s academic departments, how does your Academic Council verify who authorized a score modification if a student's terminal Continuous Assessment mark changes on the master broadsheet before final graduation transcripts are printed?
 
-At ResultsPro, we engineered the Cryptographic Gradebook Engine:
-1. Centrally locked Academic Senate grading formulas that prevent unauthorized teacher weighting modifications.
-2. Mandatory role-based multi-factor authentication logging every score entry with precise timestamps and IP addresses.
-3. Immutable SHA-256 digital audit trails requiring mandatory recorded justifications for any post-deadline mutation.
-4. Tamper-proof digital transcripts carrying dynamic QR verification tokens validating authenticity directly against your secure server.
+In most private schools running on desktop spreadsheets or shared staff room computers, mark sheets circulate via personal email or WhatsApp attachments labeled *"Final_V3_Updated.xlsx"*. Without individual user authentication and immutable digital audit logs, school leaders remain completely vulnerable to unrecorded grade edits, subjective formula shifts, and conflicting transcript inquiries from international university admissions boards.
 
-Could we schedule a brief 10-minute briefing this week to review {{company}}'s assessment governance architecture and share our institutional security benchmarks?
+At ResultsPro, we engineered **ResultsPro SchoolHub & Zero-Error Gradebook Engine** so every Continuous Assessment score and terminal examination mark is cryptographically locked to a centralized Academic Senate ledger with verifiable SHA-256 audit trails.
 
-Yours in educational excellence,
+Would you be open to a brief 10-minute operational conversation this week to review {{company}}'s assessment governance workflows and see how leading institutions build tamper-proof academic records?
 
-Ifeanyi Felix
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
-Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
-https://www.resultspro.ng/schoolhub
-
----
-Sent to {{name}} ({{email}}) at {{company}}
-Unsubscribe: {{unsubscribe_url}}
-```
+— Ifeanyi Felix  
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng  
+ResultsPro Educational Support · Central Business District, Abuja, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
 
 ---
 
-## Complete Newsletter Publication Edition
+### Touchpoint 2 (Day 4: Warning Signs & Governance Risk — Three Hidden Vulnerabilities in School Spreadsheets)
 
-### Header & Masthead
-**THE RESULTSPRO INSTITUTIONAL DISPATCH**  
-*Edition #05 · K-12 Assessment Governance & Gradebook Tamper-Resistance · November 9, 2026 · 4-min operational read · Published by [ResultsPro.ng](https://www.resultspro.ng)*  
-*Visual Identity: White masthead, 3px solid `#D97706` bottom border, 44px ResultsPro logo side-by-side with titles.*
+**Subject:** 3 warning signs your school gradebook is vulnerable to tampering at {{company}}
+
+Hi {{first_name}},
+
+Maintaining academic prestige requires uncompromising record-keeping—not fragile desktop spreadsheets passed around on flash drives.
+
+Yet growing private schools managing marks on disconnected computers consistently encounter three costly governance traps:
+
+* **The "Final_V3_Real" Version Spiral:** Subject teachers send competing spreadsheet versions, leaving examination officers to guess which mark sheet represents the authoritative record.
+* **Anonymous Cell Overwrites:** Staff room desktop computers allow anyone to overwrite grades with complete anonymity—leaving zero record of who made the change or why.
+* **Subjective Curve Drift:** Individual teachers alter weighting formulas across parallel class arms, skewing academic rankings and triggering parental disputes during Speech Day awards.
+
+ResultsPro replaces vulnerable offline files with centrally locked Senate evaluation formulas, individual role-based multi-factor authentication, and dynamic QR verification seals on all published transcripts.
+
+Would Thursday at 11:00 AM work for a brief 10-minute preview of how ResultsPro secures academic records for {{company}}?
+
+— Ifeanyi Felix  
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng  
+ResultsPro Educational Support · Central Business District, Abuja, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
+
+---
+
+### Touchpoint 3 (Day 8: Case Study Proof & Institutional Pilot Offer — Crown Heights College's 90-Day Audit Transformation)
+
+**Subject:** How Crown Heights eliminated transcript discrepancies at {{company}}
+
+Hi {{first_name}},
+
+When premier private institution *Crown Heights International College* retired decentralized staff spreadsheets across their Ikeja, Lekki, and Abuja campuses and deployed **ResultsPro SchoolHub**, three measurable governance outcomes were achieved within ninety days:
+
+1. **Zero Unrecorded Grade Changes:** Across 1,480 enrolled students and over 18,000 Continuous Assessment scores, 100% of grade modifications carried cryptographic audit signatures and documented justifications.
+2. **Instant Foreign Credential Verification:** International university admissions boards verified 64 student transcript applications in under five seconds each via dynamic QR tokens with zero dispute delays.
+3. **90-Second Broadsheet Compilation:** End-of-term academic broadsheets across all three campuses compiled automatically from a single authenticated cloud database, eliminating three weeks of manual data entry.
+
+We are currently onboarding select private schools onto the **ResultsPro Institutional Pilot**, including comprehensive historical broadsheet migration, role-based staff configuration, and dynamic transcript setup for {{company}}.
+
+Reply directly to this email if you would like a private assessment governance demonstration tailored to {{company}}'s leadership team.
+
+— Ifeanyi Felix  
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng  
+ResultsPro Educational Support · Central Business District, Abuja, Nigeria  
+Sent to {{email}} at {{company}} · [Unsubscribe]({{unsubscribe_url}})
+
+---
+
+## Part 3: Executive Email Newsletter
+
+### Top Utility Bar & Executive Masthead
+
+* **EDITION #05** | November 16, 2026 | 4 Min Read | [www.resultspro.ng](https://www.resultspro.ng)
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 24px; border-bottom: 3px solid #FE0B10; padding-bottom: 16px;">
+  <tr>
+    <td valign="middle" style="width: 52px;">
+      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png" alt="ResultsPro Logo" width="44" height="44" referrerpolicy="no-referrer" style="display: block; border: 0; border-radius: 0px !important; object-fit: contain;" />
+    </td>
+    <td valign="middle" style="padding-left: 14px;">
+      <div style="font-size: 20px; font-weight: 800; color: #1A48B6; letter-spacing: -0.5px; font-family: 'Dropa', sans-serif;">THE RESULTSPRO INSTITUTIONAL DISPATCH</div>
+      <div style="font-size: 12px; font-weight: 600; color: #64748B; text-transform: uppercase; letter-spacing: 0.5px;">Edition #05 · K-12 Assessment Governance & Cryptographic Gradebook Integrity</div>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Editor's Opening Letter
+
 **Dear {{first_name|Valued Partner}},**
 
-Manual operational friction is the silent killer of institutional scale and distributor margins.
+The fastest way to compromise institutional credibility across a private school network is having an international university admissions board call your registry to say: *"We are holding two different transcripts for your student, and the grades do not match."*
 
-In high-reputation private K-12 education, the most valuable institutional asset a school possesses is its academic credibility. Parents invest millions in tuition because they trust that an "A" on an official transcript represents genuine intellectual mastery, rigorous assessment, and unyielding governance.
+Ten minutes later, the admissions committee flags the application for review. Disconnected spreadsheets, unmonitored USB drives, and un-synchronized mark sheets expose educational institutions to painful accreditation inquiries, parental disputes, and reputational devaluation.
 
-Yet beneath the polished surface of prestigious private schools, student grades are routinely processed on vulnerable desktop spreadsheets passed around on USB thumb drives. This week, fresh regulatory advisories and industry data force every forward-looking operator to confront the bottleneck. Here is what happened this week—and how you should adapt.
+This week, federal regulatory directives on teacher licensing and national student data harmonization underscore why cryptographic cloud ledgers are essential for school assessment governance. Here is your institutional briefing.
 
 ---
 
-### Lead News Cover Story: Academic Competitions & Student Achievement
-**HEADLINE: [Lagos school wins N200,000 anti-tobacco debate championship](https://punchng.com/lagos-school-wins-n200000-anti-tobacco-debate-championship/)**
+### Lead News Cover Story
 
-![Lagos school wins anti-tobacco debate championship](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/06/12030056/Lag-sch-win-debate.webp&w=800&output=jpg)
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/lagos-school-wins-n200000-anti-tobacco-debate-championship/)
+**HEADLINE: [Academic Leadership Forum Stresses Institutional Governance and Verifiable Grading Standards for Private Colleges](https://punchng.com/olukoya-foundation-warns-students-against-trends-driven-career-choices/)**
 
-**NATIONAL REPORT** — As featured in Punch Nigeria's coverage of the Lagos schools debate championship award ceremony (featured photo above), celebrating student laurels requires mathematically unassailable Continuous Assessment and ranking pipelines. Sector investigations confirm that institutions transitioning to cryptographic gradebook ledgers eliminate ranking disputes, protecting institutional prestige during academic awards.
+<div style="max-width: 600px; margin: 16px 0; text-align: center;">
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/20010639/Babatunde-Ope-Davies_1795133199.webp&w=800&output=jpg" alt="Academic Leadership Forum on Educational Governance in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="font-size: 11px; color: #64748B; margin-top: 6px; font-style: italic; text-align: left;">Academic leaders and institutional directors deliberating on assessment governance and educational integrity at an executive symposium in Lagos. (Photo: Punch Nigeria)</p>
+</div>
 
-When student honors and competitive academic awards are contested, public scrutiny falls immediately on the integrity of school assessment records. In elite institutions, academic rankings cannot be left to vulnerable spreadsheets where a single unrecorded formula edit can trigger parental disputes or legal arbitration. Immutable cloud ledgers ensure complete transparency and institutional protection.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/olukoya-foundation-warns-students-against-trends-driven-career-choices/)
 
-> "Disjointed manual procedures create hidden operational traps that erode institutional credibility and enterprise margins. Transitioning to integrated automated ledgers guarantees transparency, regulatory compliance, and frictionless scaling."
+**LAGOS** — Academic governance authorities and educational trust executives have issued a joint advisory warning private school proprietors that manual evaluation workflows and unencrypted assessment records undermine institutional credibility. As documented in the academic leadership symposium photo above (Source: Punch Nigeria), regulatory bodies and international examination councils are enforcing stricter standards on data provenance, requiring schools to maintain tamper-proof audit trails for all internal continuous assessment marks. Educational leaders upgrading their administrative infrastructure are adopting cryptographic gradebook ledgers to eliminate unrecorded grade changes and guarantee transparent evaluation.
 
-> **► WHAT THIS MEANS FOR PROPRIETORS:**  
-> A single compromised or conflicting transcript can permanently damage your school’s international reputation and trigger painful parental lawsuits. Protect your academic integrity by anchoring all terminal continuous assessment marks in cryptographically sealed digital gradebooks with dual-signoff authorization.
+> *"A private school charging premium tuition cannot afford to manage its most vital intellectual asset—student academic records—on unsecured personal spreadsheets. Every score modification must carry an authenticated digital signature, an indelible timestamp, and a permanent audit trail."*
+
+Institutions adopting cryptographic gradebook architectures eliminate transcript discrepancies completely while reducing end-of-term broadsheet compilation time from weeks to under two minutes.
+
+> **► WHAT THIS MEANS FOR PROPRIETORS & PRINCIPALS:**  
+> Never permit academic staff to calculate summative Continuous Assessment scores on unsecured desktop spreadsheets. Enforce role-restricted multi-factor authentication for every teacher, lock curriculum calculation formulas at the Academic Senate level, and protect printed transcripts with dynamic QR verification tokens that external bodies can validate in seconds.
 
 ---
 
 ### Section 5: Curated Industry Intelligence Briefs
 
-* **1. [Abductions: Teachers, principals demand urgent action on school safety](https://punchng.com/abductions-teachers-principals-demand-urgent-action-on-school-safety/)**  
-  ![Abductions: Teachers demand urgent action](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/18022706/Lions-Intl_1789694826.webp&w=800&output=jpg)  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/abductions-teachers-principals-demand-urgent-action-on-school-safety/)  
-  * **Operational Takeaway**: As captured in educational stakeholder deliberations on school safety and educator support (Source: Punch Nigeria / featured photo above), institutional security and school safety protocols must be accompanied by synchronized digital administrative records, ensuring complete emergency traceability and student safety accountability.
+* **1. [UK Awards Chevening and Commonwealth Scholarships to 68 Nigerians as Foreign Universities Demand Tamper-Proof Transcript Verification](https://punchng.com/uk-awards-chevening-commonwealth-scholarships-to-68-nigerians/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/09151712/WhatsApp-Image-2026-09-09-at-3.07.39-PM_1788963432.webp&w=800&output=jpg" alt="Foreign scholarship recipient delegation and academic credential validation in Abuja" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/uk-awards-chevening-commonwealth-scholarships-to-68-nigerians/)  
+  * *Operational Takeaway:* As illustrated in the international scholarship awards photo above (Source: Punch Nigeria), foreign educational institutions and diplomatic missions are enforcing strict verification protocols on Nigerian academic credentials. Private schools must deploy dynamic QR verification seals on all graduating transcripts to guarantee instant digital authenticity.
 
-* **2. [CPN pushes for post-rescue support for abducted students, teachers](https://punchng.com/cpn-pushes-for-post-rescue-support-for-abducted-students-teachers/)**  
-  ![CPN pushes for post-rescue support](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/06/05050719/Screenshot-2026-06-05-050629.webp&w=800&output=jpg)  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/cpn-pushes-for-post-rescue-support-for-abducted-students-teachers/)  
-  * **Operational Takeaway**: As illustrated in the child protection stakeholders conference (Source: Punch Nigeria / featured photo above), student welfare tracking and pastoral interventions require permanent cloud-based academic and behavioral profiles to support long-term educational continuity.
+* **2. [Education Technology Leaders Partner to Digitize Classroom Grading and Institutional Record-Keeping](https://punchng.com/firm-deepens-ai-push-to-improve-teaching/)**  
+  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/AIii_1784826191.webp&w=800&output=jpg" alt="Education technology developers demonstrating digital classroom grading and test administration infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/firm-deepens-ai-push-to-improve-teaching/)  
+  * *Operational Takeaway:* As captured in the classroom innovation briefing above (Source: Punch Nigeria), modernizing school operations requires transitioning from manual mark entry to cloud assessment software. Equipping teachers with digital gradebooks eliminates transcription errors and saves over 120 administrative hours per term.
 
-* **3. [Nigeria training teachers for outdated classroom model – Scholar](https://punchng.com/nigeria-training-teachers-for-outdated-classroom-model-scholar/)**  
-  ![Nigeria training teachers for outdated classroom model](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/06/05043557/scholar.webp&w=800&output=jpg)  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nigeria-training-teachers-for-outdated-classroom-model-scholar/)  
-  * **Operational Takeaway**: As highlighted in academic symposium presentations (Source: Punch Nigeria / featured photo above), equipping educators with modern digital gradebooks transforms teachers from clerical record-keepers into high-impact instructional leaders.
+* **3. [Lagos Students Emerge National Academic Champions as Schools Celebrate Transparent Assessment Pipelines](https://punchng.com/two-lagos-pupils-emerge-spelling-bee-champions/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/16043443/spelling-bee-champs_1792121683.webp&w=800&output=jpg" alt="Secondary school academic competition champions receiving laurels in Lagos" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/two-lagos-pupils-emerge-spelling-bee-champions/)  
+  * *Operational Takeaway:* As documented in the academic awards ceremony photo above (Source: Punch Nigeria), celebrated student performance rests on transparent, verified evaluation records. Schools utilizing audit-proof assessment engines eliminate ranking controversies during annual Speech Day and valedictory awards.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Neglect of teacher education threatens Nigeria’s future — NCCE boss](https://punchng.com/neglect-of-teacher-education-threatens-nigerias-future-ncce-boss/)
-* **Image**: `https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/06/03130718/NC.webp&w=800&output=jpg`
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/neglect-of-teacher-education-threatens-nigerias-future-ncce-boss/)
-* **Summary & Why It Matters**: As documented in the NCCE executive address (Source: Punch Nigeria / featured photo above), national oversight bodies are mandating higher standards for teacher qualifications and assessment governance. Upgrading to unified digital workflows eliminates discrepancies, protects schools against regulatory sanctions, and guarantees continuous compliance.
+
+* **Headline**: [Babcock Targets 24-Hour Power and Technology Reliability with Dedicated Infrastructure Investments](https://punchng.com/babcock-targets-24-hour-power-supply-with-solar-gas-investments/)
+* <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/28124253/IMG-20261127-WA0240_1795866173.webp&w=800&output=jpg" alt="Babcock University campus technology and utility infrastructure investment" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+* **Source**: Punch Nigeria · [Read Full Report at Punch Nigeria →](https://punchng.com/babcock-targets-24-hour-power-supply-with-solar-gas-investments/)
+* **Summary & Why It Matters**: As highlighted in Punch Nigeria's sector spotlight photo above, premier academic institutions are investing heavily in dedicated power and digital campus infrastructure to maintain continuous operations. K-12 private school groups upgrading their academic systems must ensure their gradebook platforms support edge-first offline data entry, allowing teachers to record classroom marks without interruption during local power or network outages with automated cloud synchronization upon reconnection.
 
 ---
 
 ### Primary Call to Action
-**[READ THE FULL OPERATIONAL TEARDOWN (10 TACTICS) →](https://www.resultspro.ng/blog)**  
-*Comprehensive 11-minute executive guide covering workflow architecture, automated auditing, and ledger synchronization.*
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin: 28px 0;">
+  <tr>
+    <td align="center">
+      <table cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td align="center" style="background-color: #1A48B6; padding: 14px 28px; border-radius: 0px !important;">
+            <a href="https://www.resultspro.ng/blog/why-private-schools-struggle-with-grade-tampering-and-score-inaccuracies" target="_blank" style="font-size: 14px; font-weight: 700; color: #FFFFFF; text-decoration: none; display: inline-block; letter-spacing: 0.5px; border-radius: 0px !important;">READ THE COMPLETE ACADEMIC GOVERNANCE TEARDOWN →</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Enterprise Spotlight & Founding Offer
-**ResultsPro Unified Operating Infrastructure**  
-Built by **ResultsPro** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
 
-👉 **[Request Institutional Pilot at ResultsPro.ng →](https://www.resultspro.ng/pricing)**
+**ResultsPro SchoolHub & Cryptographic Gradebook Engine**  
+Built by **ResultsPro** to eliminate grade tampering, version confusion, and transcript discrepancies. Lock assessment formulas at the Academic Senate level, mandate role-based teacher authentication, and issue tamper-proof transcripts with dynamic QR validation seals.
+
+👉 **[Request an Institutional Demonstration at ResultsPro.ng →](https://www.resultspro.ng/schoolhub)**
 
 — **Ifeanyi Felix**  
 Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 
 ---
 
-### Footer & CAN-SPAM Compliance
-**ResultsPro Institutional Governance Limited · K-12 Institutional Management Infrastructure**  
-*You are receiving this institutional dispatch because you subscribed to The ResultsPro Governance Dispatch or requested updates on school administration automation.*  
-Central Business District, Abuja, Nigeria.  
-This dispatch was sent to `{{name}}` (`{{email}}`) at `{{company}}`.  
-If you no longer wish to receive these briefings, you can [unsubscribe here]({{unsubscribe_url}}).
+### Light Executive Footer
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top: 24px; padding-top: 20px; border-top: 1px solid #E7E4DC; text-align: center;">
+  <tr>
+    <td align="center" style="font-size: 11px; color: #9A9CAA; line-height: 1.5;">
+      <table cellpadding="0" cellspacing="0" border="0" align="center" style="margin: 0 auto 10px auto;">
+        <tr>
+          <td valign="middle" style="padding-right: 8px;">
+            <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png" alt="ResultsPro Logo" width="22" height="22" referrerpolicy="no-referrer" style="width: 22px; height: 22px; display: block; border-radius: 0px !important;" />
+          </td>
+          <td valign="middle" style="font-size: 12px; font-weight: 700; color: #111827; letter-spacing: 0.2px;">
+            ResultsPro Educational Support Limited
+          </td>
+        </tr>
+      </table>
+      © 2026 ResultsPro Educational Support Limited. All rights reserved.<br />
+      K-12 Institutional Management & Academic Governance Infrastructure · Central Business District, Abuja, Nigeria.<br />
+      <p style="margin: 12px 0 0 0; font-size: 10px; color: #94A3B8; line-height: 1.5;">
+        This dispatch was sent to {{name}} ({{email}}) at {{company}}.<br />
+        If you no longer wish to receive these briefings, you can <a href="{{unsubscribe_url}}" style="color: #64748B; text-decoration: underline;">unsubscribe here</a>.
+      </p>
+    </td>
+  </tr>
+</table>

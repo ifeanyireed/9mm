@@ -34,8 +34,8 @@ The platform’s algorithm analyzes your sales velocity, copies your best-sellin
 3. Customer Data Sequestration:
 You have fulfilled 10,000 customer orders, but you cannot send a single SMS, WhatsApp, or email when you launch a new product because the platform keeps buyer contacts locked in their corporate vault.
 
-The math is brutal:
-The Platform Dependency Risk Index (PDRI) shows that brands with 90% marketplace reliance and 70% revenue in their top 3 SKUs carry an 88.8% existential risk score.
+The reality is stark:
+Industry research shows that brands generating over 90% of revenue on a single aggregator marketplace risk catastrophic business disruption from a single policy update or automated account freeze.
 
 How do smart brand founders reclaim their sovereignty?
 
@@ -47,7 +47,7 @@ How do smart brand founders reclaim their sovereignty?
 Stop building your mansion on rented land.
 
 Read our complete brand liberation blueprint:
-👉 https://www.ofia.ng/products
+👉 https://www.ofia.ng/blog/why-brands-outgrow-third-party-marketplaces-10-ways-build-sovereign-storefront
 
 #Ecommerce #DTC #BrandBuilding #Marketplaces #Retail #Entrepreneurship #Ofia
 ```
@@ -166,9 +166,8 @@ Nope.
 The platform masks their phone numbers and emails to keep you captive.
 
 5/7 The result?
-The Platform Dependency Risk Index:
-Brands with 90% marketplace reliance carry an 88.8% existential risk score.
-You are one policy change away from zero revenue.
+Brands generating 90%+ of revenue through a single aggregator are one automated policy update away from zero revenue.
+Your five-year brand can be erased before sunrise.
 
 6/7 How elite consumer brands break free:
 1. Launch an independent storefront on their own custom domain.

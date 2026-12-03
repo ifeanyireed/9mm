@@ -147,8 +147,19 @@ usort($results, function($a, $b) {
 });
 
 $json = json_encode($results, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-@file_put_contents(__DIR__ . '/content-data.json', $json);
-@file_put_contents(__DIR__ . '/content-data.js', "window.CONTENT_HUB_FILES = " . $json . ";\n");
+$existingJsonPath = __DIR__ . '/content-data.json';
+$shouldUpdateCache = true;
+if (file_exists($existingJsonPath)) {
+    $existingRaw = @file_get_contents($existingJsonPath);
+    $existingData = $existingRaw ? json_decode($existingRaw, true) : null;
+    if (is_array($existingData) && count($existingData) > count($results)) {
+        $shouldUpdateCache = false;
+    }
+}
+if ($shouldUpdateCache) {
+    @file_put_contents($existingJsonPath, $json);
+    @file_put_contents(__DIR__ . '/content-data.js', "window.CONTENT_HUB_FILES = " . $json . ";\n");
+}
 
 // Explicit ComplianceHub logo location from web_app/public/logo.png
 $exactLogo = '/Volumes/ReedBreedCC/compliancehub_ng/web_app/public/logo.png';

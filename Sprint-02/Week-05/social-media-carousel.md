@@ -3,7 +3,7 @@
 * **Sprint & Week**: Sprint 02 (Supply Chain B2B) · Week 05 (The Warning Signs)
 * **Theme**: The Carbon Waybill Ceiling: 3 Signs Your Wholesale Distribution Business Has Outgrown Paper Ledgers
 * **Author**: @Ifeanyi Felix
-* **Call to Action**: Direct traffic to the full blog post: `[BLOG LINK]` (`https://www.ofia.ng/products`)
+* **Call to Action**: Direct traffic to the full blog post: `https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes` (`https://www.ofia.ng/products`)
 * **Target Audience**: Wholesale distributors, FMCG suppliers, bulk logistics operators, building materials stockists
 
 ---
@@ -27,10 +27,8 @@ According to regional supply chain benchmarks:
 2. Invoices tied to disputed manual waybills take an average of 41.8 days to settle, severely locking up working capital.
 3. Idle gate delays cost fleet operators an average of ₦420,000 monthly per vehicle in unbudgeted demurrage.
 
-Here is the financial math:
-Frozen Working Capital = Monthly Gross Inflow × 12.4% Dispute Rate
-At ₦120,000,000 in monthly distribution turnover:
-₦120M × 0.124 = ₦14,880,000 in frozen receivables, draining over ₦410,000 monthly in pure interest carrying costs.
+Here is the operational benchmark across regional wholesale corridors:
+For a distributor handling over ₦120 million in monthly volume, a 12.4% billing dispute rate locks up nearly ₦15 million in frozen receivables, draining hundreds of thousands of naira monthly in credit line carrying costs.
 
 The top commercial wholesale distributors don't run national fleets on carbon paper booklets.
 They deploy modern digital supply chain infrastructure:
@@ -42,7 +40,7 @@ They deploy modern digital supply chain infrastructure:
 
 In enterprise B2B trade, physical scale without digital infrastructure creates gridlock.
 
-Read our complete 10-fix operational guide: [BLOG LINK]
+Read our complete 10-fix operational guide: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 
 Wholesale leaders: What is your single biggest bottleneck when dispatching heavy long-haul trailers during peak morning hours?
 ```
@@ -53,7 +51,7 @@ If your wholesale business moves 50 truckloads a week on carbon-copy paper waybi
 
 12.4% of handwritten delivery slips face payment freezes, locking up millions in working capital.
 
-Here are the 3 warning signs your distribution network needs digital manifests: [BLOG LINK]
+Here are the 3 warning signs your distribution network needs digital manifests: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 ```
 
 ### Carousel Outline (6-Slide Document / PDF)
@@ -75,7 +73,7 @@ Here are the 3 warning signs your distribution network needs digital manifests: 
   * *Body*: Gate passes print in 2 seconds. Drivers capture digital signatures and pallet photos on tablets. Invoices trigger automatically upon delivery.
 * **Slide 6 (Action)**: 
   * *Headline*: Digitize Your Wholesale Command
-  * *Body*: Read the full 10-fix operational guide at `[BLOG LINK]` and upgrade your supply chain at `ofia.ng/products`.
+  * *Body*: Read the full 10-fix operational guide at https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes and upgrade your supply chain at ofia.ng/products.
 
 ### Interactive Poll Concept
 * **Poll Question**: What is your biggest headache when managing long-haul fleet dispatches?
@@ -86,7 +84,7 @@ Here are the 3 warning signs your distribution network needs digital manifests: 
 
 ### First-Comment Strategy
 ```text
-Read the complete operational breakdown on how to break through the paper ceiling and digitize bulk wholesale dispatch: [BLOG LINK]
+Read the complete operational breakdown on how to break through the paper ceiling and digitize bulk wholesale dispatch: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 ```
 
 ---
@@ -111,10 +109,9 @@ Yet the truck sits parked at your warehouse gate for another 45 minutes while cl
 
 Disputed paper invoices take an average of 42 days to resolve.
 
-4/7 The financial math of paper drag:
+4/7 The operational benchmark:
 
-Frozen Receivables = Inflow × 12.4% Dispute Rate
-At ₦120M monthly turnover: ₦14,880,000 locked up in frozen cash flow, costing ₦410,000 in monthly interest bleed.
+On ₦120M in monthly distribution volume, a 12.4% paper dispute rate locks up nearly ₦15 million in frozen cash flow, draining hundreds of thousands of naira in monthly financing interest.
 
 5/7 Sign 3: The 72-Hour Quoting Blackout.
 
@@ -132,14 +129,14 @@ Your sales desk takes 3 days to call regional depots and verify stock. The buyer
 
 We documented 10 operational fixes to modernize bulk distribution.
 
-Read the full blueprint here: [BLOG LINK]
+Read the full blueprint here: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 ```
 
 ### Standalone Tweet (<280 Characters)
 ```text
 If your wholesale business moves 50 truckloads a week on carbon-copy waybills, 12.4% of your invoices will face payment freezes. 
 
-Automate your gate dispatches and clear receivables in days: [BLOG LINK]
+Automate your gate dispatches and clear receivables in days: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 ```
 
 ---
@@ -179,7 +176,7 @@ Zero handwriting. Zero lost slips. Zero frozen receivables.
 
 We just published a step-by-step operational guide on the 3 warning signs your wholesale network has outgrown paper and 10 fixes to deploy today.
 
-Read the full guide here: [BLOG LINK]
+Read the full guide here: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 
 Wholesale distributors and fleet managers: How much time does your team spend writing and checking paper waybills every morning? Let's discuss in the comments!
 ```
@@ -220,5 +217,5 @@ In B2B wholesale distribution, paper is an active operational bottleneck.
 
 Replacing carbon booklets with 4x6 barcoded gate manifests and mobile electronic Proof of Delivery clears corporate receivables in days instead of months.
 
-Full operational breakdown: [BLOG LINK]
+Full operational breakdown: https://www.ofia.ng/blog/why-wholesale-distribution-networks-hit-paper-ceiling-10-fixes
 ```

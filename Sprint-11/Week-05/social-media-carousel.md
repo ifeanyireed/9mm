@@ -1,178 +1,233 @@
-# 📱 Social Media & Carousel Pack: 3 Warning Signs of an EFCC & SCUML Audit
+# 📱 Multi-Channel Social Distribution Pack: Week 05
 
-* **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 05 (The Warning Signs)
-* **Theme**: 3 Warning Signs Your High-Value Business Is Triggering an EFCC & SCUML Audit
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Core Call to Action**: Drive traffic to read the full operational guide: `https://www.compliancehub.ng/onboarding?module=hubaml`
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
-* **Target Audience**: Real Estate Developers, Luxury Auto Dealers, Legal Practitioners, Chartered Accountants, Digital Lenders, Asset Managers (`ch-group-d`)
+* **Sprint**: 11 — High-Scrutiny Sector Clearances (AML / SCUML)
+* **Week**: 05 — The Warning Signs
+* **Campaign Focus**: Why High-Value Nigerian Businesses Trigger EFCC & SCUML Audits: 10 Ways to Protect Your Bank Accounts
+* **Featured Product**: **ComplianceHub HubAML & SCUML Automation Suite** (`https://www.compliancehub.ng/modules/hubaml`, `https://www.compliancehub.ng/onboarding?module=hubaml`)
+* **Target Audience**: Real Estate Developers, Luxury Auto Dealers, Jewellers, Legal Practitioners, Chartered Accountants, DNFBPs (`ch-group-d`)
 
 ---
 
-## 1. LinkedIn (Corporate Governance & Enterprise Strategy)
+## 1. LinkedIn Master Long-Form Authority Post
 
-### Long-Form Thought Leadership Post
-```text
-When a Nigerian property developer or luxury auto merchant receives a ₦50,000,000 wire transfer, their finance team sends an allocation deed and pops champagne.
+When a buyer wires ₦60 million for a Lekki apartment or a luxury SUV, your sales desk sends an invoice receipt and celebrates.
 
-Inside the Central Bank of Nigeria (CBN) and the Nigerian Financial Intelligence Unit (NFIU), an automated surveillance countdown has just begun.
+Inside Nigeria's financial intelligence network, an automated 7-day countdown has already started.
 
-Under Nigeria’s United Nations-backed goAML architecture, commercial banks don't ask your permission before reporting high-value inflows. The moment an electronic wire transfer exceeding ₦5,000,000 (for individuals) or ₦10,000,000 (for corporate entities) settles, core banking software automatically pushes the transaction metadata into the NFIU goAML platform.
+Under Section 11 of the Money Laundering (Prevention and Prohibition) Act 2022 (MLA 2022), commercial banks automatically transmit inflows exceeding **₦5,000,000 (individual)** or **₦10,000,000 (corporate)** to the NFIU **goAML** gateway within 24 hours.
 
-Most high-value commercial operators don't realize they have triggered an AML investigation until their bank accounts freeze.
+A framed SCUML certificate in reception will not protect your corporate bank account if your operations miss the symmetrical reporting handshake.
 
-Here are the 3 unmistakable warning signs that your business is in the regulatory crosshairs:
+Here are the 3 silent AML warning signs triggering bank Post-No-Debit freezes and EFCC/SCUML audits:
 
-1. The Symmetrical 7-Day CTR Gap: Under Section 11 of the Money Laundering Act 2022, reporting is a two-way handshake. When your bank reports the inflow, the NFIU expects a matching Currency Transaction Report (CTR) from your company within 7 days. If you don't file, an automated flag fires.
-2. Unscreened PEP Inflows: Accepting high-value payments from public office holders or senior civil servants without documented Enhanced Due Diligence (EDD) escalates your corporate file directly to the EFCC Special Fraud Unit.
-3. Split Payment Structuring ("Smurfing"): Accommodating buyers who transfer funds in multiple sub-₦5M tranches to evade limits is flagged by bank AI under Section 13, triggering automated Suspicious Transaction Reports (STRs).
+🚩 **1. The Unmatched 7-Day CTR Gap**
+Reporting is two-way. When your bank pushes a >₦5M/₦10M wire to goAML, your accredited Compliance Officer must file a matching Currency Transaction Report within 7 consecutive days—or risk urgent bank KYC ultimatums.
 
-When these triggers fire, commercial banks enforce automated Post-No-Debit (PND) orders to shield themselves from CBN penalties, bringing operations to a sudden standstill.
+🚩 **2. Unscreened PEP Inflows**
+Accepting high-value payments from Politically Exposed Persons without documented Section 14 Enhanced Due Diligence (EDD) and verified source-of-wealth proof escalates transactions straight into EFCC probes.
 
-At ComplianceHub, we help premier high-value operators build an audit-immune AML defense:
-• Automated CTR XML Staging: Programmatically convert ERP sales data into goAML-compliant XML reports within 24 hours of settlement.
-• Real-Time PEP & Sanctions Screening: Query national PEP databases and global sanctions lists via API prior to contract execution.
-• Programmatic "Smurfing" Detection: Identify and consolidate structured payments, enforcing statutory Section 11 compliance.
-• Pre-Emptive Bank Compliance Dossiers: Dispatch verified AML clearance packages directly to commercial bank risk committees to guarantee zero-friction banking continuity.
+🚩 **3. Split-Transfer Structuring ("Smurfing")**
+Accommodating buyers who split ₦18 million into four ₦4.5 million wires triggers automated bank AI Suspicious Transaction Reports under MLA Section 13.
 
-Read our complete operational guide (10 Fixes): https://www.compliancehub.ng/onboarding?module=hubaml
+At ComplianceHub, **HubAML** (`/modules/hubaml`, `/onboarding?module=hubaml`) engineers permanent banking continuity:
+• Automated 24-hour goAML CTR XML staging after settlement.
+• Live BVN, national PEP, NIGSAC, UN, and OFAC sanctions API screening.
+• Rolling 30-day split-transfer consolidation and cashless escrow gates.
+• Certified Institutional Bank Clearance Packs and 5-year AES-256 vaults.
 
-CEOs, Developers & Managing Partners: Are your ₦10M+ transactions protected by an automated reporting pipeline, or is your operating account one algorithm run away from a surprise PND freeze?
-```
-
-### Short Alternative (Punchy Mobile Feed)
-```text
-A ₦50M client wire just landed in your corporate bank account.
-
-Did you know an automated 7-day timer has already started ticking inside the NFIU goAML system?
-
-Under the Money Laundering Act 2022:
-• Commercial banks report wire transfers >₦5M (individuals) / >₦10M (corporates) within 24 hours.
-• The receiving business MUST file a symmetrical Currency Transaction Report (CTR) within 7 days.
-• Failure to file triggers automated bank Post-No-Debit (PND) freezes and EFCC audits.
-
-Manual paper filings cannot keep up with digital banking switches.
-
-Audit your enterprise AML systems in 5 minutes:
+Run your confidential SCUML & AML diagnostic:
 👉 https://www.compliancehub.ng/onboarding?module=hubaml
-```
+
+Read all 10 bank-protection tactics:
+👉 https://www.compliancehub.ng/blog/3-warning-signs-efcc-scuml-audit-10-ways-to-protect-bank-accounts
+
+Which AML compliance hurdle creates the biggest friction in your sales closing workflow—7-day CTR staging, PEP source-of-wealth checks, or split transfers?
+
+#AMLNigeria #SCUML #EFCC #NFIU #goAML #RealEstateNigeria #DNFBP #ComplianceHub
 
 ---
 
-## 2. Twitter / X Thread (10-Tweet Educational Breakdown)
+## 2. LinkedIn Short Punchy Post
 
-```text
-1/10
-When your Nigerian company receives a ₦30M wire transfer, an automated surveillance sequence initiates immediately inside the NFIU. 
+A framed SCUML certificate on your reception wall will not save a Nigerian developer or auto dealer from a Friday Post-No-Debit freeze under MLA 2022.
 
-Here are the 3 warning signs your business is triggering an EFCC & SCUML audit—and how to protect your bank accounts 🧵👇
+3 silent triggers flagging DNFBP accounts:
+• Unmatched 7-day CTRs on >₦5M/₦10M bank inflows
+• Unscreened Politically Exposed Person (PEP) deposits without Section 14 EDD
+• Split ₦4.5M transfers triggering automated bank structuring STRs
 
-2/10
-The Automated Surveillance Shift:
-Under the Money Laundering Act 2022, financial crime agencies don't wait for paper audits. The NFIU goAML system receives real-time feeds from commercial banks whenever transfers exceed ₦5M (individuals) or ₦10M (corporates).
+**ComplianceHub HubAML** (`/modules/hubaml`) stages goAML XML filings in 24 hours and verifies BVN, PEP, and UBO records before deeds issue.
 
-3/10
-Warning Sign 1: The Symmetrical CTR Gap.
-Under Section 11, reporting is a two-way requirement. When your bank reports an inflow, the NFIU expects a matching Currency Transaction Report (CTR) from your business within 7 days. If you fail to file, an investigation flag fires.
+Audit your AML posture: https://www.compliancehub.ng/onboarding?module=hubaml
 
-4/10
-Warning Sign 2: Unscreened PEP Inflows.
-Accepting large transfers from Politically Exposed Persons (public officials, senior civil servants) without documented Enhanced Due Diligence (EDD) under Section 14 triggers automated EFCC escalation.
+#AMLNigeria #SCUML #NFIU #RealEstateNigeria #ComplianceHub
 
-5/10
-Warning Sign 3: Payment Structuring ("Smurfing").
-When a buyer splits a ₦15M payment into three ₦5M transfers to avoid reporting thresholds, commercial bank AI detects this as criminal structuring under Section 13, filing automated Suspicious Transaction Reports (STRs).
+---
 
-6/10
-Fix 1: Automate 24-Hour CTR XML Staging.
-Stop relying on manual portal uploads. Connect your sales and invoicing software to an automated CTR pipeline that formats and stages goAML XML reports within 24 hours.
+## 3. LinkedIn 6-Slide Document Carousel Outline
 
-7/10
-Fix 2: Accredit Your Compliance Officer.
-Under Section 10, an enterprise cannot file anonymously. The board must designate a management-level officer registered on both SCUML and goAML portals.
+### Slide 1: Cover Slide
+* **Headline**: 3 Warning Signs Your Business Is Triggering an EFCC & SCUML Audit
+* **Sub-headline**: Why framed certificates fail—and how Nigerian DNFBPs prevent Post-No-Debit bank freezes.
+* **Visual**: Warm Ivory (`#FAF9F6`) & Sovereign Emerald (`#064E3B`) executive layout with Regulatory Gold (`#D97706`) seal: *"NFIU goAML: 7-DAY CTR WINDOW"*. ComplianceHub logo at top right.
 
-8/10
-Fix 3: Deploy Real-Time PEP API Screening.
-Query national public official registries and international sanctions lists (UN, OFAC) via automated API prior to executing sales agreements.
+### Slide 2: Reporting Is a Two-Way Handshake
+* **Headline**: Banks Report >₦5M/₦10M Inflows in 24 Hours
+* **Points**:
+  * Commercial core switches push threshold wires to NFIU goAML automatically.
+  * MLA 2022 Section 11 mandates a matching DNFBP CTR within 7 days.
+  * Unmatched reports trigger defensive Post-No-Debit (PND) holds.
 
-9/10
-Fix 4: Pre-Empt Bank Compliance Desks.
-Banks face massive CBN fines for non-compliant DNFBP accounts. Annually dispatch an institutional AML clearance pack containing your active SCUML token and CTR filing history to your branch manager.
+### Slide 3: Trap #1 — Unmatched CTRs & Unaccredited Officers
+* **Headline**: Framed SCUML Certificates Cannot File XML Reports
+* **Insight**: Without a board-designated Compliance Officer registered on SCUML and goAML (Section 10), commercial bank APIs flag corporate TINs as non-compliant.
 
-10/10
-Operating in high-value commerce requires banking-grade compliance discipline.
+### Slide 4: Traps #2 & #3 — Unscreened PEPs & Split Transfers
+* **Headline**: PEP Inflows & ₦4.5M Structuring ("Smurfing")
+* **Points**:
+  * Section 14 mandates Enhanced Due Diligence and source-of-wealth proof for PEPs.
+  * Four split ₦4.5M wires trigger bank AI Suspicious Transaction Reports (Section 13).
 
-Run a free, confidential SCUML and AML compliance diagnostic on your enterprise today:
+### Slide 5: The ComplianceHub HubAML Fix
+* **Headline**: Permanent Banking Continuity for DNFBPs
+* **Features**:
+  * 24-hour automated goAML CTR XML staging (`/modules/hubaml`).
+  * Live BVN, PEP, NIGSAC, UN & OFAC screening before deed issuance.
+  * Rolling 30-day structuring alerts & 5-year AES-256 Section 8 vaults.
+
+### Slide 6: Call to Action Slide
+* **Headline**: Keep Your High-Value Accounts Unrestricted
+* **Body Copy**: Audit your SCUML standing, PEP screening, and 7-day goAML CTR workflow in 10 minutes.
+* **CTA Button**: Visit https://www.compliancehub.ng/onboarding?module=hubaml | Inquiries: `enterprise@compliancehub.ng`
+
+**First-Comment Strategy**: Post the complete 10-step blog teardown (`https://www.compliancehub.ng/blog/3-warning-signs-efcc-scuml-audit-10-ways-to-protect-bank-accounts`) in the first comment immediately upon publishing.
+
+---
+
+## 4. LinkedIn Interactive Poll
+
+**Question**: Which MLA 2022 compliance step causes the most delays during your high-value closings?
+
+* **Option 1**: Filing symmetrical 7-day goAML Currency Transaction Reports
+* **Option 2**: Running Politically Exposed Person (PEP) source-of-wealth EDD
+* **Option 3**: Unmasking 5%+ Ultimate Beneficial Owners (UBOs) on corporate buyers
+* **Option 4**: Consolidating split transfers & enforcing cashless escrow limits
+
+**Context Post Copy**:
+Across Nigerian real estate, luxury auto sales, and advisory practices, commercial banks now enforce zero-tolerance Post-No-Debit rules when >₦5M/₦10M DNFBP wires lack matching goAML telemetry.
+
+Which compliance gate slows down your closing desk most? Vote below.
+
+---
+
+## 5. X (Twitter) 7-Tweet Viral Thread
+
+**Tweet 1 (Hook)**:
+When a buyer wires ₦60M into your Nigerian real estate or auto dealership account, your bank pushes that inflow to the NFIU within 24 hours.
+
+Miss 3 silent AML triggers, and your bank freezes every operating account before Friday payroll 🧵👇
+
+**Tweet 2 (The Two-Way Handshake)**:
+Under Section 11 of MLA 2022, reporting is symmetrical.
+
+Banks automatically report wires >₦5M (individuals) or >₦10M (corporates) to NFIU goAML.
+
+Your accredited Compliance Officer has 7 consecutive days to file the matching CTR.
+
+**Tweet 3 (Warning Sign 1 & 2)**:
+🚩 Trap 1: Framed SCUML paper with zero goAML filings triggers bank KYC ultimatums & Post-No-Debit holds.
+
+🚩 Trap 2: Accepting Politically Exposed Person (PEP) funds without Section 14 Enhanced Due Diligence invites EFCC scrutiny.
+
+**Tweet 4 (Warning Sign 3)**:
+🚩 Trap 3: Split-Transfer Structuring ("Smurfing").
+
+If a client splits ₦18M into four ₦4.5M wires across 48 hours, commercial bank AI flags it under Section 13 and files a Suspicious Transaction Report silently.
+
+**Tweet 5 (The HubAML Architecture)**:
+How @ComplianceHubNG HubAML protects high-value DNFBPs:
+
+1. Stages goAML CTR XML filings within 24 hours (`/modules/hubaml`).
+2. Screens BVNs, PEPs & sanctions before deed release.
+3. Consolidates split transfers over rolling 30-day windows.
+4. Enforces cashless escrow & Section 8 vaults.
+
+**Tweet 6 (The Result)**:
+When BlueWater Luxury Properties deployed HubAML ahead of a 4:00 PM bank ultimatum, their PEP EDD dossier, consolidated structuring report, and NFIU CTR acknowledgment cleared Marina risk review in minutes—protecting ₦300M in payroll cash.
+
+**Tweet 7 (CTA)**:
+A framed SCUML certificate decorates reception. Automated goAML telemetry keeps your bank accounts open.
+
+Run your confidential HubAML diagnostic:
 👉 https://www.compliancehub.ng/onboarding?module=hubaml
-```
+
+Read all 10 fixes:
+https://www.compliancehub.ng/blog/3-warning-signs-efcc-scuml-audit-10-ways-to-protect-bank-accounts
 
 ---
 
-## 3. Instagram / LinkedIn Carousel Framework (8-Slide Master Deck)
+## 6. X (Twitter) Standalone Punchy Tweet
 
-### Slide 1: Cover Slide (High-Impact Hook)
-* **Visual**: Deep amber/gold background (`#D97706`), bold radar graphic scanning corporate accounts with an alert stamp reading *"NFIU AUDIT TRIGGER DETECTED"*, ComplianceHub 32px emblem at top right.
-* **Headline**: 3 Warning Signs of an EFCC & SCUML Audit.
-* **Sub-headline**: How high-value transactions trigger automated bank freezes and financial crime investigations.
-* **Footer**: Swipe to protect your commercial operations → | `compliancehub.ng`
+Framed SCUML papers won't stop a Post-No-Debit freeze if >₦5M/₦10M wires lack matching 7-day NFIU goAML CTRs or PEP screening.
 
-### Slide 2: The Symmetrical 7-Day Trap
-* **Visual**: Hourglass timeline showing matching reports from bank and merchant.
-* **Headline**: Banks Report Your Inflows Automatically.
-* **Body Points**:
-  * Inflows >₦5M (individuals) and >₦10M (corporates) push to NFIU goAML within 24 hours.
-  * Section 11 MLA 2022 mandates a symmetrical CTR from the recipient within 7 days.
-  * Missing filings trigger automated Post-No-Debit (PND) orders.
-* **Footer**: Slide 2/8 | The AML Audit Triggers
+Automate DNFBP AML protection with HubAML: https://www.compliancehub.ng/onboarding?module=hubaml
 
-### Slide 3: Warning Sign 1 — Sudden Bank KYC Letters
-* **Visual**: Formal bank compliance letter demanding transaction proof.
-* **Headline**: Bank Demands Immediate Inflow Proof.
-* **Body Points**:
-  * Bank compliance desks request customer contracts and source of funds.
-  * Signals that your enterprise failed to submit the required 7-day CTR.
-  * Accounts face automated PND freezes within 14 days if unresolved.
-* **Footer**: Slide 3/8 | The AML Audit Triggers
+---
 
-### Slide 4: Warning Sign 2 — Unscreened PEP Transactions
-* **Visual**: Radar graphic flagging high-profile public official transaction.
-* **Headline**: Accepting Inflows from PEPs Without EDD.
-* **Body Points**:
-  * High-value payments from public office holders require Enhanced Due Diligence.
-  * Section 14 mandates documented proof of legitimate source of wealth.
-  * Unscreened transactions escalate files directly to the EFCC Special Fraud Unit.
-* **Footer**: Slide 4/8 | The AML Audit Triggers
+## 7. Facebook Long-Form Community Narrative
 
-### Slide 5: Warning Sign 3 — Split Payment Structuring
-* **Visual**: Diagram showing split transfers triggering bank AI alarms.
-* **Headline**: The "Smurfing" Structuring Trap.
-* **Body Points**:
-  * Splitting payments into multiple sub-₦5M tranches is illegal structuring (Section 13).
-  * Bank AI algorithms flag split patterns automatically.
-  * Results in automated Suspicious Transaction Reports (STRs) to regulators.
-* **Footer**: Slide 5/8 | The AML Audit Triggers
+To every Nigerian real estate developer, luxury automobile dealer, jeweller, managing partner, and DNFBP finance director:
 
-### Slide 6: Fix 1 — Automated CTR XML Staging
-* **Visual**: Invoicing software pushing automated XML reports to NFIU gateway.
-* **Headline**: Symmetrical 24-Hour Reporting.
-* **Body Points**:
-  * Automatically convert ERP sales data into goAML XML packages.
-  * File reports programmatically within 24 hours of customer payment.
-  * Eliminates regulatory gaps and keeps accounts completely unrestricted.
-* **Footer**: Slide 6/8 | The AML Audit Triggers
+Nothing disrupts a thriving business faster than opening your corporate banking portal on payroll morning and seeing a sudden **Post-No-Debit (PND)** restriction.
 
-### Slide 7: Fix 2 — Real-Time PEP Screening & Bank Dossiers
-* **Visual**: Biometric verification shield with bank approval stamp.
-* **Headline**: Protect Commercial Banking Rails.
-* **Body Points**:
-  * Screen buyer BVNs, NINs, and corporate directors against national PEP registries.
-  * Annually dispatch verified AML clearance packs to bank branch managers.
-  * Includes active SCUML tokens, officer credentials, and CTR receipts.
-* **Footer**: Slide 7/8 | The AML Audit Triggers
+Under the **Money Laundering (Prevention and Prohibition) Act 2022**, commercial banks no longer wait for manual EFCC letters. Core banking switches report electronic inflows exceeding ₦5,000,000 (individuals) and ₦10,000,000 (corporates) to the NFIU goAML gateway automatically—expecting your company's accredited Compliance Officer to file a symmetrical Currency Transaction Report within 7 consecutive days.
 
-### Slide 8: Final Call to Action
-* **Visual**: Sleek dark amber card with glowing white & gold CTA button.
-* **Headline**: Is Your High-Value Business goAML-Ready?
-* **Body**: Run an automated, confidential audit of your SCUML registration standing, PEP screening workflows, and NFIU 7-day reporting pipeline in under 10 minutes.
-* **CTA Button**: Run Free AML Diagnostic at compliancehub.ng/onboarding?module=hubaml
-* **Footer**: ComplianceHub.ng · Specialist Regulatory Clearances & AML/CFT Governance · FCT Abuja & Victoria Island, Lagos
+Three everyday habits trigger sudden account freezes:
+• Treating a framed SCUML certificate in reception as enough while ignoring 7-day goAML CTR filings.
+• Accepting high-value transfers from Politically Exposed Persons (PEPs) without documented source-of-wealth Enhanced Due Diligence.
+• Allowing buyers to split payments into multiple sub-₦5M transfers without consolidating and reporting them.
+
+That is why we built **ComplianceHub HubAML**. Inside `/modules/hubaml` and `/onboarding?module=hubaml`, DNFBPs screen buyers against live PEP and sanctions lists, consolidate split transfers, stage goAML XML filings within 24 hours, and export certified clearance packs for their bank compliance desks.
+
+Protect your operating cash before your relationship manager calls.
+
+👉 Activate HubAML: https://www.compliancehub.ng/onboarding?module=hubaml
+👉 Read all 10 AML fixes: https://www.compliancehub.ng/blog/3-warning-signs-efcc-scuml-audit-10-ways-to-protect-bank-accounts
+
+#AMLNigeria #SCUML #EFCC #NFIU #RealEstateNigeria #ComplianceHub #DNFBP
+
+---
+
+## 8. Meta / Instagram Carousel & Caption Pack
+
+### Visual Slides Guide:
+* **Slide 1**: Warm Ivory (`#FAF9F6`) & Sovereign Emerald (`#064E3B`) executive card with Regulatory Gold (`#D97706`) seal: *"3 Warning Signs of an EFCC & SCUML Audit"*
+* **Slide 2**: MLA 2022 Section 11: *"Banks report >₦5M/₦10M wires in 24 hours—DNFBPs have 7 days to match."*
+* **Slide 3**: Trap #1: Framed SCUML papers without an accredited officer filing goAML CTRs.
+* **Slide 4**: Traps #2 & #3: Unscreened PEP inflows & split ₦4.5M transfers ("smurfing").
+* **Slide 5**: The Fix: ComplianceHub HubAML 24-hour XML staging, live PEP/UBO screening & cashless escrow.
+* **Slide 6**: Keep operating accounts unrestricted. Activate at `https://www.compliancehub.ng/onboarding?module=hubaml`!
+
+### Caption:
+One ₦60M property wire or four split ₦4.5M transfers can trigger an automatic Post-No-Debit freeze on your corporate account! 🏛️🔒
+
+A framed SCUML certificate on your office wall does not satisfy NFIU goAML telemetry under the Money Laundering Act 2022.
+
+Swipe through the 3 silent AML warning signs for Nigerian real estate & high-value businesses:
+1️⃣ Missing the symmetrical 7-day CTR window
+2️⃣ Unscreened PEP inflows without Section 14 EDD
+3️⃣ Split-transfer structuring ("smurfing") flags
+
+With **ComplianceHub HubAML**, stage goAML XML filings in 24 hours, screen BVN/PEP/UBO records, and send certified clearance packs to your bank.
+
+Run your confidential diagnostic at https://www.compliancehub.ng/onboarding?module=hubaml 🚀
+
+#AMLNigeria #SCUML #EFCC #NFIU #goAML #RealEstateNigeria #DNFBP #ComplianceHub
+
+---
+
+## 9. Threads Post
+
+Under MLA 2022, Nigerian banks push >₦5M/₦10M inflows to NFIU goAML in 24 hours—and freeze DNFBP accounts when 7-day CTRs, PEP checks, or split-transfer consolidations are missing.
+
+Automate your SCUML & goAML shield with HubAML: https://www.compliancehub.ng/onboarding?module=hubaml

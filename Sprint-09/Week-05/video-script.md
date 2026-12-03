@@ -1,149 +1,118 @@
-# 🎬 Video Script: "The Phantom Blacklist"
+# 🎬 Video Script: "The Phantom Blacklist: 3 Signs Your Company Faces CAC Strike-Off"
 
-* **Sprint & Week**: Sprint 09 (CAC Governance) · Week 05 (The Warning Signs)
-* **Format**: Talking Head (TH) cut with Corporate Real-Life Drama / Screen Action (DRAMA)
-* **Target Runtime**: ~4:30 (670 spoken words)
-* **Cast**: Host (TH), Chief Raymond (MD, Crestview Energy & Logistics), Mr. Bello (Chief Financial Officer), Barrister Amina (Senior Corporate Governance Counsel, ComplianceHub)
+* **Sprint & Week**: Sprint 09 (CAC Corporate Governance) · Week 05 (Risk, Vulnerability & Churn Diagnostic)
+* **Topic**: Why 100,000+ Nigerian Companies Slip Into CAC Inactive Status — 3 Warning Signs & Automated Corporate Standing Recovery
+* **Format**: Dual-Track Talking Head (TH) cut with Drama Scenes (DRAMA)
+* **Target Runtime**: ~4:15 (~625 spoken words at 140 WPM)
+* **Cast**: Host (@Ifeanyi Felix), Chief Raymond Okafor (MD, Crestview Energy & Logistics), Barrister Amina Bello (Company Secretary), Mr. Bello (Chief Financial Officer)
 * **Brand in the Skit**: Crestview Energy & Logistics Limited
-* **Target Audience Focus**: SME Founders, Managing Directors, Company Secretaries, Legal Advisers, Chief Financial Officers (`ch-group-a`, `ch-group-b`)
-* **Product Pitched in CTA**: **ComplianceHub HubCAC & Corporate Registry Suite** (`https://www.compliancehub.ng/corporate-audit`)
+* **Product Pitched**: **ComplianceHub Corporate Governance Suite** (`https://www.compliancehub.ng/corporate-audit`, `/modules/cac-governance`)
 
 ---
 
-## Script Breakdown
-
-### COLD OPEN: TH (0:00 – 0:35)
-
-**Visual**: Host in a modern glass studio in Abuja. On the wall-sized digital display behind him, a massive official government gazette scrolls past. A stark red digital stamp slams across the screen: *"INVOLUNTARY STRIKE-OFF: SECTION 692 CAMA 2020"*.
-
-**HOST**:
-Right now, in the Federal Government Gazette, over **100,000 Nigerian companies** have been marked for involuntary dissolution by the Corporate Affairs Commission.
-
-And here is the terrifying part:
-
-Ninety percent of the managing directors on that list have no idea their companies are on it.
-
-They believe that because they incorporated 10 years ago and have a framed certificate on their wall, their business is legally safe.
-
-Then, one Tuesday morning, their Chief Financial Officer tries to wire salaries. 
-
-The banking app flashes a cold, brutal error:
-*"TRANSACTION FAILED: ACCOUNT RESTRICTED UNDER CBN REGULATORY DIRECTIVE — CAC STATUS INACTIVE"*.
-
-Today, we break down **The Phantom Blacklist: 3 Warning Signs Your Company Is Heading for CAC Strike-Off**.
-
-**SFX**: Low electronic warning hum; metallic gavel strike.
+## Technical & Casting Notes
+* **Visual Style**: High-stakes corporate boardroom realism contrasting a stalled commercial bank transfer alert (*"POST-NO-DEBIT: CAC STATUS INACTIVE"*) with the light executive Sovereign Emerald (`#064E3B`) and Regulatory Gold (`#D97706`) **ComplianceHub Corporate Governance Suite** dashboard.
+* **Casting**:
+  * **Host (@Ifeanyi Felix)**: Calm, authoritative regulatory affairs strategist in tailored charcoal blazer over crisp white shirt.
+  * **Chief Raymond Okafor**: 52-year-old maritime and logistics Managing Director in Ikoyi confronting a sudden salary-day bank restriction.
+  * **Barrister Amina Bello**: Crisp, decisive Company Secretary holding physical incorporation files and deploying `/corporate-audit`.
+  * **Mr. Bello**: 44-year-old CFO refreshing an blocked online banking portal.
+* **Sound Design**: Subtle executive clock tick, sharp banking error chime, Remita webhook confirmation pulse, resonant clean emerald resolution chime.
 
 ---
 
-## SCENE 1: THE SALARY DAY EMBARGO (0:35 – 1:35)
+## Dual-Track Master Production Script
 
-**Visual**: Executive penthouse office of Crestview Energy & Logistics, Victoria Island. Chief Raymond, an accomplished corporate executive in a crisp bespoke suit, is signing a vendor contract. Mr. Bello, the CFO, is hunched over a laptop, tapping keys with increasing agitation.
+### [0:00 – 0:25] Cold Open: The Framed Certificate Trap (TH)
+**[VISUAL]**: IFEANYI center-frame in an Abuja briefing studio. Behind him, a framed 2014 Certificate of Incorporation sits beside a live federal registry screen flashing *"CAC STATUS: INACTIVE — SECTION 692 RISK"*.
 
-**CHIEF RAYMOND** *(handing over the signed contract)*:
-Bello, execute the ₦25 million down payment for the heavy haulage trucks immediately. The maritime supplier needs funds cleared before close of business.
-
-**MR. BELLO** *(sweating, refreshing his browser)*:
-Chief... the bank portal is not allowing the transfer.
-
-**CHIEF RAYMOND** *(frowning)*:
-What do you mean it's not allowing it? We have over ₦140 million in that corporate account!
-
-**MR. BELLO**:
-Look at the screen, sir.
-
-*(Chief Raymond leans in. The screen displays an unmistakable red restriction box: "POST-NO-DEBIT (PND) ACTIVATED. REASON: CORPORATE REGISTRY STATUS RETURNED AS 'INACTIVE' VIA CENTRAL CAC API SWITCH")*.
-
-**CHIEF RAYMOND** *(exploding)*:
-Inactive?! We have been operating in Lagos and Port Harcourt for 12 years! We just cleared four oil service contracts! How can Crestview Energy be "inactive"?! Did someone hack our account?!
-
-**SFX**: Sharp digital alert tone.
+**IFEANYI (Host)**:
+"Over one hundred thousand Nigerian companies have been gazetted for involuntary strike-off under Section 692 of CAMA 2020. Ninety percent of their managing directors have no idea they are on that list. They look at a framed Certificate of Incorporation on their boardroom wall and assume their business is legally untouchable—until one Tuesday morning when their payroll transfer fails with a commercial bank Post-No-Debit restriction. Today, we uncover three silent warning signs of CAC delinquency."
 
 ---
 
-## SCENE 2: THE 3 WARNING SIGNS & AUTOMATED RECOVERY (1:35 – 2:50)
-
-**Visual**: Barrister Amina walks in carrying a tablet displaying the ComplianceHub HubCAC enterprise portal. 
-
-**BARRISTER AMINA**:
-Chief Raymond, nobody hacked your account. Your company was caught in the CAC digital net.
+### [0:26 – 1:15] Skit Scene 1: The Frozen ₦25 Million Transfer (DRAMA)
+**[SCENE START: CRESTVIEW EXECUTIVE SUITE, IKOYI - MORNING]**
+CHIEF RAYMOND signs a haulage contract while MR. BELLO refreshes his laptop anxiously. BARRISTER AMINA enters with a tablet.
 
 **CHIEF RAYMOND**:
-Amina, explain this nonsense!
+"Bello, release the twenty-five-million-Naira down payment for the new haulage trucks before noon. Our maritime supplier needs confirmation today."
+
+**MR. BELLO**:
+*(Swallowing hard, turning laptop)*
+"Chief, the bank portal blocked the transfer. A thirty-day KYC warning escalated to a Post-No-Debit freeze on our ₦140 million balance because our CAC public registry status shows Inactive."
+
+**CHIEF RAYMOND**:
+*(Standing abruptly)*
+"Inactive?! Crestview has operated in Lagos and Port Harcourt for twelve straight years! We pay our taxes every year—how on earth can CAC mark us Inactive?!"
 
 **BARRISTER AMINA**:
-Under Section 692 of CAMA 2020, if a company fails to file Annual Returns for two consecutive years, the CAC automatically flags the entity as "INACTIVE" on its public database.
+"Because paying tax never updates CAMA annual returns—and our former agent left two years of filings unfinished on the portal."
 
-Crestview experienced all three classic warning signs over the last six months, but your team missed them:
-1. **Warning Sign 1**: Two months ago, your bank sent an automated KYC remediation notice. A junior finance clerk archived it as spam.
-2. **Warning Sign 2**: Your previous external secretary generated Remita RRR payment codes for 2023 and 2024 annual returns, but never actually uploaded the audited accounts on the portal. Remita collected the fee, but the CAC portal remained unfiled.
-3. **Warning Sign 3**: Under CAMA 2020 Section 119, Crestview never synchronized its Persons with Significant Control (PSC) register, triggering an automated portal restriction.
-
-**CHIEF RAYMOND** *(rubbing his temples)*:
-So our bank account is frozen and our company could be struck off by the CAC? How long does an Abuja manual regularisation take? Three months?!
-
-**BARRISTER AMINA**:
-If you do it manually through touts, yes. But watch what happens on ComplianceHub.
-
-*(Amina taps her tablet, projecting her screen to the boardroom monitor).*
-
-**BARRISTER AMINA**:
-1. **Automated Arrears Reconciliation**: ComplianceHub pulls Crestview’s exact filing backlog across 2023, 2024, and 2025.
-2. **PSC Telemetry Sync**: We map your 5%+ equity holders and link your verified NIN data directly into the CAMA Section 119 schema.
-3. **Batch Gateway Transmit**: *(She clicks 'Submit & Regularize')*. The filings are transmitted through our priority corporate gateway.
-
-*(The screen refreshes. The status switches from red "INACTIVE" to radiant green: "CAC STATUS: ACTIVE · GOOD STANDING ISSUED · QR TOKEN VALIDATED")*.
-
-**BARRISTER AMINA**:
-Now watch tactic number eight. *(She taps 'Dispatch Certified Bank Dossier')*. 
-
-Bello, call your relationship manager at Zenith Bank. The official CAC Status Report with live cryptographic QR verification is sitting on his compliance desk right now.
-
-**MR. BELLO** *(checking his phone after a 30-second call)*:
-Chief! The branch manager says their compliance unit just re-queried the CAC API. The PND has been released! The ₦25 million transfer just went through!
-
-**CHIEF RAYMOND** *(exhaling deeply, offering Amina a chair)*:
-Amina... you just saved Crestview from a catastrophic corporate disaster.
+**[SCENE END]**
 
 ---
 
-## SCENE 3: HOST BREAKDOWN & SUMMARY (2:50 – 3:45)
+### [1:16 – 2:10] Host Deep Dive: The 3 Silent Warning Signs (TH)
+**[VISUAL]**: Three Sovereign Emerald and Regulatory Gold diagnostic cards animate beside IFEANYI.
 
-**Visual**: Cut back to Host in the operations studio. Split-screen graphics display the 3 Pillars of CAC Active Governance.
+**IFEANYI (Host)**:
+"Under automated Central Bank AML rules and CAMA 2020, boards relying on informal agents consistently miss three warning signs before funds freeze:
 
-**HOST**:
-What happened to Crestview happens to thousands of Nigerian companies every single month.
+**One: Orphaned Remita Payment Receipts.** Filing agents hand you Remita RRR slips while audited accounts never complete upload on the Company Registration Portal—leaving returns legally unfiled as penalties compound daily.
 
-Corporate status is not permanent. It is dynamic. 
+**Two: Unmapped Section 119 PSC Records.** Without verified beneficial ownership disclosures for five percent equity holders, the CAC portal silently locks director and capital changes.
 
-The CAC’s automated systems are directly linked to commercial banks and federal procurement portals. When your status flips to "INACTIVE", your business stops.
-
-To permanently protect your enterprise, you need three non-negotiable disciplines:
-1. **Run Annual Status Diagnostics**: Never assume you are active. Audit your status on the live CRP portal quarterly.
-2. **Synchronize Your PSC Register**: CAMA 2020 Section 119 is mandatory. Unmask all 5%+ equity holders to eliminate filing locks.
-3. **Maintain Pre-Emptive Bank KYC Dossiers**: Give your bank verified CAC Status Reports before their automated compliance engines freeze your funds.
+**Three: Commercial Bank KYC Alerts.** Deposit money banks query the live CAC API every quarter, triggering thirty-day remediation notices before slapping Post-No-Debit freezes on operating cash."
 
 ---
 
-## SCENE 4: CTA & OUTRO (3:45 – 4:30)
+### [2:11 – 3:05] Skit Scene 2: Split-Screen Recovery in 24 Hours (DRAMA)
+**[SCENE START: SPLIT-SCREEN — MANUAL AGENT QUEUE vs. COMPLIANCEHUB CONSOLE]**
+On the left, a paper agent blames "Abuja network." On the right, BARRISTER AMINA runs `/corporate-audit` and `/modules/cac-governance`.
 
-**Visual**: Host stands center frame. Lower-third graphics show the URL and instant corporate audit diagnostic. The screen transitions to showcase the ComplianceHub HubCAC dashboard scanning RC numbers and generating instant active status reports.
+**BARRISTER AMINA**:
+*(Tapping tablet confidently)*
+"Look at ComplianceHub. In sixty seconds, `/corporate-audit` matched our orphaned 2023 and 2024 Remita receipts, flagged our unfiled Form CAC 3 office move to Ikoyi, and mapped every five-percent shareholder's NIN into Section 119 PSC."
 
-**HOST**:
-Is your company active, or are you one bank KYC audit away from an unexpected PND freeze?
+**MR. BELLO**:
+"And the bank restriction?"
 
-Don't wait for your operations to grind to a halt.
+**BARRISTER AMINA**:
+"Our batch annual return cleared to Verified Active—and ComplianceHub just dispatched a QR-verified CAC Electronic Status Report directly to Zenith's compliance desk."
 
-Go to **compliancehub.ng/corporate-audit**.
+**MR. BELLO**:
+*(Checking phone, relieved)*
+"Relationship manager just called—the API confirmed Active standing, PND is lifted, and the twenty-five million cleared!"
 
-Run our free, confidential **CAC Corporate Compliance Audit**. In less than 5 minutes, our software will interrogate the live CAC database, check your annual return arrears, verify your PSC standing, and show you exactly where your company is vulnerable to Section 692 strike-off.
+**[SCENE END]**
 
-Explore specialized governance modules at **compliancehub.ng/modules**, review enterprise solutions at **compliancehub.ng/solutions**, or download CAMA 2020 compliance checklists at **compliancehub.ng/resources**.
+---
 
-Your corporate legal existence is your most valuable asset. Protect it today.
+### [3:06 – 3:45] Operational Economics Breakdown (TH)
+**[VISUAL]**: Clean ComplianceHub light executive scorecard (zero formulas): Delinquent Entity (Inactive flag, 30-day PND freeze, BPP tender disqualification, asset `bona vacantia` risk) vs. ComplianceHub Governance (24-hour batch clearance, Section 119 PSC sync, frictionless banking).
 
-Claim your audit now at **compliancehub.ng/corporate-audit**.
+**IFEANYI (Host)**:
+"Look at what changed for Crestview Energy. Instead of losing weeks to informal agents while ₦140 million sat frozen and federal tenders disqualified their RC number under Public Procurement Act Section 16, **ComplianceHub Corporate Governance Suite** cleared two years of arrears in twenty-four hours, synchronized Section 119 PSC filings, and restored uninterrupted liquidity."
 
-**SFX**: Resonant outro sonic branding; screen displays ComplianceHub logo with URL and contact details.
+---
 
-*(Fade to Black)*
+### [3:46 – 4:15] Call to Action (TH)
+**[VISUAL]**: Clean light executive card with Sovereign Emerald (`#064E3B`) and Regulatory Gold (`#D97706`) accents displaying `compliancehub.ng/corporate-audit` and `compliancehub.ng/modules/cac-governance`.
+
+**IFEANYI (Host)**:
+"Do not let an unfiled annual return freeze your payroll or forfeit your company's legal standing under Section 692. Run a complimentary sixty-second live registry check at **compliancehub.ng/corporate-audit** today. ComplianceHub—engineered for Nigerian corporate governance."
+
+**[ON-SCREEN GRAPHIC]**:
+* `https://www.compliancehub.ng/corporate-audit`
+* `https://www.compliancehub.ng/modules/cac-governance`
+* ComplianceHub Regulatory Technologies Limited · Abuja & Victoria Island, Lagos, Nigeria
+
+---
+
+## 60-Second Short / Reel Cutdown
+
+* **[0:00 – 0:10] Hook**: "Your company has been trading for 12 years—so why can a CAC 'INACTIVE' flag freeze your bank account in 30 days?"
+* **[0:11 – 0:25] The Crash**: "Orphaned Remita RRR slips, missing Section 119 PSC mappings, and unfiled annual returns trigger automated commercial bank Post-No-Debit holds and Section 692 strike-off risk."
+* **[0:26 – 0:45] The Fix**: "ComplianceHub polls your live CAC status, reconciles backlogged filings in 24 hours, syncs beneficial owners, and sends QR-verified Electronic Status Reports straight to your bank."
+* **[0:46 – 0:60] CTA**: "Check your RC number in 60 seconds at `compliancehub.ng/corporate-audit`."

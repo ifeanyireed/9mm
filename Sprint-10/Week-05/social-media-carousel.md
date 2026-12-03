@@ -1,177 +1,244 @@
-# 📱 Social Media & Carousel Pack: 3 Warning Signs Your Tender Will Be Disqualified
+# 📱 Multi-Channel Social Distribution Pack: Week 05
 
-* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 05 (The Warning Signs)
-* **Theme**: 3 Warning Signs Your Public Sector Tender Will Be Disqualified at Technical Opening
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Core Call to Action**: Drive traffic to read the full operational guide: `https://www.compliancehub.ng/tender-audit`
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
-* **Target Audience**: EPC Contractors, Federal Suppliers, IT Systems Integrators, Defense Contractors, Public Sector Vendors (`ch-group-c`)
-
----
-
-## 1. LinkedIn (Corporate Governance & Enterprise Strategy)
-
-### Long-Form Thought Leadership Post
-```text
-According to the Bureau of Public Procurement (BPP), over 65% of all bids submitted for Nigerian federal projects are disqualified at the preliminary statutory opening.
-
-The tragedy is that these contractors didn't lose on engineering competence, methodology, or commercial pricing.
-
-Their bids were thrown out before their technical proposals were even scored.
-
-Under Section 16(6) of the Public Procurement Act 2007 (PPA 2007), preliminary evaluation is strictly pass/fail. A single administrative defect across the "Statutory Quad" results in immediate disqualification:
-
-Here are the 3 unmistakable warning signs that your tender submission is heading for preliminary disaster:
-
-1. The Expiring Quad Trailing Trap: Your PENCOM or ITF certificate was valid when your team started drafting the bid, but expired during the 6-week advertising period. If any certificate lapses before tender opening, the bid is legally non-responsive.
-2. The Turnover Mismatch: Your 3-year audited financial statements state ₦500M turnover, but your FIRS Tax Clearance Certificate shows ₦350M due to unfiled amended assessments. Procurement boards classify this discrepancy as material misrepresentation under Section 58.
-3. Unverified Technical Personnel: Your lead engineers submit university degree copies, but lack active current-year annual practicing licenses from professional councils (COREN, QSRBN, ARCON).
-
-When your bid fails Stage 1, your sealed financial envelope is returned across the table unopened. Weeks of engineering effort and millions in bank bid bond fees are wiped out.
-
-At ComplianceHub, we help Nigerian contractors engineer 100% tender responsiveness:
-• 365-Day Quad Currency: Automated 90-day renewal pipelines ensuring TCC, PENCOM, ITF, and NSITF clearances never lapse.
-• Turnover Reconciliation Engine: Cross-reference financials across FIRS, CAC, and audited statements down to the exact kobo.
-• Pre-Submission BPP Simulation: Audit your tender against the exact evaluation matrix used by federal procurement panels.
-• Professional Council License Verification: Ensure all key personnel CVs feature verifiable, current-year practice seals.
-
-Read our complete operational guide (10 Fixes): https://www.compliancehub.ng/tender-audit
-
-Contractors, MDs & Bid Managers: How do you verify that your multi-billion Naira tender package is 100% responsive before it is sealed, or are you gambling with preliminary disqualification?
-```
-
-### Short Alternative (Punchy Mobile Feed)
-```text
-Did you know over 65% of Nigerian federal tender bids are disqualified during preliminary opening?
-
-Under the Public Procurement Act 2007:
-• An expired PENCOM or ITF certificate = automatic disqualification
-• Audited turnover not matching your TCC = disqualification for misrepresentation
-• Missing current COREN or ARCON seals = technical failure
-• Your financial envelope is returned unopened
-
-Stop wasting millions on bids doomed to fail at Stage 1.
-
-Audit your tender readiness in 5 minutes:
-👉 https://www.compliancehub.ng/tender-audit
-```
+* **Sprint**: 10 — Statutory Quad & Tender Readiness
+* **Week**: 05 — Risk, Vulnerability & Churn Diagnostic
+* **Campaign Focus**: Why 65% of Federal Bids Fail Preliminary Tender Screening: 10 Ways to Pass BPP Statutory Quad Audits
+* **Featured Product**: **ComplianceHub HubCalendar & Payroll Audit Shield** (`https://www.compliancehub.ng/modules/hubcalendar`, `https://www.compliancehub.ng/onboarding?module=hubcalendar`)
+* **Target Audience**: EPC Contractors, Federal Suppliers, CFOs, Bid Directors, Compliance Leads (`ch-group-c`)
 
 ---
 
-## 2. Twitter / X Thread (10-Tweet Educational Breakdown)
+## 1. LinkedIn Master Long-Form Authority Post
 
-```text
-1/10
-Over 65% of all bids submitted for Nigerian federal capital projects are disqualified at Stage 1 preliminary opening. 
+Over 65% of Nigerian federal contract bids are disqualified during the opening three minutes of Stage 1 preliminary screening.
 
-Here are the 3 warning signs your tender is heading for disaster—and how to ensure 100% responsiveness under PPA 2007 🧵👇
+They do not lose because engineering designs were weak or commercial pricing was uncompetitive.
 
-2/10
-The Stage 1 Trap:
-Under the Public Procurement Act 2007, federal bids undergo a non-discretionary statutory pass/fail screening. If your administrative clearances fail, your technical proposal is NEVER scored.
+Under Section 16(6) of the Public Procurement Act 2007 (PPA 2007), evaluators never open your financial envelope if a single document in the **Statutory Quad**—FIRS TCC, PenCom PCC, ITF, or NSITF—fails verification.
 
-3/10
-Warning Sign 1: The Expiring Quad Trailing Trap.
-Clearances expire at different times: TCC and PENCOM on Dec 31st, ITF and NSITF 12 months from issuance. If a certificate expires during the 6-week bid evaluation window, your bid is rejected.
+Framed certificates on a boardroom wall will not save a contractor from a 5-year forensic payroll audit or a mid-evaluation expiration.
 
-4/10
-Warning Sign 2: The Turnover Mismatch.
-Does your 3-year Audited Financial Statement match your FIRS Tax Clearance Certificate? Discrepancies between declared turnover and tax receipts trigger immediate rejection for misrepresentation.
+Here are the 3 silent warning signs that doom federal tender submissions:
 
-5/10
-Warning Sign 3: Unverified Key Personnel.
-Submitting degree certificates is not enough. Under BPP guidelines, lead engineers, surveyors, and architects must possess active, current-year annual practicing licenses (COREN, QSRBN, ARCON).
+🚩 **1. The December 31st Trailing Expiry Trap**
+Both PenCom PCCs and FIRS TCCs expire December 31st. A certificate valid in October lapses while evaluation drags into January—turning your BPP Interim Registration Report (IRR) non-responsive.
 
-6/10
-Fix 1: Interrogate the BPP National Database.
-Never submit a bid without verifying your profile on the BPP National Database. Ensure your company classification, turnover band, and Quad uploads are active and visible to MDAs.
+🚩 **2. Basic-Salary Payroll Calculations**
+Calculating 18% pension or 1% ITF strictly on Basic Salary instead of gross emoluments triggers retroactive 2% monthly PenCom penalties under PRA 2014 Section 4 and stalls annual certificate renewals.
 
-7/10
-Fix 2: Build a 90-Day Renewal Pipeline.
-Don't wait for a tender advert to renew clearances. Start annual renewals in October so all new calendar-year certificates (TCC, PENCOM, ITF, NSITF) land in your vault by January 15th.
+🚩 **3. Turnover, Headcount & License Contradictions**
+Mismatches between 3-year Audited Financials and FIRS TCCs—or lapsed annual COREN/ARCON/QSRBN seals on key engineering CVs—lead to instant Stage 1 rejection.
 
-8/10
-Fix 3: Synchronize Financial Filings.
-Reconcile your revenue, operating profit, and tax paid across your audited accounts, FIRS portal, and CAC annual returns before sealing your bid.
+At ComplianceHub, **HubCalendar & Payroll Audit Shield** (`/modules/hubcalendar`, `/onboarding?module=hubcalendar`) engineers 100% Stage 1 responsiveness:
+• 5-Year Forensic Inspection Vault centralizing TCC, PenCom, ITF, NSITF, Group Life, and IPC dossiers.
+• Automated 90-day October 1st renewal workflows ensuring January readiness.
+• PRA 2014 & ITF gross-emolument payroll audit checks every month.
+• Pre-submission PPA Section 16(6) simulation before sealing envelopes.
 
-9/10
-Fix 4: Assemble Complete Past Performance Dossiers.
-Never submit bare completion certificates. Pair every past project with its official award letter, contract agreement, and Interim Payment Certificates (IPCs).
+Start your Statutory Quad readiness audit:
+👉 https://www.compliancehub.ng/onboarding?module=hubcalendar
 
-10/10
-Winning public sector tenders requires institutional compliance discipline.
+Read the full 10-tactic tender guide:
+👉 https://www.compliancehub.ng/blog/3-warning-signs-federal-tender-disqualification-statutory-quad
 
-Run a free, confidential tender readiness audit on your company today:
-👉 https://www.compliancehub.ng/tender-audit
-```
+What is the biggest bottleneck in your January Statutory Quad renewal cycle—PenCom, FIRS TCC, ITF, or NSITF?
+
+#PublicProcurement #StatutoryQuad #BPPNigeria #PenCom #FIRS #ITF #NSITF #ComplianceHub
 
 ---
 
-## 3. Instagram / LinkedIn Carousel Framework (8-Slide Master Deck)
+## 2. LinkedIn Short Punchy Post
 
-### Slide 1: Cover Slide (High-Impact Hook)
-* **Visual**: Deep forest-green background (`#064E3B`), bold red rubber stamp reading *"DISQUALIFIED: STAGE 1 NON-RESPONSIVE"*, ComplianceHub 32px emblem at top right.
-* **Headline**: 3 Warning Signs Your Tender Will Be Disqualified.
-* **Sub-headline**: Why 65% of Nigerian contractors fail preliminary public procurement openings under PPA 2007.
-* **Footer**: Swipe to guarantee 100% tender responsiveness → | `compliancehub.ng`
+Framed compliance certificates on your wall will not save a federal bid when Stage 1 screening checks the **Statutory Quad** under PPA 2007 Section 16(6).
 
-### Slide 2: The Brutal Stage 1 Screening
-* **Visual**: Procurement evaluation board returning sealed financial envelopes across the table.
-* **Headline**: The Best Proposal Cannot Win if Rejected at Stage 1.
-* **Body Points**:
-  * PPA 2007 Section 16(6) mandates strict pass/fail statutory screening.
-  * Over 65% of bids are disqualified before technical scoring begins.
-  * A single expired certificate invalidates the entire submission.
-* **Footer**: Slide 2/8 | The Tender Trap
+3 silent triggers eliminating 65% of bids:
+• Dec 31st PenCom/TCC expiries lapsing mid-evaluation
+• Basic-Salary pension math triggering 2% monthly PRA 2014 penalties
+• Turnover contradictions between Audited Accounts and FIRS TCC
 
-### Slide 3: Warning Sign 1 — The Expiring Quad Trailing Trap
-* **Visual**: Calendar timeline showing clearance certificates lapsing mid-evaluation.
-* **Headline**: Expired Certificates Mid-Deliberation.
-* **Body Points**:
-  * Certificates expire at desynchronized intervals throughout the year.
-  * Tenders advertised over 6 weeks often cross expiration milestones.
-  * Expired PENCOM, ITF, or NSITF leads to immediate bid rejection.
-* **Footer**: Slide 3/8 | The Tender Trap
+**ComplianceHub HubCalendar & Payroll Audit Shield** (`/modules/hubcalendar`) automates October 1st Quad renewals and verifies gross-emolument parity monthly.
 
-### Slide 4: Warning Sign 2 — The Turnover Mismatch
-* **Visual**: Split ledger showing conflicting revenue numbers on Audited Accounts vs. FIRS TCC.
-* **Headline**: Conflicting Financial Turnover.
-* **Body Points**:
-  * Audited accounts revenue must match FIRS Tax Clearance down to the kobo.
-  * Unreconciled tax adjustments flag the bid as fraudulent misrepresentation.
-  * Results in immediate disqualification and risk of BPP contractor debarment.
-* **Footer**: Slide 4/8 | The Tender Trap
+Activate your audit shield: https://www.compliancehub.ng/onboarding?module=hubcalendar
 
-### Slide 5: Warning Sign 3 — Unverified Technical Personnel
-* **Visual**: Engineering CV missing current council practicing seal.
-* **Headline**: Lapsed Professional Council Licenses.
-* **Body Points**:
-  * Degrees are not enough; engineers must provide current COREN practice seals.
-  * Architects require ARCON licenses; surveyors require QSRBN/SURCON stamps.
-  * Uncertified personnel fail technical competency criteria instantly.
-* **Footer**: Slide 5/8 | The Tender Trap
+#PublicProcurement #StatutoryQuad #BPPNigeria #ComplianceHub #EPCNigeria
 
-### Slide 6: Fix 1 — 365-Day Continuous Quad Currency
-* **Visual**: Automated 90-day renewal cycle locking in all four certificates early.
-* **Headline**: Never Let Clearances Lapse.
-* **Body Points**:
-  * Initiate Quad renewals in October every year.
-  * Secure valid TCC, PENCOM, ITF, and NSITF clearances by January 15th.
-  * Maintain continuous, uninterrupted tender eligibility 365 days a year.
-* **Footer**: Slide 6/8 | The Tender Trap
+---
 
-### Slide 7: Fix 2 — Pre-Submission BPP Simulation
-* **Visual**: Digital audit scanner validating bid against federal evaluation matrices.
-* **Headline**: Simulate Tender Evaluation Before Sealing.
-* **Body Points**:
-  * Run bids through automated ministerial evaluation algorithms.
-  * Verify BPP National Database contractor classification and turnover bands.
-  * Seal proposals with 100% confidence in preliminary responsiveness.
-* **Footer**: Slide 7/8 | The Tender Trap
+## 3. LinkedIn 6-Slide Document Carousel Outline
 
-### Slide 8: Final Call to Action
-* **Visual**: Sleek dark forest-green card with glowing white & gold CTA button.
-* **Headline**: Is Your Federal Tender Package 100% Responsive?
-* **Body**: Run an automated, confidential audit of your BPP database standing, Quad certificate currency, and tender responsiveness in under 10 minutes.
-* **CTA Button**: Run Free Tender Audit at compliancehub.ng/tender-audit
-* **Footer**: ComplianceHub.ng · The Statutory Quad & Public Procurement Governance · FCT Abuja & Victoria Island, Lagos
+### Slide 1: Cover Slide
+* **Headline**: Why 65% of Federal Bids Fail Preliminary Tender Screening
+* **Sub-headline**: 3 Statutory Quad traps returning sealed envelopes unopened under PPA 2007.
+* **Visual**: Warm Ivory (`#FAF9F6`) & Sovereign Emerald (`#064E3B`) executive layout with Regulatory Gold (`#D97706`) seal: *"STAGE 1 SCREENING: NON-RESPONSIVE"*. ComplianceHub logo at top right.
+
+### Slide 2: Pass/Fail in Three Minutes
+* **Headline**: Technical Scores Mean Nothing If Stage 1 Fails
+* **Points**:
+  * PPA 2007 Section 16(6) mandates non-discretionary Statutory Quad vetting.
+  * Evaluators verify FIRS TCC, PenCom PCC, ITF, NSITF, and BPP IRR first.
+  * One discrepancy returns the financial envelope unopened.
+
+### Slide 3: Trap #1 — Dec 31st Trailing Expiry
+* **Headline**: Valid in October, Expired in January
+* **Insight**: Waiting until January to renew PenCom PCCs and FIRS TCCs causes bids submitted in Q4 to fail mid-deliberation when certificates lapse.
+
+### Slide 4: Traps #2 & #3 — Payroll & Turnover Mismatches
+* **Headline**: Basic-Salary Math & Conflicting Revenue Figures
+* **Points**:
+  * Under PRA 2014 Sec 4, pension/ITF on Basic Salary triggers 2% monthly penalties.
+  * Audited turnover must match FIRS TCCs to the kobo; personnel need active COREN/QSRBN seals.
+
+### Slide 5: The HubCalendar & Payroll Audit Shield Fix
+* **Headline**: 100% Stage 1 Responsiveness Year-Round
+* **Features**:
+  * 5-Year Forensic Inspection Vault (`/modules/hubcalendar`).
+  * Automated 90-day renewal pipeline starting October 1st.
+  * Monthly gross-emolument reconciliation across PenCom, ITF, and NSITF.
+
+### Slide 6: Call to Action Slide
+* **Headline**: Win Federal Tenders on Engineering Merit
+* **Body Copy**: Pre-qualify your Statutory Quad and gross-payroll parity before sealing your next bid.
+* **CTA Button**: Visit https://www.compliancehub.ng/onboarding?module=hubcalendar | Inquiries: `enterprise@compliancehub.ng`
+
+**First-Comment Strategy**: Post the complete 10-step blog teardown (`https://www.compliancehub.ng/blog/3-warning-signs-federal-tender-disqualification-statutory-quad`) in the first comment immediately upon publishing.
+
+---
+
+## 4. LinkedIn Interactive Poll
+
+**Question**: Which Statutory Quad requirement creates the biggest delay for your team before federal tender deadlines?
+
+* **Option 1**: PenCom PCC & Group Life Insurance reconciliation
+* **Option 2**: FIRS Tax Clearance Certificate turnover alignment
+* **Option 3**: ITF 1% payroll & NSITF Employees' Compensation
+* **Option 4**: BPP IRR updates & COREN personnel seals
+
+**Context Post Copy**:
+Every January, thousands of Nigerian contractors scramble simultaneously for renewed PenCom, FIRS TCC, ITF, and NSITF clearances—causing delays right as federal tender adverts close.
+
+Starting a 90-day automated renewal pipeline on October 1st eliminates Q1 bottlenecks completely.
+
+Which clearance slows your bid team down most? Vote below.
+
+---
+
+## 5. X (Twitter) 7-Tweet Viral Thread
+
+**Tweet 1 (Hook)**:
+Over 65% of Nigerian federal contract bids are disqualified in the first 3 minutes of tender opening.
+
+They don't lose on engineering skill or price—their financial envelope is returned unopened.
+
+Here are the 3 Statutory Quad traps to fix before bidding 🧵👇
+
+**Tweet 2 (The Pass/Fail Gate)**:
+Under Section 16(6) of the Public Procurement Act 2007, Stage 1 screening is strictly pass/fail.
+
+Evaluators check:
+• FIRS TCC
+• PenCom PCC
+• ITF
+• NSITF
+• BPP IRR
+
+Miss one, and your proposal is never scored.
+
+**Tweet 3 (Trap 1: Trailing Expiry)**:
+🚩 Trap 1: The December 31st Trailing Expiry.
+
+Both PenCom PCCs and FIRS TCCs expire Dec 31st. Submit a bid in November, evaluation drags into January—and your expired certificate disqualifies the entire bid.
+
+**Tweet 4 (Traps 2 & 3)**:
+🚩 Trap 2: Basic-Salary Payroll Error.
+Paying 18% pension or 1% ITF on Basic Salary instead of gross emoluments triggers 2% monthly PRA 2014 penalties.
+
+🚩 Trap 3: Turnover & Seal Mismatches.
+TCC turnover vs. audited accounts or expired COREN licenses = instant rejection.
+
+**Tweet 5 (The Fix)**:
+How @ComplianceHubNG HubCalendar & Payroll Audit Shield fixes this:
+
+1. 5-Year Forensic Inspection Vault (`/modules/hubcalendar`).
+2. 90-day renewal automation starting Oct 1st.
+3. Monthly gross-emolument checks across PenCom, ITF & NSITF.
+4. PPA Section 16 pre-check before sealing.
+
+**Tweet 6 (The Payoff)**:
+When Apex Infrastructure deployed HubCalendar, all four Quad clearances landed by January 15th, gross payroll reconciled cleanly, and every subsequent federal bid passed Stage 1 without a single query.
+
+**Tweet 7 (CTA)**:
+Stop losing federal bids to preventable paperwork gaps.
+
+Activate HubCalendar & Payroll Audit Shield:
+👉 https://www.compliancehub.ng/onboarding?module=hubcalendar
+
+Read all 10 tender fixes:
+https://www.compliancehub.ng/blog/3-warning-signs-federal-tender-disqualification-statutory-quad
+
+---
+
+## 6. X (Twitter) Standalone Punchy Tweet
+
+Framed certificates on your boardroom wall won't save a federal bid if PenCom or ITF audits your payroll on Basic Salary instead of gross emoluments.
+
+Automate your Statutory Quad shield: https://www.compliancehub.ng/onboarding?module=hubcalendar
+
+---
+
+## 7. Facebook Long-Form Community Narrative
+
+To every Nigerian engineering contractor, IT integrator, CFO, and bid manager preparing federal tender submissions:
+
+There are few business frustrations sharper than spending weeks surveying a site, pricing bills of quantities, and securing a multi-million-Naira bank bid bond—only to watch your financial envelope handed back unopened at Stage 1 public opening.
+
+Under Section 16(6) of the Public Procurement Act 2007, evaluation committees check your **Statutory Quad**—FIRS Tax Clearance Certificate, PenCom Pension Clearance Certificate, Industrial Training Fund (ITF), and NSITF Employees' Compensation—before reading a single engineering drawing.
+
+Three quiet mistakes eliminate over 65% of bids:
+• Waiting until January after December 31st clearances lapse mid-evaluation.
+• Calculating pension or ITF on Basic Salary instead of gross emoluments, triggering retroactive 2% monthly PenCom penalties.
+• Submitting audited turnover that conflicts with FIRS TCC records or attaching expired COREN practice receipts.
+
+That is why we built **ComplianceHub HubCalendar & Payroll Audit Shield**. Inside `/modules/hubcalendar` and `/onboarding?module=hubcalendar`, contractors maintain a 5-Year Forensic Inspection Vault, launch automated 90-day renewals every October 1st, and validate gross-emolument symmetry monthly so every tender opens on engineering merit.
+
+Protect your bidding capital before the next Federal Tenders Journal advert drops.
+
+👉 Activate HubCalendar: https://www.compliancehub.ng/onboarding?module=hubcalendar
+👉 Read all 10 Stage 1 tender fixes: https://www.compliancehub.ng/blog/3-warning-signs-federal-tender-disqualification-statutory-quad
+
+#PublicProcurement #StatutoryQuad #BPPNigeria #PenCom #FIRS #ComplianceHub #EngineeringNigeria
+
+---
+
+## 8. Meta / Instagram Carousel & Caption Pack
+
+### Visual Slides Guide:
+* **Slide 1**: Warm Ivory (`#FAF9F6`) & Sovereign Emerald (`#064E3B`) executive card with Regulatory Gold (`#D97706`) seal: *"Why 65% of Federal Bids Fail Stage 1"*
+* **Slide 2**: PPA 2007 Section 16(6): *"Financial envelopes return unopened if one Statutory Quad certificate fails."*
+* **Slide 3**: Trap #1: December 31st PenCom/TCC expiries lapsing mid-evaluation.
+* **Slide 4**: Traps #2 & #3: Basic-Salary payroll errors (2% monthly penalty) & COREN license gaps.
+* **Slide 5**: The Fix: ComplianceHub HubCalendar 5-Year Forensic Inspection Vault + October 1st automation.
+* **Slide 6**: Pass every preliminary opening on merit. Activate at `https://www.compliancehub.ng/onboarding?module=hubcalendar`!
+
+### Caption:
+Over 65% of federal contract bids fail before anyone checks the price! 🏛️📄
+
+Framed certificates on your boardroom wall will not protect your bid if PenCom or ITF flags a Basic-Salary payroll gap—or if a December 31st certificate expires while evaluators deliberate.
+
+Swipe through the 3 Statutory Quad warning signs under PPA 2007:
+1️⃣ Trailing Dec 31st certificate expiries
+2️⃣ Basic-Salary pension/ITF calculation errors
+3️⃣ Turnover & COREN practice seal mismatches
+
+With **ComplianceHub HubCalendar & Payroll Audit Shield**, lock a 5-Year Forensic Inspection Vault and automate October 1st renewals.
+
+Explore HubCalendar at https://www.compliancehub.ng/onboarding?module=hubcalendar 🚀
+
+#PublicProcurement #StatutoryQuad #BPPNigeria #PenCom #FIRS #ITF #NSITF #ComplianceHub
+
+---
+
+## 9. Threads Post
+
+65% of Nigerian federal bids fail in the first 3 minutes because one Statutory Quad certificate lapses or payroll uses Basic Salary instead of gross emoluments.
+
+Automate October 1st Quad renewals and gross-payroll checks with HubCalendar: https://www.compliancehub.ng/onboarding?module=hubcalendar
