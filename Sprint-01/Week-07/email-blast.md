@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #48
 
 * **Sprint & Week**: Sprint 01 (Impulse Buy) · Week 07 (Fulfillment & Delivery Velocity)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-07/email-blast.html)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: Social sellers, fashion boutique founders, TikTok merchants, D2C brand operators
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Logistics & Fulfillment Solutions")
@@ -10,15 +10,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Is your 3-day waybill bottleneck killing repeat orders at {{company}}?
-* **Option 2 (Curiosity Hook)**: The 60-second dispatch: How top social brands automate courier fulfillment
-* **Option 3 (Metric Hook)**: 14% failed deliveries: The hidden financial cost of handwritten courier slips
+* **Option 2 (Curiosity Hook)**: The 60-second dispatch: How top social brands automate courier fulfillment at {{company}}
+* **Option 3 (Metric Hook)**: 14% failed deliveries: The hidden financial cost of handwritten courier slips at {{company}}
 * **Preview Text**: How manual courier waybills cause 14% delivery failures and destroy customer lifetime value, and how instant shipping APIs fix it.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Founders / Operations Leads at Target Boutiques (e.g., `@zephansandco`, `@sgtcclothing`)
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing waybill bottlenecks & delivery dispatch delays at {{company}}
 
 ```text
@@ -36,8 +38,6 @@ We built Ofia Logistics Command Center to solve this for {{company}}:
 3. Automatically prints a 4x6 barcoded thermal shipping label on your packing desk in 2 seconds.
 4. Sends automated WhatsApp live tracking alerts to the customer the moment the courier scans the package.
 
-Merchants switching to automated waybills slash fulfillment preparation from 5 hours a day down to zero.
-
 Could we schedule a 10-minute operational call this week to review {{company}}'s checkout workflows and share our social commerce benchmarks?
 
 Best regards,
@@ -45,6 +45,54 @@ Best regards,
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden waybill transcription errors & RTO fees at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: fast-growing social commerce brands at {{company}} often lose repeat buyers silently after checkout due to three fulfillment bottlenecks:
+
+1. Five-hour daily manual waybill transcription from Instagram DMs onto paper courier slips.
+2. Unvalidated phone digits and vague estate landmarks causing 14.2% first-attempt delivery failures.
+3. Silent dispatch windows where buyers flood DMs asking "Where is my package?" because no WhatsApp tracking link was triggered.
+
+Merchants switching to Ofia Logistics Command Center eliminate handwritten slips and slash dispatch preparation from 5 hours a day down to under 10 minutes.
+
+Happy to share a 2-minute walkthrough of how it connects to Paystack and Nigerian courier APIs for {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 60-second dispatch & 260% higher repeat orders for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when Lagos fashion and lifestyle boutiques replace manual waybills with Ofia's automated webhook dispatch and 4x6 thermal label printing, first-attempt delivery success jumps above 97% and repeat purchase frequency climbs by 260%.
+
+If {{company}} wants to benchmark its current dispatch turnaround and return-to-origin (RTO) cost, you can book a 10-minute fulfillment audit directly at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -120,7 +168,7 @@ Despite this macro surge, operational fulfillment audits reveal that independent
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/courier-waybill-bottlenecks-10-fixes`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-07/blog-post.md)
+* **Destination**: [`https://www.ofia.ng/blog/courier-waybill-bottlenecks-10-fixes`](https://www.ofia.ng/blog/courier-waybill-bottlenecks-10-fixes)
 
 ---
 

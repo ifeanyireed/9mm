@@ -121,11 +121,11 @@ Automate the consensus: `resultspro.ng/solutions`
 ### Slide 5: Central State Verified Sovereign Impact
 * **Headline**: Verified Inter-Agency Benchmark
 * **Metric Cards**:
-  * 4-Agency Consensus Speed: 90 Days &rarr; **1.6 Seconds**
+  * 4-Agency Consensus Speed: 90 Days → **1.6 Seconds**
   * Inter-Agency Bleed Stopped: **₦3,240,000,000 / Year**
   * Double-Dipping Accounts Decoupled: **840 Staff**
   * Committee Allowances Saved: **₦145,000,000**
-  * Promotion Arrears Lag: 9 Months &rarr; **< 48 Hours**
+  * Promotion Arrears Lag: 9 Months → **< 48 Hours**
 
 ### Slide 6: Call to Action Slide
 * **Headline**: Unify Your State's Educational Apparatus

@@ -3,7 +3,7 @@
 * **Sprint & Week**: Sprint 08 (Government & Corporate Compliance Matrix) · Week 06 (Transformation Case Study)
 * **Campaign Edition**: Edition #06
 * **Send Date**: Monday, November 16, 2026 at 08:30 AM WAT
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-06/email-blast.html)
+* **HTML Version**: `email-blast.html` (responsive Light Executive edition)
 * **Author**: @Ifeanyi Felix · **Brand**: ResultsPro (`https://www.resultspro.ng`)
 * **Target Audience**: State Commissioners of Education, Permanent Secretaries, SUBEB Executive Chairmen, Directors of Quality Assurance, State Auditors-General, and Public Sector Modernization Leads (`rp-group-g`, `rp-group-h`)
 * **Primary Brand CTA**: `https://www.resultspro.ng/resultspro` ("Deploy ResultsPro Institutional Suite at ResultsPro.ng")
@@ -15,7 +15,7 @@
 | Variant Angle | Subject Line | Preview Text | Target Persona |
 | :--- | :--- | :--- | :--- |
 | **Angle A (Transformation & Speed)** | Case Study: From 9-month file chasing to a 24-second state audit at {{company}} | How Central State Ministry of Education automated 2,480 schools on ResultsPro. | State Commissioners & Perm Secs |
-| **Angle B (Bureaucracy & Latency)** | Why your annual school inspection report is already 9 months obsolete | How GPS edge tablets replaced broken dispatch vehicles and lost paper files. | Directors of Quality Assurance & Auditors |
+| **Angle B (Bureaucracy & Latency)** | Why your annual school inspection report is already 9 months obsolete at {{company}} | How GPS edge tablets replaced broken dispatch vehicles and lost paper files. | Directors of Quality Assurance & Auditors |
 | **Angle C (Financial / Logistics)** | How Central State cut inspection logistics costs by ₦229M/year at {{company}} | Slashed paper printing, dispatch fuel, and manual registry data entry by 82%. | SUBEB Chairmen & State Treasurers |
 
 ---
@@ -23,6 +23,8 @@
 ## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
 
 * **To**: State Commissioners of Education, Permanent Secretaries & Directors of Quality Assurance
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing 9-month audit lag & inspection paper loss at {{company}}
 
 ```text
@@ -58,7 +60,7 @@ Unsubscribe: {{unsubscribe_url}}
 
 ---
 
-### Touchpoint 2: The GPS Geofence Benchmark (Day 4)
+### Touch 2 (Day 4 — Warning Signs & Risk)
 * **Subject**: Re: Central State's 9-month school inspection backlog at {{company}}
 
 ```text
@@ -84,7 +86,7 @@ Head of Institutional Governance, ResultsPro Educational Support
 
 ---
 
-### Touchpoint 3: The ₦229M Operational Savings Breakdown (Day 8)
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
 * **Subject**: ₦229.6M in annual logistics savings: EdTech for governance at {{company}}
 
 ```text
@@ -146,7 +148,7 @@ Legislators cited audit reports showing that states spend in excess of ₦280 mi
 ### Curated Public Sector Intelligence · 3 Policy Briefs
 
 * **1. [UBEC Mandates Edge Mobile Tablets for Zonal School Quality Assurance Across 36 States](https://punchng.com/ubec-mandates-edge-tablets-for-zonal-school-qa/)**
-  * ![UBEC Mobile Inspection Directive](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/29010824/The-Chairman-of-Blue-Diamond-Logistics-China-Festus-Mbisiogu_1793232504.webp&w=800&output=jpg)
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/29031523/Universal-Basic-Education-Commission_1793240123.webp&w=800&output=jpg" alt="UBEC and SUBEB basic education oversight and school inspection infrastructure" referrerpolicy="no-referrer" width="100%" />
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/ubec-mandates-edge-tablets-for-zonal-school-qa/)
   * **Takeaway**: As shown in the mobile deployment briefing (thumbnail above), equipping zonal inspectors with GPS-geofenced edge tablets eliminates fraudulent off-site hotel-room reports and accelerates institutional compliance cycles from quarters to real-time.
 

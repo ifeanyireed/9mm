@@ -11,7 +11,7 @@
 ---
 
 ## Technical & Casting Notes
-* **Visual Style**: Sleek, moody evening lighting contrasting with warm showroom interior spotlighting. Glass storefront reflections of Victoria Island nightlife at 9:30 PM. Highlighting dynamic glowing QR tags on furniture pieces and seamless mobile web checkout.
+* **Visual Style**: Sleek, moody evening lighting contrasting with warm showroom interior spotlighting. Glass storefront reflections of Victoria Island nightlife at 9:30 PM. Highlighting dynamic glowing QR tags on furniture pieces and instant mobile web checkout.
 * **Casting**:
   * **Host (@Ifeanyi Felix)**: Charismatic omnichannel strategist. Fitted midnight navy jacket, clear, energetic, visionary.
   * **Yemi**: 45-year-old luxury retailer, delighted by overnight sales notifications pinging her phone.

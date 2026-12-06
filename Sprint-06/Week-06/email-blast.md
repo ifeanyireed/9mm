@@ -12,15 +12,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Why are graduating scholars camping in corridors for 14 ink stamps at {{company}}? 🏛️
-* **Option 2 (Curiosity Hook)**: Audit 4,200 university degree clearances in 30 seconds on a smartphone 🎓
-* **Option 3 (Metric Hook)**: The ₦133M annual cost of manual university convocation clearance 📉
+* **Option 2 (Curiosity Hook)**: Audit 4,200 university degree clearances in 30 seconds at {{company}} 🎓
+* **Option 3 (Metric Hook)**: The ₦133M annual cost of manual convocation clearance at {{company}} 📉
 * **Preview Text**: The Apex University Case Study: From 6-month clearance chaos to 30s digital audits.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Vice-Chancellors, University Registrars, Deans of Student Affairs & Campus ICT Directors
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing 14-stamp clearance queues & convocation delays at {{company}}
 
 ```text
@@ -32,20 +34,66 @@ When {{company}}'s senior class finishes examinations this semester, will they s
 
 And how many hundreds of administrative hours will {{company}}'s registry officers spend manually checking 140+ credit units across eight semesters of paper broadsheets?
 
-At ResultsPro, we developed the Automated Degree Audit Engine:
-1. The 30-Second Algorithmic Degree Audit: Students execute their degree audit on a mobile app. The system algorithmically verifies 140+ credit units, core prerequisites, and CGPA in milliseconds against NUC benchmarks.
-2. Unified Departmental Webhook Rails: Real-time integration with Bursary (fees), Library (books), and Housing (hostels) clears obligations automatically with zero paper forms across {{company}}.
-3. Automated NYSC Mobilization Export: Master mobilization lists are compiled and exported directly to NYSC database specifications the moment Senate votes.
-
-Apex University of Technology (25,000 students, 4,200 annual graduates) deployed ResultsPro to eliminate all 14 physical clearance stops, approve 4,200 graduating seniors in a single 45-minute Senate sitting, and recover ₦133 Million in annual graduation friction loss.
-
 Could we schedule a 15-minute executive briefing this week to review {{company}}'s campus examination and registry workflows and share our tertiary administration benchmarks?
 
 Yours in institutional excellence,
 
 Ifeanyi Felix
-Head of Academic Intelligence, ResultsPro Educational Support
+Head of Institutional Governance, ResultsPro Educational Support
 Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+https://www.resultspro.ng/examspro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Risk)
+* **Subject**: Hidden NYSC mobilization risk and registry bottlenecks at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: when campus bursary ledgers, library clearance records, and faculty broadsheets operate in separate silos, three costly institutional risks emerge at {{company}}:
+
+1. Graduating seniors miss NYSC batch mobilization and Law School deadlines because a single missing continuous assessment score stalls their entire file.
+2. Registry clerks spend months cross-checking 8 semesters of paper broadsheets by hand, delaying Senate approval lists.
+3. Unverified paper clearance cards invite stamp forgery and student disputes at the gates of convocation.
+
+We built ResultsPro ExamsPRO to unify credit-unit auditing, bursary/library webhooks, and NYSC mobilization exports into one automated Senate-ready pipeline.
+
+Would Thursday or Friday work for a brief 15-minute walkthrough?
+
+Best regards,
+
+Ifeanyi Felix
+ResultsPro Educational Support
+https://www.resultspro.ng/examspro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How Apex University cleared 4,200 graduates in 30 seconds (for {{company}})
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—I wanted to share a concrete benchmark for {{company}}.
+
+Apex University of Technology (25,000 students, 4,200 annual graduates) deployed ResultsPro ExamsPRO to replace its 14-stamp paper clearance process with an algorithmic 30-second digital degree audit:
+- Eliminated all 14 physical clearance queues across Bursary, Library, Housing, and Faculty offices.
+- Approved 4,200 graduating seniors in a single 45-minute Senate sitting.
+- Exported verified NYSC mobilization lists directly on the day of Senate approval.
+
+We are offering a complimentary Campus Clearance Audit for {{company}} this month. Reply "AUDIT" and I will send over the diagnostic checklist.
+
+Warm regards,
+
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro Educational Support
 https://www.resultspro.ng/examspro
 
 ---

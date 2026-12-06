@@ -181,7 +181,7 @@ Central State equipped 120 inspectors with ruggedized ResultsPro edge tablets:
 3. Offline SQLite cache dispatches data the moment 2G/3G connects.
 
 **Tweet 5 (The Cross-Check)**:
-The game-changer:
+The decisive breakthrough:
 The central cloud automatically compares the inspector’s reported teacher headcount against the independent biometric clock-ins at the school gate that morning.
 
 Zero "hotel room" inspections.

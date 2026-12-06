@@ -12,15 +12,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Why pay ₦8,000 for dispatch riders to get stuck in traffic at {{company}}? 🛵
-* **Option 2 (Curiosity Hook)**: The 15-Minute Click-and-Collect playbook (Zero shipping fees)
+* **Option 2 (Curiosity Hook)**: The 15-Minute Click-and-Collect playbook at {{company}} (Zero shipping fees)
 * **Option 3 (Metric Hook)**: The retail upsell secret: 42% of BOPIS shoppers buy twice at {{company}} 🛍️
 * **Preview Text**: How top retailers fulfill online orders from store shelves in 15 minutes and turn showrooms into micro-fulfillment hubs.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Heads of Retail Operations & E-Commerce Directors (e.g., multi-store retail brands and urban retail chains)
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing last-mile courier gridlock & delayed fulfillment at {{company}}
 
 ```text
@@ -34,8 +36,6 @@ In urban corridors, delivery riders frequently get stuck in hours of traffic gri
 
 At Ofia, we engineered the 15-Minute BOPIS Reverse-Fulfillment Engine. Online shoppers select "Express Store Pickup," your floor staff picks and bags the item in 7 minutes using an optical scanner, and customers pick it up curbside in under 30 seconds.
 
-Casa Bella Living activated this across their showrooms and unlocked ₦10.2M/month in net economic value—saving ₦2.7M in delivery fees and generating ₦7.6M in high-margin counter upsells.
-
 Could we schedule a 10-minute operational call this week to review {{company}}'s retail point-of-sale workflows and share our omnichannel benchmarks?
 
 Best regards,
@@ -43,6 +43,54 @@ Best regards,
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden courier fees & missed in-store upsells at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: multi-branch retailers at {{company}} often lose margin on urban online orders due to three omnichannel disconnects:
+
+1. Routing nearby shoppers through ₦5,000–₦8,000 third-party courier bikes when a branch is 10 minutes away.
+2. Separate online and showroom inventory ledgers that prevent floor associates from picking web orders.
+3. Missing out on counter upsells because buyers never step inside or pull up to your pickup lane.
+
+Turning physical showrooms into 15-minute Click-and-Collect micro-hubs eliminates delivery delays and turns pickup traffic into extra basket spend.
+
+Happy to share a 2-minute BOPIS workflow demo tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: ₦10.2M/month BOPIS value & 42% repeat upsells for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—Casa Bella Living activated Ofia's 15-Minute BOPIS Engine across their Lagos showrooms and unlocked ₦10.2M/month in net value: saving ₦2.7M in courier fees and generating ₦7.6M in counter upsells, with 42% of pickup shoppers buying a second item on arrival.
+
+If {{company}} wants to model its store-pickup potential, you can book a 10-minute omnichannel POS review at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -112,7 +160,7 @@ When **Casa Bella Living** deployed 15-minute BOPIS across their showrooms, 390 
 
 Fulfilling online orders from physical store shelves requires surgical operational precision:
 
-1. **Intelligent Stock Routing**: Ofia verifies local shelf stock in &lt; 200ms and immediately places a reservation lock on the physical SKU.
+1. **Intelligent Stock Routing**: Ofia verifies local shelf stock in < 200ms and immediately places a reservation lock on the physical SKU.
 2. **Handheld Pick-and-Pack**: Showroom associates receive an audio notification on their tablet with the exact shelf location. Optical barcode scanning eliminates picking errors.
 3. **Dedicated Staging Rack**: Pre-packed luxury branded bags are placed on an indexed express shelf behind the counter.
 4. **30-Second Curbside Collection**: Customer arrives outside, taps *"I have arrived"* on their dynamic WhatsApp pass, and an associate hands the package through their car window in 20 seconds.
@@ -160,7 +208,7 @@ Ready to turn your retail stores into high-speed micro-fulfillment hubs?
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic BOPIS Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/click-and-collect-bopis-micro-fulfillment`](https://www.ofia.ng/products)
+* **Destination**: [`https://www.ofia.ng/blog/click-and-collect-bopis-micro-fulfillment`](https://www.ofia.ng/blog/click-and-collect-bopis-micro-fulfillment)
 
 ---
 

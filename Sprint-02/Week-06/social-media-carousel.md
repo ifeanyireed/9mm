@@ -100,9 +100,8 @@ SLIDE 2:
 - Takeaway: Your buyers are funding their expansion with your borrowed cash.
 
 SLIDE 3:
-- Headline: The Mathematical Bleed
-- Formula: Working Capital Bleed = Overdue Receivables × (Days Overdue ÷ 365) × Cost of Capital
-- Example: ₦75M overdue at 68 days = ₦14,412,300 lost per quarter in interest and default provisions.
+- Headline: The Working Capital Bleed
+- Benchmark: Carrying ₦75M in overdue trade credit for 68 days drains ₦14.4M per quarter in bank interest and default provisions.
 
 SLIDE 4:
 - Headline: Why Manual Credit Fails
@@ -154,7 +153,7 @@ Day 70 passes: nothing.
 
 Here is how late trade credit quietly bleeds millions (and the fix) 🧵👇
 
-2/7 Let’s look at the math:
+2/7 Let’s look at the operational numbers:
 
 Say your wholesale business does ₦300M/month.
 You carry ₦75M in unpaid invoices averaging 68 days overdue.
@@ -162,13 +161,9 @@ Your commercial bank overdraft costs 28% APR.
 
 How much is that unpaid debt actually costing you?
 
-3/7 The Unsecured Credit Drag Formula:
+3/7 What Unsecured Credit Drag Actually Costs:
 
-Bleed = Overdue Receivables × (Days Overdue ÷ 365) × Cost of Debt.
-
-₦75,000,000 × (68 ÷ 365) × 0.28 = ₦3,912,300 in pure interest bleed.
-Add ₦10.5M in actuarial default reserves...
-You lose ₦14.4M every single quarter.
+With commercial bank overdraft rates at 28% APR, carrying ₦75,000,000 in 68-day overdue receivables drains nearly ₦4,000,000 in pure interest charges—plus ₦10.5M in default provisions, totaling ₦14.4M lost every single quarter.
 
 4/7 Where does that money go?
 

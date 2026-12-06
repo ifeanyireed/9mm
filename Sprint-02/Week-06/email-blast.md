@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #49
 
 * **Sprint & Week**: Sprint 02 (Supply Chain B2B) · Week 06 (B2B Credit Risk & Working Capital Velocity)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-06/email-blast.html)
+* **HTML Companion**: `email-blast.html` (responsive Light Executive edition)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: Wholesale Distributors, Bulk Stockists, FMCG Importers, Finance Directors, Commercial Logistics Heads
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Deploy Ofia B2B Dynamic Credit Engine")
@@ -16,9 +16,11 @@
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Wholesale MDs, CFOs & Commercial Directors at Regional Distributors
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing overdue trade receivables & credit drag at {{company}}
 
 ```text
@@ -42,15 +44,63 @@ We engineered the Ofia B2B Dynamic Credit Engine & Trade Escrow (https://www.ofi
 3. Dedicated Virtual Escrow Accounts: Every customer receives a unique automated sub-account that matches incoming funds line-item by line-item to open invoices instantly.
 4. Dynamic Settlement Rebates: Incentivizes buyers to settle within 10 days using dynamic 2% cash rebates that eliminate overdraft reliance.
 
-Wholesale distributors deploying our credit rails cut DSO by 61% and recover over ₦14,000,000 in quarterly liquidity.
-
-Could we schedule a 10-minute operational call this week to review {{company}}'s wholesale ordering workflows and share our B2B trade credit benchmarks?
+Could we schedule a 10-minute operational call this week to review {{company}}'s wholesale ordering workflows?
 
 Best regards,
 
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Risk)
+* **Subject**: Warning signs of silent wholesale credit default at {{company}}
+
+```text
+Hi {{first_name}},
+
+Following up on my earlier note—in wholesale distribution, two operational blind spots usually signal that open trade credit is quietly eroding {{company}}'s working capital:
+
+1. A 48-hour lag between loading-bay dispatch and accounting ledger updates, allowing buyers to stack orders before overdue balances register.
+2. Bounced post-dated cheques and manual WhatsApp payment promises replacing cleared bank settlements.
+
+Connecting warehouse scanners directly to buyer credit ceilings stops unapproved dispatches before trucks leave the gate.
+
+Happy to share how regional FMCG depots configure this in under 5 days.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How Nigerian distributors cut DSO by 61% at {{company}}
+
+```text
+Hi {{first_name}},
+
+Last note from me on this: wholesale distributors deploying Ofia's dynamic credit limits and dedicated virtual escrow accounts cut Days Sales Outstanding by 61% and recover over ₦14,000,000 in quarterly liquidity—without alienating top retail accounts.
+
+You can read our full 10-fix B2B credit teardown here:
+https://www.ofia.ng/blog/wholesale-credit-trap-dynamic-limits
+
+Or claim Founding Partner onboarding (₦5,000/mo) for {{company}} at https://www.ofia.ng/pricing.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -153,7 +203,7 @@ As documented in BusinessDay's market intelligence report (featured photo above)
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/wholesale-credit-trap-dynamic-limits`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-06/blog-post.md)
+* **Destination**: [https://www.ofia.ng/blog/wholesale-credit-trap-dynamic-limits](https://www.ofia.ng/blog/wholesale-credit-trap-dynamic-limits)
 
 ---
 

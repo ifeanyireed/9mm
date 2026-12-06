@@ -121,7 +121,7 @@ That’s ResultsPro. Built for scale."
 **[ON-SCREEN GRAPHIC]**:
 * `https://www.resultspro.ng/coursespro`
 * `https://www.resultspro.ng/solutions`
-* ResultsPro Learning-to-Hire Rail &middot; 84% 90-Day Placement Benchmark
+* ResultsPro Learning-to-Hire Rail · 84% 90-Day Placement Benchmark
 
 ---
 

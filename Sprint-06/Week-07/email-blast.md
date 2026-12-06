@@ -12,15 +12,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Are bursary payment delays causing exam hall entrance standoffs at {{company}}? 🚪
-* **Option 2 (Curiosity Hook)**: Verify student fees & course codes in 1.2s at examination hall doors ⚡
-* **Option 3 (Metric Hook)**: The ₦114M annual cost of the Bursary-Senate software divide 📉
+* **Option 2 (Curiosity Hook)**: Verify student fees & course codes in 1.2s at examination hall doors at {{company}} ⚡
+* **Option 3 (Metric Hook)**: The ₦114M annual cost of the Bursary-Senate software divide at {{company}} 📉
 * **Preview Text**: The Bursary-Senate Bridge: How disconnected systems cause campus exam riots.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Vice-Chancellors, University Bursars, Registrars & Campus ICT Directors
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing bursary-registry disconnects & exam hall standoffs at {{company}}
 
 ```text
@@ -35,12 +37,10 @@ On the first morning of semester examinations, how often does {{company}} experi
 
 When the University Bursary and the Academic Senate operate on disconnected software islands, paying students are humiliated, fee defaulters sit exams for free, and millions in unpaid laboratory dues leak undetected into NYSC graduation lists.
 
-At ResultsPro, we built the Unified Bursary-Senate Bridge:
-1. Dedicated Student Virtual Accounts: Every student has a permanent Virtual NUBAN number. Transfers reconcile in under three seconds, automatically unlocking course registrations and examination dockets across {{company}}.
+At ResultsPro, we built the Unified Bursary-Senate Bridge for {{company}}:
+1. Dedicated Student Virtual Accounts: Every student has a permanent Virtual NUBAN number. Transfers reconcile in under three seconds, automatically unlocking course registrations and examination dockets.
 2. Dynamic Anti-Passback QR Examination Dockets: Invigilators scan student mobile dockets at hall turnstiles in 1.2 seconds, instantly verifying fee compliance, biometric portraits, and registered course codes.
 3. Automated Senate-NYSC Financial Clearing: The degree audit engine verifies zero outstanding debt before Senate approves graduation broadsheets—guaranteeing 100% revenue capture.
-
-Apex University of Technology (25,000 students across 8 faculties) deployed the Bursary-Senate Bridge to clear 3,000 students through exam turnstiles in minutes, eliminate paper docket forgery, and save ₦114 Million in annual frictional leakage.
 
 Could we schedule a 15-minute executive briefing this week to review {{company}}'s campus examination and registry workflows and share our tertiary administration benchmarks?
 
@@ -49,6 +49,54 @@ Yours in institutional excellence,
 Ifeanyi Felix
 Head of Academic Intelligence, ResultsPro Educational Support
 Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+https://www.resultspro.ng/examspro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden paper exam docket forgery & weekend teller backlogs at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: Nigerian universities and polytechnics at {{company}} routinely lose millions in uncollected dues and suffer exam-morning delays due to three Bursary-Senate disconnects:
+
+1. Weekend bank transfers sitting un-reconciled on Monday morning while paying students wait outside exam halls.
+2. Static paper examination cards that can be photocopied or rubber-stamped by fee defaulters.
+3. Graduating students slipping onto Senate and NYSC mobilization lists with unpaid departmental or laboratory balances.
+
+Connecting student Virtual NUBANs directly to QR-verified exam dockets and automated degree-audit clearance locks down 100% of institutional revenue.
+
+Happy to share a 2-minute CampusERP architecture brief tailored to {{company}}.
+
+Yours in institutional excellence,
+
+Ifeanyi Felix
+Head of Academic Intelligence, ResultsPro Educational Support
+https://www.resultspro.ng/examspro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: ₦114M recovered & 1.2-second exam turnstile verification for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—Apex University of Technology (25,000 students across 8 faculties) deployed ResultsPro's Unified Bursary-Senate Bridge to clear 3,000 students through exam hall doors in minutes, eliminate paper docket forgery, and recover ₦114 Million in annual frictional leakage.
+
+If {{company}} wants to benchmark its bursary reconciliation and exam docket security, you can book a 15-minute campus briefing at https://www.resultspro.ng/examspro.
+
+Yours in institutional excellence,
+
+Ifeanyi Felix
+Head of Academic Intelligence, ResultsPro Educational Support
 https://www.resultspro.ng/examspro
 
 ---
@@ -75,11 +123,11 @@ This week, fresh regulatory advisories and industry data force every forward-loo
 ---
 
 ### Lead News Cover Story: Executive Infrastructure
-**HEADLINE: [Benue varsity lecturers begin indefinite strike over unpaid arrears](https://punchng.com/benue-varsity-lecturers-begin-indefinite-strike-over-unpaid-arrears/)**
-<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2021/03/01151400/Benue-State-map.jpg&w=800&output=jpg" alt="Benue State University administrative territory" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/benue-varsity-lecturers-begin-indefinite-strike-over-unpaid-arrears/)
+**HEADLINE: [ASUU suspends strike at Benue varsity after four weeks](https://punchng.com/asuu-suspends-strike-at-benue-varsity-after-four-weeks/)**
+<img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/87574261_1247845595605533_4853205459844202496_n_1786554030-960x630.webp&w=800&output=jpg" alt="Benue varsity campus and academic staff union briefing on strike suspension" referrerpolicy="no-referrer" width="100%" />
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/asuu-suspends-strike-at-benue-varsity-after-four-weeks/)
 
-**MAKURDI** — As illustrated in Punch Nigeria's coverage mapping Benue State's public higher education network (featured photo above), the Academic Staff Union of Universities (ASUU) branch at Benue State University commenced an indefinite industrial action following chronic salary arrears and unremitted operational allowances. When institution treasuries operate on siloed accounting systems disconnected from senate enrollment lists, tuition collection reconciliation lags by up to 180 days—triggering cash-flow collapses, payroll stoppages, and campus shutdowns.
+**MAKURDI** — As illustrated in Punch Nigeria's coverage of the Benue university strike resolution (featured photo above), academic activities were disrupted for four weeks over unpaid allowances and reconciliation disputes before the union suspended the action. When institution treasuries operate on siloed accounting systems disconnected from senate enrollment lists, tuition collection reconciliation lags by up to 180 days—triggering cash-flow collapses, payroll stoppages, and campus shutdowns.
 
 > "Disjointed manual procedures create hidden operational traps that erode institutional credibility and enterprise margins. Transitioning to integrated automated ledgers guarantees transparency, regulatory compliance, and frictionless scaling."
 
@@ -117,7 +165,7 @@ This week, fresh regulatory advisories and industry data force every forward-loo
 
 ### Primary Call to Action
 * **Button Text**: **Read the Full Operational Teardown (10 Tactics) →**
-* **Destination**: [`https://www.resultspro.ng/blog/unified-bursary-senate-bridge`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-07/blog-post.md)
+* **Destination**: [`https://www.resultspro.ng/blog/unified-bursary-senate-bridge`](https://www.resultspro.ng/blog/unified-bursary-senate-bridge)
 
 ---
 

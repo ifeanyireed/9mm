@@ -117,9 +117,9 @@ Explore the talent engine: `resultspro.ng/coursespro`
 ### Slide 5: The AltCamp Africa Case Study
 * **Headline**: AltCamp Africa: 1,371 Graduates Scaled
 * **Metric Cards**:
-  * 90-Day Placement: 42.1% &rarr; **84.3%**
-  * Time to Offer: 142 Days &rarr; **38 Days**
-  * Take-Home Test Failure: 78% &rarr; **4%**
+  * 90-Day Placement: 42.1% → **84.3%**
+  * Time to Offer: 142 Days → **38 Days**
+  * Take-Home Test Failure: 78% → **4%**
   * Recruitment Bounties: **₦45,200,000**
 
 ### Slide 6: Call to Action Slide

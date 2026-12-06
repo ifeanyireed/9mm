@@ -3,7 +3,7 @@
 * **Sprint & Week**: Sprint 08 (Government & Corporate Compliance Matrix) · Week 07 (Framework & Tactics / Inter-Agency Harmonization)
 * **Campaign Edition**: Edition #07
 * **Send Date**: Monday, November 23, 2026 at 08:30 AM WAT
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-07/email-blast.html)
+* **Live Portal**: [`https://www.resultspro.ng`](https://www.resultspro.ng)
 * **Author**: @Ifeanyi Felix · **Brand**: ResultsPro (`https://www.resultspro.ng`)
 * **Target Audience**: State Commissioners of Education, Permanent Secretaries, SUBEB Executive Chairmen, Head of Service, State Accountants-General, and Civil Service Commission Heads (`rp-group-g`, `rp-group-h`)
 * **Primary Brand CTA**: `https://www.resultspro.ng/resultspro` ("Deploy ResultsPro Institutional Suite at ResultsPro.ng")
@@ -155,16 +155,16 @@ Because these statutory agencies operate as disconnected technological archipela
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/subeb-disbands-harmonization-committees-for-unified-rolls/)
   * **Takeaway**: As illustrated in the SUBEB board restructuring proceedings (thumbnail above, Source: Punch Nigeria), replacing recurring committee meetings with immutable database consensus saves over ₦145M annually in per diems and halts inter-agency double-dipping across local education boards.
 
-* **3. [Accountants-General Enforce Pre-Disbursement Consensus Headers Across Commercial Payment Rails](https://punchng.com/accountants-general-enforce-pre-disbursement-consensus-headers/)**
-  * ![Accountants-General Electronic Payment Headers](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/30015619/insight_1793321779.webp&w=800&output=jpg)
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/accountants-general-enforce-pre-disbursement-consensus-headers/)
-  * **Takeaway**: As documented in the public finance technology teardown (thumbnail above, Source: Punch Nigeria), gating state salary schedules behind four-agency cryptographic sign-offs permanently stops unverified manual spreadsheet injections before funds depart the state treasury.
+* **3. [Abia begins physical staff audit to fish out 'ghost' workers](https://businessday.ng/news/article/abia-begins-physical-staff-audit-to-fish-out-ghost-workers/)**
+  * ![Abia State physical staff and payroll audit to eliminate ghost workers](https://wsrv.nl/?url=https://cdn.businessday.ng/2023/07/Alex-Otti.png&w=800&output=jpg)
+  * **Source**: BusinessDay Nigeria · [Read Full Story →](https://businessday.ng/news/article/abia-begins-physical-staff-audit-to-fish-out-ghost-workers/)
+  * **Takeaway**: As documented in BusinessDay's coverage of state-level payroll verification (thumbnail above, Source: BusinessDay Nigeria), gating state salary schedules behind four-agency cryptographic sign-offs permanently stops unverified manual spreadsheet injections before funds depart the state treasury.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
 * **Headline**: [Federal Ministry of Finance Mandates Biometric Verification for All Sub-National Education Allocations](https://punchng.com/finance-ministry-mandates-biometric-verification-sub-national-education/)
-* **Image**: https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/30023214/Obidient-Movement_1793323934.webp&w=800&output=jpg
+* **Image**: <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/30023214/Obidient-Movement_1793323934.webp&w=800&output=jpg" alt="Federal Ministry of Finance Mandates Biometric Verification" referrerpolicy="no-referrer" width="100%" />
 * **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/finance-ministry-mandates-biometric-verification-sub-national-education/)
 * **Summary & Why It Matters**: The Federal Ministry of Finance announced that counterpart education grant releases will require verified biometric attendance data reconciled across state universal basic education boards and civil service nominal rolls. As documented in the fiscal policy stakeholder convening (featured photo above, Source: Punch Nigeria), states with un-harmonized registries face immediate embargoes on federal matching funds, making cross-agency cryptographic integration essential to protect state capital allocations.
 

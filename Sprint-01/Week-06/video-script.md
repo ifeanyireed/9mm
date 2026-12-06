@@ -94,9 +94,7 @@ Today, I'm taking you behind the scenes to show you why manual bank transfers ki
 **[VISUAL]**: IFEANYI walks forward as interactive data graphics float on screen.
 
 **IFEANYI (Host)**:
-"What Chioma experienced isn't bad luck. It is the predictable outcome of **The Screenshot Wall**:
-
-$$Payment Completion Rate = Base Trust × (1 - Transaction Friction)^{Taps}$$
+"What Chioma experienced isn't bad luck. It is the predictable outcome of **The Screenshot Wall**.
 
 When you force a customer through a manual bank transfer:
 First, they must exit your storefront and memorize an account number.
@@ -145,5 +143,5 @@ Visit **ofia.ng/products** right now and eliminate checkout abandonment forever.
 ## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
 * **0:00 - 0:08 (Hook)**: "The moment you tell an Instagram buyer 'Transfer to my account and send screenshot', you lose forty percent of your sales."
 * **0:08 - 0:25 (The Skit)**: Skeptical buyer in bed: "A personal bank account? No escrow? What if she blocks me?" vs founder staring at a suspicious screenshot at midnight: "Is this bank receipt even real?"
-* **0:25 - 0:45 (The Math)**: Host: "Manual bank transfers create 5 friction steps. Dynamic virtual accounts verify payments via webhooks in 4 seconds with built-in buyer escrow."
+* **0:25 - 0:45 (The Economics)**: Host: "Manual bank transfers create 5 friction steps and waste 15 minutes per order. Dynamic virtual accounts verify payments via webhooks in 4 seconds with built-in buyer escrow."
 * **0:45 - 0:60 (Product CTA)**: "Stop chasing customers for transfer screenshots. Automate your bio checkout at ofia.ng/products. Link in bio."

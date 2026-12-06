@@ -6,7 +6,7 @@
 * **Cast**: Host (TH), Engr. Babatunde (MD, Apex Infrastructure), Mrs. Toyin (Head of Bids), Engr. Funke (Chief Procurement Systems Architect, ComplianceHub), Dr. Usman (Director of Procurement, Ministry of Water Resources)
 * **Brand in the Skit**: Apex Infrastructure & Engineering Limited
 * **Target Audience Focus**: EPC Contractors, Federal Suppliers, IT Systems Integrators, Defense Contractors, Public Sector Vendors (`ch-group-c`)
-* **Product Pitched in CTA**: **ComplianceHub HubProcure Automation Suite** (`https://www.compliancehub.ng/tender-audit`)
+* **Product Pitched in CTA**: **ComplianceHub HubCalendar & Payroll Audit Shield** (`https://www.compliancehub.ng/onboarding?module=hubcalendar`)
 
 ---
 
@@ -69,7 +69,7 @@ A one point five billion Naira contract! We’ve invested five million Naira pac
 
 ## SCENE 2: THE UNIFIED PROCUREMENT BRIDGE RESOLUTION (1:35 – 2:50)
 
-**Visual**: Engr. Funke, Chief Procurement Systems Architect at ComplianceHub, steps into the bid room. She connects an encrypted terminal to the office fiber-optic router, bringing up the ComplianceHub HubProcure national integration console.
+**Visual**: Engr. Funke, Chief Procurement Systems Architect at ComplianceHub, steps into the bid room. She connects an encrypted terminal to the office fiber-optic router, bringing up the ComplianceHub HubCalendar & Payroll Audit Shield console.
 
 **ENGR. FUNKE**:
 Babatunde, Toyin, do not touch that seal. Step back and watch how the Unified Procurement Bridge resolves this.
@@ -117,7 +117,7 @@ They succeeded because they stopped treating procurement paperwork as last-minut
 
 ## SCENE 4: CTA & OUTRO (3:45 – 4:30)
 
-**Visual**: Host stands center frame. Lower-third banners showcase the URL and instant tender readiness audit offer. The monitor displays the ComplianceHub HubProcure interface scanning tender packages and generating authenticated BPP compliance dossiers.
+**Visual**: Host stands center frame. Lower-third banners showcase the URL and instant tender readiness audit offer. The monitor displays the ComplianceHub HubCalendar & Payroll Audit Shield interface scanning tender packages and generating authenticated BPP compliance dossiers.
 
 **HOST**:
 Is your company’s Statutory Quad 100% responsive, or is your next multi-billion Naira federal tender one expired slip away from preliminary disqualification?

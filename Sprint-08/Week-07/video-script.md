@@ -86,7 +86,7 @@ A visual consensus ring connects the four agency seals in under 1.6 seconds:
 `✅ SUBEB Biometric Telemetry: 48,210 Verified In-Classroom`  
 `✅ Civil Service Commission: Promotion Gazettes Validated`  
 `✅ Ministry Quality Assurance: Geotagged School Coordinates Confirmed`  
-`✅ Treasury Mandate Generated: 0 Duplicates · ₦3.82B Disbursed Seamlessly (1.6s)`.
+`✅ Treasury Mandate Generated: 0 Duplicates · ₦3.82B Disbursed Cleanly (1.6s)`.
 
 **ACCOUNTANT-GENERAL (V.O.)**:
 "Farouk... in twelve years as Accountant-General, this is the first time an education payroll schedule has balanced across all four agencies without a single discrepancy."
@@ -128,7 +128,7 @@ That’s ResultsPro. Built for governance."
 **[ON-SCREEN GRAPHIC]**:
 * `https://www.resultspro.ng/solutions`
 * `https://www.resultspro.ng/onboard`
-* ResultsPro Unified Inter-Agency Bridge &middot; Sovereign Cryptographic Consensus
+* ResultsPro Unified Inter-Agency Bridge · Sovereign Cryptographic Consensus
 
 ---
 

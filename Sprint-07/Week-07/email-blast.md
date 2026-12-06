@@ -13,15 +13,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Nobody cares about your bootcamp certificate anymore at {{company}}
-* **Option 2 (Curiosity Hook)**: How AltCamp doubled graduate placement to 84% in 90 days
-* **Option 3 (Metric Hook)**: Turn your graduates into a ₦45M corporate talent pipeline with Proof-of-Work
+* **Option 2 (Curiosity Hook)**: How AltCamp doubled graduate placement to 84% in 90 days at {{company}}
+* **Option 3 (Metric Hook)**: Turn your graduates into a ₦45M corporate talent pipeline at {{company}}
 * **Preview Text**: Why generic PDF diplomas get shredded by recruiters, and how connecting student GitHub repos directly to corporate engineering leads unlocks placement bounties.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Coding Bootcamp Founders, Heads of Career Services & Academic Directors
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing recruiter skepticism & stagnant placement rates at {{company}}
 
 ```text
@@ -44,6 +46,54 @@ Best regards,
 Ifeanyi Felix
 Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden screening drop-offs & dead GitHub links at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: technical academies at {{company}} often lose employer hiring partners to three invisible friction points:
+
+1. Static PDF completion certificates that look identical to AI-generated resumes in recruiter inboxes.
+2. Unverified capstone repos with expired free-tier links that return errors when CTOs click through.
+3. 60-minute take-home assessments where up to 78% of fatigued applicants drop out before submission.
+
+Replacing static CVs with 1-click ephemeral container replays and AST originality telemetry lets employers verify engineering competence in under two minutes.
+
+Happy to share a 2-minute Proof-of-Work dossier walkthrough tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 84.3% 90-day placement & ₦45.2M in employer bounties for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—AltCamp Africa deployed ResultsPro CoursesPRO across 1,371 software engineering graduates and doubled its 90-day placement rate from 42.1% to 84.3%, cutting time-to-offer from 142 days to 38 days while unlocking ₦45.2M in corporate placement bounties.
+
+If {{company}} wants to turn daily cohort labs into a verified employer hiring pipeline, you can schedule a 10-minute CoursesPRO briefing at https://www.resultspro.ng/coursespro.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 https://www.resultspro.ng/coursespro
 
 ---
@@ -81,13 +131,13 @@ Your graduates don't need another resume optimization workshop. They need **cryp
 ---
 
 ### Lead News Cover Story: Technical Talent Verification & Proof-of-Work Portfolios
-**HEADLINE: [FG moves to phase out non-technical poly courses, prioritizes technical skills](https://punchng.com/explainer-what-students-should-know-as-fg-moves-to-phase-out-non-technical-poly-courses/)**
-* <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/05/28103450/NOA-1.webp&w=800&output=jpg" alt="FG moves to phase out non-technical poly courses, prioritizes technical skills" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/explainer-what-students-should-know-as-fg-moves-to-phase-out-non-technical-poly-courses/)
+**HEADLINE: [FG moves 1.2m out-of-school children into classrooms in two years — Alausa](https://businessday.ng/education/article/fg-moves-1-2m-out-of-school-children-into-classrooms-in-two-years-alausa/)**
+* <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2026/05/Alausa-2.png&w=800&output=jpg" alt="Nigerian education leadership addressing national digital skills and classroom expansion" referrerpolicy="no-referrer" width="100%" />
+* **Source**: BusinessDay Nigeria · [Read Full Story →](https://businessday.ng/education/article/fg-moves-1-2m-out-of-school-children-into-classrooms-in-two-years-alausa/)
 
-**ABUJA** — The Federal Government has commenced restructuring national polytechnic and vocational curriculums, phasing out non-technical disciplines in favor of high-demand digital skills, software engineering, and verified technical proficiencies.
+**ABUJA** — Federal education leadership has prioritized structured technical competencies, classroom retention, and measurable learning outcomes across Nigeria's education pipeline.
 
-As documented in Punch Nigeria's coverage of national curriculum reform (featured photo above), the Federal Government has prioritized verifiable technical competencies over legacy paper diplomas. Corporate recruiters and engineering executives across the tech ecosystem emphasize that paper certificates and static diplomas are no longer sufficient to secure technical roles. Top academies are establishing unified learning-to-hire pipelines that connect verified student GitHub repositories and test execution dossiers directly to enterprise hiring managers, accelerating placement timelines by over 9X.
+As documented in BusinessDay's coverage of national education reform (featured photo above), policy and industry leaders are moving away from unverified paper credentials toward empirical skill tracking. Corporate recruiters and engineering executives across the tech ecosystem emphasize that paper certificates and static diplomas are no longer sufficient to secure technical roles. Top academies are establishing unified learning-to-hire pipelines that connect verified student GitHub repositories and test execution dossiers directly to enterprise hiring managers, accelerating placement timelines by over 9X.
 
 > **► WHAT THIS MEANS FOR EXAMINATION DIRECTORS & COMMISSIONERS:**  
 > Issuing generic completion PDFs hurts your placement rates and drives up student acquisition costs as alumni struggle to secure jobs. Equip your graduates with verified Proof-of-Work dossiers: allow employers to test candidate containers directly and accelerate graduate hiring velocity by 9X.
@@ -165,16 +215,16 @@ Stop handing your students unverified paper certificates that get ignored. Give 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Oyo school alumni to launch N1.5bn development fund](https://punchng.com/oyo-school-alumni-to-launch-n1-5bn-development-fund/)
-* **Image**: <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Oyo-map.webp&w=800&output=jpg" alt="Oyo school alumni to launch N1.5bn development fund" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/oyo-school-alumni-to-launch-n1-5bn-development-fund/)
-* **Summary & Why It Matters**: As captured in regional institutional reports (map depicted above), alumni associations are mobilizing ₦1.5B in capital to modernize academic laboratories. Institutional directors must couple updated physical infrastructure with digital proof-of-work assessment rails to maximize graduate employability.
+* **Headline**: [WAEC CBT computers to cost secondary schools N1.6trn](https://businessday.ng/education/article/waec-cbt-computers-to-cost-secondary-schools-n1-6trn/)
+* **Image**: <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2025/05/WAEC-issues-zero-tolerance-mandate-on-exam-malpractice-in-WASSCE-2025-1.png&w=800&output=jpg" alt="Nigerian digital examination and CBT infrastructure modernization" referrerpolicy="no-referrer" width="100%" />
+* **Source**: BusinessDay Nigeria · [Read Full Report →](https://businessday.ng/education/article/waec-cbt-computers-to-cost-secondary-schools-n1-6trn/)
+* **Summary & Why It Matters**: As captured in BusinessDay's coverage of Nigeria's digital examination shift (featured photo above), institutions are investing heavily to modernize testing and computer-based assessment infrastructure. Technical academies and EdTech operators must pair hardware readiness with tamper-proof Proof-of-Work assessment rails to guarantee graduate credibility.
 
 ---
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.resultspro.ng/blog/unified-learning-to-hire-rail-proof-of-work-portfolios`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-07/blog-post.md)
+* **Destination**: [`https://www.resultspro.ng/blog/unified-learning-to-hire-rail-proof-of-work-portfolios`](https://www.resultspro.ng/blog/unified-learning-to-hire-rail-proof-of-work-portfolios)
 
 ---
 

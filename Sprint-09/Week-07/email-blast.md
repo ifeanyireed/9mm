@@ -1,7 +1,7 @@
 # 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 07 (Framework & Tactics / Board-to-Registry Synchronization)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-07/email-blast.html) (Production-ready responsive HTML with inline CSS)
+* **Live Portal**: [`https://www.compliancehub.ng`](https://www.compliancehub.ng) (Production-ready responsive HTML companion)
 * **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
 * **Target Audience**: Corporate Secretaries, In-House General Counsel, Managing Directors, Chief Financial Officers, Non-Executive Board Members (`ch-group-a`, `ch-group-b`)
 * **Primary Brand CTA**: `https://www.compliancehub.ng/corporate-audit` ("Claim Corporate Compliance Audit at ComplianceHub.ng")
@@ -12,14 +12,16 @@
 ## Subject Line Matrix
 * **Option 1 (Framework Hook)**: How to sync board resolutions, share allotments & CAC in real-time at {{company}}
 * **Option 2 (Pain/Curiosity Hook)**: The 14-day CAMA filing trap that triggers director penalties at {{company}}
-* **Option 3 (Metric Hook)**: From 45-day secretarial drag to instant CAC filing: The governance bridge for {{company}}
+* **Option 3 (Metric Hook)**: From 45-day secretarial drag to instant CAC filing at {{company}}
 * **Preview Text**: How Nigerian corporate secretaries and legal counsel eliminate statutory late penalties and sync boardroom decisions with CAC in under 24 hours.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Corporate Secretaries, In-House General Counsel, Managing Directors & Chief Financial Officers
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Eliminating board-to-registry latency at {{company}}: The 10-Tactic Governance Framework
 
 ```text
@@ -58,6 +60,54 @@ Sent to {{name}} ({{email}}) at {{company}}
 Unsubscribe: {{unsubscribe_url}}
 ```
 
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden 14-day CAMA penalties & bank PND risks at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: corporate secretarial teams at {{company}} often incur avoidable statutory exposure through three silent delays:
+
+1. Chasing wet-ink board signatures across cities while Section 321's 14-day director filing clock expires.
+2. Separate legal and finance spreadsheets that push Section 154 share allotments and FIRS stamp duty past 28 days.
+3. Unmonitored 5% cap-table shifts that leave Section 119 PSC registers out of sync with CAC records.
+
+Synchronizing digital board resolutions directly with CAMA validation and CRP filing gateways keeps your corporate status continuously "ACTIVE."
+
+Happy to share a 2-minute Board-to-Registry workflow walkthrough tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+https://www.compliancehub.ng/corporate-audit
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 24-hour CAC filing & zero PND freezes for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—Nigerian holding companies using ComplianceHub's Board-to-Registry Bridge cut director change and PSC filing latency from 45 days to under 24 hours, eliminating daily CAMA penalties and preventing commercial bank Post-No-Debit holds.
+
+If {{company}} wants to audit its CAC status standing, director filing currency, and PSC compliance, you can book a 10-minute review at https://www.compliancehub.ng/corporate-audit.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+https://www.compliancehub.ng/corporate-audit
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
 ---
 
 ## Complete Newsletter Publication Edition
@@ -88,18 +138,18 @@ In this edition, we present **The Unified Board-to-Registry Bridge**: an operati
 ---
 
 ### Cover Story: CAC Statutory Governance & Board Synchronization
-**HEADLINE: [CAC Mandates Real-Time Digital PSC and Board Resolution Filings via CRP 2.0](https://punchng.com/cac-real-time-digital-psc-filings/)**
+**HEADLINE: [Non-compliant firms beware: CAC to delist 100,000 companies](https://businessday.ng/news/article/non-compliant-firms-beware-cac-to-delist-100000-companies/)**
 
-* <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/24150114/WhatsApp-Image-2026-09-24-at-3.00.43-PM_1790258474.webp&w=800&output=jpg" alt="Corporate Affairs Commission Regulatory Assembly and Corporate Governance Forum" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/cac-real-time-digital-psc-filings/)
+* <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/2023/07/5dGNZNK3-CAC-ABUJA4-scaled-e1629828967461-1280x720-1.jpg&w=800&output=jpg" alt="Corporate Affairs Commission headquarters in Abuja enforcing statutory company delistings" referrerpolicy="no-referrer" width="100%" />
+* **Source**: BusinessDay Nigeria · [Read Full Story →](https://businessday.ng/news/article/non-compliant-firms-beware-cac-to-delist-100000-companies/)
 
-**ABUJA** — The Corporate Affairs Commission (CAC) has upgraded its digital Companies Registration Portal (CRP), deploying real-time API verification rails for post-incorporation filings, director updates, and beneficial ownership disclosures. As highlighted in Punch Nigeria’s coverage of national corporate governance proceedings in Abuja (featured photo above), the Commission is eliminating paper-based secretarial backlog and enforcing strict automated penalties on late returns.
+**ABUJA** — The Corporate Affairs Commission (CAC) has escalated statutory enforcement under CAMA 2020, issuing delisting notices to 100,000 non-compliant companies that failed to file annual returns and update beneficial ownership records. As highlighted in BusinessDay's coverage of the Commission's Abuja headquarters enforcement drive (featured photo above), the Commission is eliminating paper-based secretarial backlog and enforcing strict automated penalties on late returns.
 
 The Registrar-General of the Commission issued a clear directive to corporate practitioners:
 
 > "The Commission will no longer accommodate delayed secretarial filings. Under Section 119 and Section 321 of CAMA 2020, companies must register director changes within 14 days and disclose Persons with Significant Control in real-time. Automated validation engines on CRP 2.0 now reject backdated resolutions and apply statutory late filing penalties automatically."
 
-👉 **[Read full story at Punch Nigeria →](https://punchng.com/cac-real-time-digital-psc-filings/)**
+👉 **[Read full story at BusinessDay Nigeria →](https://businessday.ng/news/article/non-compliant-firms-beware-cac-to-delist-100000-companies/)**
 
 > **► WHAT THIS MEANS FOR COMPANY SECRETARIES & GENERAL COUNSEL:**
 > Relying on manual drafting and paper courier workflows guarantees statutory default. Secretarial desks must adopt digital resolution extraction, Evidence Act compliant electronic signatures, and automated CRP filing gateways to execute director and share filings within statutory windows, permanently insulating corporate accounts from banking freezes.
@@ -108,28 +158,28 @@ The Registrar-General of the Commission issued a clear directive to corporate pr
 
 ### Section 5: Curated Industry Intelligence Briefs
 
-* **1. [CAC Enforces Section 321 CAMA Penalties for Delayed Director Notices](https://punchng.com)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2024/04/18143324/IMG-20240418-WA0037-e1713447204519-992x630.jpg&w=800&output=jpg" alt="Commercial Financial Intelligence Inspection and Statutory Registry Verification in Lagos" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com)
-  * **Operational Takeaway**: Notice of change in directorship must be filed within 14 calendar days; defaulting companies and directors face daily compounding penalties and portal query locks.
+* **1. [‘Ownership register use will block $15bn illicit outflow’](https://punchng.com/ownership-register-use-will-block-15bn-illicit-outflow/)**
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2017/09/26194140/Corporate-Affairs-Commission.jpg&w=800&output=jpg" alt="Corporate Affairs Commission leadership and beneficial ownership transparency initiative" referrerpolicy="no-referrer" width="100%" />
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/ownership-register-use-will-block-15bn-illicit-outflow/)
+  * **Operational Takeaway**: As shown in Punch Nigeria's report on the national beneficial ownership register (photo above), regulators rely on accurate PSC disclosures to curb illicit financial flows; automated 5% cap-table monitoring keeps Section 119 filings current and protects directors from sanctions.
 
-* **2. [Commercial Banks Automate Real-Time CAC Status Verification on Corporate Accounts](https://nairametrics.com/2024/03/14/banks-tighten-kyc-requirements-for-corporate-accounts-over-cac-status/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/03/09021538/Smile-ID.png&w=800&output=jpg" alt="Identity Verification and Banking Compliance Rails in Nigeria" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com)
-  * **Operational Takeaway**: Nigerian commercial banks run weekly automated registry queries; accounts associated with unfiled annual returns or delinquent PSC records face immediate Post-No-Debit (PND) holds.
+* **2. [Bank transfers: Senders to pay N50 stamp duty from January 1, 2026](https://nairametrics.com/2025/12/31/bank-transfers-senders-to-pay-n50-stamp-duty-from-january-1-2026/)**
+  * <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2023/10/Mobile-phones-for-cash-transfer.webp&w=800&output=jpg" alt="Nigerian digital banking and electronic stamp duty compliance workflows" referrerpolicy="no-referrer" width="100%" />
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2025/12/31/bank-transfers-senders-to-pay-n50-stamp-duty-from-january-1-2026/)
+  * **Operational Takeaway**: As illustrated in Nairametrics' coverage of Nigeria's updated stamp duty regime (photo above), tax and banking compliance are increasingly automated; synchronizing FIRS stamp duty readiness with share allotments prevents 28-day Section 154 filing delays.
 
-* **3. [Corporate Boards Adopt Evidence Act Compliant Cryptographic Signatures for Fast Filings](https://techcabal.com)**
-  * <img src="https://wsrv.nl/?url=https://techcabal.com/wp-content/uploads/tc/2023/10/Terminal-Poster-04-2-1024x682.jpg&w=800&output=jpg" alt="Automated Corporate Infrastructure and Digital Registry Telemetry in Lagos" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: TechCabal / Digital Economy & Enterprise Technology · [Read Full Report →](https://techcabal.com)
-  * **Operational Takeaway**: Leading Nigerian corporate legal departments are replacing physical wet-ink signing rounds with certified digital signatures, slashing board resolution filing latency from 45 days to under 2 hours.
+* **3. [The 10 Nigerian CEOs who own the most shares in the listed companies they lead](https://nairametrics.com/2025/09/10/the-10-nigerian-ceos-who-own-the-most-shares-in-the-listed-companies-they-lead/)**
+  * <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/09/undefined-2025-09-10T163800.283.jpeg&w=800&output=jpg" alt="Nigerian corporate executives and executive shareholding disclosures on the NGX" referrerpolicy="no-referrer" width="100%" />
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2025/09/10/the-10-nigerian-ceos-who-own-the-most-shares-in-the-listed-companies-they-lead/)
+  * **Operational Takeaway**: As documented in Nairametrics' executive shareholding analysis (photo above), transparent equity ownership records strengthen investor confidence; unified digital registers keep internal member books and CAC filings 100% aligned.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Digital Secretarial Infrastructure Protects Corporate Boards from Governance Disputes](https://techcabal.com)
-* <img src="https://wsrv.nl/?url=https://techcabal.com/wp-content/uploads/tc/2023/10/Terminal-Poster-04-2-1024x682.jpg&w=800&output=jpg" alt="Automated Corporate Infrastructure and Digital Registry Telemetry in Lagos" referrerpolicy="no-referrer" width="100%" />
-* **Source**: TechCabal / Digital Economy & Enterprise Technology · [Read Full Report →](https://techcabal.com)
-* **Summary & Why It Matters**: Venture-backed scaleups and multinational conglomerates in Nigeria are investing in automated corporate governance software. Synchronizing boardroom minutes directly with statutory company registers eliminates shareholder disputes, secures foreign direct investment (FDI) due diligence, and maintains continuous legal good standing.
+* **Headline**: [Property owners, agents to charge tenants 6% stamp duty and remit to FIRS](https://nairametrics.com/2020/07/22/property-owners-agents-to-charge-tenants-6-stamp-duty-and-remit-to-firs/)
+* <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2017/03/property-development-double-one.png&w=800&output=jpg" alt="Nigerian commercial real estate and corporate stamp duty remittance compliance" referrerpolicy="no-referrer" width="100%" />
+* **Source**: Nairametrics · [Read Full Report →](https://nairametrics.com/2020/07/22/property-owners-agents-to-charge-tenants-6-stamp-duty-and-remit-to-firs/)
+* **Summary & Why It Matters**: As reflected in Nairametrics' coverage of statutory stamp duty enforcement (featured photo above), corporate entities face heightened scrutiny across leases, share allotments, and commercial agreements. Synchronizing boardroom approvals directly with FIRS stamp duty and CAC filing workflows keeps corporate registers audit-ready and prevents sudden bank PND holds.
 
 ---
 

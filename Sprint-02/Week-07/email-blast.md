@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #50
 
 * **Sprint & Week**: Sprint 02 (Supply Chain B2B) · Week 07 (Fulfillment & Logistics Velocity)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-07/email-blast.html)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: Wholesale Distributors, FMCG Importers, Bulk Stockists, Fleet Logistics Directors, Chief Operating Officers (COOs)
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Deploy Ofia Freight Command & ePOD Rails")
@@ -10,15 +10,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Are in-transit delays and blind trailer freight bleeding margins at {{company}}?
-* **Option 2 (Curiosity Hook)**: What happens to your multi-million naira consignments between warehouse gate and delivery bay?
+* **Option 2 (Curiosity Hook)**: What happens to your multi-million naira consignments between warehouse gate and delivery bay at {{company}}?
 * **Option 3 (Metric Hook)**: 48 demurrage days per month: How to eliminate in-transit freight bleed at {{company}}
 * **Preview Text**: When long-haul freight disappears into transit opacity, receiving dock demurrage and cargo shrinkage devour your margins. Here is how real-time GPS telemetry and mobile ePOD protect your fleet.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Wholesale COOs, Logistics Directors & Fleet Managers at Regional Distributors
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Eliminating in-transit demurrage & freight opacity at {{company}}
 
 ```text
@@ -34,15 +36,12 @@ In our recent quarterly supply chain audit of commercial fleet operators, we unc
 - Long-haul trailers routinely suffer 36 to 72 hours of unmonitored transit delays along major highway corridors.
 - Destination receiving bays reject or stall offloading due to uncoordinated arrival windows, generating ₦50,000 to ₦100,000 daily demurrage per truck.
 - Discrepancies and damages are recorded on carbon paper waybills that take 12 to 14 days to return to central accounting.
-- In effect, millions in commercial receivables remain frozen in transit disputes while operating margins erode.
 
-We built Ofia Freight Command & Mobile ePOD Rails (https://www.ofia.ng/products) to solve this:
-1. Real-Time Geofenced Corridors: Automated polygon geofences track corridor progress and alert dispatchers to unauthorized stops or route deviations instantly.
-2. Mobile Driver ePOD: Offline-capable smartphone app captures barcode pallet scans, photographic damage evidence, and sign-on-glass customer verification.
-3. Automated Receiving Dock Scheduling: Reserves pre-allocated offloading slots at destination warehouses, eliminating multi-day demurrage queues.
-4. Instantaneous Tax Invoice Dispatch: Generates and delivers the definitive commercial tax invoice to the buyer’s accounts payable API the exact second delivery is signed.
-
-Distributors deploying Ofia Freight Command cut dock turnaround delays by 71% and accelerate invoice collection cycles to under 7 days.
+We built Ofia Freight Command & Mobile ePOD Rails (https://www.ofia.ng/products) to solve this for {{company}}:
+1. Real-Time Geofenced Corridors: Automated polygon geofences alert dispatchers to unauthorized stops or route deviations instantly.
+2. Mobile Driver ePOD: Offline-capable smartphone app captures barcode pallet scans, photographic damage evidence, and sign-on-glass verification.
+3. Automated Receiving Dock Scheduling: Reserves pre-allocated offloading slots, eliminating multi-day demurrage queues.
+4. Instantaneous Tax Invoice Dispatch: Pushes the commercial tax invoice to the buyer's accounts payable API the exact second delivery is signed.
 
 Could we schedule a brief 10-minute operational call this week to review {{company}}'s fleet dispatch workflows and share our freight telemetry benchmarks?
 
@@ -51,6 +50,54 @@ Best regards,
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden paper waybill delays & dock demurrage at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: wholesale distributors at {{company}} often lose 8% to 12% operating margins silently inside three transit blind spots:
+
+1. Unmonitored highway corridors where drivers switch off phones and make unauthorized roadside stops.
+2. Unscheduled arrivals at buyer receiving bays triggering ₦50,000–₦100,000 daily truck demurrage.
+3. Carbon paper waybills taking 12–14 days to return to Lagos before accounts receivable can issue an invoice.
+
+Replacing paper slips with offline mobile ePOD and geofenced corridor alerts turns transit blind spots into instant cash-flow visibility.
+
+Happy to share a quick 2-minute architecture brief tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 71% faster dock turnaround & 7-day invoice cycles for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—distributors deploying Ofia Freight Command & Mobile ePOD cut dock turnaround delays by 71% and compress wholesale invoice collection cycles from two weeks down to under 7 days.
+
+If {{company}} wants to benchmark its current fleet demurrage and ePOD turnaround, you can request a 10-minute freight telemetry review at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -150,7 +197,7 @@ As documented in Punch Nigeria's transport investigation (featured photo above),
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/freight-dispatch-void-epod-telemetry`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-07/blog-post.md)
+* **Destination**: [`https://www.ofia.ng/blog/freight-dispatch-void-epod-telemetry`](https://www.ofia.ng/blog/freight-dispatch-void-epod-telemetry)
 
 ---
 

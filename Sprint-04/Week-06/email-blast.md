@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #63
 
 * **Sprint & Week**: Sprint 04 (Omnichannel Retail) · Week 06 (Transformation / Case Study)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-06/email-blast.html)
+* **HTML Companion**: `email-blast.html` (responsive Light Executive edition)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: Retail Founders, Chief Commercial Officers, Showroom Directors, Luxury Brand Operators
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Omnichannel Retail at Ofia.ng")
@@ -10,15 +10,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Who is buying merchandise in your locked showroom at 9:45 PM at {{company}}? 🌙
-* **Option 2 (Curiosity Hook)**: Turn evening window shoppers into paid digital orders
-* **Option 3 (Metric Hook)**: Why 68% of your commercial retail rent is completely wasted
+* **Option 2 (Curiosity Hook)**: Turn evening window shoppers into paid digital orders at {{company}}
+* **Option 3 (Metric Hook)**: Why 68% of commercial retail rent is completely wasted at {{company}}
 * **Preview Text**: How top retailers monetize physical showrooms 24/7 with QR bridges and capture overnight sales.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Showroom Directors & Luxury Retail Brand Operators (e.g., flagship showroom brands and commercial retail operators)
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing after-hours foot traffic loss & dark showroom leakage at {{company}}
 
 ```text
@@ -36,13 +38,64 @@ We built Ofia Dynamic QR Showroom Bridge to monetize physical retail 24/7:
 3. Automatically attributes commissions to the floor sales associate who styled the display.
 4. Generates an average 24% incremental lift in top-line retail sales without adding staffing costs.
 
-Could we schedule a 10-minute operational call this week to review {{company}}'s after-hours foot traffic conversion and share our 24/7 showroom benchmarks?
+Could we schedule a 10-minute operational call this week to review {{company}}'s after-hours foot traffic conversion?
 
 Best regards,
 
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Risk)
+* **Subject**: The hidden cost of 114 closed showroom hours at {{company}}
+
+```text
+Hi {{first_name}},
+
+Following up on my earlier note—even when a pedestrian falls in love with a piece in {{company}}'s window at 9:30 PM, three things usually happen when doors are locked:
+
+1. They snap a photo, intend to return tomorrow, and forget by morning.
+2. They search online and buy a similar piece from a competitor with instant checkout.
+3. Daytime floor staff resist webstore links when online sales aren't tied to their commissions.
+
+Dynamic SKU QR plaques with built-in staff attribution solve all three without extending store hours.
+
+Happy to share a 5-minute walkthrough of how Lagos showrooms run this alongside `/erp/admin/pos`.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How VI showrooms capture ₦7.5M/month after hours at {{company}}
+
+```text
+Hi {{first_name}},
+
+Last note from me on this: flagship showrooms deploying Ofia's 24/7 QR Showroom Bridge capture an average 24% incremental revenue lift from evening foot traffic alone—with zero extra cashier shifts.
+
+You can read our full 10-tactic operational teardown here:
+https://www.ofia.ng/blog/the-qr-showroom-bridge
+
+Or claim Founding Partner onboarding (₦5,000/mo) for {{company}} at https://www.ofia.ng/pricing.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -86,17 +139,17 @@ Retail brands piloting 24/7 dynamic QR window checkouts report capturing an aver
 
 ### Curated Commerce News Events
 
-1. **[Digital Commerce Platform Debuts to Connect Physical Retailers with Mobile Shoppers](https://punchng.com/airtel-nigeria-deploys-1000-additional-5g-sites/)**  
+* **1. [Digital Commerce Platform Debuts to Connect Physical Retailers with Mobile Shoppers](https://punchng.com/airtel-nigeria-deploys-1000-additional-5g-sites/)**  
    * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/21020434/WhatsApp-Image-2026-04-21-at-2.01.51-AM.jpeg&w=800&output=jpg" alt="Digital Commerce Platform Debuts to Connect Physical Retailers with Mobile Shoppers" referrerpolicy="no-referrer" width="100%" />
    * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/airtel-nigeria-deploys-1000-additional-5g-sites/)  
    As shown in the digital commerce interface rollout photo above (Source: Punch Nigeria), next-generation commerce platforms are enabling retailers to generate instant mobile landing pages for physical display pieces. Shoppers scanning a display tag bypass slow website navigation and land directly on a 1-tap checkout screen with pre-calculated delivery fees.
 
-2. **[Commercial Tech Leaders Deploy High-Efficiency Infrastructure to Protect Retail Computing Uptime](https://punchng.com/tech-layoffs-intensify-as-firms-pivot-to-ai/)**  
+* **2. [Commercial Tech Leaders Deploy High-Efficiency Infrastructure to Protect Retail Computing Uptime](https://punchng.com/tech-layoffs-intensify-as-firms-pivot-to-ai/)**  
    * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/05/12063804/WhatsApp-Image-2026-05-12-at-4.46.01-AM.jpeg&w=800&output=jpg" alt="Commercial Tech Leaders Deploy High-Efficiency Infrastructure" referrerpolicy="no-referrer" width="100%" />
    * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/tech-layoffs-intensify-as-firms-pivot-to-ai/)  
-   As documented in the enterprise hardware engineering photo above (Source: Punch Nigeria), energy-efficient edge computing and low-draw display hardware ensure that illuminated window displays and interactive QR beacons remain powered throughout the night on auxiliary solar battery banks without inflating store utility overhead.
+   As documented in the enterprise hardware engineering photo above (Source: Punch Nigeria), energy-efficient edge computing and low-draw display hardware ensure that illuminated window displays and interactive QR plaques remain powered throughout the night on auxiliary solar battery banks without inflating store utility overhead.
 
-3. **[Corporate Governance Leaders Standardize Enterprise Multi-Touchpoint Omnichannel Attribution](https://punchng.com/exchange-groups-profit-before-tax-climbs-to-n20-6bn/)**  
+* **3. [Corporate Governance Leaders Standardize Enterprise Multi-Touchpoint Omnichannel Attribution](https://punchng.com/exchange-groups-profit-before-tax-climbs-to-n20-6bn/)**  
    * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/28065248/WhatsApp-Image-2026-10-28-at-6.10.00-AM_1793166768.webp&w=800&output=jpg" alt="Corporate Governance Leaders Standardize Enterprise Multi-Touchpoint Omnichannel Attribution" referrerpolicy="no-referrer" width="100%" />
    * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/exchange-groups-profit-before-tax-climbs-to-n20-6bn/)  
    As highlighted in the commercial governance assembly photo above (Source: Punch Nigeria), retail chains rolling out digital QR bridges are linking window scans to employee commission profiles. Sales associates earn partial commissions when walk-in clients they consulted buy online days later, aligning staff incentives with digital sales growth.
@@ -113,7 +166,7 @@ Retail brands piloting 24/7 dynamic QR window checkouts report capturing an aver
 
 ### Primary Call to Action
 * **Button Text**: **Read the Full Operational Teardown (QR Showroom Bridge) →**
-* **Destination**: [`https://www.ofia.ng/blog/the-qr-showroom-bridge`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-06/blog-post.md)
+* **Destination**: [https://www.ofia.ng/blog/the-qr-showroom-bridge](https://www.ofia.ng/blog/the-qr-showroom-bridge)
 
 ---
 

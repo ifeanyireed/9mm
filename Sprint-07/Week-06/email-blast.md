@@ -13,15 +13,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Case Study: From 14-day backlog to 4-second GitHub feedback at {{company}}
-* **Option 2 (Curiosity Hook)**: Grading 1,500 full-stack PRs in 4.2 seconds flat
-* **Option 3 (Metric Hook)**: How AltCamp recovered ₦81.4M in defaulted tuition with automated CI/CD grading
+* **Option 2 (Curiosity Hook)**: Grade 1,500 full-stack PRs in 4.2 seconds flat at {{company}}
+* **Option 3 (Metric Hook)**: How AltCamp recovered ₦81.4M in defaulted tuition at {{company}}
 * **Preview Text**: Why hiring more instructors won't solve your coding academy's grading queue. How AltCamp Africa scaled to 1,500 software engineering learners with ResultsPro.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Coding Bootcamp Founders, Chief Learning Officers & Academic Directors
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing 14-day code review backlogs & 64% cohort attrition at {{company}}
 
 ```text
@@ -31,12 +33,6 @@ If {{company}}'s coding academy is expanding past 300 active learners, your inst
 
 When reviewing full-stack capstone projects takes senior instructors 500 hours per module, turnaround blows out to 14–20 days. By Week 6, over 60% of students drop out due to feedback latency, leaving millions in uncollected milestone tuition.
 
-Hiring more expensive instructors creates an unsustainable unit economics trap. We built ResultsPro CoursesPRO to solve this by plugging directly into your GitHub Classroom repositories:
-1. When learners push code, ephemeral sandboxed Docker microVMs boot in milliseconds.
-2. In-memory databases and hidden test suites execute full-stack assertions in 4.2 seconds.
-3. Posts comprehensive pedagogical hints and execution metrics directly onto student pull requests.
-4. Updates {{company}}'s gradebook automatically, freeing instructors to focus on high-impact mentorship.
-
 Could we schedule a 10-minute briefing this week to review {{company}}'s asynchronous assessment workflows and share our EdTech scale benchmarks?
 
 Best regards,
@@ -44,6 +40,59 @@ Best regards,
 Ifeanyi Felix
 Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Risk)
+* **Subject**: Hidden instructor burnout and tuition default risk at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: when technical academies rely on manual GitHub pull-request grading, three warning signs appear quickly at {{company}}:
+
+1. Senior engineers burn 20+ minutes per submission cloning repos, fixing local .env conflicts, and seeding test databases.
+2. Learners waiting two weeks for feedback lose confidence and stop submitting weekly capstones.
+3. Hiring more instructors linearly destroys unit economics as cohort sizes grow.
+
+ResultsPro CoursesPRO plugs directly into GitHub Classroom to boot hermetic Docker microVMs, execute full-stack test suites in 4.2 seconds, and post actionable feedback onto student pull requests automatically.
+
+Would Thursday or Friday work for a 10-minute walkthrough?
+
+Best regards,
+
+Ifeanyi Felix
+ResultsPro Educational Support
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How AltCamp recovered ₦81.4M in retained tuition (for {{company}})
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—I wanted to share a concrete benchmark for {{company}}.
+
+AltCamp Africa (1,500 full-stack learners across five African hubs) deployed ResultsPro CoursesPRO to replace manual GitHub PR reviews with automated CI/CD evaluation:
+- Collapsed grading turnaround from 14–20 days to 4.2 seconds.
+- Lifted mid-cohort project submission and retention to 91.4%.
+- Recovered ₦81.4M in deferred tuition receivables while freeing senior instructors for live architectural mentorship.
+
+We are offering a complimentary Autograder Pipeline Audit for {{company}} this month. Reply "CI/CD" and I will send the diagnostic checklist.
+
+Warm regards,
+
+Ifeanyi Felix
+Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
 https://www.resultspro.ng/coursespro
 
 ---
@@ -88,7 +137,7 @@ AltCamp didn't have bad curriculum or unmotivated students. They had an infrastr
 
 **LAGOS** — The Association of Private Educators of Nigeria has affirmed that while automated assessment tools and algorithmic evaluators transform learning velocity, instructional leadership and human mentorship remain irreplaceable in achieving student mastery.
 
-As documented in Punch Nigeria's coverage of educator and testing leadership (featured photo above), the Association of Private Educators of Nigeria emphasizes that while automation scales grading throughput, institutional integrity demands seamless oversight. At fast-growing tech academies, connecting student repositories directly to automated GitHub autograders removes the 500-hour manual grading bottleneck—freeing senior engineers from acting as repetitive human compilers and enabling them to focus entirely on high-impact architectural guidance and career coaching. Leading tech accelerators are connecting student GitHub Classrooms directly to containerized CI/CD autograding engines that boot hermetic Docker microVMs, executing automated unit tests and returning actionable pedagogical reports onto student pull requests in under 4.2 seconds.
+As documented in Punch Nigeria's coverage of educator and testing leadership (featured photo above), the Association of Private Educators of Nigeria emphasizes that while automation scales grading throughput, institutional integrity demands structured oversight. At fast-growing tech academies, connecting student repositories directly to automated GitHub autograders removes the 500-hour manual grading bottleneck—freeing senior engineers from acting as repetitive human compilers and enabling them to focus entirely on high-impact architectural guidance and career coaching. Leading tech accelerators are connecting student GitHub Classrooms directly to containerized CI/CD autograding engines that boot hermetic Docker microVMs, executing automated unit tests and returning actionable pedagogical reports onto student pull requests in under 4.2 seconds.
 
 > **► WHAT THIS MEANS FOR EXAMINATION DIRECTORS & COMMISSIONERS:**  
 > Forcing human instructors to spend 500 hours a month manually cloning repos and testing database endpoints creates an unsustainable margin drain. Connect your curriculum to an automated GitHub CI/CD autograder engine: deliver instant feedback on every commit, eliminate grading bottlenecks, and retain 90%+ of cohort tuition.
@@ -173,7 +222,7 @@ Stop letting manual grading backlogs cap your academy’s growth. Deliver 4-seco
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.resultspro.ng/blog/altcamp-africa-case-study-github-autograder-transformation`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-06/blog-post.md)
+* **Destination**: [Read the Complete 10-Tactic Guide →](https://www.resultspro.ng/blog/altcamp-africa-case-study-github-autograder-transformation)
 
 ---
 

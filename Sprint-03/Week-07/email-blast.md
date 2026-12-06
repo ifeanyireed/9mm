@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #57
 
 * **Sprint & Week**: Sprint 03 (Marketplaces) · Week 07 (Fulfillment & Logistics Velocity)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-07/email-blast.html)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: Marketplace Founders, E-Commerce Operations Directors, Logistics Managers, Retail Aggregators
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Launch Your Sovereign Storefront at Ofia.ng")
@@ -10,15 +10,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Why split-cart shipping fees trigger checkout abandonment at {{company}}
-* **Option 2 (Curiosity Hook)**: How to fulfill multi-vendor orders in a single box without central warehouse leases
-* **Option 3 (Metric Hook)**: ₦7,600,000 lost monthly: Eliminating split-cart delivery friction for {{company}}
+* **Option 2 (Curiosity Hook)**: How to fulfill multi-vendor orders in a single box without central warehouse leases at {{company}}
+* **Option 3 (Metric Hook)**: ₦7,600,000 lost monthly: Eliminating split-cart delivery friction at {{company}}
 * **Preview Text**: Stacking separate courier fees for every vendor in an e-commerce cart causes 70% cart abandonment. Here is how hub-and-spoke micro-consolidation fixes it.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Marketplace Founders, E-Commerce Operations Directors & Retail Aggregators
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing split-cart shipping abandonment & delivery friction at {{company}}
 
 ```text
@@ -35,13 +37,11 @@ In our recent quarterly marketplace audit, we discovered that:
 - When merchants dispatch directly, customers receive multiple disjointed deliveries from different bike riders, creating customer service chaos.
 - Forcing small sellers to pre-stock inventory in a central platform warehouse locks up working capital and slows down seller onboarding.
 
-We engineered the Ofia Multi-Vendor Hub-and-Spoke Routing Engine (https://www.ofia.ng/products) to solve this:
+We engineered the Ofia Multi-Vendor Hub-and-Spoke Routing Engine (https://www.ofia.ng/products) to solve this for {{company}}:
 1. Dynamic Flat-Rate Shipping Engine: Displays a single, transparent delivery fee to the consumer regardless of how many vendors are in the basket.
 2. Scheduled Intra-City Vendor Sweeps: Dedicated sweep couriers collect orders along morning milk-runs for pennies on the dollar.
-3. Urban Micro-Consolidation Sorting: Gathers multi-origin items at a lightweight cross-dock node and packages them into a single branded luxury box.
+3. Urban Micro-Consolidation Sorting: Gathers multi-origin items at a lightweight cross-dock node and packages them into a single branded box.
 4. Unified Single-Window Tracking: Customers receive one tracking link and one final delivery handover.
-
-Marketplace operators deploying Ofia Hub-and-Spoke slash cart abandonment by 62% and deliver an enterprise-grade unboxing experience without massive warehouse leases for {{company}}.
 
 Could we schedule a 10-minute operational call this week to review {{company}}'s direct channels and share our marketplace migration benchmarks?
 
@@ -50,6 +50,54 @@ Best regards,
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden split-cart shipping abandonment & courier overlap at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: multi-vendor marketplaces at {{company}} routinely lose high-intent baskets at checkout because of three fulfillment disconnects:
+
+1. Stacked courier fees charging buyers ₦12,000 delivery on a ₦35,000 three-seller cart.
+2. Three separate dispatch riders calling the customer at different hours for one order.
+3. Heavy central warehouse leases that lock up merchant working capital and slow seller onboarding.
+
+Replacing direct vendor dispatch with scheduled morning milk-run sweeps and a 50-square-meter urban cross-dock node cuts multi-vendor fulfillment costs by over 60%.
+
+Happy to share a 2-minute routing blueprint tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 62% lower cart abandonment with single-box fulfillment for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—marketplace operators deploying Ofia's Hub-and-Spoke Routing Engine cut split-cart abandonment by 62% and deliver a unified single-box unboxing experience without central warehouse leases.
+
+If {{company}} wants to model its multi-vendor shipping economics, you can book a 10-minute logistics architecture audit at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -161,7 +209,7 @@ By operating structured, scheduled milk-runs instead of chaotic on-demand pickup
 
 ### Ready to Solve Multi-Vendor Shipping and Boost Checkout Conversions?
 
-Stop letting fragmented courier fees kill your marketplace sales. Give your buyers a seamless single-box delivery experience without expensive warehouse leases.
+Stop letting fragmented courier fees kill your marketplace sales. Give your buyers a unified single-box delivery experience without expensive warehouse leases.
 
 👉 **[Deploy the Ofia Multi-Vendor Logistics Engine Today](https://www.ofia.ng/products)**
 Or reply directly to this email to book an operational fulfillment architecture session with our logistics engineers.
@@ -172,13 +220,13 @@ Or reply directly to this email to book an operational fulfillment architecture 
 * **Headline**: [Apple unveils first foldable iPhone Duo, iPhone 18 series](https://punchng.com/apple-unveils-first-foldable-iphone-duo-iphone-18-series/)
 * **Image**: <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/09193523/screenshot-2026-09-09-at-2-03-36-pm-copy_1788978923.webp&w=800&output=jpg" alt="Apple showcases high-performance mobile hardware devices" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
 * **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/apple-unveils-first-foldable-iphone-duo-iphone-18-series/)
-* **Summary & Why It Matters**: As highlighted in the mobile hardware sector review (featured photo above, Source: Punch Nigeria), high-end mobile operating environments demand lightning-fast digital storefronts. Marketplaces standardizing dynamic checkout APIs ensure seamless multi-vendor order execution on modern consumer devices. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
+* **Summary & Why It Matters**: As highlighted in the mobile hardware sector review (featured photo above, Source: Punch Nigeria), high-end mobile operating environments demand lightning-fast digital storefronts. Marketplaces standardizing dynamic checkout APIs ensure reliable multi-vendor order execution on modern consumer devices. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
 
 ---
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/multi-vendor-hub-and-spoke`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-07/blog-post.md)
+* **Destination**: [`https://www.ofia.ng/blog/multi-vendor-hub-and-spoke`](https://www.ofia.ng/blog/multi-vendor-hub-and-spoke)
 
 ---
 

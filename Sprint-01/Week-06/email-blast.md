@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #47
 
 * **Sprint & Week**: Sprint 01 (Impulse Buy) · Week 06 (The Trust Deficit & Payment Abandonment)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-06/email-blast.html)
+* **HTML Companion**: `email-blast.html` (responsive Light Executive edition)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: Social sellers, fashion boutique founders, TikTok merchants, Meta Ads advertisers
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Shopfront & Milestone Escrow Rails")
@@ -10,15 +10,17 @@
 
 ## Subject Line Matrix
 * **Option 1 (Pain Hook)**: Why 40% of first-time social buyers ghost you at payment at {{company}}?
-* **Option 2 (Curiosity Hook)**: The "Send Screenshot" Trap: Why Nigerian shoppers abandon after asking for bank details
-* **Option 3 (Metric Hook)**: 4 seconds vs 30 minutes: The true cost of manual bank transfer verification
+* **Option 2 (Curiosity Hook)**: The "Send Screenshot" Trap at {{company}}: Why Nigerian shoppers abandon after asking for bank details
+* **Option 3 (Metric Hook)**: 4 seconds vs 30 minutes at {{company}}: The true cost of manual bank transfer verification
 * **Preview Text**: Why 40% of first-time social shoppers ghost vendors at payment, and how dynamic virtual accounts restore instant trust.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: Founders / Operations Leads at Target Boutiques (e.g., `@zephansandco`, `@sgtcclothing`)
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing payment ghosting & bank transfer abandonment at {{company}}
 
 ```text
@@ -36,15 +38,63 @@ We built Ofia Shopfront to solve this exact trust deficit for {{company}}:
 3. Built-in milestone escrow protection that assures first-time buyers their money is safe until dispatch.
 4. Auto-generated courier waybills that print on your packing desk in seconds.
 
-Merchants switching to automated checkout report a 2.1x lift in completed payments from the exact same ad traffic.
-
-Could we schedule a 10-minute operational call this week to review {{company}}'s checkout workflows and share our social commerce benchmarks?
+Could we schedule a 10-minute operational call this week to review {{company}}'s checkout workflows?
 
 Best regards,
 
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Fraud Risk)
+* **Subject**: Fake bank alert risk and screenshot delays at {{company}}
+
+```text
+Hi {{first_name}},
+
+Following up on my earlier note—beyond abandoned DM carts, manual screenshot verification exposes {{company}} to two hidden operational risks during viral drops:
+
+1. Counterfeit transfer receipt apps that mimic commercial bank SMS and PDF alerts.
+2. Double-sold inventory when two buyers transfer into the same personal account within minutes of each other.
+
+Replacing personal account numbers with dynamic virtual accounts and 10-minute atomic inventory holds eliminates both risks completely.
+
+Happy to share a quick walkthrough of how Nigerian boutiques automate this in under 15 minutes.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How Lagos boutiques cut payment drop-off at {{company}}
+
+```text
+Hi {{first_name}},
+
+Last note from me on this: social retail operators switching from manual DM bank transfers to Ofia Shopfront's escrow-backed virtual accounts report a 2.1x lift in completed payments from the exact same ad spend—while saving 12 to 18 minutes of manual receipt checking per order.
+
+You can explore the full 10-step operational teardown here:
+https://www.ofia.ng/blog/why-social-buyers-ghost-at-payment-10-fixes
+
+Or claim Founding Merchant onboarding (₦5,000/mo) for {{company}} at https://www.ofia.ng/pricing.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -77,7 +127,8 @@ This week, we examine why over 40% of first-time social buyers abandon at paymen
 
 ### Lead News Cover Story: Payment Infrastructure & Trust
 **HEADLINE: [ACAMB Advises Bank Customers Against Phishing Scams and Cloned Sites](https://punchng.com/acamb-advises-bank-customers-against-phishing-scams-and-cloned-sites/)**
-* **Featured Image**: `https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/08013011/Jide-Sipe_1791419411.webp&w=800&output=jpg`
+<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/08013011/Jide-Sipe_1791419411.webp&w=800&output=jpg" alt="Banking and corporate communications executives issuing national warning on digital scams and cloned merchant payment pages" referrerpolicy="no-referrer" width="100%" />
+
 * **Image Description**: Banking and corporate communications executives issue national warning on digital scams and cloned merchant payment pages. As documented in Punch Nigeria, phishing schemes and fake account transfers drive 78% of first-time online shoppers to abandon unverified social checkouts.
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/acamb-advises-bank-customers-against-phishing-scams-and-cloned-sites/)
 
@@ -111,7 +162,9 @@ This week, we examine why over 40% of first-time social buyers abandon at paymen
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
 * **Headline**: [OPay Hits 45 Million Users, Expands Merchant Network to Over 1 Million Nationwide](https://nairametrics.com/2026/06/01/opay-hits-45-million-users-expands-merchant-network-to-over-1-million-nationwide/)
-* **Image**: `https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2026/10/Opay-1.webp&w=800&output=jpg`
+
+<img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2026/10/Opay-1.webp&w=800&output=jpg" alt="Nairametrics coverage of OPay expanding retail merchant payment network across Nigerian commercial hubs" referrerpolicy="no-referrer" width="100%" />
+
 * **Image Description**: Nairametrics coverage of OPay expanding retail merchant payment network across Nigerian commercial hubs.
 * **Source**: Nairametrics · [Read Full Report →](https://nairametrics.com/2026/06/01/opay-hits-45-million-users-expands-merchant-network-to-over-1-million-nationwide/)
 * **Summary & Why It Matters**: As documented in the Nairametrics retail finance analysis (featured photo above), digital payment switches have expanded merchant settlement networks to over 1 million retail endpoints across Nigeria. Consumers increasingly demand instant sub-second verification rather than cumbersome chat screenshots and manual SMS checking. Operating an automated digital storefront with instant virtual account generation positions social brands to capture this massive verified consumer base while completely eliminating counterfeit transfer alerts and payment step abandonment.
@@ -120,7 +173,7 @@ This week, we examine why over 40% of first-time social buyers abandon at paymen
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/why-social-buyers-ghost-at-payment-10-fixes`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-06/blog-post.md)
+* **Destination**: [https://www.ofia.ng/blog/why-social-buyers-ghost-at-payment-10-fixes](https://www.ofia.ng/blog/why-social-buyers-ghost-at-payment-10-fixes)
 
 ---
 

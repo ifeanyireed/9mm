@@ -1,7 +1,7 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #56
 
 * **Sprint & Week**: Sprint 03 (Marketplaces) · Week 06 (Conversion, Trust & Risk)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-06/email-blast.html)
+* **HTML Companion**: `email-blast.html` (responsive Light Executive edition)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
 * **Target Audience**: E-Commerce Directors, Marketplace Operators, Consumer Electronics Retailers, FinTech Risk Principals
 * **Primary Brand CTA**: `https://www.ofia.ng/products` ("Launch Your Sovereign Storefront at Ofia.ng")
@@ -16,9 +16,11 @@
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
 * **To**: E-Commerce Directors, Commercial Retail Heads & Marketplace Operators
+
+### Touch 1 (Day 1 — Pain Hook)
 * **Subject**: Preventing Payment-on-Delivery waste & checkout friction at {{company}}
 
 ```text
@@ -41,15 +43,63 @@ We engineered the Ofia Cryptographic Trade Escrow & Delivery-Triggered Settlemen
 3. Instant Real-Time Settlement: The exact millisecond the delivery OTP is validated, funds unlock and transfer directly to your corporate bank account via automated API.
 4. "Verified Escrow Shield" Trust Badging: Lifts checkout conversion rates by 48% by eliminating upfront payment hesitation on your independent store.
 
-Merchants switching from PoD to Ofia Delivery Escrow eliminate courier freight waste, drop doorstep rejections below 2%, and enjoy instant same-day liquidity for {{company}}.
-
-Could we schedule a 10-minute operational call this week to review {{company}}'s direct channels and share our marketplace migration benchmarks?
+Could we schedule a 10-minute operational call this week to review {{company}}'s direct channels?
 
 Best regards,
 
 Ifeanyi Felix
 Head of Commerce Editorial, Ofia.ng
 Phone: +234 (0) 800-OFIA-GROW | Email: growth@ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Risk)
+* **Subject**: Hidden courier losses and 21-day payout holds at {{company}}
+
+```text
+Hi {{first_name}},
+
+Following up on my earlier note—two silent margin drains usually signal that {{company}} has outgrown Payment-on-Delivery and legacy marketplace aggregators:
+
+1. Couriers returning with rejected high-ticket parcels because buyers changed their mind at the gate, leaving you with ₦7,500–₦8,500 in wasted two-way freight.
+2. Third-party marketplaces locking your cleared sales proceeds for 14 to 28 days while charging 15%–22% commissions.
+
+Cryptographic delivery escrow protects the buyer upfront and releases funds to your bank within seconds of doorstep OTP confirmation.
+
+Happy to share how Nigerian retailers deploy this without losing conversion.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How Nigerian merchants cut doorstep rejections below 2% at {{company}}
+
+```text
+Hi {{first_name}},
+
+Last note from me on this: merchants switching from Payment-on-Delivery to Ofia Cryptographic Delivery Escrow drop doorstep rejections below 2%, eliminate reverse freight waste, and receive instant same-day bank settlement—with 0% marketplace commission.
+
+You can read our full 10-fix escrow teardown here:
+https://www.ofia.ng/blog/escrow-shield-delivery-settlement
+
+Or claim Founding Partner onboarding (₦5,000/mo) for {{company}} at https://www.ofia.ng/pricing.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
 https://www.ofia.ng/products
 
 ---
@@ -171,13 +221,12 @@ Or reply directly to this email to book an executive risk consultation with our 
 * **Image**: <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/30060818/The-CEO-and-Founder-of-TransFi-Raj-Kamal_1793336898.webp&w=800&output=jpg" alt="Raj Kamal, CEO of TransFi, discusses digital payment infrastructure integrity" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
 * **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/unchecked-ai-agents-threaten-banks-payment-systems/)
 * **Summary & Why It Matters**: As highlighted by fintech executive Raj Kamal (featured photo above, Source: Punch Nigeria), automated payment security and cryptographic verification are critical as transaction volumes surge. Utilizing licensed bank escrow rails protects merchants and consumers from fraudulent bots and unauthorized payment diversions.
-* **Summary & Why It Matters**: Regulatory advisories confirm that mandatory operational standards and automated transparency frameworks are now being enforced across the sector nationwide. Organizations relying on disconnected manual records face immediate compliance penalties and severe operational drag. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
 
 ---
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/escrow-shield-delivery-settlement`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-06/blog-post.md)
+* **Destination**: [https://www.ofia.ng/blog/escrow-shield-delivery-settlement](https://www.ofia.ng/blog/escrow-shield-delivery-settlement)
 
 ---
 

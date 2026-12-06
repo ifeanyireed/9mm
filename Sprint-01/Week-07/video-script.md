@@ -86,11 +86,9 @@ Today, I'll show you how manual waybill writing destroys your repeat business—
 **[VISUAL]**: IFEANYI walks forward as digital metrics illuminate the screen.
 
 **IFEANYI (Host)**:
-"Chioma's fulfillment crisis isn't an isolated problem. It is dictated by the **Fulfillment Drag Formula**:
+"Chioma's fulfillment crisis isn't an isolated problem. It is driven by daily **Fulfillment Drag**—the hours lost every afternoon transcribing manual waybills.
 
-$$Fulfillment Drag (Hours) = (Orders Dispatched × Minutes per Manual Waybill) ÷ 60$$
-
-When you force your team to transcribe customer names, telephone numbers, and street landmarks from chat threads onto paper manifests:
+When you force your team to copy customer names, telephone numbers, and street landmarks from chat threads onto paper manifests:
 At 50 orders a day, spending 6 minutes per manual waybill and verification burns **5 full employee hours daily** doing clerical data entry.
 Worse, transcription errors cause a **14% address error rate**, resulting in missed deliveries, delayed dispatches, and return-to-origin courier fees.
 Every twenty-four hours of fulfillment delay reduces that buyer's likelihood of ordering from your brand again by thirty percent.

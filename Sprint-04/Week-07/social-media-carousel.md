@@ -84,7 +84,7 @@ And 42% of pickup customers buy an extra item at the counter.
 * **Visual**: Step-by-step workflow: Geolocation Stock Routing -> Optical Tablet Scan -> Staging Rack -> 30s Handoff.
 * **Header**: From Web Checkout to Staged Bag in 15 Minutes
 * **Body Copy**:
-  * 1. **Sub-second Stock Lock**: Verifies local shelf availability in &lt; 200ms.
+  * 1. **Sub-second Stock Lock**: Verifies local shelf availability in < 200ms.
   * 2. **Optical Pick-and-Pack**: Associates scan barcode on item to ensure 100% accuracy.
   * 3. **WhatsApp / Wallet Pass**: Customer receives dynamic QR pass when packed.
   * 4. **Curbside Collection**: 30-second handoff without leaving car.
@@ -159,7 +159,7 @@ Your physical stores shouldn't just be showrooms. They are hyper-local micro-ful
 When @OfiaHQ built the 15-Minute BOPIS (Buy Online, Pick Up In-Store) engine, we re-engineered the workflow:
 
 1. Customer orders on web, selects "Express Pickup"
-2. Ofia locks showroom shelf inventory (&lt; 200ms)
+2. Ofia locks showroom shelf inventory (< 200ms)
 3. Associate tablet chimes with shelf coordinates
 4. Barcode scan verifies SKU
 

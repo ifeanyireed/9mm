@@ -11,7 +11,7 @@
 ---
 
 ## Technical & Casting Notes
-* **Visual Style**: High-energy operational precision. Split screen comparing a traditional chaotic 48-hour delivery nightmare with a laser-guided 15-minute in-store picking route and a seamless 30-second curb pickup.
+* **Visual Style**: High-energy operational precision. Split screen comparing a traditional chaotic 48-hour delivery nightmare with a laser-guided 15-minute in-store picking route and a 30-second curb pickup.
 * **Casting**:
   * **Host (@Ifeanyi Felix)**: Sharp retail operations expert. Crisp slate suit, confident, fast-talking, authoritative.
   * **Yemi**: 45-year-old luxury retailer, now running her showroom like a high-speed precision fulfillment hub.

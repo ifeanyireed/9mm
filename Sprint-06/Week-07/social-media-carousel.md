@@ -62,7 +62,7 @@ If your university invigilators use printed paper lists to verify fee payment at
 Students who paid over the weekend get locked out in tears, while fee defaulters slip in with forged rubber ink stamps.
 
 With the **ResultsPro Bursary-Senate Bridge**:
-- Dedicated Virtual NUBAN accounts reconcile fees in &lt; 3 seconds (even on Sunday nights)
+- Dedicated Virtual NUBAN accounts reconcile fees in < 3 seconds (even on Sunday nights)
 - Students unlock dynamic anti-passback QR examination dockets on their phones
 - Invigilators scan student dockets at turnstiles in 1.2 seconds live
 - Automated financial holds prevent students with unpaid debts from NYSC mobilization
@@ -106,7 +106,7 @@ Zero exam morning riots. 100% fee capture. Total campus harmony.
 * **Visual**: 3 modern technical icon cards: Virtual NUBAN Accounts -> Dynamic QR Dockets -> Automated Senate Clearing.
 * **Header**: Synchronized Financial & Academic Rails
 * **Body Copy**:
-  * 1. **Virtual NUBAN Accounts**: Auto-reconcile fees in &lt; 3 seconds 24/7.
+  * 1. **Virtual NUBAN Accounts**: Auto-reconcile fees in < 3 seconds 24/7.
   * 2. **Dynamic QR Dockets**: Scanned at turnstiles in 1.2s (Anti-passback).
   * 3. **Senate Financial Clearing**: 100% fee capture before NYSC export.
 * **Footer**: ResultsPro Campus Governance · Slide 4/6

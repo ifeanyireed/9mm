@@ -1,152 +1,150 @@
 # 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07
 
-* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 07 (Framework & Tactics / Procurement Bridge & BPP Synchronization)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-07/email-blast.html) (Production-ready responsive HTML with inline CSS)
+* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 07 (Framework & Tactics / Statutory Quad & BPP Synchronization)
+* **HTML Version**: [`email-blast.html`](https://www.compliancehub.ng/briefings/sprint-10-week-07) (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Target Audience**: EPC Contractors, Federal Suppliers, IT Systems Integrators, Defense Contractors, Public Sector Vendors (`ch-group-c`)
-* **Primary Brand CTA**: `https://www.compliancehub.ng/tender-audit` ("Claim Federal Tender Readiness Audit at ComplianceHub.ng")
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
+* **Target Audience**: EPC Contractors, Federal Suppliers, IT Systems Integrators, Public Sector Vendors (`ch-group-c`)
+* **Primary Brand CTA**: `https://www.compliancehub.ng/onboarding?module=hubcalendar` ("Activate HubCalendar & Payroll Audit Shield")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Framework Hook)**: The Unified Procurement Bridge: How to sync the Statutory Quad with BPP at {{company}}
-* **Option 2 (Pain/Curiosity Hook)**: Why 42% of federal tenders fail at Stage 1 opening (And how {{company}} avoids it)
-* **Option 3 (Metric Hook)**: From expired PENCOM disqualification to 100% tender currency for {{company}}
-* **Preview Text**: How Nigerian federal contractors connect FIRS, PENCOM, ITF, and NSITF directly to the BPP National Database to secure 365-day tender currency.
+* **Option 1 (Pain Hook)**: Why 42% of federal bids fail Stage 1 screening at {{company}}
+* **Option 2 (Curiosity/Warning Hook)**: Is an expired ITF or PenCom slip hiding in {{company}}'s next tender?
+* **Option 3 (Metric/SLA Hook)**: 365-day Statutory Quad & BPP tender currency for {{company}}
+* **Preview Text**: How Nigerian federal contractors connect FIRS TCC, PenCom, ITF, and NSITF directly to the BPP National Database to secure 365-day tender currency.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence)
 
-* **To**: Managing Directors, Chief Operating Officers, Heads of Procurement & Bid Managers at EPC Contractors & Federal Vendors
-* **Subject**: Eliminating tender disqualification at {{company}}: The 10-Tactic Procurement Framework
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Stage 1 tender disqualification risk at {{company}}
 
 ```text
-Dear {{first_name|Valued Partner}},
+Hi {{first_name|Partner}},
 
-In public sector procurement across Nigeria, multi-billion Naira tenders are won or lost before a single technical drawing or financial bid is evaluated.
+In federal contracting across Nigeria, engineering teams spend weeks pricing bills of quantities and securing bank bid bonds—only to be disqualified in 30 minutes at Stage 1 opening over a single expired Statutory Quad certificate.
 
-Under Section 16(6) of the Public Procurement Act 2007 (PPA 2007), preliminary evaluation is strictly pass/fail. Federal Ministries, Departments, and Agencies (MDAs) are statutorily required to disqualify any bidder whose **Statutory Quad** is incomplete:
-1. FIRS Tax Clearance Certificate (TCC)
-2. PENCOM Compliance Certificate
-3. Industrial Training Fund (ITF) Certificate
-4. NSITF ECS Clearance
+Because FIRS TCC, PenCom, ITF, and NSITF expire on different calendars, manual spreadsheet tracking leaves {{company}} exposed to last-minute BPP Interim Registration Report (IRR) mismatches.
 
-The primary reason why 42% of contractors fail at Stage 1 opening is **the Asynchronous Expiry Cycle**. 
-
-The four certificates expire at different times throughout the year. If your team packages a ₦2.5 billion bid with valid TCC, PENCOM, and NSITF clearances, but an ITF certificate that expired three days prior to submission, your proposal is disqualified on the spot. Your financial bid is returned across the table unopened.
-
-ComplianceHub HubProcure eliminates this operational risk:
-• Automated 90-Day Pre-Expiry Pipeline: Locks in all four renewals by January 15th, securing 365-day continuous bidding currency.
-• Financial & Payroll Harmonization: Reconciles turnover and employee headcounts across FIRS, PENCOM, ITF, and NSITF.
-• Direct BPP NDCCSP Sync: Automatically updates the Bureau of Public Procurement national database, generating current Interim Registration Reports (IRR).
-• Pre-Submission Bid Simulation: Scans tender annexures against ministerial evaluation matrices before sealing.
-
-Could we schedule a brief 10-minute briefing this week to run a complimentary tender readiness audit on {{company}}'s statutory profile?
+Could we share a 5-minute overview of how ComplianceHub HubCalendar locks all four renewals into one 90-day pre-expiry pipeline?
 
 Best regards,
-
 Ifeanyi Felix
 Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
-Phone: +234 (0) 800-COMPLY | Email: enterprise@compliancehub.ng
-https://www.compliancehub.ng/tender-audit
+https://www.compliancehub.ng/onboarding?module=hubcalendar
 
----
-Sent to {{name}} ({{email}}) at {{company}}
-Unsubscribe: {{unsubscribe_url}}
+Sent to {{email}} at {{company}} · Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs & Payroll Risk)
+* **Subject**: Quick question on PenCom & ITF payroll audits at {{company}}
+
+```text
+Hi {{first_name|Partner}},
+
+Following up on my note—beyond expired certificates, the biggest hidden risk for federal contractors is calculating 18% pension or 1% ITF strictly on Basic Salary rather than gross emoluments.
+
+Under PRA 2014 Section 4, retroactive 2% monthly PenCom penalties and headcount discrepancies between PenCom, ITF, and NSITF can freeze your clearance renewals right before a major tender closes.
+
+ComplianceHub HubCalendar & Payroll Audit Shield reconciles gross payroll and archives a 5-Year Forensic Inspection Vault so {{company}} stays 100% audit-ready. Worth a quick 10-minute walkthrough?
+
+Best regards,
+Ifeanyi Felix
+ComplianceHub Regulatory Technologies Limited · Abuja & Lagos
+https://www.compliancehub.ng/onboarding?module=hubcalendar
+
+Sent to {{email}} at {{company}} · Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof & Value Offer)
+* **Subject**: How contractors keep BPP IRR active 365 days a year at {{company}}
+
+```text
+Hi {{first_name|Partner}},
+
+Last note from me this week. Contractors using ComplianceHub HubCalendar cut tender packaging latency from 3 weeks to 30 minutes and eliminate Stage 1 statutory disqualifications permanently.
+
+You can run a complimentary Statutory Quad & BPP readiness check for {{company}} here:
+https://www.compliancehub.ng/onboarding?module=hubcalendar
+
+Best regards,
+Ifeanyi Felix
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+
+Sent to {{email}} at {{company}} · Unsubscribe: {{unsubscribe_url}}
 ```
 
 ---
 
 ## Complete Newsletter Publication Edition
 
-### Header & Masthead
-<div class="brand-header" style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
-  <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="36" height="36" style="width: 36px !important; max-width: 36px !important; height: 36px !important; object-fit: contain !important; display: inline-block !important; margin: 0 !important; border: none !important; box-shadow: none !important; vertical-align: middle !important;" />
-  <div style="display: inline-block; vertical-align: middle;">
-    <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1.5px; display: block;">COMPLIANCEHUB · REGULATORY GOVERNANCE BRIEFING</span>
-    <strong style="font-size: 18px; color: #064E3B; display: block;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
-  </div>
-</div>
-*Edition #07 · The Statutory Quad & Public Procurement Governance · December 28, 2026 · 5-min Regulatory Read · Published by [ComplianceHub.ng](https://www.compliancehub.ng)*
-
----
+*Edition #07 · December 28, 2026 · 5 Min Read · Published by [ComplianceHub.ng](https://www.compliancehub.ng)*
 
 ### Editor's Opening Letter
 **Dear {{first_name|Valued Partner}},**
 
-In public contracting, technical engineering excellence and competitive pricing mean nothing if your bid fails preliminary screening.
+In public contracting across Nigeria, engineering excellence and competitive pricing mean nothing if your bid fails Stage 1 preliminary screening.
 
-Every week across federal ministries in Abuja, contractors watch multi-billion Naira bids disqualified within thirty minutes of opening. The fatal flaw is rarely their engineering design or equipment schedule; it is an expired statutory clearance or an unreconciled turnover discrepancy between their audited accounts and FIRS tax returns.
+Every week in Abuja, contractors watch multi-billion Naira bids disqualified in thirty minutes—not over technical design, but over an expired ITF slip, an unreconciled PenCom schedule, or an outdated BPP Interim Registration Report.
 
-Under Section 16(6) of the Public Procurement Act 2007, procurement panels possess zero discretion: statutory compliance is binary pass/fail.
-
-In this edition, we break down **The Unified Procurement Bridge**: an operational framework to connect the Statutory Quad directly to the Bureau of Public Procurement (BPP) National Database, maintaining continuous 365-day tender currency.
+Under Section 16(6) of the Public Procurement Act 2007, evaluation panels possess zero discretion. In this edition, we break down how federal contractors connect the Statutory Quad directly to the BPP National Database for 365-day tender currency.
 
 ---
 
-### Cover Story: Public Procurement & Statutory Quad Governance
-**HEADLINE: [BPP Deploys Automated Inter-Agency Verification Rail Linking FIRS, PENCOM, ITF and NSITF](https://punchng.com/bpp-deploys-automated-inter-agency-verification-rail/)**
+### Cover Story: Statutory Quad Enforcement
+**HEADLINE: [PenCom Intensifies Recovery of Unpaid Employer Pension Remittances Across Regulated Sectors](https://punchng.com/pencom-to-recover-unpaid-pensions-from-power-firms/)**
 
-* <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/24150114/WhatsApp-Image-2026-09-24-at-3.00.43-PM_1790258474.webp&w=800&output=jpg" alt="Bureau of Public Procurement National Regulatory Stakeholder Assembly" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/bpp-deploys-automated-inter-agency-verification-rail/)
+* ![PenCom regulatory compliance delegation reviewing employer pension remittance recovery across Nigerian corporations](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2024/09/18175803/WhatsApp-Image-2024-09-18-at-17.38.23_86995c00-e1726678683368-781x630.jpg&w=800&output=jpg)
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/pencom-to-recover-unpaid-pensions-from-power-firms/)
 
-**ABUJA** — The Bureau of Public Procurement (BPP) has launched automated API verification rails linking its National Database of Federal Contractors, Consultants and Service Providers (NDCCSP) directly to the issuing switches of the Federal Inland Revenue Service (FIRS), the National Pension Commission (PENCOM), the Industrial Training Fund (ITF), and the Nigeria Social Insurance Trust Fund (NSITF). As captured in Punch Nigeria’s coverage of national procurement proceedings in Abuja (featured photo above), the integrated system instantly validates certificate authenticity during ministerial bid openings.
+As documented in Punch Nigeria's coverage of PenCom's pension recovery drive (featured photo above), the National Pension Commission is aggressively auditing corporate remittance ledgers and recovering unpaid statutory contributions from defaulting employers across major infrastructure sectors.
 
-A senior director in the BPP Directorate of Database and Compliance emphasized the shift to automated evaluation:
+For federal contractors and EPC firms, any unpaid pension arrears or Basic-Salary-only calculation error blocks issuance of the annual Pension Clearance Certificate (PCC)—triggering instant disqualification on BPP tenders.
 
-> "The days of presenting forged or expired statutory certificates at tender openings are completely over. Evaluation committees now scan the QR code on a bidder’s Interim Registration Report, and our national switch queries all four regulatory databases simultaneously. If a contractor’s PENCOM or ITF clearance has lapsed, the system marks the submission as non-responsive instantaneously."
+> "Framed compliance certificates on your boardroom wall will not save a federal contractor from a 5-year forensic PenCom and ITF payroll audit."
 
-👉 **[Read full story at Punch Nigeria →](https://punchng.com/bpp-deploys-automated-inter-agency-verification-rail/)**
-
-> **► WHAT THIS MEANS FOR FEDERAL CONTRACTORS & BID MANAGERS:**
-> Managing the Statutory Quad on manual spreadsheets guarantees eventual tender disqualification. Contractors must synchronize their payroll, pension remittances, and tax filings on a centralized 90-day renewal cycle, ensuring all four clearances are verified and locked in before tenders are advertised.
+> **► WHAT THIS MEANS FOR FEDERAL CONTRACTORS & CFOS:**
+> Reconcile all 18% pension, 1% ITF, and 1% NSITF remittances strictly on gross emoluments (Basic, Housing, and Transport) every month, and lock in Statutory Quad renewals 90 days before expiry.
 
 ---
 
 ### Section 5: Curated Industry Intelligence Briefs
 
-* **1. [BPP Mandates Instant Stage 1 Disqualification for Unverified Statutory Quad Slips](https://punchng.com)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2024/04/18143324/IMG-20240418-WA0037-e1713447204519-992x630.jpg&w=800&output=jpg" alt="Commercial Financial Intelligence Inspection and Statutory Document Verification in Lagos" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com)
-  * **Operational Takeaway**: Under Section 16(6) of the Public Procurement Act, federal bid opening panels must reject any proposal with expired or unauthenticated statutory certificates on the spot.
+* **1. [PenCom Issues Public Compliance Notices Under PRA 2014](https://nairametrics.com/2018/03/07/pencom-issues-public-notices-on-compliance-with-the-pension-reform-act-2014/)**
+  * ![Nigerian workforce and pensioners impacted by statutory employer compliance with the Pension Reform Act 2014](https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2018/03/Pensioners.jpg&w=800&output=jpg)
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2018/03/07/pencom-issues-public-notices-on-compliance-with-the-pension-reform-act-2014/)
+  * **Operational Takeaway**: As highlighted in Nairametrics' coverage of PRA 2014 enforcement (pictured above), PenCom penalizes late remittances at 2% per month; maintaining an automated payroll shield protects both employees and tender eligibility.
 
-* **2. [PENCOM and FIRS Integrate Live Verification Switches on Public Procurement Portals](https://nairametrics.com/2024/03/14/banks-tighten-kyc-requirements-for-corporate-accounts-over-cac-status/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/03/09021538/Smile-ID.png&w=800&output=jpg" alt="Identity Verification and Banking Compliance Rails in Nigeria" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com)
-  * **Operational Takeaway**: Electronic procurement portals now query FIRS and PENCOM databases in real-time; mismatched employer codes or missing employee schedules trigger automated disqualification queries.
+* **2. [PenCom Mandates Valid Pension Clearance for All Institutional Vendor Deals](https://businessday.ng/news/article/pencom-mandates-pension-clearance-for-all-vendor-deals-by-fund-operators/)**
+  * ![PenCom corporate compliance directive requiring Pension Clearance Certificates for all vendor engagements](https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2025/05/PenCom.png&w=800&output=jpg)
+  * **Source**: BusinessDay Nigeria · [Read Full Story →](https://businessday.ng/news/article/pencom-mandates-pension-clearance-for-all-vendor-deals-by-fund-operators/)
+  * **Operational Takeaway**: As reported by BusinessDay (featured visual above), Pension Clearance Certificates are now mandatory across private institutional vendor onboarding as well as federal BPP tenders.
 
-* **3. [Contractors Adopt Digital Master Tender Dossiers to Eliminate Last-Minute Bidding Errors](https://techcabal.com)**
-  * <img src="https://techcabal.com/wp-content/uploads/tc/2023/10/Terminal-Poster-04-2-1024x682.jpg&w=800&output=jpg" alt="Enterprise Infrastructure Monitoring and Procurement Automation in Lagos" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: TechCabal / Digital Economy & Enterprise Technology · [Read Full Report →](https://techcabal.com)
-  * **Operational Takeaway**: Leading civil engineering and EPC contractors are deploying centralized digital tender vaults, reducing bid packaging latency from four weeks to under thirty minutes.
+* **3. [Institutional Capital Providers Tighten Statutory Due Diligence on Corporate Borrowers](https://nairametrics.com/2019/09/09/mortgage-banks-get-boost-as-mwfl-steps-in-to-support-the-mortgage-sector/)**
+  * ![Nigerian institutional finance executive discussing structured corporate credit and statutory compliance governance](https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2019/09/Sonnie-Ayere-.jpg&w=800&output=jpg)
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2019/09/09/mortgage-banks-get-boost-as-mwfl-steps-in-to-support-the-mortgage-sector/)
+  * **Operational Takeaway**: As shown in Nairametrics' institutional finance coverage above, long-term project finance and bank bid bonds now require spotless, up-to-date FIRS TCC and statutory clearance dossiers.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Automated Procurement Compliance Becomes Pre-Requisite for World Bank and Federal Infrastructure Bids](https://techcabal.com)
-* <img src="https://wsrv.nl/?url=https://techcabal.com/wp-content/uploads/tc/2023/10/Terminal-Poster-04-2-1024x682.jpg&w=800&output=jpg" alt="Enterprise Infrastructure Monitoring and Procurement Automation in Lagos" referrerpolicy="no-referrer" width="100%" />
-* **Source**: TechCabal / Digital Economy & Enterprise Technology · [Read Full Report →](https://techcabal.com)
-* **Summary & Why It Matters**: Multilateral development institutions and federal infrastructure ministries in Nigeria are mandating automated compliance verification for all pre-qualified EPC contractors. Companies that maintain continuous BPP database synchronization and verified Quad clearances secure preferential scoring on technical proposals.
+* **Headline**: [EFCC Reinforces Public Contract Accountability and Asset Governance Standards](https://punchng.com/no-assets-recovered-by-efcc-will-be-mismanaged-under-my-watch-olukoyede/)
+* ![EFCC Chairman Ola Olukoyede addressing corporate accountability and public procurement integrity](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/08110154/Ola-Olukoyede_1788861714.webp&w=800&output=jpg)
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/no-assets-recovered-by-efcc-will-be-mismanaged-under-my-watch-olukoyede/)
+* **Summary & Why It Matters**: As pictured in Punch Nigeria's coverage of EFCC Chairman Ola Olukoyede above, federal anti-graft oversight over public procurement awards and contractor compliance is tightening across every ministry. Maintaining a 5-Year Forensic Inspection Vault of verified FIRS, PenCom, ITF, and NSITF remittances insulates legitimate contractors from audit friction and BPP IRR suspensions.
 
 ---
 
 ### Primary Call to Action
-**[RUN YOUR COMPLIMENTARY FEDERAL TENDER READINESS AUDIT →](https://www.compliancehub.ng/tender-audit)**  
-*Instant 10-minute diagnostic auditing BPP database status, Statutory Quad currency, turnover harmonization, and Stage 1 responsiveness.*
+**[READ THE FULL 10-WAY PROCUREMENT TEARDOWN →](https://www.compliancehub.ng/blog/why-federal-contractors-fail-stage-1-bid-screening)**
 
-* Explore specialized procurement modules: [`/modules`](https://www.compliancehub.ng/modules)
-* Review enterprise contracting solutions: [`/solutions`](https://www.compliancehub.ng/solutions)
-* Download statutory procurement annexure templates: [`/resources`](https://www.compliancehub.ng/resources)
+### Enterprise Spotlight & Founding Offer
+**ComplianceHub HubCalendar & Payroll Audit Shield**  
+Built by **ComplianceHub** to give federal contractors and EPC firms a 5-Year Forensic Inspection Vault, automated Statutory Quad renewal alerts, and gross-payroll PRA 2014/ITF reconciliation.
 
----
-
-### Enterprise Spotlight & Founding Retainer
-**ComplianceHub HubProcure Infrastructure**  
-Built by **ComplianceHub** to give federal contractors, suppliers, and EPC conglomerates automated statutory tracking, continuous BPP national database synchronization, and institutional-grade tender responsiveness.
-
-👉 **[Claim Federal Procurement Retainer at ComplianceHub.ng →](https://www.compliancehub.ng/pricing)**
+👉 **[Activate HubCalendar & Run Your Tender Readiness Diagnostic →](https://www.compliancehub.ng/onboarding?module=hubcalendar)**
 
 — **Ifeanyi Felix**  
 Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
@@ -154,14 +152,6 @@ Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
 ---
 
 ### Footer & CAN-SPAM Compliance
-<div class="brand-footer" style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
-  <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="20" height="20" style="width: 20px !important; max-width: 20px !important; height: 20px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; box-shadow: none !important; vertical-align: middle !important;" />
-  <strong style="font-size: 11px; color: #14151F;">ComplianceHub Regulatory Technologies Limited</strong>
-</div>
-**The Statutory Quad & Public Procurement Governance**  
-*You are receiving this operational dispatch because your enterprise is registered in our corporate governance research network or requested regulatory briefings.*  
-This dispatch was sent to `{{name}}` (`{{email}}`) at `{{company}}`.  
-If you no longer wish to receive these briefings, you can [unsubscribe here]({{unsubscribe_url}}).
+Sent to `{{name}}` (`{{email}}`) at `{{company}}`. If you wish to stop receiving these briefings, you can [unsubscribe here]({{unsubscribe_url}}).
 
-© 2026 ComplianceHub Regulatory Technologies Limited. All rights reserved.  
-Federal Capital Territory, Abuja & Victoria Island, Lagos, Nigeria.
+© 2026 ComplianceHub Regulatory Technologies Limited. Federal Capital Territory, Abuja & Victoria Island, Lagos, Nigeria.

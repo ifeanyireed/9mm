@@ -84,18 +84,14 @@ Today, I'll show you why informal trade credit destroys wholesale margins—and 
 
 ---
 
-### [2:30 – 3:20] TH Segment: The Mathematics of Credit Drag (TH)
-**[VISUAL]**: IFEANYI walks forward as interactive financial formulas illuminate the screen.
+### [2:30 – 3:20] TH Segment: The Economics of Credit Drag (TH)
+**[VISUAL]**: IFEANYI walks forward as interactive liquidity benchmarks illuminate the screen.
 
 **IFEANYI (Host)**:
-"What Alhaji Sanusi experienced is the mathematical trap of the **Unsecured Trade Credit Ratio**:
+"What Alhaji Sanusi experienced is the predictable trap of **Unsecured Trade Credit**.
 
-$$Working Capital Bleed = Overdue Receivables × (Overdue Days ÷ 365) × Cost of Capital (24\%)$$
-
-When you finance buyers without automated enforcement:
-At ₦50,000,000 in overdue credit sitting at 60 days past invoice:
-$$₦50,000,000 × (60 ÷ 365) × 0.24 = ₦1,972,600 in Pure Interest Drain$$
-You are losing two million naira in gross margin simply paying interest to your bank on money your client owes you.
+When you finance buyers at sixty days past invoice on a fifty-million-naira balance while paying twenty-four percent commercial bank interest, you bleed nearly two million naira in pure interest drain alone.
+You are losing millions in gross margin simply paying interest to your bank on money your client owes you.
 Worse, regional bankruptcy audits show that **over sixty percent of wholesale distributor insolvencies are caused not by lack of sales, but by catastrophic bad debt write-offs on top-tier buyers**.
 Turnover is vanity; cash velocity is survival."
 
@@ -134,5 +130,5 @@ Visit **ofia.ng/products** right now and automate your wholesale credit."
 ## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
 * **0:00 - 0:08 (Hook)**: "If your wholesale clients owe you ₦50M and haven't paid in 60 days, you aren't a distributor. You are an interest-free bank."
 * **0:08 - 0:25 (The Skit)**: Wealthy retail buyer begging for 10 more truckloads while his ₦48M cheque bounces vs automated screen that blocks gate passes the second credit limits are breached.
-* **0:25 - 0:45 (The Math)**: Host: "₦50M overdue at 60 days costs ₦2M in bank interest alone. Dynamic software credit limits enforce payment rules without ruining personal relationships."
+* **0:25 - 0:45 (The Economics)**: Host: "₦50M overdue at 60 days drains nearly ₦2M in bank interest alone. Dynamic software credit limits enforce payment rules without ruining personal relationships."
 * **0:45 - 0:60 (Product CTA)**: "Eliminate bad wholesale debt. Deploy Ofia Credit Engine at ofia.ng/products. Link in bio."

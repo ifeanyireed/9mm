@@ -102,7 +102,7 @@ With **ResultsPro SchoolHub**:
 * **Visual**: 3 modern technical icon cards: RFID Gate Ingestion -> 1-to-1 Broadcast Rails -> Friday CA Micro-Alerts.
 * **Header**: The WhatsApp Communication Engine
 * **Body Copy**:
-  * 1. **RFID Gate & Bus Alerts**: Instant arrival confirmation in &lt; 4 seconds.
+  * 1. **RFID Gate & Bus Alerts**: Instant arrival confirmation in < 4 seconds.
   * 2. **Private 1-to-1 Broadcasts**: Official news sent privately; zero group chat arguments.
   * 3. **Friday 4:00 PM Micro-Digests**: Weekly attendance, test scores, and commendations.
 * **Footer**: ResultsPro Parent Engagement · Slide 3/6
@@ -148,7 +148,7 @@ With **ResultsPro SchoolHub**:
 * Option 4: Class WhatsApp groups / Phone calls
 
 **Post Text**:
-If you voted Option 2, 3, or 4: your school is either struggling with low portal engagement (&lt; 20%), high SMS carrier failure rates, or chaotic group chat drama. 
+If you voted Option 2, 3, or 4: your school is either struggling with low portal engagement (< 20%), high SMS carrier failure rates, or chaotic group chat drama. 
 
 How does your administration handle parent communication during morning drop-offs? Share below! 👇
 
