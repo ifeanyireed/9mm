@@ -1,155 +1,192 @@
 # 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08
 
-* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 08 (The Executive Questions / Federal Bid Preliminary Evaluation Scorecard)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-08/email-blast.html) (Production-ready responsive HTML with inline CSS)
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Target Audience**: EPC Contractors, Federal Suppliers, IT Systems Integrators, Defense Contractors, Public Sector Vendors (`ch-group-c`)
-* **Primary Brand CTA**: `https://www.compliancehub.ng/tender-audit` ("Claim Federal Tender Readiness Audit at ComplianceHub.ng")
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
+* **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 08 (The Executive Questions)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
+* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub.ng (`https://www.compliancehub.ng`)
+* **Target Audience**: Managing Directors, Procurement CFOs, Heads of Bids, and Compliance Directors at federal contracting firms
+* **Primary Brand CTA**: `https://www.compliancehub.ng/onboarding?module=hubcalendar` ("Activate HubCalendar & Payroll Audit Shield")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Framework Hook)**: What is your bid disqualification risk score at {{company}}? (The 5 Tender Questions)
-* **Option 2 (Pain/Curiosity Hook)**: Why 65% of federal bids are disqualified at Stage 1 opening (And how {{company}} survives)
-* **Option 3 (Metric Hook)**: From uncoordinated quad expiries to 100% tender currency for {{company}}
-* **Preview Text**: The 5-point preliminary evaluation scorecard to verify FIRS TCC, PENCOM, ITF, NSITF, and BPP status before signing tender envelopes.
+* **Option 1 (Pain Hook)**: Disqualified in 60 seconds? The 5 Statutory Quad questions at {{company}}
+* **Option 2 (Curiosity Hook)**: How top federal contractors pass BPP preliminary evaluation 100% of the time at {{company}}
+* **Option 3 (Metric Hook)**: 90-day expiry alerts & zero PRA 2014 payroll variance: Tender readiness at {{company}}
+* **Preview Text**: Do not let a ₦45,000 pension variance or an expiring ITF certificate disqualify a billion-naira federal bid. Answer the 5 Tender Questions before you seal the envelope.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: Managing Directors, Chief Operating Officers, Heads of Bids & Procurement Directors at EPC Contractors
-* **Subject**: Auditing tender disqualification risk at {{company}}: The Preliminary Scorecard
+* **To**: Managing Directors / Procurement CFOs / Heads of Bids at Federal Contractors
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Preliminary bid evaluation & Statutory Quad readiness at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-In public sector procurement across Nigeria, tens of billions of Naira in ministerial contracts are awarded each year.
+I have been following {{company}}'s federal infrastructure and public-sector delivery track record—your technical execution stands out.
 
-You can spend four weeks calculating equipment depreciation, secure a ₦30M bank tender bond, and quote the lowest responsive price in the room.
+One quick operational question: before {{company}} seals a billion-naira tender envelope, how many hours does it take your bid and finance teams to verify that FIRS TCC, PenCom, ITF, NSITF, and BPP IRR are all valid through the full 45-day evaluation window with zero PRA 2014 gross payroll variance?
 
-And yet, within sixty minutes of the technical bid opening in Abuja, your multi-million Naira bid can be declared null and void.
+Under Section 16(6) of the Public Procurement Act, preliminary evaluation is binary: a single expiring certificate or ITF Form 5A basic-salary mismatch triggers immediate disqualification.
 
-Why?
-Not because your engineering team wasn't qualified.
-It happens because of a Statutory Quad documentation defect:
-• An Industrial Training Fund (ITF) Form 5A that expired 3 days before submission.
-• A PENCOM compliance certificate stalled over an uncredited staff RSA PIN variance.
-• A BPP National Database classification tier that doesn't match the project financial threshold.
+We built ComplianceHub HubCalendar & Payroll Audit Shield to give {{company}} total pre-submission certainty:
+1. Automated 90-day Statutory Quad expiry alerts (/modules/hubcalendar) across all four agencies.
+2. PRA 2014 gross emolument audits matching ITF Form 5A and PenCom schedules to audited accounts.
+3. BPP IRR category tier checks and joint venture partner vetting before bid closing.
 
-Under Section 16(6) of the Public Procurement Act 2007 (PPA 2007), preliminary evaluation is binary. There is no partial compliance. A bid either contains 100% valid statutory quad certificates or it is eliminated on the spot.
-
-We built ComplianceHub to give federal contractors continuous, 365-day statutory quad tracking across FIRS, PENCOM, ITF, NSITF, and the BPP portal.
-
-Could we schedule a 10-minute briefing this week to run {{company}} through our Preliminary Bid Evaluation Scorecard?
-
-You can also run our automated 5-minute diagnostic immediately:
-👉 https://www.compliancehub.ng/tender-audit
+Could we schedule a 15-minute tender readiness walkthrough this week for {{company}}?
 
 Best regards,
 
 Ifeanyi Felix
-Head of Procurement Compliance & Statutory Systems, ComplianceHub.ng
-ifeanyi@compliancehub.ng · https://www.compliancehub.ng
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+https://www.compliancehub.ng/onboarding?module=hubcalendar
 
-ComplianceHub Technologies Nigeria Limited · Plot 1028 Cadastral Zone, Maitama, Abuja / 42 Marina Commercial District, Lagos Island.
-To adjust email preferences or opt out, please visit {{unsubscribe_url}}.
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
 ```
 
----
-
-## Newsletter Edition #08: Public Procurement & Statutory Quad Brief
-
-### Part 1: Editorial Masthead & Overview
-* **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Publication**: The ComplianceHub Regulatory Brief — Edition #08
-* **Circulation**: 4,800+ Managing Directors, Procurement Heads, EPC Project Directors, and Federal Contractors
-* **Topic Focus**: The 5 Executive Tender Questions / Federal Bid Preliminary Evaluation & Statutory Quad Currency
-
----
-
-### Part 2: Lead Cover Story & Editorial Letter
-
-**HEADLINE: [Bureau of Public Procurement Enforces Real-Time Inter-Agency Audits Across Federal MDAs](https://punchng.com/bpp-enforces-inter-agency-audits/)**
-
-<div style="text-align: center; margin: 24px 0;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/07/28190757/BPP.jpg&w=800&output=jpg" alt="Bureau of Public Procurement National Headquarters Abuja" referrerpolicy="no-referrer" width="100%" style="max-width: 600px; height: auto; border-radius: 0px;" />
-</div>
-
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/bpp-enforces-inter-agency-audits/)
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Three silent tender disqualifiers hiding inside {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-In public sector procurement across Nigeria, multi-billion Naira contracts are won or lost long before financial envelopes are opened.
+Following up on my note earlier this week: winning Nigerian contractors rarely lose federal bids on engineering—they lose at preliminary evaluation through three quiet gaps:
 
-As documented in Punch Nigeria’s recent investigative report on public procurement oversight, the Bureau of Public Procurement (BPP) has mandated all federal ministries, departments, and agencies (MDAs) to execute real-time inter-agency validation of statutory documents during Stage 1 technical evaluations. 
+1. An ITF Form 5A filed on basic salary instead of audited gross payroll.
+2. A PenCom certificate valid on submission day that expires mid-evaluation.
+3. A BPP IRR Category B ceiling or a joint venture partner with a lapsed NSITF clearance.
 
-Evaluation committees now cross-reference submitted Tax Clearance Certificates (TCC), PENCOM clearances, Industrial Training Fund (ITF) Form 5A letters, and NSITF employee compensation certificates directly against central regulatory databases in Abuja.
+Managing Directors using ComplianceHub HubCalendar answer all five tender questions weeks before submission—protecting bid bonds and engineering effort.
 
-The primary cause of tender disqualification is the "Asynchronous Expiry Trap":
-• Contractors track four statutory certificates on four separate spreadsheets.
-• An engineering firm bids for a major road or dam project in October with valid documents, but the evaluation extends into January—causing an expired TCC or PENCOM certificate to void the entire technical bid envelope.
-• A joint venture partner submits a pending application slip rather than a certified compliance letter, triggering mandatory disqualification under Section 16(6) of PPA 2007.
+Happy to share a brief executive demo tailored to {{company}}.
 
-To ensure your firm never experiences preliminary bid disqualification, review the 5 executive questions and the Preliminary Evaluation Scorecard outlined in this edition.
-```
+Best regards,
 
-> **► WHAT THIS MEANS FOR FEDERAL CONTRACTORS & EPC SUPPLIERS:**
-> Technical excellence and competitive pricing cannot rescue a bid that fails preliminary screening. Procuring entities are legally barred from requesting retroactive document submissions after public bid opening. Contractors must enforce continuous 90-day statutory expiry buffers across all four regulatory pillars to ensure uninterrupted tender eligibility.
-
----
-
-### Part 3: Executive Implementation Blueprint (The 5 Tender Readiness Questions)
-
-Table these 5 questions before sealing any federal tender package:
-
-1. **"Are All Four Statutory Quad Certificates Valid Through the Entire Tender Evaluation Window?"**
-   * *The Standard*: Never submit a bid with less than 60 days of remaining certificate validity. TCC, PENCOM, ITF, and NSITF must remain valid through ministerial tender board approvals.
-2. **"Does Our BPP National Database Classification Match the Exact Project Scope and Value?"**
-   * *The Standard*: Verify that your Interim Registration Report (IRR) classification tier and financial threshold cover the lot value. Outdated audited accounts on the BPP portal invalidate the IRR barcode.
-3. **"Are Our PENCOM Remittance Schedules 100% Reconciled Across All PFAs Down to the Last Kobo?"**
-   * *The Standard*: Resolve all uncredited RSA PINs 60 days before certificate renewal. Submission of PENCOM payment receipts or application slips is strictly prohibited under BPP rules.
-4. **"Does Our ITF Form 5A Assessment Match the Gross Payroll Declared in Our Audited Accounts?"**
-   * *The Standard*: Evaluators perform mathematical cross-checks between the Audited Accounts Notes (Staff Costs) and the ITF Form 5A declaration. Discrepancies trigger disqualification for inconsistent statutory declaration.
-5. **"Have Our Joint Venture (JV) Consortium Partners Been Audited Against the Exact Same Quad Standards?"**
-   * *The Standard*: Under public procurement law, every consortium partner must satisfy statutory quad requirements independently. A single partner's expired NSITF certificate disqualifies the entire joint bid.
+Ifeanyi Felix
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+https://www.compliancehub.ng/onboarding?module=hubcalendar
 
 ---
-
-### Part 4: Curated Industry Intelligence Briefs (Section 5)
-
-* **1. [BPP Tightens Contractor Classification Standards on the National Database Portal](https://nairametrics.com/2023/07/bpp-contractor-classification-standards/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2023/07/BPP-Portal.png&w=800&output=jpg" alt="BPP Contractor Verification Portal" referrerpolicy="no-referrer" width="100%" style="max-width: 540px; height: auto;" />
-  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2023/07/bpp-contractor-classification-standards/)
-  * **Takeaway for Federal Bidders**: The BPP has upgraded its contractor categorization algorithms to automatically downgrade firms whose annual audited accounts are not updated annually. Contractors bidding on high-value ministerial projects must ensure their IRR reflects their highest certified asset and turnover tier.
-
-* **2. [PENCOM Automates Compliance Certificate Issuance with Direct PFA Data Feeds](https://punchng.com/pencom-automates-compliance-certificate-issuance/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/05/18142345/PENCOM-Building-Abuja.jpg&w=800&output=jpg" alt="PENCOM Building Abuja" referrerpolicy="no-referrer" width="100%" style="max-width: 540px; height: auto;" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/pencom-automates-compliance-certificate-issuance/)
-  * **Takeaway for Managing Directors**: The National Pension Commission now matches employer remittance schedules electronically against PFA deposits. Remittances with un-reconciled employee PINs stall certificate generation indefinitely, jeopardizing federal tender deadlines.
-
-* **3. [Federal Procurement Committees Clamp Down on 'Application Slip' Submissions](https://techcabal.com/2023/08/federal-procurement-guidelines-statutory-quad/)**
-  * <img src="https://wsrv.nl/?url=https://techcabal.com/wp-content/uploads/tc/2023/08/Abuja-Procurement-Bid-Opening.jpg&w=800&output=jpg" alt="Public Procurement Bid Opening Session in Abuja" referrerpolicy="no-referrer" width="100%" style="max-width: 540px; height: auto;" />
-  * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2023/08/federal-procurement-guidelines-statutory-quad/)
-  * **Takeaway for Bid Managers**: A joint circular from the BPP and ministerial procurement directorates reaffirms that application slips, bank drafts, and pending renewal letters do not constitute valid tender credentials. Only certified, barcoded clearance letters qualify for technical bid scoring.
-
----
-
-### Part 5: Secondary Pathways & Exploration
-* **Explore Procurement Quad Modules**: [`https://www.compliancehub.ng/modules`](https://www.compliancehub.ng/modules)
-* **View EPC & Government Contractor Solutions**: [`https://www.compliancehub.ng/solutions`](https://www.compliancehub.ng/solutions)
-* **Access Public Procurement & BPP Resources**: [`https://www.compliancehub.ng/resources`](https://www.compliancehub.ng/resources)
-
----
-
-### Part 6: Compliance & Legal Footer
-```text
-This public procurement regulatory briefing is distributed by ComplianceHub Technologies Nigeria Limited.
-Registered Address: Plot 1028 Cadastral Zone, Maitama, Abuja · 42 Marina Commercial District, Lagos Island.
-Copyright © 2027 ComplianceHub.ng. All rights reserved.
-
-To manage your email preferences or unsubscribe from future procurement updates, please use the link below:
+Sent to {{name}} ({{email}}) at {{company}}
 Unsubscribe: {{unsubscribe_url}}
 ```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: How a ₦1.2B federal bid passed 5/5 Statutory Quad gates at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when an Abuja engineering contractor moved onto ComplianceHub HubCalendar & Payroll Audit Shield, the platform caught a ₦120M ITF gross payroll discrepancy, renewed an expiring PenCom clearance 90 days early, and verified a BPP Category A upgrade before bid closing.
+
+If {{company}} would like to eliminate preliminary tender disqualifications before your next federal submission, you can activate HubCalendar at https://www.compliancehub.ng/onboarding?module=hubcalendar.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+https://www.compliancehub.ng/onboarding?module=hubcalendar
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+---
+
+## Complete Newsletter Publication Edition
+
+### Header & Masthead
+**THE COMPLIANCEHUB REGULATORY BRIEF**  
+*Edition #08 · December 28, 2026 · 4-min operational read · Published by ComplianceHub.ng*
+
+---
+
+### Editor's Note
+**Dear {{first_name|Valued Partner}},**
+
+In Nigerian public procurement, you can hire the sharpest engineers in Abuja, secure a ₦30 million bank tender bond, and submit the lowest responsive financial offer in the hall—yet still watch your bid land in the reject pile sixty seconds after opening.
+
+Why? Because preliminary evaluation under Section 16(6) of the Public Procurement Act is binary. An ITF Form 5A filed on basic salary instead of gross payroll, a PenCom certificate expiring mid-evaluation, or a BPP IRR tier mismatch triggers automatic disqualification with zero room for post-deadline corrections.
+
+This week, we examine **The 5 Tender Questions**: how ComplianceHub HubCalendar and Payroll Audit Shield align FIRS TCC, PenCom, ITF, NSITF, and BPP IRR on one automated calendar before you seal any federal envelope.
+
+---
+
+### Lead News Cover Story: Financial Discipline & Statutory Audit Readiness
+**HEADLINE: [Multi-Trex reports first quarter loss amid contraction](https://punchng.com/multi-trex-reports-first-quarter-loss-amid-contraction/)**
+
+<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/07022909/images-8_1791336549.webp&w=800&output=jpg" alt="Nigerian corporate financial reporting and statutory audit compliance context" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+
+* **Caption**: Photo: Nigerian corporate financial reporting pressures; audited statements must align cleanly with tax, pension, and training fund filings. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/multi-trex-reports-first-quarter-loss-amid-contraction/)
+
+**ABUJA** — As reflected in Punch Nigeria's corporate earnings coverage (featured photo above), Nigerian enterprises navigating tight margins face intense scrutiny over audited financial disclosures and statutory obligations.
+
+For federal contractors, any mismatch between audited staff cost notes and Statutory Quad filings is fatal during preliminary bid evaluation. When a junior accountant computes ITF Form 5A on basic salaries while audited accounts declare full gross emoluments, ministerial evaluation committees flag the inconsistency immediately—rejecting billion-naira tenders before technical scoring even begins.
+
+> *"Preliminary tender evaluation leaves zero margin for asynchronous agency clocks. Every contractor must verify all five Statutory Quad questions across the entire evaluation window before sealing the technical envelope."*
+
+> **► WHAT THIS MEANS FOR FEDERAL CONTRACTORS & PROCUREMENT CFOS:**  
+> Synchronize `/modules/hubcalendar` 90-day renewal alerts with Payroll Audit Shield gross emolument checks so FIRS TCC, PenCom, ITF, NSITF, and BPP IRR stay 100% aligned with your audited financial statements.
+
+---
+
+### Section 5: Curated Intelligence Briefs
+
+* **1. [NRS: Tax reforms beyond the headlines](https://punchng.com/nrs-tax-reforms-beyond-the-headlines/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/20212857/Atoyebi_1789936137.webp&w=800&output=jpg" alt="Nigeria Revenue Service tax policy analysis and corporate compliance readiness" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nrs-tax-reforms-beyond-the-headlines/)  
+  * As analyzed in Punch Nigeria's tax reform briefing (photo above), automated revenue verification is tightening corporate tax-to-turnover reconciliation—making clean, December 31st FIRS TCC alignment essential for federal bid eligibility.
+
+* **2. [Trump lists 25 achievements of first 20 months in office](https://punchng.com/trump-lists-25-achievements-of-first-20-months-in-office/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/03072453/AFP__20260903__2293246465__v1__Mockup__PresidentTrumpHostsRoseGardenDinnerAtTheWhite_1788416693.webp&w=800&output=jpg" alt="Global executive procurement and cross-border infrastructure compliance context" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/trump-lists-25-achievements-of-first-20-months-in-office/)  
+  * As covered in Punch Nigeria's international policy report (photo above), shifting global trade and infrastructure priorities reinforce why Nigerian EPC contractors competing for donor-backed and federal lots must maintain airtight governance records.
+
+* **3. [ITF, CTIN to train 100,000 artisans in construction](https://punchng.com/itf-ctin-to-train-100000-artisans-in-construction/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/12/01064123/Industrial-Training-Fund.png&w=800&output=jpg" alt="Industrial Training Fund construction workforce initiative and levy compliance" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/itf-ctin-to-train-100000-artisans-in-construction/)  
+  * As highlighted in Punch Nigeria's construction sector report (photo above), ITF's expanding technical training mandate coincides with stricter enforcement of the 1% gross payroll levy across engineering and construction firms.
+
+---
+
+### Industry News Spotlight: Sector Intelligence Worthy of Note
+* **Headline**: [Nigeria must buy medicines as one market](https://punchng.com/nigeria-must-buy-medicines-as-one-market/)
+
+<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/28211427/Oluwaseun-Abiola_1795896867.webp&w=800&output=jpg" alt="Nigerian public-sector centralized procurement and supply-chain governance commentary" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+
+* **Caption**: Photo: Public procurement consolidation commentary advocating unified national standards. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nigeria-must-buy-medicines-as-one-market/)
+* **Summary & Why It Matters to Federal Contractors & Procurement CFOs**: As argued in Punch Nigeria's public procurement commentary (photo above), centralized national buying frameworks demand uniform supplier qualification. For contractors and medical or engineering vendors bidding across federal ministries, answering all five Statutory Quad questions ahead of submission ensures consolidated tenders never stall on missing clearances or lapsed consortium certificates.
+
+---
+
+### Primary Call to Action
+* **Button Text**: **Read the Complete 10-Tactic Federal Tender Guide →**
+* **Destination**: [`https://www.compliancehub.ng/blog/five-federal-tender-statutory-quad-questions-10-fixes`](https://www.compliancehub.ng/blog/five-federal-tender-statutory-quad-questions-10-fixes)
+
+---
+
+### ComplianceHub Infrastructure Spotlight
+**ComplianceHub HubCalendar & Payroll Audit Shield**  
+Built by **ComplianceHub Regulatory Technologies Limited** to give federal contractors 90-day Statutory Quad expiry alerts (`/modules/hubcalendar`), PRA 2014 gross payroll audits, and BPP IRR tier verification (`/onboarding?module=hubcalendar`).
+
+👉 **[Claim Tender Compliance Retainer at ComplianceHub.ng →](https://www.compliancehub.ng/pricing)**
+
+— **Ifeanyi Felix**  
+Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng
+
+---
+
+### Footer & Compliance
+ComplianceHub Regulatory Technologies Limited · Abuja & Victoria Island, Lagos, Nigeria.
+
+Sent to {{name}} ({{email}}) at {{company}}.  
+Unsubscribe: {{unsubscribe_url}}

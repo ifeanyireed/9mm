@@ -1,206 +1,183 @@
 # 📱 Social Media & Carousel Pack: The 5 Boardroom Questions
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 08 (The Executive Questions / Boardroom Corporate Standing Scorecard)
-* **Theme**: 5 Questions Every Chairman and Managing Director Must Ask About Corporate Registry Standing
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Core Call to Action**: Drive traffic to run the free Boardroom Corporate Audit: `https://www.compliancehub.ng/corporate-audit`
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
-* **Target Audience**: Board Chairmen, Managing Directors, In-House General Counsel, Company Secretaries, Non-Executive Board Members (`ch-group-a`, `ch-group-b`)
+* **Theme**: The 5 Boardroom Questions: CAC Standing, CAMA 2020 Annual Returns, Form CAC 7A/2A/3, Section 119 PSC & Bank KYC Freezes
+* **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)
+* **Call to Action**: Direct traffic to the full blog post: `https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes` (`https://www.compliancehub.ng`)
+* **Target Audience**: Board Chairmen, Managing Directors, Company Secretaries, In-House General Counsel, Non-Executive Directors
 
 ---
 
-## 1. LinkedIn (Corporate Governance & Institutional Strategy)
+## 1. LinkedIn (Corporate Governance & Boardroom Leadership)
 
 ### Long-Form Thought Leadership Post
 ```text
-At your next quarterly board meeting, your directors will review audited financial reports.
-You will debate EBITDA margins, marketing budgets, and multi-billion Naira capital expansion plans.
+At your next quarterly board meeting, your directors will review audited financial statements, debate EBITDA margins, and approve multi-billion naira expansion plans.
 
-Champagne will be poured. Resolutions will be unanimously adopted.
+Resolutions will be adopted. Handshakes will be exchanged.
 
-And yet, while your board is celebrating:
-In Abuja, the Corporate Affairs Commission (CAC) may have already flagged your company as "INACTIVE".
+Yet while your boardroom celebrates, the Corporate Affairs Commission (CAC) digital registry in Abuja may have already flagged your company as "INACTIVE."
 
-In corporate Nigeria, the most dangerous assumption is:
-"We pay an external law firm an annual retainer, so our CAC compliance is completely in order."
+Across corporate Nigeria, the most costly boardroom assumption is:
+"We pay an external law firm an annual retainer, so our CAC standing is completely handled."
 
-Here is how the Secretarial Void actually works in established Nigerian corporations:
-1. Directorship changes passed 6 months ago sit unfiled on an associate’s desk.
-2. An annual return Form CAC 19 was submitted but queried for a balance sheet date variance, quietly accumulating compounding daily default penalties under CAMA 2020.
-3. A major investor acquired 15% equity, but their Person with Significant Control (PSC) return was never registered within the statutory 30-day window.
+When a company relies on manual paper folders instead of live registry telemetry, four statutory blind spots quietly accumulate:
 
-Meanwhile, commercial banks bound by Central Bank of Nigeria (CBN) supervisory guidelines run automated API sweeps on the CAC database.
-The moment your status flips from "ACTIVE" to "INACTIVE", credit facilities and operating mandates are automatically frozen.
+• Missed Annual Returns: Two consecutive unfiled years—or an unresolved balance sheet query—flip your CAC status to "INACTIVE," triggering automated bank KYC freezes under CBN directives.
+• Unfiled Form CAC 7A Director Changes: Under CAMA 2020 Section 321, director appointments and resignations must be filed within 14 calendar days, or daily default penalties attach personally to every director.
+• Missing Section 119 PSC Disclosures: Failing to certify Persons with Significant Control holding 5% or more equity or voting rights attracts statutory fines up to ₦5,000,000.
+• Unresolved Form CAC 2A / Section 124 Share Capital: Carrying unissued shares blocks new bank debentures and stalls capital raises.
 
-Under CAMA 2020, default penalties are not merely corporate debts:
-Under Section 321 and Section 422, statutory liabilities attach PERSONALLY and SEVERALLY to each director on record.
+Leading boards are replacing blind secretarial retainers with the ComplianceHub Corporate Governance Suite (/corporate-audit, /modules/cac-governance):
 
-Before you approve another quarterly dividend, table these 5 questions:
+• 24/7 live CAC CRP status monitoring before commercial banks run KYC sweeps
+• Automated 14-day Form CAC 7A, Form CAC 2A, and Form CAC 3 statutory filings
+• Verified Section 119 PSC cap-table tracking down to the natural person level
+• Instant Certified True Copy (CTC) retrieval for credit committees and tenders
 
-1. "What is our exact live status on the CAC public search portal today?"
-Demand a digital snapshot of the CRP Company Search for the parent company and operating subsidiaries. A status of "INACTIVE" means automated bank freezes under CBN directives.
+Read our complete 10-tactic boardroom governance blueprint: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
 
-2. "Are our registered directors on CAC 100% identical to our boardroom roster?"
-Notice of director changes must be filed within 14 calendar days under CAMA Section 321. Unfiled changes trigger daily personal penalties on defaulting directors.
-
-3. "Have we officially certified our Persons with Significant Control (PSC)?"
-Under Section 119, all 5%+ equity or voting holders must be documented down to the natural person level. Non-compliance carries statutory penalties up to ₦5,000,000.
-
-4. "Are all issued shares fully paid up and free of unissued share capital?"
-Authorized capital was abolished under Section 124. Any company with unissued shares cannot register new debentures or expand capital until regularized.
-
-5. "Do we maintain automated continuous monitoring or rely on periodic paper checks?"
-Replace annual manual secretarial clerk visits with automated 24/7 software telemetry connecting your boardroom directly to the CAC CRP portal.
-
-Protect your directorship. Protect your company’s borrowing power.
-
-Audit your corporate registry risk score in 5 minutes with our automated scorecard:
-👉 https://www.compliancehub.ng/corporate-audit
-
-Chairmen, MDs & General Counsel: When was the last time someone pulled your company's live status directly from the CAC portal, rather than trusting an old paper certificate?
+Board Chairmen & Company Secretaries: When was the last time your board saw a live CAC CRP status snapshot rather than trusting an old paper certificate?
 ```
 
-### Short Alternative (Punchy Mobile Feed)
+### Short Alternative
 ```text
-The most dangerous boardroom blind spot in Nigeria:
-Your company generates ₦2B in revenue, pays taxes on time, and just secured an ₦800M bank facility.
+Your company paid ₦200M in corporate tax, yet on Monday morning your commercial bank freezes an ₦800M credit facility because your CAC status quietly flipped to "INACTIVE."
 
-On Monday morning, the bank freezes all drawdowns.
-Why?
-A routine CBN compliance sweep discovered your CAC status is "INACTIVE".
+See the 5 boardroom questions and 10 fixes every Chairman must table under CAMA 2020: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
+```
 
-An annual return query from 2024 was never resolved by your secretarial clerk.
-And under CAMA 2020 Section 321, daily default fines attach PERSONALLY to every director on the board.
+### Carousel Outline (6-Slide Document / PDF)
+* **Slide 1 (Cover)**:
+  * *Headline*: The 5 Boardroom Questions
+  * *Subheadline*: How Nigerian Chairmen and Company Secretaries prevent CAC "INACTIVE" flags, CAMA 2020 penalties, and bank KYC freezes.
+  * *Visual*: Split visual: a frozen ₦800M bank credit notice beside a glowing ComplianceHub `/corporate-audit` scorecard showing `CAC STATUS: ACTIVE`, `PSC: 100%`, and `FORM CAC 7A: SYNCED`.
+* **Slide 2 (Question 1 — Live CAC Status)**:
+  * *Headline*: What Is Our Live CAC Portal Status Today?
+  * *Body*: Two missed annual returns—or an ignored balance sheet query—turn your status INACTIVE, triggering automated commercial bank KYC restrictions.
+* **Slide 3 (Question 2 — Form CAC 7A & Section 321)**:
+  * *Headline*: Does Our CAC Roster Match Our Boardroom?
+  * *Body*: CAMA 2020 Section 321 mandates Form CAC 7A filings within 14 calendar days. Late filings accrue daily penalties personally against every director.
+* **Slide 4 (Question 3 — Section 119 PSC Disclosures)**:
+  * *Headline*: Are All 5%+ Beneficial Owners Certified?
+  * *Body*: Unfiled Person with Significant Control (PSC) registers carry up to ₦5,000,000 in statutory exposure and block institutional credit underwriting.
+* **Slide 5 (Questions 4 & 5 — Form CAC 2A/3 & Continuous Monitoring)**:
+  * *Headline*: Eliminate Unissued Shares & Paper Delays
+  * *Body*: Resolve Section 124 share capital gaps on Form CAC 2A, track Form CAC 3 office updates, and automate every deadline inside `/modules/cac-governance`.
+* **Slide 6 (Action)**:
+  * *Headline*: Audit Your Corporate Standing in 5 Minutes
+  * *Body*: Read the 10-tactic governance guide at `https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes` and launch `/corporate-audit` at `https://www.compliancehub.ng`.
 
-Don't let secretarial lag paralyze your operations.
+### Interactive Poll Concept
+* **Poll Question**: Which CAC compliance gap most frequently catches Nigerian boards off guard during bank credit reviews?
+  * Option 1: "INACTIVE" status from unfiled annual returns
+  * Option 2: Unfiled Form CAC 7A director changes (>14 days)
+  * Option 3: Missing Section 119 PSC beneficial owner filings
+  * Option 4: Unresolved share capital or Form CAC 3 discrepancies
 
-Table the 5 Boardroom Audit Questions today:
-1. Exact live status on CAC portal?
-2. Directors on registry matching boardroom roster?
-3. PSC beneficial ownership certified?
-4. Zero unissued shares on record?
-5. Continuous 24/7 software monitoring active?
-
-Run the free 5-minute Boardroom Standing Audit:
-👉 https://www.compliancehub.ng/corporate-audit
+### First-Comment Strategy
+```text
+Read the full 10-tactic guide on the 5 Boardroom CAC Governance Questions: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
 ```
 
 ---
 
-## 2. Twitter / X Thread (10-Tweet Educational Breakdown)
+## 2. X / Twitter (High-Engagement Thread & Standalone)
 
+### 7-Tweet Viral Thread
 ```text
-1/10
-Why are established Nigerian corporations generating billions in revenue suddenly facing frozen bank credit lines and personal director fines under CAMA 2020? The Secretarial Void in the boardroom and how to fix it 🧵👇
+1/7 Your company employs 400 staff, pays ₦200M in taxes, and just got an ₦800M bank facility approved on Friday.
 
-2/10
-The ₦800M Shock:
-You approve an ₦800M working capital facility. The credit committee approves it. But 24 hours later, the bank halts the transaction. Why? A routine API query to the CAC portal flagged your company as "INACTIVE".
+On Monday morning, the bank freezes the drawdown.
 
-3/10
-The Secretarial Void:
-Most corporate boards assume their annual legal retainer protects them. But between boardroom resolutions and the CAC CRP portal lies a black box of delayed filings, unaddressed queries, and accumulating late penalties.
+Why? Your CAC status quietly flipped to "INACTIVE."
 
-4/10
-Question 1: What is our exact live status on CAC today?
-Under CAMA 2020, companies with 2 consecutive years of unfiled annual returns are struck to "INACTIVE". Banks monitor this via automated feeds and freeze operating accounts.
+Here are the 5 Boardroom Questions every Nigerian Chairman must ask: 🧵👇
 
-5/10
-Question 2: Does our CAC director register match our boardroom?
-Section 321 mandates notice of director appointments or resignations within 14 calendar days. Delays trigger daily compounding penalties that attach personally to every director.
+2/7 Question 1: "What is our exact live status on the CAC public search portal today?"
 
-6/10
-Question 3: Have we certified our Persons with Significant Control (PSC)?
-Under Section 119, any shareholder holding 5%+ equity or voting control must be filed with CAC. Failure to register PSCs carries statutory fines up to ₦5,000,000.
+Two unfiled annual returns—or an unresolved portal query—trigger an INACTIVE flag. Commercial banks running CBN-mandated KYC sweeps freeze credit lines automatically.
 
-7/10
-Question 4: Are all issued shares free of the "Unissued Capital" trap?
-Section 124 abolished "Authorized Share Capital". Companies still carrying unissued shares cannot alter capital, issue debentures, or file new corporate mortgages.
+3/7 Question 2: "Are our registered directors on CAC 100% identical to our boardroom roster?"
 
-8/10
-Question 5: Do we have continuous monitoring or periodic paper checks?
-Treating corporate compliance as an annual paper visit is dead. Regulators and banks use live digital registries. Your governance must be continuous and automated.
+Under CAMA 2020 Section 321, Form CAC 7A must be filed within 14 calendar days. Late penalties attach personally and severally to directors.
 
-9/10
-The Boardroom Scorecard:
-ComplianceHub connects your boardroom directly to the CAC CRP portal:
-• 24/7 live status monitoring
-• Automated annual returns filing
-• Instant Certified True Copy (CTC) repository
+4/7 Question 3: "Have we officially certified our Persons with Significant Control?"
 
-10/10
-Protect your fiduciaries and keep your credit lines liquid.
-Run the free 5-minute Boardroom Corporate Audit Scorecard today:
-👉 https://www.compliancehub.ng/corporate-audit
+Under Section 119, every 5%+ equity or voting holder must be disclosed down to the natural person level. Non-compliance carries fines up to ₦5,000,000.
+
+5/7 Question 4: "Are all issued shares fully paid and Form CAC 2A/3 filings current?"
+
+Under Section 124, unissued share capital blocks new bank debentures, while outdated Form CAC 3 addresses stall official statutory notices.
+
+6/7 Question 5: "Are we relying on annual paper folders or continuous telemetry?"
+
+ComplianceHub (/corporate-audit & /modules/cac-governance) monitors CAC CRP status 24/7 and automates Form CAC 7A, 2A, 3, and PSC filings.
+
+7/7 Protect your directorship and your company's borrowing power before your next board meeting.
+
+Read the complete 10-tactic governance guide: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
+```
+
+### Standalone Tweet (<280 Characters)
+```text
+Don't let an "INACTIVE" CAC status or unfiled Form CAC 7A freeze your bank credit lines. Table these 5 boardroom questions before your next meeting: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
 ```
 
 ---
 
-## 3. High-Converting Visual Carousel (8-Slide Framework)
+## 3. Facebook (Executive & Corporate Governance Community)
 
-### Slide 1: Cover Slide (High-Impact Provocation)
-* **Visual**: Deep obsidian background (`#0B0F19`) with sharp emerald green (`#0D5C3A`) and electric cyan (`#0089C1`) accents. Dropa / Space Grotesk typography.
-* **Header Tag**: `BOARDROOM GOVERNANCE BRIEFING · SPRINT 09`
-* **Title**: The 5 Boardroom Audit Questions
-* **Subtitle**: What Every Chairman and Managing Director Must Ask About Corporate Registry Standing Under CAMA 2020.
-* **Footer**: `ComplianceHub.ng · Corporate Affairs Commission Statutory Governance`
+### Conversational Narrative Post
+```text
+Picture Monday morning inside the Ikoyi boardroom of Crestview Holdings Nigeria Limited:
 
-### Slide 2: The Core Problem (The Secretarial Black Box)
-* **Visual**: Clean split-screen comparison: On left, a confident boardroom passing resolutions; on right, an ominous red CRP portal screen showing unaddressed queries and mounting daily penalties.
-* **Headline**: The Dangerous Secretarial Void
-* **Key Points**:
-  * Board passes resolutions; minutes are signed and filed in binders.
-  * External clerk submits filings, but encounters portal queries that sit unanswered for months.
-  * Late penalties compound daily against the company and individual directors.
-  * Commercial banks detect the default via automated CBN compliance checks.
+Chief Raymond, the Board Chairman, and Mr. Bello, the Managing Director, are preparing to draw down an approved ₦800 million bank facility to clear Apapa Port letters of credit. They employ 400 staff and pay ₦200 million in corporate tax, so they assume their external secretarial retainer has every filing covered.
 
-### Slide 3: Question 1 — The Live Status Test
-* **Visual**: Status badge comparison card showing `ACTIVE` (Emerald) vs `INACTIVE` (Crimson) vs `DELISTED` (Black).
-* **Headline**: Question 1: What Is Our Live Status on the CAC Portal Today?
-* **Core Takeaways**:
-  * Status isn't what's on paper—it's what appears on the live public search portal.
-  * 2 consecutive years of unfiled returns = automatic "INACTIVE" status.
-  * Commercial banks automatically restrict credit lines when status flips to "INACTIVE".
+At 11:30 AM, the bank freezes the facility.
 
-### Slide 4: Question 2 — The Director Synchronization Test
-* **Visual**: Flow diagram showing the 14-day statutory countdown clock under CAMA 2020 §321.
-* **Headline**: Question 2: Does Our Registered Board Match Reality?
-* **Core Takeaways**:
-  * Notice of director changes must reach CAC within 14 calendar days.
-  * Unfiled appointments leave corporate acts open to legal challenge.
-  * Fines for non-filing attach **personally and severally** to each individual director.
+An automated CBN-mandated KYC sweep against the Corporate Affairs Commission (CAC) portal flagged Crestview Holdings as "INACTIVE" due to two unfiled annual returns, an unaddressed 2024 balance sheet query, and an unfiled Form CAC 7A for two international directors appointed eight months earlier.
 
-### Slide 5: Question 3 — The PSC Beneficial Ownership Test
-* **Visual**: Network diagram displaying ultimate beneficial owners connecting to natural persons with verified QR-code registration tokens.
-* **Headline**: Question 3: Are Persons with Significant Control (PSC) Certified?
-* **Core Takeaways**:
-  * 5%+ equity, voting rights, or control must be disclosed down to natural persons.
-  * Strict 7-day internal notice and 30-day CAC filing deadline.
-  * Statutory fines up to ₦5,000,000 for non-disclosure under CAMA §119.
+Under CAMA 2020, secretarial latency is no longer a minor clerical delay:
+- Section 321 requires Form CAC 7A director changes within 14 calendar days, with daily penalties attaching personally to directors.
+- Section 119 mandates Person with Significant Control (PSC) disclosures for 5%+ holders, carrying fines up to ₦5,000,000.
+- Section 124 blocks new bank debentures if unissued shares remain on Form CAC 2A.
 
-### Slide 6: Question 4 — The Capital Cleanliness Test
-* **Visual**: Visual representation of abolished "Authorized Capital" replaced by "Issued Capital" with electronic FIRS stamp duty seals.
-* **Headline**: Question 4: Are We Free of Unissued Share Capital?
-* **Core Takeaways**:
-  * Section 124 abolished authorized capital; all shares must be fully issued.
-  * Unissued shares block subsequent corporate filings and debenture registrations.
-  * FIRS 0.75% stamp duty must be fully reconciled on TaxPro-Max before CAC acceptance.
+With ComplianceHub Corporate Governance Suite (`/corporate-audit` and `/modules/cac-governance`), boards replace manual paper folders with 24/7 live CAC registry monitoring, automated Form CAC 7A/2A/3 filings, and instant Certified True Copy retrieval.
 
-### Slide 7: The Boardroom Corporate Standing Scorecard
-* **Visual**: Clean 5-point audit checklist card with glowing green verification icons.
-* **Headline**: The Boardroom Governance Scorecard
-* **5 Checks**:
-  * 1️⃣ Live Registry Status: Verified ACTIVE within 48 hours.
-  * 2️⃣ Annual Returns: Immediate preceding year filed and certified.
-  * 3️⃣ Board Composition: 100% synchronized with Form CAC 7A.
-  * 4️⃣ PSC Disclosure: Registered with official QR-coded token.
-  * 5️⃣ Share Capital: Zero unissued shares; stamp duty reconciled.
+Read our full 10-tactic guide for Board Chairmen and Company Secretaries: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
 
-### Slide 8: Call to Action (The Executive Step)
-* **Visual**: High-contrast card with emerald gradient border and clean CTA button graphic.
-* **Headline**: Audit Your Board's Regulatory Standing Today
-* **CTA Block**:
-  * Run the free 5-minute Boardroom Corporate Audit.
-  * Identify unfiled directorship changes, PSC gaps, and annual return arrears before commercial banks flag your credit lines.
-* **URL**: `https://www.compliancehub.ng/corporate-audit`
-* **Author Tag**: Prepared by @Ifeanyi Felix · Head of Corporate Governance & Secretarial Technology, ComplianceHub.ng
+Directors & General Counsel: How often does your board verify your live CAC CRP standing before approving major credit facilities?
+```
+
+---
+
+## 4. Meta Ecosystem (Instagram & Threads)
+
+### Instagram Caption
+```text
+₦800M bank facility approved on Friday. Frozen on Monday morning. 🏛️📉
+
+If your boardroom still relies on paper folders and annual secretarial retainers without live CAC registry telemetry, a single unfiled Form CAC 7A or unresolved annual return query can flag your company "INACTIVE" overnight.
+
+Here is what changes with ComplianceHub Corporate Governance Suite (@compliancehub.ng):
+✅ 24/7 live CAC CRP status monitoring (/corporate-audit)
+✅ Automated 14-day Form CAC 7A, Form CAC 2A & Form CAC 3 filings (/modules/cac-governance)
+✅ Verified Section 119 PSC beneficial ownership registers
+✅ Instant bank KYC & credit-readiness protection
+
+Audit your corporate registry standing in 5 minutes at https://www.compliancehub.ng.
+
+Read the complete 10-tactic boardroom governance guide: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
+
+#ComplianceHubNG #CorporateGovernanceNigeria #CAMA2020 #CACNigeria #BoardroomLeadership #CompanySecretary #LagosBusiness
+```
+
+### Threads Post (<500 Characters)
+```text
+Paying a secretarial retainer doesn't protect your company if your CAC status quietly flips to "INACTIVE" and freezes your bank credit lines.
+
+ComplianceHub (/corporate-audit & /modules/cac-governance) monitors live CAC CRP standing, automates 14-day Form CAC 7A/2A/3 filings, and certifies Section 119 PSC disclosures.
+
+Full 10-tactic boardroom guide: https://www.compliancehub.ng/blog/five-boardroom-cac-governance-questions-10-fixes
+```

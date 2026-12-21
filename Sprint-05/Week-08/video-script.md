@@ -1,122 +1,113 @@
 # 🎬 Video Script: "The Proprietor's Executive Cockpit"
 
 * **Sprint & Week**: Sprint 05 (K-12 Admin) · Week 08 (Authority & Community)
-* **Topic**: The Proprietor's Executive Cockpit: Real-time multi-campus academic analytics, teacher grading progress, and fee collection audits on a single screen
+* **Topic**: The Proprietor's Executive Cockpit: Real-time multi-campus academic analytics, teacher Continuous Assessment (CA) grading progress, and tuition fee audits on a single screen
 * **Format**: Dual-Track Talking Head (TH) cut with Drama Skit (DRAMA)
-* **Target Runtime**: ~4:15 (~635 spoken words at 140 WPM)
-* **Cast**: Host (@Ifeanyi Felix), Dr. (Mrs.) Alabi (Director of Schools, Crown Heights International), Mr. Okon (Academic Dean), Mr. Adeleke (Chief Bursar)
+* **Target Runtime**: ~4:20 (~625 spoken words at 140 WPM)
+* **Cast**: Host (@Ifeanyi Felix), Dr. (Mrs.) Alabi (Director of Schools, Crown Heights International Schools), Mr. Okon (Academic Dean), Mr. Adeleke (Chief Bursar)
 * **Brand in the Skit**: Crown Heights International Schools (Campuses in Lekki, Ikeja, and Abuja)
-* **Product Pitched**: **ResultsPro Executive Cockpit & Multi-Campus Analytics Dashboard** (`https://www.resultspro.ng/schoolhub`, `https://www.resultspro.ng/solutions`)
+* **Product Pitched**: **ResultsPro K-12 Suite & SchoolHub** (`/schoolhub`, `/classroompro`, `/admin/inbox`, `https://www.resultspro.ng/solutions`)
 
 ---
 
 ## Technical & Casting Notes
-* **Visual Style**: High-level executive institutional oversight. Paneled boardroom, floor-to-ceiling windows overlooking Lagos Lagoon. A massive digital interactive wall display glowing with real-time multi-campus educational telemetry: attendance gauges, live teacher grading progress rings, and continuous tuition settlement streams.
+* **Visual Style**: High-contrast executive institutional realism. Clean studio set for Host with floating multi-campus telemetry rings; intercut with Crown Heights' mahogany boardroom in Lagos and bustling campus corridors in Lekki, Ikeja, and Abuja.
 * **Casting**:
-  * **Host (@Ifeanyi Felix)**: Visionary educational institutional governance strategist. Charcoal suit, deep royal blue tie, sharp, authoritative delivery.
-  * **Dr. (Mrs.) Alabi**: 52-year-old school founder, commanding and confident, managing a multi-billion Naira educational empire from an iPad.
-  * **Mr. Okon**: 40-year-old academic dean, displaying live teacher grading completion heatmaps.
-  * **Mr. Adeleke**: 50-year-old seasoned bursar, smiling as real-time fee collection graphs update automatically.
-* **Sound Design**: Gentle orchestral strings, low electronic telemetry pulses, crisp touchscreen interactions, celebratory boardroom chime.
+  * **Host (@Ifeanyi Felix)**: Head of Institutional Governance at ResultsPro.ng. Charcoal suit, deep royal blue tie, calm and authoritative delivery.
+  * **Dr. (Mrs.) Alabi**: 52-year-old Director of Schools, commanding and meticulous, overseeing 1,500 students across three cities.
+  * **Mr. Okon**: 40-year-old Academic Dean, juggling multi-campus teacher CA submissions.
+  * **Mr. Adeleke**: 50-year-old Chief Bursar, reconciling termly tuition across three branch bank accounts.
+* **Sound Design**: Crisp orchestral pulse under TH segments. Busy school bell and WhatsApp notification pings during the Crash. Tape rewind whoosh into Scene 3, followed by a clean digital chime when the Executive Cockpit syncs.
 
 ---
 
 ## Dual-Track Master Production Script
 
-### [0:00 – 0:25] Cold Open: The Blind Pilot (TH)
-**[VISUAL]**: IFEANYI standing center-frame. On the screen behind him, an airplane cockpit with all its navigation dials and screens completely blacked out. A pilot is trying to fly through storm clouds while making frantic phone calls.
+### [0:00 – 0:30] Cold Open: The Blind Pilot (TH)
+**[VISUAL]**: IFEANYI standing center-frame. Behind him, a commercial jet cockpit has every altitude, airspeed, and fuel gauge blacked out while the pilot frantically dials a mobile phone.
 
 **IFEANYI (Host)**:
-"Imagine flying a commercial jetliner at thirty thousand feet with all your dashboard instruments switched off.
-You can’t see your airspeed. You can’t see your fuel reserves. You don’t know your altitude.
-That sounds insane, doesn't it?
-Yet that is exactly how most school proprietors manage multi-campus private school networks.
-You have 1,500 students across three different cities.
-Are your teachers in Abuja completing their Continuous Assessment marks on schedule?
-Which class arm in Lekki is falling behind in Cambridge Mathematics?
-How many millions in termly tuition are still uncollected in Ikeja?
-If finding the answer requires three days of phone calls, WhatsApp messages, and conflicting spreadsheets... you are flying blind.
-Today, we show you how top education leaders govern their schools using the ResultsPro Executive Cockpit."
+"Imagine flying a commercial jetliner at thirty thousand feet with every cockpit instrument switched off. You cannot see your airspeed, your fuel reserves, or your altitude. Sounds reckless, right? Yet that is how most school proprietors run multi-campus networks. You manage fifteen hundred students across three cities, but can you tell right now which teachers in Abuja are behind on Continuous Assessment marks, or how much tuition remains uncollected in Ikeja? If finding out takes three days of phone calls and conflicting spreadsheets, you are flying blind. Today, we show you how leading school directors govern from the ResultsPro Executive Cockpit."
 
 ---
 
-### [0:26 – 1:10] Skit Scene 1: The Monday Morning Boardroom Query (DRAMA)
-**[SCENE START: CROWN HEIGHTS BOARDROOM - MONDAY 9:00 AM]**
-DR. (MRS.) ALABI sits at the head of a mahogany boardroom table holding a fresh cup of tea. MR. OKON (Academic Dean) and MR. ADELEKE (Chief Bursar) sit across with their laptops.
+### [0:30 – 1:15] Scene 1: The High (DRAMA)
+**[VISUAL]**: Crown Heights International Schools boardroom, Lekki. Monday, 9:00 AM. DR. (MRS.) ALABI reviews admission brochures with MR. OKON and MR. ADELEKE. Enrollment is surging.
 
 **DR. (MRS.) ALABI**:
-"Gentlemen, Speech Day is two weeks away. Last term, we discovered at the eleventh hour that Year 9 Science in Abuja was two weeks behind on Continuous Assessment scores. What is our status across all three campuses today?"
+"Gentlemen, our third campus in Abuja just crossed four hundred and fifty students, bringing our group enrollment to fifteen hundred. Parents love our Cambridge and WAEC track record, and Speech Day is two weeks away."
 
 **MR. OKON**:
-*(Swipes his iPad, casting his screen to the master wall monitor)*
-"Dr. Alabi, here is the live Academic Progress Heatmap on ResultsPro SchoolHub. Across all 85 teachers:
-Lekki campus is at **94.2% Continuous Assessment completion**.
-Ikeja is at **91.8%**.
-Abuja is at **88.5%**—with only two junior teachers in Humanities pending Week 8 quiz submissions. The system has already sent them automated reminders."
-
-**DR. (MRS.) ALABI**:
-*(Looking at the glowing green rings on screen)*
-"Real-time completion across all three cities? In three seconds?"
-
----
-
-### [1:11 – 1:55] Diagnostic: The 3 Governance Blind Spots (TH)
-**[VISUAL]**: IFEANYI walks beside an infographic highlighting the 3 operational blind spots of decentralized school administration.
-
-**IFEANYI (Host)**:
-"When an educational network expands beyond a single campus, proprietors face three systemic blind spots:
-**1. The Teacher Grading Lag:** You don't know a teacher has failed to grade assessments until 48 hours before report cards are due.
-**2. The Cross-Campus Academic Variance:** Campus A awards 45% distinctions in Science; Campus B awards only 12%. Because you lack centralized performance analytics, curriculum delivery disparities go undetected for years.
-**3. The Cash Flow Disconnect:** The bursar reports 'fees are coming in,' but executive management cannot see exact collection velocity, outstanding arrears, or projected payroll deficits in real time."
-
----
-
-### [1:56 – 2:40] Skit Scene 2: The Real-Time Bursary Audit (DRAMA)
-**[SCENE START: CROWN HEIGHTS BOARDROOM - CONTINUED]**
-MR. ADELEKE taps his tablet, switching the wall monitor to the Financial Governance Cockpit.
+"Admissions are strong across all three branches, ma. Every class arm in Lekki and Ikeja is at full capacity for Term Two, and our parent satisfaction scores are at an all-time high."
 
 **MR. ADELEKE**:
-"And looking at our Bursary Telemetry, ma:
-Term 2 expected tuition across all three branches is **₦1,380,000,000**.
-As of 9:05 AM today, **₦1,294,000,000 has settled directly into our bank accounts** via automated student virtual accounts—a **93.8% collection velocity**.
-Here is the exact live aging analysis of the remaining ₦86 Million in arrears, broken down by class arm. Automated WhatsApp reminder sequences are already scheduled for Wednesday."
+"And with our new boarding wing open, expected tuition across the network has reached one point three eight billion naira this term. It is our biggest financial quarter in twelve years."
 
 **DR. (MRS.) ALABI**:
-*(Smiles, leaning back in her chair)*
-"Ten years ago, Mr. Adeleke, we would have spent three weeks digging through paper bank statements and fighting with class rosters just to get half of this data. Today, I can run our entire educational group from my iPad while having breakfast."
+"Wonderful growth. Now give me the exact academic and financial picture across every campus before the board meets at noon."
 
 ---
 
-### [2:41 – 3:35] Framework: The 3 Gauges of the Executive Cockpit (TH)
-**[VISUAL]**: Animated breakdown of the three executive dashboard modules.
+### [1:15 – 2:20] Scene 2: The Crash (DRAMA)
+**[VISUAL]**: Clock jumps to 11:45 AM. MR. OKON's desk is covered in printed mark sheets. MR. ADELEKE is scrolling through three WhatsApp groups and bank PDFs.
+
+**MR. OKON**:
+"Ma, Abuja has not sent their Week Eight Excel sheets yet. Year Nine Science is missing forty-two Continuous Assessment scores, and two humanities teachers are not answering calls. I cannot verify report card readiness before Friday."
+
+**MR. ADELEKE**:
+"And on tuition, ma, Lekki sent a spreadsheet showing eighty million in arrears, while Ikeja's bursar has forty-five unverified bank transfers sitting in a WhatsApp chat since Wednesday."
+
+**DR. (MRS.) ALABI**:
+"So Speech Day is fourteen days away, parents are expecting finalized report cards, and neither of you can tell me our real grading completion across all three campuses or our true cash position?"
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Manual Multi-Campus Network)*: Proprietors waiting seventy-two hours for branch Excel sheets, discovering ungraded CA scripts 48 hours before report cards, and chasing unverified teller transfers across WhatsApp.
+* *RIGHT (ResultsPro Executive Cockpit)*: Dr. Alabi opens `/schoolhub` on her tablet. Live teacher grading rings across Lekki, Ikeja, and Abuja update in real time alongside automated student virtual account settlements.
+
+**[SFX]**: Heavy static drop and paper shuffle on the left; crisp telemetry confirmation tone on the right.
+
+---
+
+### [2:20 – 3:05] TH Segment: The Operational Economics of Blind Governance (TH)
+**[VISUAL]**: IFEANYI walks beside an executive governance board displaying three operational metrics.
 
 **IFEANYI (Host)**:
-"The ResultsPro Executive Cockpit delivers institutional command across three critical gauges:
-**Gauge 1: The Academic Velocity Heatmap.**
-Real-time tracking of teacher grading progress, attendance fidelity, and curriculum milestones across all classes and campuses.
-**Gauge 2: The Cross-Campus Standardized Matrix.**
-Instant comparative analytics benchmarking student academic performance across branches against national and international curricula (WAEC, Cambridge, IB).
-**Gauge 3: The Continuous Bursary Audit.**
-Live fee collection tracking, aging arrears analysis, and automated financial gating—giving proprietors total fiscal sovereignty."
+"When a school group expands beyond one gate, manual oversight breaks down in three costly ways. First, grading lag: across five hundred students taking ten subjects, manual Continuous Assessment compilation burns over two hundred and fifty teacher hours per term, hiding delays until forty-eight hours before results day. Second, cross-campus variance: one branch awards forty-five percent science distinctions while another drops to twelve percent, and leadership notices too late. Third, bursary blind spots: unverified bank transfers consume fifteen hours a week per campus while millions in tuition arrears sit uncollected. You do not need more WhatsApp groups. You need unified institutional telemetry."
 
 ---
 
-### [3:36 – 4:15] Call to Action (TH)
-**[VISUAL]**: IFEANYI holding tablet showing ResultsPro Executive Cockpit.
+### [3:05 – 3:50] Scene 3: The Rewind (DRAMA)
+**[SFX]**: Tape rewind whoosh. Clock resets to Monday, 9:05 AM.
+
+**[VISUAL]**: Crown Heights boardroom. MR. OKON casts `/schoolhub` and `/classroompro` to the wall screen. MR. ADELEKE opens the live bursary ledger.
+
+**MR. OKON**:
+"Dr. Alabi, here is the live Academic Velocity Heatmap on ResultsPro SchoolHub. Across eighty-five teachers, Lekki is at ninety-four percent Continuous Assessment completion, Ikeja is at ninety-one percent, and Abuja is at eighty-eight percent. Only two humanities teachers are pending, and automated alerts are already in their `/admin/inbox`."
+
+**MR. ADELEKE**:
+"And our live bursary audit shows one point two nine billion naira already settled via student virtual accounts—ninety-three point eight percent collection velocity, with the exact eighty-six million arrears aged by class arm."
+
+**DR. (MRS.) ALABI**:
+"All three cities, verified in thirty seconds. No waiting three days for branch spreadsheets, and no guessing which teacher is behind. Now we can focus on teaching quality and student outcomes."
+
+---
+
+### [3:50 – 4:25] TH Close: The Infrastructure Mandate (TH)
+**[VISUAL]**: IFEANYI returns center-frame beside the ResultsPro K-12 Suite interface with on-screen feature bullets:
+* `• Live Multi-Campus Teacher CA Grading Heatmaps (/classroompro)`
+* `• Automated Student Virtual Accounts & Tuition Audits (/schoolhub)`
+* `• Centralized Principal & Parent Escalation Inbox (/admin/inbox)`
+* `• resultspro.ng/solutions`
 
 **IFEANYI (Host)**:
-"Stop managing your multi-campus educational institution on blind faith, phone calls, and late-night spreadsheets.
-Take full command of your academic excellence and financial governance with the **ResultsPro Executive Cockpit**.
-Real-time teacher tracking, multi-campus standardization, and automated bursary audits on a single pane of glass.
-Visit **resultspro.ng/schoolhub** to schedule your executive consultation today."
+"Great schools do not scale on late-night spreadsheets, scattered WhatsApp groups, and frantic branch phone calls. Deploy **ResultsPro K-12 Suite and SchoolHub** to unify teacher Continuous Assessment tracking, cross-campus academic benchmarking, and real-time virtual-account tuition audits on one executive cockpit. Eliminate manual grading bottlenecks, resolve parent fee inquiries in seconds, and give your leadership team total institutional visibility across every campus before Speech Day arrives. Visit **resultspro.ng/solutions** to schedule your executive walkthrough today and take command of every campus."
 
-**[GRAPHIC: ResultsPro Logo · "The Proprietor's Executive Cockpit" · www.resultspro.ng/schoolhub · info@resultspro.ng]**
+**[GRAPHIC: ResultsPro Logo · "The Proprietor's Executive Cockpit" · www.resultspro.ng/solutions · ResultsPro Educational Support]**
 
 ---
 
-## 60-Second Short Cutdown (TikTok / Reels / Shorts)
-
-* **[0:00 - 0:12] Hook**: "Managing a multi-campus school without a real-time dashboard is like flying a jetliner with all the cockpit instruments blacked out."
-* **[0:13 - 0:26] Scene**: Dr. Alabi views live multi-campus grading heatmaps and bursary collection metrics on the boardroom wall monitor.
-* **[0:27 - 0:45] Payoff**: "With the ResultsPro Executive Cockpit, proprietors see real-time teacher grading progress, cross-campus academic standards, and fee collections across all branches in seconds."
-* **[0:46 - 0:60] CTA**: "Take command of your school network. Visit resultspro.ng/schoolhub."
+## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
+* **0:00 - 0:10 (Hook)**: "Running a multi-campus school without a live dashboard is like flying a jetliner with every cockpit gauge switched off."
+* **0:10 - 0:25 (The Skit)**: Academic Dean and Bursar scrambling over missing Abuja Excel sheets and 45 unverified WhatsApp bank transfers—until the rewind opens ResultsPro SchoolHub in 30 seconds.
+* **0:25 - 0:45 (The Economics)**: Host: "Manual grading burns 250+ teacher hours a term and unverified transfers waste 15 hours a week. The Executive Cockpit tracks CA completion, cross-campus scores, and virtual account tuition live."
+* **0:45 - 0:60 (Product CTA)**: "Stop flying blind across your campuses. Deploy ResultsPro SchoolHub at resultspro.ng/solutions."

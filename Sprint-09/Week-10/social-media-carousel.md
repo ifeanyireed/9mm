@@ -1,210 +1,167 @@
 # 📱 Social Media & Carousel Pack: The Share Allotment vs. Transfer Trap
 
-* **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs Transfer Pitfalls)
-* **Theme**: 3 Expensive Mistakes Nigerian Companies Make When Increasing Share Capital (The Share Allotment vs. Transfer Trap)
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Core Call to Action**: Run the Corporate Compliance & Equity Audit: `https://www.compliancehub.ng/corporate-audit`
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
-* **Target Audience**: SME Founders, Managing Directors, In-House General Counsel, Company Secretaries, Chief Financial Officers (`ch-group-a`, `ch-group-b`)
+* **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs. Transfer Pitfalls)
+* **Theme**: Avoiding Form CAC 2B vs. Form CAC 2A Conflation, FIRS 0.75% Nominal Stamp Duty Overpayments, and the 30-Day Section 119 PSC Penalty Cliff
+* **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)
+* **Call to Action**: Direct traffic to `https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes` and `https://www.compliancehub.ng/modules/cac-governance`
+* **Target Audience**: Managing Directors, Company Secretaries, Chief Financial Officers, In-House General Counsel, Founders
 
 ---
 
-## 1. LinkedIn (Corporate Governance & Institutional Strategy)
+## 1. LinkedIn (Corporate Governance & Executive Leadership)
 
 ### Long-Form Thought Leadership Post
 ```text
-A growing Nigerian logistics company raised ₦50M from an angel syndicate last month.
+A growing Lagos company closed a ₦50 million angel investment for 10% equity. The funds hit the corporate bank account for expansion.
 
-The founders agreed to allocate 10% equity to the new investors.
-Then their company secretary made a ₦374,000 blunder that delayed their bank facility for 6 weeks.
+Then one CAC portal filing froze their ₦200 million bank credit line and wasted ₦374,250 in non-refundable FIRS stamp duty.
 
-Here is what went wrong (and why Nigerian founders must understand the difference between Share Allotment and Share Transfer):
+Here are the three mistakes Nigerian companies make when increasing share capital:
 
-Mistake 1: Confusing an Allotment with a Transfer
-When you raise fresh capital for your business, you must execute a SHARE ALLOTMENT (Form CAC 2A). You are creating brand-new shares from your company's unissued capital pool. The ₦50M investment goes into the company's bank account for business operations.
-If you file a SHARE TRANSFER (Form CAC 2B), you are selling existing shares owned by a founder. The ₦50M legally belongs to the selling founder personally—the company balance sheet gets ZERO equity capital.
+1. Filing Form CAC 2B (Share Transfer) instead of Form CAC 2A (Share Allotment):
+A Share Transfer sells existing shares from a founder—the company balance sheet receives zero new equity capital. Raising fresh money for the company requires a primary Share Allotment on Form CAC 2A.
 
-Mistake 2: The FIRS Stamp Duty Overpayment
-Under the Stamp Duties Act, ad valorem stamp duty on share capital increases is 0.75%.
-BUT 0.75% OF WHAT?
-The secretary entered the full ₦50M valuation into the FIRS portal.
-FIRS assessed 0.75% of ₦50M = ₦375,000. The company paid it on Remita.
-In reality, to give 10% equity, the company only created 100,000 ordinary shares at ₦1.00 nominal value each, issued at a premium of ₦499 per share!
-The correct stamp duty was 0.75% on the NOMINAL increase (100,000 shares × ₦1.00 = ₦100,000).
-₦100,000 × 0.75% = ₦750!
-The remaining ₦49.9M was Share Premium under Section 145 of CAMA 2020—which is completely exempt from ad valorem stamp duty!
-The company overpaid FIRS by ₦374,250.
-And worse: CAC examiners rejected the filing because the EGM board resolution (₦100k nominal increase) did not reconcile with the FIRS stamp certificate (₦50M)!
+2. Paying 0.75% FIRS Stamp Duty on Investment Valuation instead of Nominal Capital:
+To issue 10% equity, the company created 100,000 new ordinary shares at ₦1.00 nominal value (₦100,000 nominal increase) with ₦49.9 million in Section 145 Share Premium. Under the Stamp Duties Act, 0.75% applies strictly to nominal capital—just ₦750. Paying 0.75% on ₦50 million (₦375,000) wastes ₦374,250 and fails CAC reconciliation.
 
-Mistake 3: Missing the 30-Day PSC Filing Cliff
-Under Section 119 of CAMA 2020, any allotment giving an investor 5% or more equity requires a mandatory Persons with Significant Control (PSC) filing within 30 days.
-If you submit Form CAC 2A without the PSC beneficial ownership notice, CRP 2.0 flags an immediate query. Miss the 30-day window, and daily compounding penalties hit both the company and every individual director.
+3. Missing the 30-Day Section 119 PSC Notice:
+Any allotment granting 5%+ equity or voting rights requires concurrent Persons with Significant Control (PSC) disclosure within 30 days—or daily compounding fines hit the company and directors.
 
-At ComplianceHub, we built an automated corporate governance rail that calculates exact FIRS stamp duties, separates nominal capital from share premium, and synchronizes the national PSC register in 72 hours.
+At ComplianceHub (/corporate-audit & /modules/cac-governance), we validate nominal vs. share premium splits, match TaxPro-Max stamp certificates, and clear Form CAC 2A allotments in 72 hours.
 
-Don't let an uncoordinated equity filing freeze your commercial bank accounts or delay your next investment round.
+Read the complete 10-step guide in the first comment below.
 
-Run an automated corporate diagnostic on your cap table today:
-👉 https://www.compliancehub.ng/corporate-audit
-
-#CorporateGovernance #CAMA2020 #CACNigeria #StartupsNigeria #NigerianBusiness #VentureCapital #ComplianceHub
+Managing Directors & Company Secretaries: Which error trips up Nigerian equity rounds most often—Form CAC 2B confusion, FIRS stamp duty miscalculations, or missing Section 119 PSC filings?
 ```
 
----
-
-## 2. X (Twitter) Thread: The Equity Restructuring Teardown
-
+### First-Comment Link
 ```text
-1/7 🚨 Raising money or bringing new partners into your Nigerian company? 
-Be extremely careful how you file your share capital on the CAC portal.
-Here is the ₦374,000 mistake founders make when increasing share capital 🧵👇
+Read the full 10-step guide here: https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
+Explore ComplianceHub CAC Governance: https://www.compliancehub.ng/modules/cac-governance
+```
 
-2/7 MISTAKE #1: Conflating Share Allotment vs Share Transfer.
-• Share Allotment (Form CAC 2A): You create NEW shares. The investment goes to the COMPANY's bank account for operations.
-• Share Transfer (Form CAC 2B): You sell EXISTING shares. The money goes to the SELLER personally.
-Confuse these two, and your company balance sheet gets zero equity!
+### Short Alternative
+```text
+Raised ₦50M for your Nigerian company, yet your CAC filing got queried and ₦374,250 vanished in excess FIRS stamp duty?
 
-3/7 MISTAKE #2: Overpaying FIRS Stamp Duty.
-Under Section 8 of the Stamp Duties Act, duty on share capital is 0.75%.
-Inexperienced secretaries enter the full investment valuation (e.g. ₦50M) into the tax portal and pay ₦375,000.
-WRONG.
+Learn how to separate Form CAC 2A from 2B and clear allotments in 72 hours: https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
+```
 
-4/7 Statutory stamp duty applies ONLY to the NOMINAL increase in capital.
-If you issue 100,000 shares at ₦1 nominal value at a premium of ₦499:
-Nominal capital is ₦100,000.
-0.75% of ₦100,000 = ₦750!
-The remaining ₦49.9M is Share Premium—completely EXEMPT from ad valorem stamp duty under CAMA 2020!
+### 8-Slide Carousel Outline (LinkedIn Document / PDF)
+* **Slide 1 (Cover)**:
+  * *Headline*: Avoid the Share Allotment vs. Transfer Trap
+  * *Subheadline*: How Nigerian companies prevent CAC queries and ₦374,250 FIRS stamp duty overpayments.
+  * *Visual*: Ikoyi boardroom dashboard showing `FORM CAC 2A: APPROVED`, `NOMINAL STAMP DUTY: ₦750`, and `SECTION 119 PSC: VERIFIED`.
+* **Slide 2 (Mistake 1 — Form CAC 2A vs. 2B)**:
+  * *Headline*: Share Allotment ≠ Share Transfer
+  * *Body*: Form CAC 2A creates new shares so investment funds enter the company. Form CAC 2B sells existing founder shares—leaving company capital unchanged.
+* **Slide 3 (Mistake 2 — Nominal vs. Share Premium)**:
+  * *Headline*: Separate Nominal Value from Section 145 Share Premium
+  * *Body*: Issuing 100,000 shares at ₦1.00 nominal value for ₦50M means only ₦100,000 is nominal capital; ₦49.9M is exempt Share Premium.
+* **Slide 4 (The ₦374,250 Stamp Duty Fix)**:
+  * *Headline*: Pay 0.75% Strictly on Nominal Capital
+  * *Body*: 0.75% on ₦100,000 nominal capital is ₦750—not ₦375,000 on the full ₦50M round.
+* **Slide 5 (Mistake 3 — Section 119 PSC Cliff)**:
+  * *Headline*: Pair Form CAC 2A with Section 119 PSC Filings
+  * *Body*: Any 5%+ shareholder requires a concurrent PSC beneficial ownership notice within 30 days under CAMA 2020.
+* **Slide 6 (Pre-Filing Diagnostics)**:
+  * *Headline*: Run `/corporate-audit` Before Remita Payment
+  * *Body*: Confirm active CAC standing, zero open annual return queries, and character-matched EGM resolutions before paying FIRS.
+* **Slide 7 (Bank Credit Release)**:
+  * *Headline*: Unlock Bank Facilities in 72 Hours
+  * *Body*: Deliver QR-coded CAC Status Reports and Form CAC 2A CTCs directly to bank compliance desks.
+* **Slide 8 (Action)**:
+  * *Headline*: Clear Share Allotments With Zero Queries
+  * *Body*: Read the 10-step guide at `https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes` and start at `https://www.compliancehub.ng/modules/cac-governance`.
 
-5/7 MISTAKE #3: The 30-Day PSC beneficial ownership trap.
-Under Section 119, any new shareholder getting 5%+ equity must be registered as a Person with Significant Control.
-Submit Form CAC 2A without PSC disclosure? Immediate query.
-Delay past 30 days? Daily default penalties begin compounding on directors.
+### Interactive Poll Concept
+* **Poll Question**: Which equity filing error causes the biggest delay during Nigerian capital raises?
+  * Option 1: Filing Form CAC 2B (Transfer) instead of 2A (Allotment)
+  * Option 2: Overpaying 0.75% FIRS stamp duty on share premium
+  * Option 3: Missing Section 119 PSC 5%+ disclosures
+  * Option 4: Unresolved prior-year annual return queries
 
-6/7 What happens when your filing is queried?
-• Commercial banks flag your profile under CBN AML rules.
-• Letter of credit drawdowns are frozen.
-• Institutional investors cannot verify ownership.
-What took 6 weeks of manual back-and-forth now takes 72 hours on @ComplianceHubNG.
+---
 
-7/7 Audit your company's equity cap table and registry standing for free before your next board meeting:
-👉 https://www.compliancehub.ng/corporate-audit
+## 2. X / Twitter (High-Engagement Thread & Standalone)
+
+### 7-Tweet Viral Thread
+```text
+1/7 Raising growth capital for your Nigerian company?
+
+One wrong CAC form can leave your balance sheet with zero new equity—and waste ₦374,250 in FIRS stamp duty.
+
+Here is how to avoid the Share Allotment vs. Transfer trap: 🧵👇
+
+2/7 Mistake 1: Conflating Form CAC 2A with Form CAC 2B.
+
+• Share Allotment (CAC 2A): Creates new shares; funds belong to the company.
+• Share Transfer (CAC 2B): Sells existing shares; funds belong to the seller personally.
+
+3/7 Mistake 2: Paying 0.75% FIRS stamp duty on the full investment round.
+
+If you issue 100,000 shares at ₦1.00 nominal value for ₦50M, your nominal increase is ₦100,000. The other ₦49.9M is Section 145 Share Premium—completely exempt.
+
+4/7 0.75% on ₦100,000 nominal capital = ₦750.
+
+Paying 0.75% on ₦50M = ₦375,000.
+
+That is a ₦374,250 overpayment—and CAC still rejects the filing because the TaxPro-Max certificate doesn't match the board resolution.
+
+5/7 Mistake 3: Skipping Section 119 PSC disclosures.
+
+Any investor acquiring 5%+ equity or voting rights must be filed on Form CAC-PSC01 within 30 days alongside Form CAC 2A, or daily default fines hit the company and directors.
+
+6/7 With ComplianceHub (/corporate-audit & /modules/cac-governance), teams validate nominal vs. premium splits, match FIRS certificates, and clear CAC allotments in 72 hours.
+
+7/7 Don't let a queried filing freeze your bank credit line.
+
+Read the complete 10-step guide: https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
+```
+
+### Standalone Tweet (<280 Characters)
+```text
+Raising capital in Nigeria? Don't file Form CAC 2B for a primary allotment or pay 0.75% FIRS stamp duty on share premium. Avoid the ₦374,250 trap and clear CAC in 72 hours: https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
 ```
 
 ---
 
-## 3. Carousel / Infographic Slide Deck (10 Slides)
+## 3. Facebook (Founder & Corporate Counsel Community)
 
-### Visual Style Guide
-* **Color Palette**: Deep Emerald Green (`#064E3B`), Sky Blue (`#0089C1`), Slate Gray (`#1E293B`), Pure White (`#FFFFFF`), Alert Coral (`#DC2626`).
-* **Typography**: Space Grotesk (Headers), Inter (Body), IBM Plex Mono (Form Numbers & Numbers).
-* **Format**: 1080x1350px (4:5 portrait for LinkedIn Document / Instagram Carousel).
+### Executive Post
+```text
+Why do Nigerian companies trigger CAC portal queries right after closing an investment round?
 
----
+Three avoidable mistakes:
+1. Filing Form CAC 2B (Share Transfer) instead of Form CAC 2A (Return of Allotment).
+2. Calculating 0.75% FIRS stamp duty on the full investment valuation instead of the nominal capital increase—wasting ₦374,250 on a ₦50M raise.
+3. Missing the 30-day Section 119 Persons with Significant Control (PSC) filing for 5%+ shareholders.
 
-### Slide 1: Hook / Cover Slide
-* **Visual**: Bold, sleek typography on deep emerald background with a glowing amber alert stamp: *"REGULATORY ALERT: CAMA 2020"*.
-* **Headline**: 3 Expensive Mistakes Nigerian Companies Make When Increasing Share Capital.
-* **Subhead**: (Why confusing Share Allotment with Share Transfer costs founders millions).
-* **Footer**: Swipe Left ➔ · ComplianceHub.ng
+Our latest ComplianceHub guide walks Managing Directors, CFOs, and Company Secretaries through 10 practical ways to structure share allotments cleanly and clear CAC approval in 72 hours.
 
----
-
-### Slide 2: The Core Problem
-* **Headline**: Raising capital is hard. Filing it shouldn't be dangerous.
-* **Content Box**:
-  * You just closed a ₦50M investment round or secured an asset credit line.
-  * Your board passes a resolution to issue equity.
-  * Your company secretary logs onto the CAC portal.
-  * Within 72 hours, your filing is QUERIED and your bank accounts are restricted.
-* **Callout**: 64% of post-incorporation share filings fail on the first attempt due to 3 specific traps.
+Read the full 10-step guide: https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
+Explore ComplianceHub CAC Governance: https://www.compliancehub.ng/modules/cac-governance
+```
 
 ---
 
-### Slide 3: Mistake #1 — Allotment vs. Transfer
-* **Headline**: Trapped in the Wrong Form.
-* **Comparison Matrix**:
-  * **Share Allotment (CAC 2A)**:
-    * Primary issuance of NEW shares.
-    * Expands registered capital.
-    * Funds go to the COMPANY account.
-  * **Share Transfer (CAC 2B)**:
-    * Secondary sale of EXISTING shares.
-    * Total company capital is unchanged.
-    * Funds go to the SELLER personally.
-* **Key Takeaway**: File Form CAC 2B by mistake, and your company balance sheet receives ₦0 in new equity!
+## 4. Instagram & Threads
 
----
+### Instagram Carousel / Reel Caption
+```text
+Closed a ₦50M investment round, yet your CAC filing got queried and ₦374,250 vanished in excess stamp duty? ⚠️📊
 
-### Slide 4: Mistake #2 — The Stamp Duty Overpayment
-* **Headline**: Paying 0.75% on the Wrong Number.
-* **Graphic**: Calculator icon with a red strike-through over ₦375,000.
-* **Content**:
-  * FIRS collects 0.75% ad valorem stamp duty on share capital increases.
-  * Many companies pay 0.75% on the **total investment valuation**.
-  * On a ₦50M round, they pay **₦375,000**.
-  * **The Law**: Stamp duty applies ONLY to the **nominal capital increase**!
+Before your company secretary logs into the CAC portal, check these three rules under CAMA 2020:
+✅ Use Form CAC 2A (Allotment) for fresh company capital—never Form CAC 2B (Transfer)
+✅ Pay 0.75% FIRS stamp duty ONLY on nominal capital (₦750 on ₦100k nominal shares), NOT on Section 145 Share Premium
+✅ Pair every 5%+ equity allotment with Section 119 PSC disclosure within 30 days
 
----
+Read the full 10-step guide at https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
 
-### Slide 5: The Math That Saves ₦374,000
-* **Headline**: Nominal Capital vs. Share Premium (Section 145).
-* **Breakdown Box**:
-  * 100,000 shares issued at ₦1.00 nominal value:
-    $$\text{Nominal Increase} = ₦100,000$$
-    $$\text{Stamp Duty at 0.75\%} = ₦750.00$$
-  * The remaining ₦49,900,000 goes to the **Share Premium Account**.
-  * Under CAMA 2020, Share Premium is **EXEMPT from ad valorem stamp duty**!
-* **Bottom Line**: The company should have paid ₦750, not ₦375,000!
+#ComplianceHubNG #CorporateGovernanceNigeria #CAMA2020 #CACNigeria #ShareAllotment #LagosBusiness #CompanySecretary
+```
 
----
-
-### Slide 6: The Query Trap
-* **Headline**: Why Overpaying Still Gets You Rejected.
-* **Visual**: Digital CAC query box with an official red warning tag.
-* **Query Notice**:
-  *"QUERY: FIRS Electronic Stamp Duty Certificate amount (₦50M) does not reconcile with Board Resolution nominal capital (₦100k)."*
-* **The Reality**: The CAC algorithmic validator rejects mismatched numbers. Reclaiming an overpayment from consolidated government revenue takes 12+ months!
-
----
-
-### Slide 7: Mistake #3 — The 30-Day PSC Time Bomb
-* **Headline**: Section 119: The Beneficial Ownership Mandate.
-* **Key Facts**:
-  * CAMA 2020 abolished anonymous corporate shareholding.
-  * Any shareholder acquiring 5% or more equity is a **Person with Significant Control (PSC)**.
-  * You must file Form CAC 2A **AND** the digital PSC notice within 30 days.
-  * Miss the 30-day window? Daily compounding penalties accrue against both the company and every individual director.
-
----
-
-### Slide 8: The Domino Effect on Banking
-* **Headline**: How an Equity Query Freezes Operations.
-* **Chain Reaction Diagram**:
-  1. CAC filing queried on CRP portal.
-  2. Company status blocked from downloading clean Status Report.
-  3. CBN automated regulatory sweep flags the corporate profile.
-  4. Commercial bank relationship managers freeze credit facility drawdowns.
-  5. ₦250M expansion project stalls.
-
----
-
-### Slide 9: The 4-Step Bulletproof Checklist
-* **Headline**: How to File Share Allotments in 72 Hours.
-* **Step 1**: Pass EGM resolution explicitly defining nominal value vs share premium.
-* **Step 2**: Generate FIRS e-Stamp duty strictly on the nominal capital increase.
-* **Step 3**: Concurrently prepare the Section 119 PSC beneficial ownership disclosure.
-* **Step 4**: Upload to CRP 2.0 within 14 days and retrieve your clean QR-coded Status Report.
-
----
-
-### Slide 10: Call to Action / ComplianceHub
-* **Headline**: Automate Your Equity Governance with ComplianceHub.
-* **Value Points**:
-  * Algorithmic FIRS stamp duty calculator (zero overpayments).
-  * Automated Section 119 PSC beneficial ownership filing.
-  * 72-hour zero-query guarantee on CRP 2.0.
-* **Call to Action**:
-  👉 **Run your free corporate equity & compliance audit now:**  
-  **compliancehub.ng/corporate-audit**
-* **Brand Lockup**: ComplianceHub.ng · Corporate Affairs Commission (CAC) Statutory Systems
+### Threads Post (<500 Characters)
+```text
+Raising ₦50M for your Nigerian company? Two rules save you ₦374,250 and 6 weeks of CAC delays: 1) File Form CAC 2A (Allotment), never 2B (Transfer). 2) Pay 0.75% FIRS stamp duty strictly on nominal capital—₦750 on ₦100k nominal shares, not ₦375,000 on the full round. Pair Section 119 PSC within 30 days. Full 10-step guide: https://www.compliancehub.ng/blog/share-capital-increase-allotment-vs-transfer-10-fixes
 ```

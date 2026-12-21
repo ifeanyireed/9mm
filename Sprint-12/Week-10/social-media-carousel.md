@@ -1,194 +1,182 @@
-# 📱 Social Media & Carousel Pack: Privacy Policy Pitfalls
+# 📱 Social Media & Carousel Pack: Sanitizing Copy-Pasted Startup Terms
 
-* **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 10 (MOFU Consideration: Privacy Policy Pitfalls & Legal Drafting Errors)
-* **Theme**: 3 Fatal Mistakes Tech Startups Make in Their Terms of Service and Privacy Policies (And How to Avoid ₦10M NDPC Fines)
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Core Call to Action**: Drive traffic to run the free Enterprise NDPA Privacy & Policy Audit: `https://www.compliancehub.ng/privacy-audit`
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
-* **Target Audience**: FinTech Founders, CTOs, VP of Engineering, General Counsel, Data Controllers of Major Importance (`ch-group-d`)
+* **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 10 (Privacy Policy Pitfalls & Legal Drafting Errors)
+* **Theme**: Why Copy-Pasted US Privacy Policies Violate NDPA 2023 (§§26, 40, 41, 48): 10 Ways to Sanitize Your Startup Terms
+* **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)
+* **Call to Action**: Direct traffic to the full blog post: `https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes` (`https://www.compliancehub.ng/modules/hubprivacy`)
+* **Target Audience**: FinTech CTOs, Startup Founders, General Counsel, Product Managers, Data Protection Officers
 
 ---
 
-## 1. LinkedIn (Enterprise Privacy & Tech Governance)
+## 1. LinkedIn (Engineering & Data Protection Leadership)
 
 ### Long-Form Thought Leadership Post
 ```text
-If you are a tech founder, CTO, or product manager in Nigeria, read this before your next app release:
+It is 2:00 AM in Lagos, your staging build is ready, and the app store form demands a live Privacy Policy URL.
 
-It’s 2:00 AM. Your staging build is tested and your payment webhooks are live.
-To submit your app to the Google Play Store and Apple App Store, you need a live Privacy Policy URL.
+So your team copies the Terms of Service and Privacy Policy from a Silicon Valley SaaS company, runs find-and-replace on the brand name, and pushes to production.
 
-So what does your team do?
-You copy the Terms of Service and Privacy Policy from a famous US tech company like Stripe or Airbnb, replace their brand name with yours, and paste it into production.
+To a user, five thousand words of US legalese looks impressive. To an examiner from the Nigeria Data Protection Commission (NDPC), it is written proof of non-compliance.
 
-To a casual user, it looks like standard legal boilerplate.
-To an examiner from the Nigeria Data Protection Commission (NDPC) or an accredited DPCO auditor, it is a smoking gun of non-compliance.
+Under the Nigeria Data Protection Act 2023 (NDPA 2023), copy-pasted foreign policies routinely create four statutory failures:
 
-Under the Nigeria Data Protection Act 2023 (NDPA 2023), operating with copy-pasted foreign legal policies exposes your startup to administrative fines of up to ₦10,000,000 or 2% of annual gross turnover.
+• Foreign Governing Law (Sections 41 & 48): Naming Delaware or California courts is void in Nigerian consumer contracts and signals unmapped cross-border data transfers.
+• Unlawful Bundled Consent (Section 26): Forcing users to accept marketing trackers and contact scraping in a single signup checkbox invalidates your lawful basis.
+• Missing Nigerian DPO & Breach Protocol (Sections 32 & 40): Omitting a local DPO email and a 72-hour breach notification commitment triggers immediate audit queries.
+• Zero DSAR Redress (Sections 34–38): Leaving users with no programmatic way to request data erasure or lodge complaints with the NDPC exposes startups to ₦10,000,000 or 2% annual turnover fines.
 
-Here are the 3 fatal drafting mistakes that trigger NDPC enforcement inquiries:
+Leading Nigerian startups are sanitizing their legal stack with ComplianceHub HubPrivacy (/modules/hubprivacy & /onboarding?module=hubprivacy):
 
-1. The "Silicon Valley Jurisdiction" Trap
-Foreign templates inevitably declare that all disputes are governed by the laws of California, Delaware, or England & Wales. In Nigeria, such clauses are void against public policy when applied to consumer contracts. Worse, under Sections 41–43 of the NDPA 2023, they signal to regulators that your platform is unlawfully transferring Nigerian citizens' telemetry abroad without verified statutory safeguards.
+• Automated NDPA 2023 policy scanning to strip foreign jurisdiction clauses
+• Unbundled Section 25 Contractual Necessity vs. Section 26 marketing consent toggles
+• Programmatic Section 34 DSAR erasure webhooks & 72-hour breach workflows
+• Turnkey Nigerian DPO & March 15th DPCO audit readiness
 
-2. Unlawful Bundled Consent (Section 26 Violation)
-Standard US templates use catch-all sentences like: "By using our app, you agree to our terms and the sharing of your data with advertising partners." Under Section 26 of the NDPA 2023, consent must be granular, specific, and freely given. Core service functionality (Contractual Necessity) cannot be held hostage to promotional marketing or third-party advertising SDKs. Single blanket checkboxes make your consent legally void.
+Read our complete 10-fix guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
 
-3. The Missing Nigerian Redress & DPO Disclosure
-Sections 27, 32, and 48 require digital platforms to publish the direct verified email of a designated Nigerian Data Protection Officer (DPO), establish transparent Data Subject Access Request (DSAR) erasure protocols, and inform users of their statutory right to lodge complaints directly with the NDPC.
-
-Operating with defective terms does not just attract regulatory fines—it paralyzes institutional venture capital due diligence.
-
-At ComplianceHub, we’ve built the modern privacy operating system for African tech:
-• Automated NDPA Privacy Policy Scanner to detect non-compliant clauses
-• Dynamic, engineer-friendly Terms generators tailored to your tech stack
-• Automated user erasure & DSAR APIs built directly into your settings
-• Accredited DPCO annual audit filings submitted before the March 15 deadline
-
-Don't let copy-pasted boilerplate sink your venture funding.
-
-Audit your startup's legal terms and privacy posture in 5 minutes:
-👉 https://www.compliancehub.ng/privacy-audit
-
-Founders & CTOs: When was the last time you read the governing law clause in your mobile app’s privacy policy?
+CTOs & Founders: When did your team last check the governing law and consent clauses in your mobile app's privacy policy?
 ```
 
-### Short-Form Feed Version
+### Short Alternative
 ```text
-🚨 Why Nigerian tech startups are receiving ₦10M NDPC regulatory query notices:
+Copy-pasting a US privacy policy for your Nigerian app can trigger a ₦10M NDPC fine and stall your funding round.
 
-During MVP launch, they copied their Terms of Service and Privacy Policy from a Silicon Valley website.
-
-Under the Nigeria Data Protection Act 2023, that shortcut creates existential liabilities:
-❌ Mistake 1: Leaving foreign jurisdiction clauses (e.g., Delaware/California courts) that violate NDPA cross-border rules
-❌ Mistake 2: Using bundled "take-it-or-leave-it" consent checkboxes (illegal under Section 26)
-❌ Mistake 3: Omitting a local Data Protection Officer (DPO) and 72-hour breach reporting protocol
-
-Result? Immediate NDPC investigations, ₦10,000,000 fines, and blocked VC investment rounds.
-
-Audit your startup's terms and privacy compliance today:
-👉 https://www.compliancehub.ng/privacy-audit
+Read the 10-fix NDPA 2023 policy sanitization guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
 ```
 
----
+### 8-Slide LinkedIn Carousel Outline (Document / PDF)
+* **Slide 1 (Cover)**:
+  * *Headline*: Why Copy-Pasted US Privacy Policies Violate NDPA 2023
+  * *Subheadline*: 10 ways Nigerian startups sanitize their Terms of Service and avoid ₦10M NDPC penalties.
+  * *Visual*: Split graphic: a red NDPC query notice beside a green ComplianceHub `/modules/hubprivacy` dashboard showing `GOVERNING LAW: NIGERIA`, `SECTION 26 CONSENT: UNBUNDLED`, and `DPO: VERIFIED`.
+* **Slide 2 (The 2:00 AM Shortcut)**:
+  * *Headline*: Why 5,000 Words of US Legalese Fails Nigerian Audits
+  * *Body*: Swapping "Stripe Inc." for your Nigerian company name leaves California statutes, US arbitration clauses, and unlawful consent language intact.
+* **Slide 3 (Trap #1 — Foreign Jurisdiction)**:
+  * *Headline*: Strip Delaware & California Clauses (§§41, 48)
+  * *Body*: Foreign choice-of-law clauses are void in Nigerian consumer contracts and signal unmapped cross-border data transfers to NDPC investigators.
+* **Slide 4 (Trap #2 — Bundled Consent)**:
+  * *Headline*: Break Up "Take-It-Or-Leave-It" Checkboxes (§26)
+  * *Body*: Section 26 bans making core app access conditional on marketing trackers. Separate Section 25 Contractual Necessity from optional opt-ins.
+* **Slide 5 (Trap #3 — Missing DPO & 72-Hour Breach)**:
+  * *Headline*: Publish Your Nigerian DPO & Breach Protocol (§§32, 40)
+  * *Body*: DCMIs must list a verified Nigerian DPO contact, commit to 72-hour NDPC breach notification, and inform users of Section 48 NDPC complaint rights.
+* **Slide 6 (Engineering Alignment)**:
+  * *Headline*: Wire Section 34 DSAR Erasure & Vendor DPAs
+  * *Body*: Match your policy text to live engineering controls—programmatic 30-day erasure webhooks and signed cross-border sub-processor DPAs.
+* **Slide 7 (Audit Readiness)**:
+  * *Headline*: Clear Your March 15th DPCO Audit Without Fire Drills
+  * *Body*: Keep policies, consent logs, and DPO records synced inside `/onboarding?module=hubprivacy` for fast DPCO verification and investor due diligence.
+* **Slide 8 (Action)**:
+  * *Headline*: Sanitize Your Startup Terms in 48 Hours
+  * *Body*: Read the full 10-fix guide at `https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes` and launch `/modules/hubprivacy` at `https://www.compliancehub.ng/modules/hubprivacy`.
 
-## 2. Twitter / X Educational Thread (9 Tweets)
+### LinkedIn Poll Concept
+* **Question**: What is the biggest hidden gap in most Nigerian startup privacy policies today?
+  * `Foreign Delaware / California jurisdiction clauses`
+  * `Bundled signup consent checkboxes (§26)`
+  * `Missing local DPO & 72-hour breach protocol`
+  * `No programmatic DSAR erasure workflow`
 
+### First-Comment Strategy
 ```text
-1/9: Did your tech startup copy its Privacy Policy from a Silicon Valley SaaS platform?
-
-In Nigeria, that common shortcut violates the Nigeria Data Protection Act 2023 (NDPA 2023).
-
-Here are the 3 fatal drafting mistakes that trigger ₦10M NDPC fines 🧵👇
-
-2/9: Mistake #1: The "Silicon Valley Jurisdiction" Trap.
-Most foreign templates contain clauses stating disputes will be settled in "the courts of Delaware or California."
-If your app onboards Nigerian consumers, this clause is legally void in Nigerian courts.
-
-3/9: Even worse: under Sections 41–43 of the NDPA 2023, referencing foreign legal jurisdictions without an adequacy framework triggers regulatory investigations for unlawful cross-border data transfers.
-
-4/9: Mistake #2: Unlawful Bundled Consent.
-Foreign templates often say: "By creating an account, you consent to our terms, marketing profiling, and third-party advertising SDKs."
-Under Section 26 NDPA 2023, bundled consent is 100% illegal!
-
-5/9: The law requires consent to be:
-• Freely given
-• Specific to each purpose
-• Informed & unambiguous
-You CANNOT force users to accept advertising cookies or phonebook scraping as a condition of using your core app.
-
-6/9: Mistake #3: Omitting Local Statutory Disclosures.
-Under Sections 27, 32, and 48 of the NDPA, your policy MUST publish:
-• The direct email of an appointed Nigerian Data Protection Officer (DPO)
-• The procedure for users to request data erasure (DSAR)
-• The right to complain to the NDPC
-
-7/9: What is at stake?
-Under Section 48, the NDPC issues statutory fines up to:
-• ₦10,000,000, OR
-• 2% of your annual gross turnover.
-Plus, lead investors in your next funding round will flag it during compliance due diligence.
-
-8/9: You don't need to spend millions on slow law firms.
-At ComplianceHub.ng, we deploy automated privacy policy sanitization, dynamic NDPA terms generators, and turnkey DPCO audit clearance.
-
-9/9: Sanitize your tech startup's legal terms in 5 minutes:
-👉 https://www.compliancehub.ng/privacy-audit
+Read the full 10-fix NDPA 2023 policy sanitization guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
 ```
 
 ---
 
-## 3. Visual Infographic & Document Carousel (10 Slides)
+## 2. X / Twitter (High-Engagement Thread & Standalone)
 
-* **Design System**: Deep Slate Navy (`#0F172A`), Tech Emerald (`#0D5C3A`), Electric Sky Blue (`#0089C1`), Warning Scarlet (`#DC2626`), Crisp White (`#FFFFFF`).
-* **Visual Aspect Ratio**: 4:5 Portrait (1080 x 1350px) for LinkedIn Document / Instagram Carousel.
+### 7-Tweet Viral Thread
+```text
+1/7 At 2:00 AM before an app store launch, many Nigerian startups copy a Silicon Valley privacy policy and run find-and-replace.
 
-### Slide 1: Cover Slide
-* **Headline**: 3 Fatal Mistakes Tech Startups Make in Their Privacy Policies
-* **Sub-headline**: Why copy-pasting Silicon Valley Terms of Service violates the NDPA 2023 and attracts ₦10M NDPC fines.
-* **Badge**: NDPA 2023 Tech Governance Briefing
-* **Visual**: A mobile app signup wireframe stamped with a glowing red "DEFECTIVE TERMS: NDPC NON-COMPLIANT" seal.
-* **Footer**: ComplianceHub.ng · The Modern Regulatory Operating System for African Technology
+Under the NDPA 2023, that shortcut can trigger a ₦10M NDPC fine or 2% turnover penalty.
 
-### Slide 2: The 2:00 AM Developer Shortcut
-* **Headline**: The Most Common Shortcut in African Tech
-* **Context**: Founders and engineers rushing to meet app store launch requirements copy foreign privacy policies from Stripe, Plaid, or Airbnb.
-* **The Danger**: Over 70% of Nigerian FinTech and SaaS platforms operate with terms that violate Nigerian data protection statutes.
-* **Statutory Risk**: Up to ₦10,000,000 or 2% of annual gross turnover under Section 48 of the NDPA 2023.
+Here is why US boilerplate fails Nigerian law: 🧵👇
 
-### Slide 3: Mistake #1 — The Foreign Jurisdiction Trap
-* **Headline**: Mistake 1: Designating Foreign Governing Law
-* **The Error**: Retaining clauses that name California, Delaware, or England & Wales courts for dispute resolution.
-* **Why It Fails**: Void under Nigerian consumer protection law; alerts the NDPC that customer data is being exported without Section 41–43 cross-border adequacy safeguards.
-* **The Fix**: Explicitly anchor terms to the laws of the Federal Republic of Nigeria and the NDPA 2023.
+2/7 Trap #1 (Sections 41 & 48): Naming California or Delaware courts.
 
-### Slide 4: Mistake #2 — Unlawful Bundled Consent
-* **Headline**: Mistake 2: Single "Take-It-Or-Leave-It" Checkboxes
-* **The Error**: Forcing users to accept third-party marketing, phonebook scraping, and advertising cookies to create an account.
-* **Statutory Violation**: Section 26(3) NDPA 2023 prohibits making core services conditional on non-essential data processing.
-* **The Fix**: Unbundle terms: core services rest on Contractual Necessity (§25); marketing telemetry requires separate opt-in toggles.
+Those clauses are void in Nigerian consumer contracts—and they signal to NDPC examiners that you are exporting user data without documented cross-border safeguards.
 
-### Slide 5: Mistake #3 — The Missing Local Redress & DPO
-* **Headline**: Mistake 3: Omitting Statutory Nigerian Disclosures
-* **Mandatory Disclosures Under NDPA 2023**:
-  1. Direct contact details of a named Nigerian Data Protection Officer (DPO).
-  2. Clear, programmatic mechanism for Data Subject Access Requests (DSARs) and data erasure.
-  3. Explicit notification of the right to lodge complaints with the NDPC under Section 48.
-  4. Mandatory 72-hour breach reporting commitment under Section 40.
+3/7 Trap #2 (Section 26): Bundled signup consent.
 
-### Slide 6: The Anatomy of an Audit-Proof Privacy Screen
-* **Headline**: How Compliant Onboarding Looks
-* **Visual Blueprint**:
-  - `[X]` I agree to the Terms of Service for account operation (Required - Contractual)
-  - `[ ]` I agree to receive promotional updates and market insights (Optional - Consent)
-  - `[ ]` I agree to share anonymized diagnostics (Optional - Consent)
-  - Clear link: "Contact our DPO at dpo@company.ng"
+Forcing users to accept marketing cookies, contact scraping, and ad SDKs in a single checkbox violates Section 26(3). Core services must rest on Contractual Necessity (§25).
 
-### Slide 7: The Cost of Getting Queried by the NDPC
-* **Headline**: Why Privacy Debt Is Fatal to Venture Funding
-* **Risk 1**: Administrative penalties up to ₦10,000,000 or 2% of gross annual turnover.
-* **Risk 2**: Public publication on the NDPC national non-compliance register.
-* **Risk 3**: Institutional investors freezing term sheets during Seed/Series A compliance audits.
-* **Risk 4**: App store takedowns by Google Play and Apple App Store for deceptive privacy practices.
+4/7 Trap #3 (Sections 32 & 40): Missing local DPO & 72-hour breach notice.
 
-### Slide 8: Case Study: How SwiftVault Cured an NDPC Inquiry
-* **Headline**: Case Study: SwiftVault FinTech, Yaba
-* **The Crisis**: ₦10M NDPC regulatory query over bundled consent and Delaware jurisdiction clauses; lead VC investor paused $1.5M Seed round.
-* **The ComplianceHub Solution**: Complete policy sanitization, decoupled consent onboarding, automated user erasure APIs, and certified DPCO audit filing within 7 days.
-* **The Outcome**: Query dismissed with zero penalties, regulatory registry clearance, and 100% investment round closing.
+Your privacy policy must publish a verified Nigerian DPO contact, outline 72-hour NDPC breach reporting, and state users' right to complain to the NDPC.
 
-### Slide 9: Why Tech Companies Build on ComplianceHub
-* **Headline**: Turnkey Privacy Infrastructure for African Software
-* **Feature 1**: Automated NDPA Policy Sanitizer & Dynamic Terms Generator.
-* **Feature 2**: Embedded DSAR & User Erasure APIs for your app settings.
-* **Feature 3**: Continuous CI/CD privacy scanners for database schemas.
-* **Feature 4**: Accredited DPCO annual audit filings submitted to the NDPC.
+5/7 Trap #4 (Sections 34–38): Dead DSAR promises.
 
-### Slide 10: Call to Action & Audit Invitation
-* **Headline**: Sanitize Your Startup’s Legal Terms Today
-* **Action**: Run a free 5-minute Enterprise NDPA Privacy & Policy Audit to detect compliance gaps before the NDPC issues an enforcement notice.
-* **Link**: `https://www.compliancehub.ng/privacy-audit`
-* **Brand Footer**: ComplianceHub.ng · The Operating System for Nigerian Regulatory Compliance
-* **Follow**: @ComplianceHubNG · @Ifeanyi Felix
+If your policy promises data deletion via a broken email while engineers handle SQL tickets manually, you risk breaching the 30-day statutory SLA.
+
+6/7 Fix it in 48 hours:
+• Anchor governing law to Nigeria & NDPA 2023
+• Unbundle signup consent toggles
+• Publish DPO & 72-hour breach rules
+• Wire Section 34 erasure webhooks & vendor DPAs
+
+7/7 ComplianceHub HubPrivacy (/modules/hubprivacy & /onboarding?module=hubprivacy) sanitizes your terms and keeps your DPCO audit pack ready.
+
+Read the full 10-fix guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
+```
+
+### Standalone Tweet (<280 Characters)
+```text
+Copy-pasted US privacy policies violate NDPA 2023 §§26, 41 & 48—exposing Nigerian startups to ₦10M fines. Read the 10-fix sanitization guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
+```
 
 ---
+
+## 3. Facebook (Founder & Legal Operations Community)
+
+### Community Narrative Post
+```text
+When Nigerian founders rush to submit a new fintech or SaaS app to the Google Play Store or Apple App Store, the quickest fix for a missing Privacy Policy URL is often copying one from a famous US startup.
+
+On the surface, five thousand words of Silicon Valley legal text looks thorough. Yet for Nigerian regulators and seed-stage investors, it raises immediate red flags: Delaware dispute clauses, bundled signup consent that violates Section 26 of the NDPA 2023, and zero mention of a Nigerian Data Protection Officer (DPO) or 72-hour breach notification under Section 40.
+
+Sanitizing your terms does not require weeks of expensive back-and-forth. Our latest 10-fix guide walks CTOs and legal teams through replacing foreign clauses, unbundling consent toggles, wiring Section 34 DSAR webhooks, and preparing for March 15th DPCO audits with ComplianceHub HubPrivacy (/modules/hubprivacy).
+
+Read the full guide here: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
+
+Have you checked whether your app's Terms of Service still reference a foreign court or bundled consent?
+```
+
+---
+
+## 4. Instagram & Threads (Visual Story & Quick Brief)
+
+### 3D Visual Prompt (Disney Pixar Style)
+```text
+3D Disney Pixar style animation. Netflix-grade cinematic lighting with screen glow on faces, UHD 8k, stylized technology. Inside a modern Lagos fintech hub, CTO Engr. Zainab Aliyu and DPO Barrister Tunde Bakare review a glowing ComplianceHub HubPrivacy terminal showing green checks for Nigerian Governing Law, Unbundled Section 26 Consent, 72-Hour Breach Protocol, and NDPC DCMI Active status.
+```
+
+### Instagram Caption & Reel Script
+```text
+Your app passed Play Store review in 20 minutes—but that copy-pasted US privacy policy could cost your startup ₦10M under NDPA 2023. 🚨📱
+
+If your terms still mention Delaware courts, bundle marketing trackers into one signup checkbox, or omit a Nigerian DPO and 72-hour breach protocol, your startup is exposed.
+
+Here is what ComplianceHub HubPrivacy (/modules/hubprivacy) fixes in 48 hours:
+✅ Strips foreign jurisdiction & CCPA/GDPR boilerplate
+✅ Separates Section 25 Contractual Necessity from optional Section 26 consent
+✅ Publishes Nigerian DPO contacts, 72-hour breach rules & NDPC redress
+✅ Syncs Section 34 DSAR webhooks & March 15th DPCO audit packs (/onboarding?module=hubprivacy)
+
+Launch at https://www.compliancehub.ng/modules/hubprivacy
+
+Read the full 10-fix sanitization guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
+
+#ComplianceHubNG #NDPA2023 #NDPC #NigerianTech #FinTechNigeria #StartupGovernance #DataProtection
+```
+
+### Threads Post (<500 Characters)
+```text
+Copying a Silicon Valley privacy policy won't protect your Nigerian startup—Delaware clauses and bundled signup consent violate NDPA 2023 §§26, 41 & 48.
+
+ComplianceHub HubPrivacy (/modules/hubprivacy) sanitizes your terms, unbundles consent, and wires DSAR webhooks in 48 hours.
+
+Read the 10-fix guide: https://www.compliancehub.ng/blog/privacy-policy-copy-paste-ndpa-2023-10-fixes
+```

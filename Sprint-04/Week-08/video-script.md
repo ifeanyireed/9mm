@@ -6,7 +6,7 @@
 * **Target Runtime**: ~4:15 (~635 spoken words at 140 WPM)
 * **Cast**: Host (@Ifeanyi Felix), Yemi (Proprietor, Casa Bella Living), Blessing (Cashier), Chief Ogundipe (High-Net-Worth Walk-In Buyer)
 * **Brand in the Skit**: Casa Bella Living (Victoria Island Flagship)
-* **Product Pitched**: **Ofia Omnichannel CRM & Digital Receipt VIP Engine** (`/erp/admin/pos`, `https://www.ofia.ng/products`)
+* **Product Pitched**: **Ofia POS Terminal & Enterprise ERP (Omnichannel CRM)** (`/erp/admin/pos`, `/erp/accountant/ledger`, `https://www.ofia.ng/products`)
 
 ---
 
@@ -30,90 +30,104 @@
 "Eighty-four percent of paper receipts printed at retail cash registers are thrown in the trash before the customer even gets to their car.
 Think about what just happened:
 You paid millions in rent and marketing to get a high-net-worth buyer to walk through your front door.
-They swipe their card for ₦800,000.
-Your cashier hands them a strip of fading paper.
+They swipe their card for one hundred and fifty thousand naira.
+Your cashier hands them a strip of fading thermal paper.
 And that customer walks out your doors into the sunset—as a total stranger.
 No email address. No phone number. Zero ability to remarket to them.
 Today, we break down the Walk-In Retention Flywheel: how smart brands convert one-time cash register shoppers into lifetime digital VIPs."
 
 ---
 
-### [0:26 – 1:10] Skit Scene 1: The WhatsApp VIP Receipt (DRAMA)
+### [0:25 – 1:15] Scene 1: The High — The Anonymous Walk-In Sale (DRAMA)
 **[SCENE START: CASA BELLA LIVING CASH DESK - SATURDAY AFTERNOON]**
-CHIEF OGUNDIPE is paying for a set of brass table lamps. BLESSING is manning the Ofia Cloud POS terminal.
+The showroom is buzzing with weekend shoppers. CHIEF OGUNDIPE pays for a set of brass table lamps on a legacy standalone terminal. BLESSING tears off a thermal paper receipt.
 
-**BLESSING**:
-"That’s approved, Chief. Congratulations on the lamps! Rather than printing a paper receipt that will fade in your wallet, may I send your official warranty and lifetime certificate of authenticity directly to your WhatsApp?"
+**BLESSING** *(handing over the paper slip)*:
+"That is approved, Chief! One hundred and fifty thousand naira for the brass table lamps. Your paper receipt is right here—thank you for shopping at Casa Bella Living!"
 
-**CHIEF OGUNDIPE**:
-*(Pleasantly surprised)*
-"To my WhatsApp? Yes, certainly. 0803-555-0192."
+**CHIEF OGUNDIPE** *(folding the receipt into his pocket)*:
+"Thank you, my dear. Lovely showroom. I will keep you in mind when my new dining room is ready next month."
 
-**[BLESSING types the number into the Ofia screen. BEEP! Chief's phone instantly buzzes with a gorgeous branded WhatsApp message featuring his receipt, care instructions for brass, and an invite to the Private VIP Catalog.]**
+**YEMI** *(walking over, beaming)*:
+"Blessing, that is our eighteenth walk-in sale today! Weekend foot traffic in Victoria Island is incredible!"
 
-**CHIEF OGUNDIPE**:
-*(Looking at phone, impressed)*
-"Very slick. Now I don't have to keep receipts in my glove box."
-
-**BLESSING**:
-"And whenever you visit any of our showrooms in Lekki or Ikeja, your VIP tier and design preferences will be on file automatically, sir."
+**BLESSING** *(looking at the till)*:
+"Yes, Mummy! Though we didn't capture Chief's phone number or email on file anywhere—he just took the thermal slip and left."
 
 ---
 
-### [1:11 – 1:55] Breakdown: The True Value of Offline Customer Capture (TH)
+### [1:15 – 2:30] Scene 2: The Crash — The Lost ₦4.2M Follow-On Order (DRAMA)
+**[SCENE START: OUTSIDE THE MALL & CASA BELLA SHOWROOM - THREE WEEKS LATER]**
+CHIEF OGUNDIPE drops the faded paper receipt into a mall trash bin on his way to his car. Three weeks later, YEMI sits in her office staring at her Meta Ads bill and a competitor's Instagram post.
+
+**YEMI** *(shocked, turning her tablet to Blessing)*:
+"Blessing! Look at this Instagram photo from our rival showroom in Lekki! Isn't that Chief Ogundipe—the gentleman who bought the brass lamps from us three weeks ago?!"
+
+**BLESSING** *(leaning in, gasping)*:
+"Yes, Mummy! He just bought a matching brass dining set and eight leather armchairs from them—over four point two million naira!"
+
+**YEMI** *(frustrated)*:
+"Why didn't he come back to us?! We carry the exact same dining suite!"
+
+**BLESSING**:
+"Because we handed him a paper receipt that faded in his pocket, Mummy! We had zero phone number to send him our dining catalog, while we spent thirty thousand naira on Meta ads trying to reach strangers!"
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Legacy Standalone Cash Register)*: Crumpled thermal paper receipt in the bin, zero digital customer profile, 82% one-and-done walk-ins, and ₦35,000 ad CAC to chase new strangers.
+* *RIGHT (Ofia Cloud POS & Omnichannel CRM at `/erp/admin/pos`)*: 5-second branded WhatsApp warranty receipt, 98% phone capture accuracy, ledger sync (`/erp/accountant/ledger`), and automated 14-day VIP catalog follow-up.
+
+**[SFX]**: Thermal paper rip and trash thud on the left; crisp digital card chime and WhatsApp notification ping on the right.
+
+---
+
+### [2:30 – 3:20] TH Segment: The Economics of Offline Customer Capture (TH)
 **[VISUAL]**: IFEANYI next to a customer lifecycle comparison: One-Off Anonymous Walk-In vs Connected Digital VIP.
 
 **IFEANYI (Host)**:
-"In traditional retail, the walk-in transaction is the end of the customer relationship.
-In omnichannel retail, the walk-in transaction is just the **first date**.
-Consider the math:
-Acquiring a new luxury customer through Meta or Google ads costs between ₦18,000 and ₦35,000 in customer acquisition cost (CAC).
-A walk-in customer is already standing in your store with their wallet open!
-Capturing their phone number at the point of sale costs **zero Naira**.
-When you deliver their receipt digitally:
-You capture first-party CRM data with 98% phone number accuracy.
-WhatsApp open rates exceed 92%, compared to 18% for email.
-And when that customer is ready to furnish their next apartment, who do you think they buy from?"
+"In traditional retail, the walk-in transaction is the end of the customer relationship. In omnichannel retail, it is just the **first date**.
+Acquiring a new luxury buyer through Meta or Google ads costs between eighteen thousand and thirty-five thousand naira in customer acquisition cost.
+Yet eighty-two percent of walk-in shoppers never make a second purchase because standalone registers capture zero digital identity.
+A walk-in buyer is already standing at your counter with their wallet open—capturing their phone number costs **zero naira**.
+Delivering a branded WhatsApp warranty receipt achieves ninety-eight percent phone accuracy and ninety-two percent open rates, compared to eighteen percent for email.
+Deploy three gears to turn walk-ins into repeat VIPs:
+**Gear 1: The High-Value Digital Receipt**—never ask for an email 'for marketing'; offer a WhatsApp warranty pass or brass care guide instead of fading paper.
+**Gear 2: Automated 14-Day Companion Sequences**—two weeks later, send three curated decor pieces that match what they bought.
+**Gear 3: Universal In-Store Recognition**—when Chief walks into your Lekki branch next month, your cashier sees his VIP tier and lifetime spend instantly."
 
 ---
 
-### [1:56 – 2:40] Skit Scene 2: The ₦4.2M Re-Order (DRAMA)
-**[SCENE START: CASA BELLA LIVING SHOWROOM - THREE WEEKS LATER]**
-YEMI is reviewing her Ofia CRM portal. A VIP re-engagement trigger activates. BLESSING is packing a courier bag.
+### [3:20 – 4:00] Scene 3: The Rewind — The WhatsApp VIP Receipt & ₦4.2M Reorder (DRAMA)
+**[SFX]**: High-speed tape rewind whoosh. Clock rolls back to Saturday afternoon at the Casa Bella Living cash desk.
 
-**YEMI**:
-"Blessing, did Chief Ogundipe just place another order?"
+**[SCENE START: CASA BELLA LIVING CASH DESK - WITH OFIA CLOUD POS]**
+BLESSING taps the **Ofia Cloud POS** terminal (`/erp/admin/pos`), synced with `/erp/accountant/ledger`.
 
 **BLESSING**:
-*(Grinning)*
-"Yes, Mummy! He opened the WhatsApp VIP catalog link we sent with his lamp receipt. He just ordered the matching brass dining set and eight leather armchairs on our website—₦4,200,000 paid in full!"
+"That is approved, Chief! Rather than printing a paper receipt that fades, may I send your official warranty and Private VIP Catalog directly to your WhatsApp?"
 
-**YEMI**:
-*(High-fives Blessing)*
-"From a ₦150,000 lamp purchase at the cash register to a ₦4.2 Million dining room suite three weeks later. That is the power of the flywheel!"
+**CHIEF OGUNDIPE** *(pleasantly surprised)*:
+"To my WhatsApp? Certainly. 0803-555-0192. Very slick—now I don't have to keep fading slips in my glove box."
 
----
+**[SFX]**: BEEP! Chief's phone chimes with his branded receipt, brass care guide, and VIP catalog link.
 
-### [2:41 – 3:35] Framework: The 3 Gears of the Retention Flywheel (TH)
-**[VISUAL]**: Graphic depicting the 3 gears turning together: Digital Receipt Capture -> Automated Lifecycle Flow -> Omnichannel Recognition.
+**[FLASH FORWARD - THREE WEEKS LATER]**
+**BLESSING** *(grinning at the Ofia CRM portal)*:
+"Mummy! Chief Ogundipe opened his WhatsApp VIP catalog link and just ordered the matching brass dining set and eight leather armchairs online—four point two million naira paid in full!"
 
-**IFEANYI (Host)**:
-"To build a Walk-In Retention Flywheel that prints repeat orders, implement three mechanisms:
-**Gear 1: The High-Value Digital Receipt.**
-Never ask for an email 'for marketing purposes'—nobody wants spam. Offer tangible value: a WhatsApp warranty pass, digital receipt, or care guide.
-**Gear 2: Automated 14-Day Companion Sequences.**
-Two weeks after the store visit, trigger an automated message: *'How is your new dining table settling in? Here are 3 decor pieces curated to complement your room.'*
-**Gear 3: Universal In-Store Recognition.**
-When Chief Ogundipe walks into your Lekki branch next month, the cashier inputs his phone number. The screen flags: *'VIP Client · Prefers Brass Accents · Lifetime Spend: ₦5.1M.'* Now your floor staff treats him like royalty."
+**YEMI** *(high-fiving Blessing)*:
+"From a one-hundred-and-fifty-thousand-naira walk-in to a four-point-two-million-naira VIP order—at zero ad spend!"
 
 ---
 
-### [3:36 – 4:15] Call to Action (TH)
-**[VISUAL]**: IFEANYI holding tablet showing Ofia Customer CRM.
+### [4:00 – 4:15] TH Close: The Infrastructure Mandate (TH)
+**[VISUAL]**: IFEANYI holding a tablet showing Ofia Omnichannel CRM with on-screen feature bullets:
+* `• WhatsApp Digital Warranty Receipts (/erp/admin/pos)`
+* `• Automated 14-Day VIP Companion Flows`
+* `• Unified Multi-Branch Ledger & CRM (/erp/accountant/ledger) · ofia.ng/products`
 
 **IFEANYI (Host)**:
 "Stop letting high-paying walk-in customers vanish into thin air.
-Convert cash register shoppers into lifetime digital VIPs with **Ofia Omnichannel CRM**.
+Convert cash register shoppers into lifetime digital VIPs with **Ofia POS Terminal & Enterprise ERP**.
 Eliminate wasteful paper receipts, capture verified first-party buyer data, and build an automated repeat purchase engine.
 Visit **ofia.ng/products** to activate the Walk-In Retention Flywheel today."
 

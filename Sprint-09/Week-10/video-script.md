@@ -1,139 +1,106 @@
 # 🎬 Video Script: "The Share Allotment vs. Transfer Trap"
 
-* **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs Transfer Pitfalls)
-* **Format**: Whiteboard Teardown (WB) cut with Executive Corporate Drama (DRAMA) & Screen Interface Demo (SCREEN)
-* **Target Runtime**: ~4:30 (690 spoken words)
-* **Cast**: Host (WB/TH), Chief Raymond (Board Chairman, Crestview Holdings), Barrister Amina (Lead Corporate Counsel, ComplianceHub), Mr. Donald (Private Equity Syndicate Lead)
-* **Brand in the Skit**: Crestview Holdings Nigeria Limited (Victoria Island, Lagos)
-* **Target Audience Focus**: SME Founders, Managing Directors, In-House General Counsel, Company Secretaries, Chief Financial Officers (`ch-group-a`, `ch-group-b`)
-* **Product Pitched in CTA**: **ComplianceHub HubCorporate Suite & Equity Cap Table Rail** (`https://www.compliancehub.ng/corporate-audit`)
+* **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs. Transfer Pitfalls)
+* **Topic**: Avoiding Form CAC 2B vs. Form CAC 2A Conflation, FIRS 0.75% Nominal Stamp Duty Overpayments, and the 30-Day Section 119 PSC Penalty Cliff
+* **Format**: Dual-Track Talking Head (TH) cut with Drama Skit (DRAMA)
+* **Target Runtime**: ~4:15 (~625 spoken words at 145 WPM)
+* **Cast**: Host (@Ifeanyi Felix), Chief Raymond Okafor (Board Chairman, Crestview Holdings Nigeria Limited), Barrister Amina Bello (Head of Corporate Governance, ComplianceHub)
+* **Brand in the Skit**: Crestview Holdings Nigeria Limited (Ikoyi / Victoria Island, Lagos)
+* **Product Pitched**: **ComplianceHub Corporate Governance Suite** (`/corporate-audit`, `/modules/cac-governance`, `https://www.compliancehub.ng/modules/cac-governance`)
 
 ---
 
-## Script Breakdown
-
-### COLD OPEN: TH / WHITEBOARD (0:00 – 0:40)
-
-**Visual**: Host stands before a large, illuminated glass whiteboard in a minimalist executive studio. On the board, written in striking red and green digital markers:
-*RED: "SHARE TRANSFER · NO NEW CAPITAL · SECONDARY EXIT"*
-*GREEN: "SHARE ALLOTMENT · NEW SHARES CREATED · PRIMARY EQUITY EXPANSION"*
-
-**HOST**:
-*(Direct to camera, energetic, authoritative)*
-Here is a mistake that just cost a Lagos logistics company three hundred and seventy-four thousand Naira in wasted tax, and delayed their two hundred and fifty million Naira equity investment by seven weeks:
-
-They told their company secretary: *"We raised fifty million Naira from an investor. Transfer twenty percent of our shares to them, and let the company spend the money on new trucks."*
-
-Stop right there.
-
-If you transfer shares, the company gets **zero Naira**. That fifty million belongs to the selling founder personally.
-And if you issue new shares—an allotment—and calculate your FIRS stamp duty on that fifty million Naira valuation instead of your nominal share capital, you just overpaid the tax authority by three hundred and seventy-five thousand Naira that you will never see again!
-
-Today, on the whiteboard, I am showing you the exact financial mathematics of share allotments, stamp duty, and the 30-day PSC beneficial ownership trap under CAMA 2020.
-
-Let’s go.
+## Technical & Casting Notes
+* **Visual Style**: High-contrast executive boardroom realism. Clean studio set for Host overlooking Victoria Island with CAMA 2020 telemetry rings; intercut with Crestview Holdings' Lagos boardroom.
+* **Casting**:
+  * **Host (@Ifeanyi Felix)**: Head of Regulatory Affairs & Corporate Compliance at ComplianceHub.ng. Charcoal suit, sovereign emerald tie, calm and authoritative delivery.
+  * **Chief Raymond Okafor**: 62-year-old Board Chairman in an embroidered agbada, commanding and decisive.
+  * **Barrister Amina Bello**: Head of Corporate Governance at ComplianceHub, crisp and analytical with her equity governance console.
+* **Sound Design**: Crisp orchestral pulse under TH segments. Urgent notification chimes and heavy static drop during Scene 2. Tape rewind whoosh into Scene 3, followed by a clean digital confirmation chime when CAC CRP standing clears.
 
 ---
 
-### ACT I: DRAMA — THE QUERY AT CLOSING (0:40 – 1:35)
+## Dual-Track Master Production Script
 
-**Visual**: A sleek corporate boardroom in Victoria Island overlooking the Lagos Lagoon. Chief Raymond (Chairman, Crestview Holdings) sits across from Mr. Donald, an impatient institutional private equity investor in a sharp charcoal suit. Between them sits a thick term sheet.
+### [0:00 – 0:30] Cold Open: The Costly Equity Blunder (TH)
+**[VISUAL]**: IFEANYI standing center-frame. Behind him, a large boardroom display flashes a red CAC CRP notice: *"QUERY: FIRS STAMP CERTIFICATE MISMATCH · SECTION 119 PSC MISSING · DAILY PENALTIES ACTIVE"*.
 
-**MR. DONALD**:
-*(Folding his arms, frowning)*
-Chief Raymond, my investment committee approved our two hundred and fifty million Naira capital injection three weeks ago. Our funds are sitting in escrow. But my legal team just pulled your company profile from the CAC portal this morning.
+**IFEANYI (Host)**:
+"Here is a mistake that just cost a growing Lagos company three hundred and seventy-four thousand, two hundred and fifty naira in wasted stamp duty and froze their two hundred and fifty million naira equity round. They raised fifty million naira from an investor and told their secretary to transfer shares. On the Corporate Affairs Commission portal, a transfer sends the money to the founder personally—not the company. Worse, they paid zero-point-seven-five percent stamp duty on the full fifty million instead of the nominal increase. Under CAMA 2020, one wrong form locks your entire equity round."
+
+---
+
+### [0:30 – 1:15] Scene 1: The High — Capital Raise Celebration (DRAMA)
+**[VISUAL]**: Crestview Holdings boardroom, Victoria Island, Lagos. CHIEF RAYMOND signs an equity term sheet as BARRISTER AMINA reviews the cap table.
 
 **CHIEF RAYMOND**:
-*(Smiling confidently)*
-Donald, our board passed the resolution to increase our shares three weeks ago. Our company secretary submitted the papers. What is the hold-up?
-
-**MR. DONALD**:
-*(Tapping a tablet and sliding it across the desk)*
-Look at this screen, Chief. Your filing is sitting in **"QUERIED"** status.
-Examiner note number one: *"FIRS electronic stamp duty certificate amount does not reconcile with nominal increase."*
-Examiner note number two: *"Failure to submit Persons with Significant Control (PSC) beneficial ownership disclosure under Section 119."*
-Chief, until your CAC Status Report reflects the new registered capital and our name appears on the verified register, my fund cannot release a single Kobo.
-
-**CHIEF RAYMOND**:
-*(Staring at the screen, jaw clenched)*
-Wait... our secretary told me they paid three hundred and seventy-five thousand Naira for stamp duty last week! How is it queried?!
-
-*(Host steps into frame, turning to camera)*
-
-**HOST**:
-Chief Raymond’s secretary made the classic blunder. Let me show you what happened on the whiteboard.
-
----
-
-### ACT II: WHITEBOARD TEARDOWN — THE FINANCIAL MATHEMATICS (1:35 – 3:00)
-
-**Visual**: Host at the digital whiteboard. Writing fast, precise numbers.
-
-**HOST**:
-When you issue new shares in Nigeria, two government bodies collect fees:
-First, the Federal Inland Revenue Service (FIRS) collects **ad valorem stamp duty**.
-Second, the Corporate Affairs Commission (CAC) collects **registration filing fees**.
-
-Under Section 8 of the Stamp Duties Act, stamp duty is **0.75%**.
-**BUT 0.75% OF WHAT?**
-
-*(Host writes large in RED)*
-**WRONG WAY**:
-Investor invests ₦50,000,000 for 10% equity.
-The inexperienced secretary inputs ₦50,000,000 as the nominal capital on the FIRS e-Stamp portal.
-0.75% of ₦50,000,000 = **₦375,000**.
-The company pays ₦375,000 via Remita.
-
-Now look at what the company actually created:
-*(Host writes in GREEN)*
-**THE RIGHT WAY (UNDER CAMA 2020)**:
-To give the investor 10% equity, the company created 100,000 ordinary shares at a **nominal value of ₦1.00 each**, issued at a **premium of ₦499.00 per share**!
-Total nominal increase: **100,000 shares × ₦1.00 = ₦100,000**.
-The remaining ₦49,900,000 is **Share Premium** under Section 145 of CAMA 2020!
-And share premium is **completely exempt from ad valorem stamp duty**!
-
-Let's calculate the correct duty:
-₦100,000 nominal capital × 0.75% = **₦750.00**!
-
-*(Host circles ₦750.00 and points to ₦375,000)*
-They paid ₦375,000 instead of ₦750! That’s an overpayment of **₦374,250**!
-And worse: when the CAC examiner compared the board resolution—which said nominal capital increased by ₦100,000—against the FIRS stamp certificate showing ₦50,000,000, the algorithm triggered an immediate query rejection!
-
----
-
-### ACT III: THE 30-DAY PSC TIME BOMB (3:00 – 3:45)
-
-**Visual**: Screen cuts to split-screen showing the CAC CRP 2.0 portal interface and Barrister Amina reviewing the cap table on ComplianceHub.
+"Amina, we just closed a fifty million naira angel investment for ten percent equity in Crestview Holdings. The funds are wired into our corporate account to expand our Ikoyi and Apapa operations. Our bank relationship director is waiting for the updated CAC Status Report before releasing our two hundred million naira working-capital line."
 
 **BARRISTER AMINA**:
-And that’s only half the trap.
-Under Section 119 of CAMA 2020, Nigeria ended anonymous shareholding.
-The moment Mr. Donald’s fund took 10% equity, he became a **Person with Significant Control (PSC)**.
-You have exactly **thirty calendar days** from the board resolution to file Form CAC 2A alongside the digital PSC beneficial ownership notice.
+"That is a strong milestone, Chairman. Did our external secretarial team file a Return of Allotment on Form CAC 2A, or did they process a Share Transfer on Form CAC 2B?"
 
-If you file Form CAC 2A without the PSC disclosure, CRP 2.0 automatically rejects your upload.
-And if you pass that 30-day cliff, daily default penalties start compounding under Section 154 against the company and every individual director!
+**CHIEF RAYMOND**:
+"They said they handled the share paperwork and paid three hundred and seventy-five thousand naira on Remita for FIRS stamp duty. Everything should clear this week."
 
 ---
 
-### ACT IV: SOLUTION & CTA (3:45 – 4:30)
+### [1:15 – 2:20] Scene 2: The Crash — CAC CRP Query & Split-Screen Contrast (DRAMA)
+**[VISUAL]**: BARRISTER AMINA turns her laptop toward CHIEF RAYMOND. A red CAC Companies Registration Portal alert fills the screen.
 
-**Visual**: Host back in center frame. The whiteboard switches to show the ComplianceHub Equity Cap Table dashboard: nominal capital clearly segmented from share premium, instant FIRS TaxPro-Max stamp duty calculation, and one-click Section 119 PSC filing generation.
+**BARRISTER AMINA**:
+"Chairman, the CAC portal just queried the filing on three grounds. First, someone filed Form CAC 2B for a share transfer instead of Form CAC 2A for a primary allotment—meaning Crestview's official registered capital never increased. Second, they calculated zero-point-seven-five percent stamp duty on the fifty million naira valuation rather than the one hundred thousand naira nominal share increase. Third, they omitted the mandatory Section 119 Persons with Significant Control disclosure, triggering the thirty-day penalty cliff."
 
-**HOST**:
-This is why enterprise founders and corporate counsels use **ComplianceHub**.
+**CHIEF RAYMOND**:
+"Three hundred and seventy-five thousand naira paid to FIRS, and the filing is still rejected?"
 
-Our automated corporate governance rail:
-1. Calculates exact FIRS stamp duties automatically, ensuring you never overpay on investment premiums.
-2. Synchronizes your Return of Allotment with the national PSC register in one click.
-3. Delivers clean, query-free CAC approval and certified true copies in under 72 hours.
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Manual Filing Guesswork)*: Form CAC 2B error, ₦374,250 non-refundable FIRS stamp overpayment, missing Section 119 PSC notice, frozen ₦200M bank credit line.
+* *RIGHT (ComplianceHub Governance Rail)*: Barrister Amina opens `/corporate-audit` and `/modules/cac-governance`. Nominal capital, share premium, FIRS e-Stamp, and PSC disclosures lock in automatically.
 
-Don't let a miscalculated filing fee delay your next funding round or freeze your company’s banking operations.
+**[SFX]**: Heavy static drop and paper shuffle on the left; crisp telemetry confirmation tone on the right.
 
-Click the link below right now. Run a free Corporate Compliance & Equity Audit on ComplianceHub.ng:
+---
 
-👉 **compliancehub.ng/corporate-audit**
+### [2:20 – 3:05] TH Segment: Operational Economics of Equity Restructuring (TH)
+**[VISUAL]**: IFEANYI steps beside an executive board comparing Share Transfer vs. Share Allotment benchmarks.
 
-We'll see you on the active register.
+**IFEANYI (Host)**:
+"Look at the operational numbers. When you issue one hundred thousand new ordinary shares at one naira nominal value and a four hundred and ninety-nine naira share premium, your nominal capital increase is only one hundred thousand naira. Under the Stamp Duties Act, zero-point-seven-five percent applies strictly to that nominal increase—just seven hundred and fifty naira, because share premium under Section 145 of CAMA 2020 is exempt. Paying on the full fifty million naira wastes three hundred and seventy-four thousand, two hundred and fifty naira and fails CAC reconciliation. Add the thirty-day Section 119 PSC deadline, and uncoordinated filings cost companies weeks of frozen banking facilities and up to five hundred thousand naira in compounding fines."
 
-*(Fade to ComplianceHub emerald and sky-blue logo lockup with audio chime: "ComplianceHub.ng · Enterprise Corporate Governance Automated")*
+---
+
+### [3:05 – 3:50] Scene 3: The Rewind — Clean 72-Hour Execution (DRAMA)
+**[SFX]**: Tape rewind whoosh. Scene resets to the boardroom before submission.
+
+**[VISUAL]**: BARRISTER AMINA projects `/corporate-audit` and `/modules/cac-governance` onto the boardroom display.
+
+**BARRISTER AMINA**:
+"Chairman, before submitting anything to CRP, we ran Crestview's cap table through ComplianceHub's `/corporate-audit` and `/modules/cac-governance`. The system separated our one hundred thousand naira nominal increase from the forty-nine point nine million naira share premium, generated the exact seven hundred and fifty naira FIRS e-Stamp certificate, and paired Form CAC 2A with the Section 119 PSC notice."
+
+**CHIEF RAYMOND**:
+"And the CAC portal?"
+
+**BARRISTER AMINA**:
+"Approved in seventy-two hours with zero queries. Our QR-coded Status Report is already with the bank, and the two hundred million naira facility is unlocked."
+
+---
+
+### [3:50 – 4:15] TH Close: Protect Your Equity Round (TH)
+**[VISUAL]**: IFEANYI returns center-frame beside the ComplianceHub interface:
+* `• Form CAC 2A vs. 2B Validation (/corporate-audit)`
+* `• Exact FIRS Nominal Stamp Duty & Share Premium Split`
+* `• Concurrent Section 119 PSC Filing (/modules/cac-governance)`
+* `• compliancehub.ng/modules/cac-governance`
+
+**IFEANYI (Host)**:
+"Never let a wrong CAC form or miscalculated stamp duty freeze your capital raise. Deploy **ComplianceHub Corporate Governance Suite** to separate nominal capital from share premium, generate exact FIRS e-Stamp assessments, and pair Form CAC 2A with Section 119 PSC filings in seventy-two hours. Visit **compliancehub.ng/modules/cac-governance** today to run your corporate audit before your next board resolution."
+
+**[GRAPHIC: ComplianceHub Logo · "The Share Allotment vs. Transfer Trap" · www.compliancehub.ng/modules/cac-governance · ComplianceHub Regulatory Technologies Limited]**
+
+---
+
+## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
+* **0:00 – 0:12 (Hook)**: "Raising ₦50 million for your Nigerian company? File the wrong CAC form and your company balance sheet gets zero naira—while you overpay FIRS by ₦374,250."
+* **0:12 – 0:28 (The Skit)**: Chief Raymond and Barrister Amina catch a Form CAC 2B transfer error, a ₦375,000 stamp duty mistake, and a missing Section 119 PSC filing before submission.
+* **0:28 – 0:46 (The Economics)**: Host: "Share Allotment uses Form CAC 2A. Stamp duty at 0.75% applies ONLY to nominal capital—₦750 on ₦100,000 nominal shares, not ₦375,000 on ₦50M. Pair Section 119 PSC within 30 days."
+* **0:46 – 0:60 (Product CTA)**: "Clear share allotments in 72 hours with zero queries. Start at compliancehub.ng/modules/cac-governance."

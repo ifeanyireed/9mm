@@ -1,206 +1,175 @@
 # 📱 Social Media & Carousel Pack: The 5 AML Questions
 
-* **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 08 (The Executive Questions / DNFBP Boardroom AML/CFT Governance Scorecard)
-* **Theme**: 5 Questions Every Real Estate and Automotive Director Must Ask About AML Liability
-* **Author**: @Ifeanyi Felix · **Brand**: ComplianceHub (`https://www.compliancehub.ng`)
-* **Core Call to Action**: Drive traffic to run the free DNFBP AML & Banking Health Check: `https://www.compliancehub.ng/aml-audit`
-* **In-App Exploration**: Modules [`/modules`](https://www.compliancehub.ng/modules) · Solutions [`/solutions`](https://www.compliancehub.ng/solutions) · Resources [`/resources`](https://www.compliancehub.ng/resources)
-* **Target Audience**: Real Estate Developers, Luxury Auto Dealers, Legal Practitioners, Chartered Accountants, Digital Lenders, High-Net-Worth Asset Managers (`ch-group-d`)
+* **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 08 (Authority & Community)
+* **Theme**: The 5 AML Questions: DNFBP MLA 2022 Cash Thresholds (₦5M/₦10M), Structuring/Smurfing Traps, SCUML & NFIU goAML CTR/STR Reporting, and Bank PND Freezes
+* **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)
+* **Call to Action**: Direct traffic to the full blog post: `https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes` (`https://www.compliancehub.ng/onboarding?module=hubaml`)
+* **Target Audience**: Real Estate Developers, Luxury Auto Dealers, Legal Practitioners, Chartered Accountants, Digital Lenders, High-Net-Worth Asset Managers
 
 ---
 
-## 1. LinkedIn (Corporate Governance & Institutional Strategy)
+## 1. LinkedIn (B2B Regulatory Governance & DNFBP Leadership)
 
 ### Long-Form Thought Leadership Post
 ```text
-In Nigeria's luxury commercial corridors—supercar dealerships, Victoria Island property developments, high-value asset brokerage—nothing beats the excitement of closing an ₦850,000,000 deal.
+In Nigeria's luxury real estate, automotive, and high-value advisory sectors, closing an ₦850 million deal feels like a triumph—until your CFO calls 48 hours later to report that every vendor wire and payroll transfer just bounced.
 
-The reservation agreement is signed. The wire transfer arrives.
-Executive champagne is poured.
+Commercial banks placed your company on Post-No-Debit (PND).
 
-And then... forty-eight hours later, your Chief Financial Officer walks in looking pale:
-"The bank rejected all outward transfers and payroll batches. Our accounts are placed on Post-No-Debit (PND)."
+Why? Under the Money Laundering (Prevention and Prohibition) Act 2022 (MLA 2022), corporate veil protection is dead for Designated Non-Financial Businesses and Professions (DNFBPs):
 
-How does this happen to established, legitimate Nigerian corporations?
+• Section 2 Cash Limits: Individuals cannot transact cash above ₦5 million, and companies cannot transact cash above ₦10 million. Splitting a ₦350M balance into ₦4.9M cash deposits across branches is a federal structuring felony.
+• 7-Day NFIU goAML Clock: Under Section 10, every qualifying transaction—even wire transfers—must be reported on the NFIU goAML portal within 7 calendar days.
+• Section 11 PEP Screening: Failing Enhanced Due Diligence on Politically Exposed Persons triggers instant bank Suspicious Transaction Reports (STRs).
+• SCUML Synchronization: Unregistered board directors or missing annual staff AML training logs expose directors to ₦10M+ administrative fines and personal liability.
 
-It happens because of the dangerous Paper SCUML Fallacy:
-Most board members assume that having a framed paper SCUML certificate in reception means the company is protected.
+Before your next board review, every DNFBP director must answer 5 AML questions—and enforce them with ComplianceHub HubAML (/modules/hubaml):
 
-Under the Money Laundering (Prevention and Prohibition) Act 2022 (MLA 2022), that assumption is fatal:
-1. Section 2: Accepting cash payments above ₦5M (Individual) or ₦10M (Corporate) is strictly illegal. Splitting transactions into multiple cash tranches is "Structuring"—a federal felony.
-2. Section 10: Every transaction exceeding statutory limits must be reported to the NFIU on the goAML portal within 7 CALENDAR DAYS.
-3. Personal Liability: Default fines start at ₦10,000,000, and Section 11 strips away corporate veil protection, exposing directors to personal criminal liability and fines.
+• Automated ₦5M/₦10M cash & split-deposit guardrails
+• 24-hour NFIU goAML CTR & STR filing automation
+• Sub-60-second PEP, sanctions, and SCUML director sync
+• One-click QR-verified AML dossiers for commercial banks
 
-Meanwhile, commercial banks operating under CBN supervisory regulations run automated AML monitoring bots.
-If high-value deposits hit your account without matching DNFBP regulatory clearance tokens, your bank freezes debits immediately to protect its own operating license.
+Read the complete 10-fix AML governance guide: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
 
-Before your next board review, table these 5 questions:
-
-1. "Are we accepting cash payments exceeding Section 2 statutory thresholds?"
-Absolute ban on cash above ₦5M for individuals or ₦10M for corporate bodies. Splitting cash deposits into smaller tranches is a statutory felony under Section 2(2).
-
-2. "Is our NFIU goAML Currency Transaction Reporting automated or handled manually?"
-All transactions exceeding ₦5M (Individual) or ₦10M (Corporate) must be reported to the NFIU within 7 calendar days. Manual spreadsheets inevitably miss deadlines, triggering regulatory sanctions.
-
-3. "Do we screen every high-net-worth buyer against real-time PEP & sanctions lists?"
-Mandatory automated screening of buyers against Nigerian (NFIU) and global watchlists (UN, OFAC) before contracts are executed. Documented Enhanced Due Diligence (EDD) required for Politically Exposed Persons.
-
-4. "Has our SCUML biometric registration been synchronized within the last 12 months?"
-Registered directorship and bank signatory data must match CAC CAMA 2020 registers 100%. Discrepancies cause commercial bank compliance desks to freeze accounts on PND.
-
-5. "Do we provide documented annual AML/CFT training to our sales and frontline staff?"
-Annual certified compliance training is mandatory under Section 11(2). Missing employee training logs are the #1 reason companies fail SCUML on-site inspections.
-
-Protect your directorship. Protect your company’s transaction liquidity.
-
-Audit your DNFBP compliance risk score in 5 minutes with our automated scorecard:
-👉 https://www.compliancehub.ng/aml-audit
-
-Developers, MDs & Dealership Owners: Is your sales ledger connected to the NFIU goAML portal today, or is an unexpected Post-No-Debit freeze waiting for your next multi-million Naira closing?
+Directors & Compliance Officers: Which of the 5 AML controls is hardest to enforce on your sales floor right now?
 ```
 
-### Short Alternative (Punchy Mobile Feed)
+### Short Alternative
 ```text
-The most dangerous call a Nigerian real estate developer can receive:
-"Our corporate account was placed on Post-No-Debit (PND) pending an EFCC/SCUML compliance review."
+Splitting a ₦350M property balance into ₦4.9M cash deposits does not bypass CBN rules—it triggers an automatic bank Post-No-Debit freeze under MLA 2022.
 
-Why does it happen?
-Because having a paper SCUML certificate on your wall isn't enough under the Money Laundering Act 2022.
+See the 5 AML questions every DNFBP board must answer: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
+```
 
-Commercial banks demand continuous regulatory proof:
-• 7-day NFIU goAML Currency Transaction Reports (CTR)
-• Automated PEP & sanctions screening on luxury buyers
-• Zero cash payments above statutory thresholds (₦5M individual / ₦10M corporate)
+### Carousel Outline (6-Slide Document / PDF)
+* **Slide 1 (Cover)**:
+  * *Headline*: The 5 AML Questions
+  * *Subheadline*: How Nigerian DNFBP boards prevent bank Post-No-Debit freezes and ₦10M MLA 2022 penalties.
+  * *Visual*: Sovereign Emerald boardroom card showing a blocked ₦4.9M split-cash alert beside five green ComplianceHub HubAML verification badges.
+* **Slide 2 (Question 1 — Cash & Structuring)**:
+  * *Headline*: Are We Blocking Cash Above ₦5M / ₦10M?
+  * *Body*: Section 2 prohibits cash above ₦5M (individuals) and ₦10M (companies). Splitting cash into ₦4.9M tranches across branches is a federal felony that triggers instant bank PND holds.
+* **Slide 3 (Question 2 — 7-Day NFIU goAML)**:
+  * *Headline*: Is Our goAML CTR Filing Automated?
+  * *Body*: Section 10 mandates Currency Transaction Reports within 7 calendar days for every qualifying wire or draft. Manual Excel logs guarantee missed deadlines.
+* **Slide 4 (Question 3 — Real-Time PEP & UBO)**:
+  * *Headline*: Do We Screen PEPs & Beneficial Owners First?
+  * *Body*: Section 11 Enhanced Due Diligence requires screening buyers and 5%+ corporate UBOs against PEP and sanctions lists before issuing offer letters.
+* **Slide 5 (Questions 4 & 5 — SCUML & Training)**:
+  * *Headline*: Are SCUML & Staff Training Logs Current?
+  * *Body*: Sync new directors on SCUML within 14 days and maintain annual digital AML training logs for frontline sales, legal, and finance staff.
+* **Slide 6 (Action)**:
+  * *Headline*: Close High-Value Deals Without Bank Freezes
+  * *Body*: Read the 10-fix guide at `https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes` and activate HubAML at `https://www.compliancehub.ng/onboarding?module=hubaml`.
 
-Under Section 11, non-compliance attaches PERSONALLY to each director.
+### Interactive Poll Concept
+* **Poll Question**: Which AML compliance gap poses the highest risk of a bank PND freeze for your organization?
+  * Option 1: Sales teams accepting split cash deposits
+  * Option 2: Missing the 7-day NFIU goAML CTR window
+  * Option 3: Unscreened PEPs & corporate UBOs
+  * Option 4: Outdated SCUML director & training logs
 
-Table the 5 Boardroom AML Questions today:
-1. Zero cash above statutory limits?
-2. Automated 7-day goAML CTR filing?
-3. Real-time PEP & sanctions screening?
-4. SCUML biometrics synced with CAC registers?
-5. Documented annual staff AML training?
-
-Run your free 5-minute DNFBP AML & Banking Health Check:
-👉 https://www.compliancehub.ng/aml-audit
+### First-Comment Strategy
+```text
+Read the full 10-fix blueprint on answering the 5 AML questions for Nigerian DNFBPs: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
 ```
 
 ---
 
-## 2. Twitter / X Thread (10-Tweet Educational Breakdown)
+## 2. X / Twitter (High-Engagement Thread & Standalone)
 
+### 7-Tweet Viral Thread
 ```text
-1/10
-Why are Nigerian luxury real estate developers, auto dealerships, and DNFBPs facing sudden Post-No-Debit (PND) bank account freezes and personal director fines under MLA 2022? The Paper SCUML Fallacy and how to fix it 🧵👇
+1/7 Closing an ₦850M Lagos property deal feels great—until your bank freezes all corporate accounts on Post-No-Debit 48 hours later.
 
-2/10
-The ₦850M Penthouse Deal:
-You close an ₦850M property sale. The client pays an initial tranche. But 48 hours later, your commercial bank freezes all debits. Why? Your bank's automated AML bot flagged an un-reported high-value transaction.
+Here are the 5 AML questions every Nigerian DNFBP board must answer under MLA 2022: 🧵👇
 
-3/10
-The Paper Fallacy:
-Most luxury merchants get a SCUML certificate once, frame it, and assume they are compliant. But under the Money Laundering Act 2022, compliance is an active, weekly obligation—not a framed document.
+2/7 Question 1: Are we accepting cash above Section 2 limits?
 
-4/10
-Question 1: Are you accepting cash above statutory limits?
-Section 2 of MLA 2022 strictly bans cash payments over ₦5M for individuals and ₦10M for corporations. Splitting cash into multiple bank deposits is "Structuring"—a federal felony.
+Under MLA 2022, cash limits are ₦5M for individuals and ₦10M for companies. Splitting ₦350M into ₦4.9M deposits across 7 branches is illegal structuring—and bank bots flag it in hours.
 
-5/10
-Question 2: Is your NFIU goAML reporting automated?
-Section 10 mandates that all transactions exceeding ₦5M (Individual) or ₦10M (Corporate) must be reported to the NFIU within 7 calendar days. Manual spreadsheet tracking always misses deadlines.
+3/7 Question 2: Is our NFIU goAML reporting automated?
 
-6/10
-Question 3: Do you screen buyers against real-time PEP lists?
-Selling to Politically Exposed Persons (PEPs) without documented Enhanced Due Diligence (EDD) exposes your firm to administrative sanctions, while sanctions list matches mean immediate asset forfeiture.
+Section 10 requires Currency Transaction Reports within 7 calendar days for every qualifying transaction—including bank wires. Excel trackers miss deadlines and trigger ₦10M fines.
 
-7/10
-Question 4: Are your SCUML biometrics synchronized?
-When bank compliance officers audit DNFBP accounts, if your SCUML directorship data doesn't match CAC CAMA 2020 beneficial ownership records, your accounts are flagged for PND restriction.
+4/7 Question 3: Do we screen every buyer against PEP & sanctions lists?
 
-8/10
-Question 5: Do you have documented staff training logs?
-Section 11(2) requires annual AML/CFT training for all frontline sales staff. Missing training logs are the #1 reason companies fail SCUML routine on-site inspections.
+High-value real estate and luxury asset buyers often include Politically Exposed Persons. Section 11 Enhanced Due Diligence must happen before funds hit your account.
 
-9/10
-The Solution: Continuous AML Compliance:
-ComplianceHub automates the complete DNFBP compliance bridge:
-• Automated goAML XML file generation
-• Sub-60-second PEP & sanctions screening
-• Pre-cleared bank compliance dossiers
+5/7 Question 4: Has our SCUML profile been synchronized within 12 months?
 
-10/10
-Never let an un-synchronized SCUML profile freeze your operating cash.
-Run your free 5-minute DNFBP AML & Banking Health Check today:
-👉 https://www.compliancehub.ng/aml-audit
+Appointing a new board director without updating SCUML triggers commercial bank signatory alerts and sudden liquidity holds.
+
+6/7 Question 5: Do sales, legal, and finance staff have annual AML training logs?
+
+Without documented training records, EFCC and SCUML treat sales floor errors as willful compliance failure.
+
+7/7 Automate all 5 checks with ComplianceHub HubAML (/modules/hubaml) and deliver pre-cleared AML dossiers to your bank.
+
+Read the full 10-fix guide: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
+```
+
+### Standalone Tweet (<280 Characters)
+```text
+Splitting cash below ₦5M does not bypass CBN rules—it triggers instant bank Post-No-Debit freezes under MLA 2022. See the 5 AML questions every DNFBP board must answer: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
 ```
 
 ---
 
-## 3. High-Converting Visual Carousel (8-Slide Framework)
+## 3. Facebook (DNFBP & Executive Leadership Community)
 
-### Slide 1: Cover Slide (High-Impact Provocation)
-* **Visual**: Deep obsidian background (`#0B0F19`) with sharp amber gold (`#D97706`) and electric cyan (`#0089C1`) accents. Dropa / Space Grotesk typography.
-* **Header Tag**: `SPECIALIST AML BRIEFING · SPRINT 11`
-* **Title**: The 5 Boardroom AML Questions
-* **Subtitle**: What Every Real Estate and Automotive Director Must Ask About AML Liability Under MLA 2022.
-* **Footer**: `ComplianceHub.ng · Specialist Regulatory Clearances & DNFBP AML Governance`
+### Conversational Narrative Post
+```text
+Picture Monday morning inside BlueHorizon Luxury Estates in Ikoyi, Lagos:
 
-### Slide 2: The Core Problem (The PND Liquidity Trap)
-* **Visual**: Clean side-by-side comparison box showing an operational account versus an account frozen under PND restrictions with an EFCC inspection banner.
-* **Headline**: The Post-No-Debit (PND) Trap
-* **Key Observations**:
-  * ₦50M+ transaction received from high-net-worth client.
-  * Commercial bank AML surveillance bot triggers automated alert.
-  * Bank compliance requests certified SCUML proof & goAML CTR tokens within 24 hours.
-  * Operating account frozen; payroll, supplier payouts, and deal closings halted.
+Otunba Adeleke's sales team just closed an ₦850 million waterfront penthouse. The buyer wired ₦500 million and plans to deposit the remaining ₦350 million in cash across seven bank branches in ₦4.9 million tranches to "avoid transfer delays."
 
-### Slide 3: Question 1 — The Cash Payment Threshold Test
-* **Visual**: Clean breakdown card highlighting statutory provisions under Nigerian law: ₦5,000,000 (Individual) & ₦10,000,000 (Corporate).
-* **Headline**: Question 1: Are We Accepting Cash Above Thresholds?
-* **Core Takeaways**:
-  * Section 2 of MLA 2022 strictly prohibits cash above statutory ceilings.
-  * Splitting cash deposits across multiple accounts = "Structuring" felony.
-  * 100% electronic banking or verified escrow routing is legally required.
+Without automated AML guardrails, that closing becomes a corporate crisis by 11:45 AM:
+- Commercial bank AML algorithms flag the ₦4.9M split deposits as illegal cash structuring under Section 2 of MLA 2022.
+- All corporate accounts are placed on immediate Post-No-Debit (PND), freezing staff payroll and vendor wires.
+- Two missed 7-day NFIU goAML Currency Transaction Reports and an unsynchronized SCUML director profile expose the board to ₦10 million in administrative penalties.
 
-### Slide 4: Question 2 — The 7-Day goAML CTR Test
-* **Visual**: 7-day statutory countdown timer showing automatic regulatory escalation from day 1 to day 7.
-* **Headline**: Question 2: Is goAML Reporting Automated?
-* **Core Takeaways**:
-  * Transactions > ₦5M / ₦10M must be filed with NFIU within 7 calendar days.
-  * Manual spreadsheet logging always fails when deal volume surges.
-  * Automated XML reporting pipelines eliminate late filing penalties.
+With ComplianceHub HubAML (`https://www.compliancehub.ng/modules/hubaml`):
+- Cash above ₦5M (individuals) and ₦10M (companies) is blocked automatically, routing balances into verified bank escrow.
+- Buyers and corporate UBOs are screened against global PEP and sanctions lists in under 60 seconds.
+- NFIU goAML CTRs transmit automatically within 24 hours, while SCUML director updates and staff training logs stay audit-ready.
 
-### Slide 5: Question 3 — The PEP & Sanctions Screening Test
-* **Visual**: Real-time screening radar scanning buyer credentials against UN, OFAC, and Nigerian NFIU watchlists.
-* **Headline**: Question 3: Do We Screen Every High-Value Buyer?
-* **Core Takeaways**:
-  * Mandatory Enhanced Due Diligence (EDD) for Politically Exposed Persons.
-  * Verification of legitimate source of wealth and beneficial ownership.
-  * Sub-60-second API screening before reservation contracts are signed.
+We just published a 10-fix operational guide for real estate developers, luxury auto dealers, law firms, and accounting practices.
 
-### Slide 6: Question 4 — The SCUML Biometric Sync Test
-* **Visual**: Synchronized link between CAC directorship registers, biometric SCUML credentials, and commercial bank mandate cards.
-* **Headline**: Question 4: Are SCUML Biometrics Synchronized?
-* **Core Takeaways**:
-  * One-time paper SCUML certificates do not satisfy bank compliance audits.
-  * CAC director changes must be updated on SCUML portal within 30 days.
-  * Biometric clearance tokens prevent signatory mismatch alerts.
+Read the full guide here: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
 
-### Slide 7: The DNFBP Boardroom Governance Scorecard
-* **Visual**: Clean 5-point audit checklist card with glowing amber verification icons.
-* **Headline**: The DNFBP Boardroom Scorecard
-* **5 Checks**:
-  * 1️⃣ Cash Policy: Zero physical cash above statutory thresholds.
-  * 2️⃣ goAML Reporting: 100% of CTRs filed within 7 calendar days.
-  * 3️⃣ PEP Screening: Automated screening executed before contract execution.
-  * 4️⃣ SCUML Biometrics: Active accreditation matching CAC directorship registers.
-  * 5️⃣ Staff Training: Annual certified AML training documented on file.
+Business Leaders: How fast can your compliance team produce a complete PEP, KYC, and goAML clearance dossier if your bank asks for it today?
+```
 
-### Slide 8: Call to Action (The Executive Step)
-* **Visual**: High-contrast card with amber gradient border and clean CTA button graphic.
-* **Headline**: Audit Your DNFBP Regulatory Standing Today
-* **CTA Block**:
-  * Run the free 5-minute DNFBP AML & Banking Health Check.
-  * Identify cash threshold risks, goAML filing arrears, and pending SCUML renewals before banks flag your accounts.
-* **URL**: `https://www.compliancehub.ng/aml-audit`
-* **Author Tag**: Prepared by @Ifeanyi Felix · Head of Regulatory Affairs & Financial Crime Compliance, ComplianceHub.ng
+---
+
+## 4. Meta Ecosystem (Instagram & Threads)
+
+### Instagram Caption
+```text
+₦850M deal closed. 48 hours later: every corporate bank account frozen on Post-No-Debit. 🏦🚫
+
+Under Nigeria's Money Laundering Act 2022, accepting split ₦4.9M cash deposits or missing a 7-day NFIU goAML filing triggers instant bank freezes and personal director liability.
+
+Here is what changes when your enterprise runs on ComplianceHub HubAML (@compliancehub.ng):
+✅ Enforced ₦5M/₦10M cash & split-deposit guardrails (/modules/hubaml)
+✅ Automated 24-hour NFIU goAML CTR & STR reporting
+✅ Sub-60-second PEP, sanctions & UBO screening
+✅ Synchronized SCUML director profiles & annual staff training logs
+
+Protect your directorship and keep your corporate liquidity moving. Activate HubAML at https://www.compliancehub.ng/onboarding?module=hubaml.
+
+Read the complete 10-fix AML governance guide: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
+
+#ComplianceHubNG #MLA2022 #SCUML #NFIUgoAML #DNFBPCompliance #LagosRealEstate #AMLCompliance
+```
+
+### Threads Post (<500 Characters)
+```text
+Splitting a ₦350M property balance into ₦4.9M cash deposits triggers an automatic bank Post-No-Debit freeze under MLA 2022.
+
+ComplianceHub HubAML enforces ₦5M/₦10M cash guardrails, screens PEPs in 60 seconds, and files NFIU goAML CTRs within 24 hours.
+
+Full 10-fix guide: https://www.compliancehub.ng/blog/five-dnfbp-aml-scuml-questions-10-fixes
+```

@@ -1,275 +1,300 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="referrer" content="no-referrer">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The ComplianceHub Procurement Brief — Edition #10</title>
+  <title>The ComplianceHub Regulatory Brief — Edition #10</title>
   <style>
-    body { margin: 0; padding: 0; background-color: #F8FAFC; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
-    table { border-collapse: collapse; }
-    img { border: 0; outline: none; text-decoration: none; }
-    @media only screen and (max-width: 600px) {
-      .email-container { width: 100% !important; }
-      .fluid-img { width: 100% !important; height: auto !important; }
-      .mobile-padding { padding-left: 16px !important; padding-right: 16px !important; }
+    @font-face {
+      font-family: 'Dropa';
+      src: url('Dropa-Regular.woff2') format('woff2'),
+           url('../../Dropa-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F6;
+      font-family: 'Dropa', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #14151F;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #064E3B;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button, .btn, img, table, td, div, span {
+      border-radius: 0px !important;
+    }
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        padding: 16px !important;
+      }
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+      }
     }
   </style>
 </head>
-<body style="margin: 0; padding: 0; background-color: #F8FAFC; color: #1E293B;">
-  <center>
-    <table class="email-container" width="600" border="0" cellpadding="0" cellspacing="0" style="width: 600px; max-width: 600px; margin: 20px auto; background-color: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.03);">
-      
-      <!-- Masthead -->
-      <tr>
-        <td style="padding: 24px 32px; background: linear-gradient(135deg, #064E3B 0%, #0D5C3A 100%); border-bottom: 3px solid #0089C1;">
-          <table width="100%" border="0" cellpadding="0" cellspacing="0">
-            <tr>
-              <td valign="middle" style="width: 44px;">
-                <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub.ng Logo" width="36" height="36" style="width: 36px; height: 36px; display: block; object-fit: contain; border-radius: 6px;" />
-              </td>
-              <td valign="middle" style="padding-left: 12px;">
-                <span style="font-size: 19px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.3px; display: block; line-height: 1.1;">ComplianceHub<span style="color: #38BDF8;">.ng</span></span>
-                <span style="font-size: 11px; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1.2px; display: block; margin-top: 2px;">The Procurement Brief · Issue #10</span>
-              </td>
-              <td valign="middle" align="right">
-                <span style="font-size: 11px; font-weight: 600; color: #E2E8F0; background: rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 100px; font-family: monospace;">Sprint 10 · Week 10</span>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
+<body style="margin: 0; padding: 24px 0; background-color: #FAF9F6;">
 
-      <!-- Editorial Opening -->
-      <tr>
-        <td class="mobile-padding" style="padding: 32px 32px 16px 32px;">
-          <h1 style="font-size: 22px; font-weight: 800; color: #0F172A; line-height: 1.3; margin: 0 0 16px 0;">3 Fatal Mistakes Contractors Make in the Technical Bid Envelope</h1>
-          <p style="font-size: 15px; line-height: 1.6; color: #334155; margin: 0 0 16px 0;">Dear {{first_name|Valued Partner}},</p>
-          <p style="font-size: 15px; line-height: 1.6; color: #334155; margin: 0 0 16px 0;">
-            In Nigerian public procurement, winning a federal contract is often treated as an engineering or commercial pricing challenge. Contractors believe that if their engineering design is sound and their pricing is competitive, the contract award is assured.
-          </p>
-          <p style="font-size: 15px; line-height: 1.6; color: #334155; margin: 0 0 16px 0;">
-            Under the Public Procurement Act 2007, this is a fatal misconception. Over <strong>65% of all bids submitted to federal ministries, departments, and agencies (MDAs) are disqualified during preliminary examination</strong>—before the financial envelope is ever cut open. A single unsworn affidavit, an uncertified payment slip in place of a PENCOM certificate, or a turnover contradiction between your TCC and your audited accounts triggers immediate, non-negotiable disqualification.
-          </p>
-        </td>
-      </tr>
+  <!-- Hidden Preheader -->
+  <div style="display: none; font-size: 1px; color: #FAF9F6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+    Under PPA 2007 Sections 23 and 32, unsworn affidavits, Remita slips, and FIRS TCC turnover mismatches disqualify federal bids before Envelope B is ever opened.
+  </div>
 
-      <!-- Lead News Cover Story -->
-      <tr>
-        <td class="mobile-padding" style="padding: 0 32px 24px 32px;">
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; overflow: hidden;">
-            <tr>
-              <td>
-                <img class="fluid-img" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/09/18121544/Bureau-of-Public-Procurement-BPP.jpg&w=800&output=jpg" alt="Bureau of Public Procurement BPP Headquarters Abuja" referrerpolicy="no-referrer" width="100%" style="width: 100%; max-width: 536px; height: auto; display: block;" />
-              </td>
-            </tr>
-            <tr>
-              <td style="padding: 20px;">
-                <span style="font-size: 11px; font-weight: 700; color: #0D5C3A; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 6px;">Lead Cover Story · Procurement Compliance</span>
-                <h2 style="font-size: 17px; font-weight: 800; color: #0F172A; margin: 0 0 10px 0; line-height: 1.3;">
-                  <a href="https://punchng.com/bpp-zero-tolerance-defective-bids/" target="_blank" style="color: #0F172A; text-decoration: none;">Bureau of Public Procurement Reaffirms Zero-Tolerance for Defective Preliminary Bidding Documents</a>
-                </h2>
-                <p style="font-size: 13.5px; line-height: 1.55; color: #475569; margin: 0 0 12px 0;">
-                  The Bureau of Public Procurement (BPP) has issued a nationwide regulatory directive to all federal Ministerial Tenders Boards (MTBs). The circular mandates evaluators to strictly enforce preliminary responsiveness criteria under Section 16(6) of the Public Procurement Act 2007. Bidders submitting un-notarized affidavits, pending statutory application receipts, or mismatched audited turnover records must be disqualified immediately during the public opening session without administrative waivers.
-                </p>
-                <p style="font-size: 12px; font-weight: 600; color: #64748B; margin: 0 0 14px 0;">
-                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/bpp-zero-tolerance-defective-bids/" target="_blank" style="color: #0089C1; text-decoration: none;">Read Full Story →</a>
-                </p>
-                <div style="background-color: #EDFDF5; border-left: 3px solid #0D5C3A; padding: 12px 14px; border-radius: 4px;">
-                  <p style="font-size: 12.5px; line-height: 1.5; color: #064E3B; margin: 0; font-weight: 600;">
-                    ► WHAT THIS MEANS FOR CONTRACTORS & BID MANAGERS:<br>
-                    <span style="font-weight: 400; color: #0F5132;">Evaluators are legally prohibited from granting discretion. If your technical envelope contains an administrative defect, your bid will be rejected in public before civil society observers and competing bidders. Your commercial pricing envelope will remain unopened, regardless of how competitive your figures are. Preliminary compliance must be 100% flawless before you seal the envelope.</span>
-                  </p>
-                </div>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
-
-      <!-- Deep Dive Teardown -->
-      <tr>
-        <td class="mobile-padding" style="padding: 0 32px 24px 32px;">
-          <h3 style="font-size: 17px; font-weight: 800; color: #0F172A; margin: 0 0 14px 0; border-bottom: 2px solid #E2E8F0; padding-bottom: 8px;">The 3 Fatal Technical Envelope Pitfalls</h3>
+  <!-- Email Wrapper -->
+  <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6;">
+    <tr>
+      <td align="center" style="padding: 12px;">
+        
+        <!-- Main Card Container (600px Max) -->
+        <table role="presentation" class="email-container" width="600" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border-radius: 0px !important; border: 1px solid #E7E4DC; overflow: hidden;">
           
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 14px;">
-            <tr>
-              <td valign="top" style="width: 28px; padding-top: 2px;">
-                <span style="display: inline-block; width: 22px; height: 22px; background-color: #FEE2E2; color: #DC2626; border-radius: 50%; text-align: center; font-size: 12px; font-weight: 800; line-height: 22px;">1</span>
-              </td>
-              <td style="padding-left: 10px;">
-                <strong style="font-size: 14.5px; color: #0F172A;">The Unsworn or Incomplete BPP Affidavit</strong>
-                <p style="font-size: 13.5px; line-height: 1.5; color: #475569; margin: 4px 0 0 0;">Under Section 16(6) of PPA 2007, bidders must provide an affidavit addressing five mandatory limbs, including declaring that no BPP or procuring entity staff has any pecuniary interest in the firm. Having a private lawyer merely stamp the document with an NBA seal is an automatic disqualification—it MUST be sworn before a Commissioner for Oaths in a High Court or a certified Notary Public.</p>
-              </td>
-            </tr>
-          </table>
+          <!-- Top Utility Bar -->
+          <tr>
+            <td style="padding: 12px 32px; background-color: #FAF9F6; border-bottom: 1px solid #E7E4DC; font-size: 11px; color: #7B7D8C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>Edition #10 · January 11, 2027 · 4-min read</td>
+                  <td align="right"><a href="https://www.compliancehub.ng" style="color: #064E3B; font-weight: 700; text-decoration: none;">ComplianceHub.ng</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
 
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 14px;">
-            <tr>
-              <td valign="top" style="width: 28px; padding-top: 2px;">
-                <span style="display: inline-block; width: 22px; height: 22px; background-color: #FEE2E2; color: #DC2626; border-radius: 50%; text-align: center; font-size: 12px; font-weight: 800; line-height: 22px;">2</span>
-              </td>
-              <td style="padding-left: 10px;">
-                <strong style="font-size: 14.5px; color: #0F172A;">The "Application Slip" Trap (PENCOM, ITF & NSITF)</strong>
-                <p style="font-size: 13.5px; line-height: 1.5; color: #475569; margin: 4px 0 0 0;">Under BPP Circular BPP/R&M/08/Vol.I/01, evaluators are strictly forbidden from accepting Remita payment receipts, application letters, or pending acknowledgement slips in lieu of certified statutory clearance certificates. Preliminary evaluation is binary: without the final certified certificate, the bid is disqualified.</p>
-              </td>
-            </tr>
-          </table>
+          <!-- Masthead & Header Logo -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; border-bottom: 2px solid #064E3B; background-color: #FFFFFF;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 14px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="44" height="44" style="width: 44px !important; max-width: 44px !important; height: 44px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <span style="font-size: 11px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1.5px; display: block;">COMPLIANCEHUB · STATUTORY QUAD &amp; PROCUREMENT BRIEFING</span>
+                    <strong style="font-size: 20px; color: #064E3B; display: block; line-height: 1.2;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
 
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 16px;">
-            <tr>
-              <td valign="top" style="width: 28px; padding-top: 2px;">
-                <span style="display: inline-block; width: 22px; height: 22px; background-color: #FEE2E2; color: #DC2626; border-radius: 50%; text-align: center; font-size: 12px; font-weight: 800; line-height: 22px;">3</span>
-              </td>
-              <td style="padding-left: 10px;">
-                <strong style="font-size: 14.5px; color: #0F172A;">The Three-Way Financial Contradiction (TCC vs Audits vs BPP Portal)</strong>
-                <p style="font-size: 13.5px; line-height: 1.5; color: #475569; margin: 4px 0 0 0;">Evaluators cross-reference turnover declared on your FIRS Tax Clearance Certificate against figures in your Audited Financials and your BPP National Database Profile (IRR). Any unexplained numerical discrepancy (e.g. ₦380M on TCC vs ₦450M in Audit) constitutes conflicting statutory evidence and results in immediate elimination.</p>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
+          <!-- Editorial Opening -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; background-color: #FFFFFF;">
+              <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #14151F;">
+                <strong>Dear {{first_name|Valued Partner}},</strong>
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                Picture spending three months pricing a ₦1.8 billion federal waterworks tender and securing a ₦36 million commercial bank bid bond—only to have your financial envelope handed back unopened forty minutes into public bid opening.
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                Under Sections 23 and 32 of the Public Procurement Act 2007 (PPA 2007), preliminary evaluation is binary. Over 65% of federal bids fail before financial opening because of an unsworn BPP affidavit, a Remita payment slip submitted instead of a certified PenCom or ITF clearance, or a turnover contradiction between an FIRS Tax Clearance Certificate and audited accounts.
+              </p>
+              <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                This week, we examine these three technical envelope pitfalls and outline 10 ways to bulletproof your submission before Envelope A is sealed.
+              </p>
+            </td>
+          </tr>
 
-      <!-- CTA Box -->
-      <tr>
-        <td class="mobile-padding" style="padding: 0 32px 32px 32px;">
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="background: linear-gradient(135deg, #0D5C3A 0%, #064E3B 100%); border-radius: 8px; text-align: center; padding: 24px;">
-            <tr>
-              <td>
-                <h3 style="font-size: 18px; font-weight: 800; color: #FFFFFF; margin: 0 0 8px 0;">Audit Your Technical Bid Dossier Before the Next Tender</h3>
-                <p style="font-size: 13.5px; line-height: 1.5; color: #E2E8F0; margin: 0 0 16px 0;">Validate your Statutory Quad, auto-generate court-compliant BPP affidavits, and reconcile financial turnover records to guarantee preliminary responsiveness.</p>
-                <a href="https://www.compliancehub.ng/tender-audit" target="_blank" style="display: inline-block; background-color: #38BDF8; color: #0F172A; font-size: 14px; font-weight: 800; padding: 12px 28px; border-radius: 6px; text-decoration: none; letter-spacing: -0.2px;">Run Federal Tender Audit →</a>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
+          <!-- Divider -->
+          <tr>
+            <td style="padding: 0 32px;"><hr style="border: none; border-top: 1px solid #E7E4DC; margin: 0;" /></td>
+          </tr>
 
-      <!-- Curated Industry Intelligence Briefs (Section 5) -->
-      <tr>
-        <td class="mobile-padding" style="padding: 0 32px 24px 32px; background-color: #F8FAFC;">
-          <h3 style="font-size: 16px; font-weight: 800; color: #0F172A; margin: 24px 0 16px 0; border-bottom: 2px solid #E2E8F0; padding-bottom: 6px;">
-            Curated Industry Intelligence Briefs (Section 5)
-          </h3>
+          <!-- Cover Story -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">LEAD TAX DIGITALIZATION &amp; PROCUREMENT COVER STORY</span>
+              <h2 style="margin: 0 0 16px 0; font-size: 18px; line-height: 1.4; color: #14151F;">
+                <a href="https://dailytrust.com/seeing-the-economy-we-tax-e-invoicing-and-nigerias-fiscal-future/" style="color: #14151F; text-decoration: none;">Seeing the Economy We Tax: E-Invoicing and Nigeria’s Fiscal Future</a>
+              </h2>
 
-          <!-- Brief 1 -->
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 20px; background-color: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; overflow: hidden;">
-            <tr>
-              <td>
-                <img class="fluid-img" src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2023/08/BPP-Tender-Envelope-Procurement.jpg&w=800&output=jpg" alt="Federal Tender Technical Envelope Opening in Abuja" referrerpolicy="no-referrer" width="100%" style="width: 100%; max-width: 536px; height: auto; display: block;" />
-              </td>
-            </tr>
-            <tr>
-              <td style="padding: 16px;">
-                <h4 style="font-size: 15px; font-weight: 800; margin: 0 0 6px 0; line-height: 1.35;">
-                  <a href="https://nairametrics.com/2023/08/bpp-tightens-database-verification/" target="_blank" style="color: #0F172A; text-decoration: none;">1. BPP Tightens Database Verification for Federal Procurement Contractors</a>
-                </h4>
-                <p style="font-size: 12px; font-weight: 600; color: #64748B; margin: 0 0 8px 0;">
-                  <strong>Source</strong>: Nairametrics · <a href="https://nairametrics.com/2023/08/bpp-tightens-database-verification/" target="_blank" style="color: #0089C1; text-decoration: none;">Read Full Story →</a>
+              <div style="margin-bottom: 16px;">
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fdailytrust.com%2Fwp-content%2Fuploads%2F2023%2F06%2Ftaxes-scaled.jpg&w=800&output=jpg" alt="Nigerian tax administration and electronic invoicing verification infrastructure" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 6px 0 0 0; font-size: 11px; color: #64748B; font-style: italic;">
+                  Photo: Nigerian tax compliance and e-invoicing infrastructure; automated revenue records leave zero room for turnover mismatches between FIRS TCCs and audited accounts. Source: Daily Trust.
                 </p>
-                <p style="font-size: 13px; line-height: 1.5; color: #475569; margin: 0;">
-                  <strong>Takeaway for Managing Directors & Bid Directors</strong>: Federal MDAs now verify Interim Registration Reports (IRR) via real-time BPP database queries during tender opening sessions. An un-renewed classification or lapsed annual update on the portal invalidates the bidder's eligibility on the spot.
-                </p>
-              </td>
-            </tr>
-          </table>
+              </div>
 
-          <!-- Brief 2 -->
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 20px; background-color: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; overflow: hidden;">
-            <tr>
-              <td>
-                <img class="fluid-img" src="https://wsrv.nl/?url=https://businessday.ng/wp-content/uploads/2023/07/Federal-Tenders-Board-Abuja.jpg&w=800&output=jpg" alt="Federal Tenders Board Evaluation Meeting in Abuja" referrerpolicy="no-referrer" width="100%" style="width: 100%; max-width: 536px; height: auto; display: block;" />
-              </td>
-            </tr>
-            <tr>
-              <td style="padding: 16px;">
-                <h4 style="font-size: 15px; font-weight: 800; margin: 0 0 6px 0; line-height: 1.35;">
-                  <a href="https://businessday.ng/business-economy/article/federal-tenders-boards-firs-audited-accounts/" target="_blank" style="color: #0F172A; text-decoration: none;">2. Federal Tenders Boards Adopt Automated Reconciliations for FIRS and Audited Accounts</a>
-                </h4>
-                <p style="font-size: 12px; font-weight: 600; color: #64748B; margin: 0 0 8px 0;">
-                  <strong>Source</strong>: BusinessDay Nigeria · <a href="https://businessday.ng/business-economy/article/federal-tenders-boards-firs-audited-accounts/" target="_blank" style="color: #0089C1; text-decoration: none;">Read Full Story →</a>
-                </p>
-                <p style="font-size: 13px; line-height: 1.5; color: #475569; margin: 0;">
-                  <strong>Takeaway for CFOs & Chief Accountants</strong>: Discrepancies between turnover declared on TaxPro-Max TCCs and figures in audited financial statements are now treated as preliminary fraud flags under PPA 2007. Accounting teams must reconcile tax ledgers and audited reports prior to tender packaging.
-                </p>
-              </td>
-            </tr>
-          </table>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                <strong>ABUJA</strong> — As detailed in Daily Trust's December 2026 analysis of e-invoicing and Nigeria's fiscal future (featured photo above), digital tax reporting is closing the gap between declared corporate revenues and statutory filings.
+              </p>
 
-          <!-- Brief 3 -->
-          <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 20px; background-color: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; overflow: hidden;">
-            <tr>
-              <td>
-                <img class="fluid-img" src="https://wsrv.nl/?url=https://dailytrust.com/wp-content/uploads/2023/11/BPP-National-Database.jpg&w=800&output=jpg" alt="BPP National Database and Statutory Clearances" referrerpolicy="no-referrer" width="100%" style="width: 100%; max-width: 536px; height: auto; display: block;" />
-              </td>
-            </tr>
-            <tr>
-              <td style="padding: 16px;">
-                <h4 style="font-size: 15px; font-weight: 800; margin: 0 0 6px 0; line-height: 1.35;">
-                  <a href="https://dailytrust.com/pencom-procurement-clearance-guidelines/" target="_blank" style="color: #0F172A; text-decoration: none;">3. PENCOM Issues Strict Guidelines on Pension Clearance for Federal Tenders</a>
-                </h4>
-                <p style="font-size: 12px; font-weight: 600; color: #64748B; margin: 0 0 8px 0;">
-                  <strong>Source</strong>: Daily Trust · <a href="https://dailytrust.com/pencom-procurement-clearance-guidelines/" target="_blank" style="color: #0089C1; text-decoration: none;">Read Full Story →</a>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                For federal contractors, that transparency carries an immediate operational consequence during preliminary tender screening. When an FIRS Tax Clearance Certificate declares ₦340 million in turnover while audited financial statements show ₦410 million, evaluation committees flag conflicting statutory evidence and disqualify the bid before financial opening.
+              </p>
+
+              <blockquote style="margin: 16px 0; padding: 12px 16px; background-color: #D1FAE5; border-left: 4px solid #064E3B; font-size: 13px; color: #14151F; font-style: italic;">
+                "In federal procurement, your unit rates never get read if Envelope A fails preliminary screening. Reconciling tax parity, court oaths, and certified clearances turns tender day from a gamble into a formality."
+              </blockquote>
+
+              <!-- Operational Takeaway Box -->
+              <div style="padding: 14px; background-color: #FAF9F6; border: 1px solid #E7E4DC; margin-top: 14px;">
+                <strong style="font-size: 11px; color: #064E3B; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px;">► WHAT THIS MEANS FOR FEDERAL CONTRACTORS &amp; TENDER DIRECTORS:</strong>
+                <p style="margin: 0; font-size: 13px; color: #14151F; line-height: 1.5;">
+                  Eliminate preliminary disqualifications before sealing Envelope A: verify High Court affidavit oaths, replace Remita slips with certified PenCom/ITF/NSITF clearances, and reconcile FIRS TCC turnover parity via /modules/hubcalendar and /onboarding?module=hubcalendar.
                 </p>
-                <p style="font-size: 13px; line-height: 1.5; color: #475569; margin: 0;">
-                  <strong>Takeaway for HR & Compliance Heads</strong>: PENCOM clearance certificates are issued strictly once all employees' monthly schedules, legacy PFA balances, and group life insurance policies are 100% reconciled. Contractors must initiate renewals at least 60 days before the procurement season opens.
+              </div>
+            </td>
+          </tr>
+
+          <!-- Section 5: Curated Industry Intelligence Briefs -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC; border-bottom: 1px solid #E7E4DC;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 16px;">SECTION 5: CURATED INDUSTRY INTELLIGENCE BRIEFS</span>
+              
+              <!-- Item 1 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  1. <a href="https://dailytrust.com/fg-moves-to-open-public-contracts-to-msmes/" style="color: #14151F; text-decoration: none;">FG moves to open public contracts to MSMEs</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fdailytrust.com%2Fwp-content%2Fuploads%2F2022%2F12%2FSenator-John-Owan-Enoh.jpg&w=800&output=jpg" alt="Federal industrial leadership expanding public procurement access for Nigerian enterprises" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Daily Trust · <a href="https://dailytrust.com/fg-moves-to-open-public-contracts-to-msmes/" style="color: #064E3B;">Read Full Story →</a>
                 </p>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As shown in Daily Trust's October 2026 MSME procurement report (photo above), broader access to federal contracts still requires strict preliminary compliance—growing contractors must pair competitive pricing with court-sworn affidavits and certified Statutory Quad clearances.
+                </p>
+              </div>
 
-      <!-- Secondary Pathways -->
-      <tr>
-        <td class="mobile-padding" style="padding: 24px 32px; border-top: 1px solid #E2E8F0; background-color: #FFFFFF;">
-          <h4 style="font-size: 13px; font-weight: 800; text-transform: uppercase; color: #64748B; letter-spacing: 0.8px; margin: 0 0 12px 0;">ComplianceHub Enterprise Ecosystem</h4>
-          <table width="100%" border="0" cellpadding="0" cellspacing="0">
-            <tr>
-              <td style="font-size: 13px; line-height: 1.8; color: #475569;">
-                • <a href="https://www.compliancehub.ng/modules" target="_blank" style="color: #0D5C3A; font-weight: 600; text-decoration: none;">Procurement Quad Modules</a>: Automated FIRS TCC, PENCOM, ITF & NSITF tracking.<br>
-                • <a href="https://www.compliancehub.ng/solutions" target="_blank" style="color: #0D5C3A; font-weight: 600; text-decoration: none;">EPC Consortia Tender Solutions</a>: Joint venture pre-qualification & bid defense.<br>
-                • <a href="https://www.compliancehub.ng/resources" target="_blank" style="color: #0D5C3A; font-weight: 600; text-decoration: none;">PPA 2007 Knowledge Vault</a>: Standard bidding documents & BPP guidelines.
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
+              <!-- Item 2 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  2. <a href="https://dailytrust.com/nrs-partners-bpp-on-29-new-procurement-reforms/" style="color: #14151F; text-decoration: none;">NRS partners BPP on 29 new procurement reforms</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fdailytrust.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG-20260119-WA0002.jpg&w=800&output=jpg" alt="Nigerian revenue and Bureau of Public Procurement officials advancing 29 joint procurement reforms" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Daily Trust · <a href="https://dailytrust.com/nrs-partners-bpp-on-29-new-procurement-reforms/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As illustrated in Daily Trust's report on the NRS-BPP partnership (photo above), revenue authorities and the Bureau of Public Procurement are directly aligning tax and tender data—making FIRS TCC turnover parity non-negotiable.
+                </p>
+              </div>
 
-      <!-- Footer -->
-      <tr>
-        <td class="mobile-padding" style="padding: 24px 32px; background-color: #0F172A; text-align: center;">
-          <table width="100%" border="0" cellpadding="0" cellspacing="0">
-            <tr>
-              <td align="center" style="padding-bottom: 12px;">
-                <table border="0" cellpadding="0" cellspacing="0">
-                  <tr>
-                    <td valign="middle">
-                      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub.ng Logo" width="20" height="20" style="width: 20px; height: 20px; display: block; object-fit: contain;" />
-                    </td>
-                    <td valign="middle" style="padding-left: 8px;">
-                      <span style="font-size: 13px; font-weight: 700; color: #F8FAFC;">ComplianceHub<span style="color: #38BDF8;">.ng</span></span>
-                    </td>
-                  </tr>
-                </table>
-              </td>
-            </tr>
-            <tr>
-              <td style="font-size: 11px; line-height: 1.6; color: #94A3B8;">
-                This executive procurement regulatory brief is distributed by ComplianceHub Technologies Nigeria Limited.<br>
-                Commercial Headquarters: 42 Marina Commercial District, Lagos Island / Plot 1028 Cadastral Zone, Maitama, Abuja.<br>
-                Copyright © 2027 ComplianceHub.ng. All rights reserved.
-              </td>
-            </tr>
-            <tr>
-              <td style="padding-top: 12px; font-size: 11px; color: #64748B;">
-                To adjust email frequency or opt out from procurement alerts: <a href="{{unsubscribe_url}}" target="_blank" style="color: #38BDF8; text-decoration: underline;">Unsubscribe Here</a>.
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
+              <!-- Item 3 -->
+              <div>
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  3. <a href="https://dailytrust.com/bpp-to-end-physical-bidding-for-govt-contracts/" style="color: #14151F; text-decoration: none;">BPP to end physical bidding for govt contracts</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fdailytrust.com%2Fwp-content%2Fuploads%2F2022%2F11%2FBureau-of-Public-Procurement.jpeg&w=800&output=jpg" alt="Bureau of Public Procurement headquarters transitioning federal tenders to electronic bidding" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Daily Trust · <a href="https://dailytrust.com/bpp-to-end-physical-bidding-for-govt-contracts/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As documented in Daily Trust's October 2026 e-procurement coverage (photo above), transitioning away from physical bidding means automated portals will reject Remita slips and un-synced BPP IRR dates instantaneously.
+                </p>
+              </div>
+            </td>
+          </tr>
 
-    </table>
-  </center>
+          <!-- Industry News Spotlight (Zero Calculations) -->
+          <tr>
+            <td style="padding: 24px 32px 0 32px; background-color: #FFFFFF;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6; border: 1px solid #E7E4DC; border-radius: 0px !important; padding: 20px; color: #14151F;">
+                <tr>
+                  <td>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">Industry News Spotlight: Sector Intelligence Worthy of Note</span>
+                    <h3 style="margin: 4px 0 12px 0; font-size: 16px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://dailytrust.com/fg-to-extend-procurement-reforms-to-states-lgas/" target="_blank" style="color: #14151F; text-decoration: none;">FG to extend procurement reforms to states, LGAs</a>
+                    </h3>
+                    <a href="https://dailytrust.com/fg-to-extend-procurement-reforms-to-states-lgas/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https%3A%2F%2Fdailytrust.com%2Fwp-content%2Fuploads%2F2026%2F02%2FBPP.jpg&w=800&output=jpg" alt="Bureau of Public Procurement leadership extending national tender reforms to state and local governments" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; margin-bottom: 12px; border: 1px solid #E7E4DC;">
+                    </a>
+                    <p style="margin: 0 0 10px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      As highlighted in Daily Trust's October 2026 subnational reform report (photo above), standardized BPP preliminary evaluation rules are expanding to state and local government tenders.
+                    </p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      <strong>Why It Matters to Federal Contractors &amp; Tender Directors:</strong> Contractors bidding across federal and state ministries must maintain unified Statutory Quad readiness and court-sworn affidavits year-round.
+                    </p>
+                    <a href="https://dailytrust.com/fg-to-extend-procurement-reforms-to-states-lgas/" target="_blank" style="font-size: 12px; font-weight: 700; color: #064E3B; text-decoration: none;">Read Full Report at Daily Trust →</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary CTA Button -->
+          <tr>
+            <td style="padding: 28px 32px; text-align: center; background-color: #FFFFFF;">
+              <a href="https://www.compliancehub.ng/blog/technical-bid-envelope-ppa-2007-disqualification-10-fixes" style="background-color: #064E3B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 14px 28px; display: inline-block; text-decoration: none; border-radius: 0px !important;">
+                READ THE 10 WAYS TO BULLETPROOF YOUR TECHNICAL BID ENVELOPE →
+              </a>
+              <p style="margin: 10px 0 0 0; font-size: 12px; color: #64748B;">
+                Prevent preliminary disqualifications with court-sworn affidavits, certified Statutory Quad clearances, and FIRS TCC parity.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Procurement Quad Spotlight & HubCalendar -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC;">
+              <h4 style="margin: 0 0 8px 0; font-size: 14px; color: #14151F;">ComplianceHub HubCalendar &amp; Payroll Audit Shield</h4>
+              <p style="margin: 0 0 12px 0; font-size: 13px; line-height: 1.5; color: #14151F;">
+                Built by <strong>ComplianceHub Regulatory Technologies Limited</strong> to give federal contractors, EPC consortia, and commercial directors 60-day Statutory Quad renewal alerts (<a href="https://www.compliancehub.ng/modules/hubcalendar" style="color: #064E3B; font-weight: 700;">/modules/hubcalendar</a>), automated TaxPro-Max to audit parity checks (<a href="https://www.compliancehub.ng/onboarding?module=hubcalendar" style="color: #064E3B; font-weight: 700;">/onboarding?module=hubcalendar</a>), and 100% responsive Envelope A pre-bid audits.
+              </p>
+              <a href="https://www.compliancehub.ng/modules/hubcalendar" style="color: #064E3B; font-size: 13px; font-weight: 700; text-decoration: underline;">
+                Bulletproof Your Technical Bid Envelope at ComplianceHub.ng →
+              </a>
+              <p style="margin: 14px 0 0 0; font-size: 13px; color: #14151F;">
+                — <strong>Ifeanyi Felix</strong><br>
+                <span style="font-size: 11px; color: #64748B;">Head of Regulatory Affairs &amp; Corporate Compliance, ComplianceHub.ng</span>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer & CAN-SPAM -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF; border-top: 1px solid #E7E4DC; font-size: 11px; color: #64748B; line-height: 1.5;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 12px;">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 8px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="22" height="22" style="width: 22px !important; max-width: 22px !important; height: 22px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <strong style="color: #14151F; font-size: 11px;">ComplianceHub Regulatory Technologies Limited</strong>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 0 0 6px 0;">
+                You are receiving this operational dispatch because your enterprise is registered in our public procurement research network or requested regulatory briefings.
+              </p>
+              <p style="margin: 0 0 8px 0;">
+                Sent to {{name}} ({{email}}) at {{company}}. If you wish to stop receiving these briefings, you can <a href="{{unsubscribe_url}}" style="color: #064E3B; text-decoration: underline;">unsubscribe here</a>.
+              </p>
+              <p style="margin: 0; color: #7B7D8C;">
+                © 2027 ComplianceHub Regulatory Technologies Limited. Federal Capital Territory, Abuja &amp; Victoria Island, Lagos, Nigeria.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+
 </body>
 </html>

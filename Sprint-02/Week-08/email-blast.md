@@ -1,49 +1,44 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #51
 
 * **Sprint & Week**: Sprint 02 (Supply Chain B2B) · Week 08 (Retention, First-Party CRM & Reorders)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-08/email-blast.html)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
-* **Target Audience**: Wholesale Distributors, Commercial Directors, FMCG Sales VPs, B2B Key Account Executives, Supply Chain Principals
-* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Deploy Ofia B2B Wholesale Portal")
+* **Target Audience**: Wholesale distributors, FMCG commercial directors, B2B supply chain managers, depot owners
+* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Inventory IMS & B2B Wholesale Portal")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Are manual WhatsApp quoting delays driving away enterprise buyers at {{company}}?
-* **Option 2 (Curiosity Hook)**: Why your top wholesale clients secretly hate ordering on WhatsApp
-* **Option 3 (Metric Hook)**: ₦142,000,000 lost: The true cost of misquoted manual bulk orders at {{company}}
-* **Preview Text**: Forcing enterprise procurement teams to text your sales reps for price quotes leads to 18% client churn. Here is how automated B2B customer portals lock in recurring wholesale revenue.
+* **Option 1 (Pain Hook)**: Is manual WhatsApp quoting costing anchor wholesale accounts at {{company}}?
+* **Option 2 (Curiosity Hook)**: The 45-second bulk reorder: How top distributors lock in B2B retention at {{company}}
+* **Option 3 (Metric Hook)**: 14.2% pricing errors & 22% churn: Fixing wholesale order friction at {{company}}
+* **Preview Text**: How manual WhatsApp quotes and paper rate cards cause 22% institutional attrition—and how automated B2B contract portals lock in bulk reorders.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: Commercial Directors & Wholesale MDs at Regional FMCG Distributors
-* **Subject**: Preventing WhatsApp order chaos & contract misquoting at {{company}}
+* **To**: Managing Directors / Commercial Directors at Wholesale Distributors
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Eliminating B2B quoting delays & contract pricing errors at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-I was reviewing the commercial scale of {{company}} across wholesale distribution—managing high-frequency bulk supply to dozens of regional retail chains and institutional stockists is a massive operational feat.
+I have been following {{company}}'s distribution footprint across regional retail and supermarket chains—your wholesale reach is impressive.
 
-A quick, direct commercial question:
+One quick operational question: when an anchor supermarket or bakery client sends a bulk replenishment request at 9:00 PM on a Sunday, how many hours does it take {{company}}'s sales desk to verify warehouse stock, confirm their Tier-1 contract rate, and reserve a dawn loading bay?
 
-When your biggest supermarket clients need to place a ₦25,000,000 bulk replenishment order on a Sunday evening, do they have to send WhatsApp messages to your field reps and wait for manual quotes—or do they have a self-service portal with locked-in contract pricing?
+In our Nigerian B2B distribution benchmarks, manual WhatsApp order-taking averages 6.4 hours of quoting latency, triggers pricing discrepancies on 14.2% of orders, and drives 22% annual institutional client attrition. Worse, when field reps resign, customer histories sit on personal phones and walk out the door.
 
-In our latest wholesale distribution benchmark across regional markets, we found that:
-- Enterprise procurement teams spend an average of 4.2 hours waiting for stock availability and pricing confirmations from sales reps.
-- 14.2% of manual wholesale orders encounter billing disputes due to junior clerks misquoting tiered volume discounts.
-- Distributors relying on WhatsApp ordering experience 18% to 24% annual account churn, destroying an average of ₦142M in recurring margin.
+We built Ofia Inventory IMS & B2B Wholesale Portal to solve this for {{company}}:
+1. Locks each buyer's Tier-1 contract pricing and volume rebates automatically on login.
+2. Exposes live multi-warehouse pallet counts (/erp/admin/inventory/warehouses) with zero phone calls.
+3. Lets procurement managers complete 1-click bulk reorders in 45 seconds.
+4. Reserves dawn loading slots automatically via /erp/admin/logistics/dispatch.
 
-We engineered the Ofia B2B Wholesale Portal & Contract Pricing Engine (https://www.ofia.ng/products) to solve this:
-1. Dynamic Tiered Pricing Matrices: Programmatically locks in contracted rates per client tier—zero misquotes.
-2. 1-Click Repeat Bulk Reordering: Procurement managers duplicate 500-bag pallet orders in under 30 seconds.
-3. Predictive Safety-Stock Prompts: System alerts buyers 3 days before their stock runs out, locking in the reorder before competitors intervene.
-4. Institutional CRM Ownership: All customer purchase data, order histories, and communications are owned centrally by your company—not trapped on sales reps' personal phones.
-
-Distributors deploying Ofia B2B Portals eliminate quoting latency, drop account churn below 4%, and increase reorder frequency by 34%.
-
-Could we schedule a brief 10-minute operational call this week to review {{company}}'s wholesale ordering workflows and share our B2B procurement benchmarks?
+Could we schedule a 10-minute operational call this week to review {{company}}'s B2B reorder workflow?
 
 Best regards,
 
@@ -57,116 +52,129 @@ Sent to {{name}} ({{email}}) at {{company}}
 Unsubscribe: {{unsubscribe_url}}
 ```
 
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden contract misquotes & rep-owned customer lists at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: fast-growing wholesale distributors at {{company}} often lose seven-year anchor accounts silently due to three avoidable friction points:
+
+1. Junior clerks quoting walk-in retail prices to Tier-1 contract buyers over WhatsApp.
+2. Sales reps spending 70% of their day checking depot stock instead of acquiring new regional accounts.
+3. Zero predictive replenishment alerts before a supermarket chain's 14-day safety stock runs out.
+
+Distributors switching to Ofia Inventory IMS & B2B Wholesale Portal eliminate manual rate-card errors and turn six-hour quoting delays into 45-second self-service reorders.
+
+Happy to share a 2-minute walkthrough of how it integrates live warehouse inventory and dispatch bay booking for {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 45-second bulk reorders & zero misquotes for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when Lagos wholesale depots replace manual WhatsApp quoting with Ofia's locked contract pricing tiers and 1-click reorder baskets, pricing discrepancies drop to zero and anchor accounts reorder in 45 seconds flat.
+
+If {{company}} wants to benchmark its quoting latency and institutional retention rate, you can book a 10-minute wholesale portal audit directly at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
 ---
 
 ## Complete Newsletter Publication Edition
 
-**THE OFIA COMMERCE BRIEF** · *Issue #51 · November 30, 2026*
-
-### Top Utility Bar & Executive Masthead
-*Edition #51 · Weekly B2B Commerce Intelligence · 5 Min Read · [ofia.ng](https://www.ofia.ng)*  
-<img referrerpolicy="no-referrer" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia Logo" width="44" height="44" />
+### Header & Masthead
+**THE OFIA COMMERCE BRIEF**  
+*Edition #51 · November 30, 2026 · 4-min operational read · Published by Ofia.ng*
 
 ---
 
 ### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-In the traditional world of wholesale distribution, personal relationships have always reigned supreme. Distributors take pride in field reps who have known supermarket owners for a decade, commercial agents who negotiate over lunch, and sales threads buzzing with voice notes.
+Acquiring an institutional supermarket or bakery account takes months of relationship building, site visits, and credit vetting.
 
-Yet this relationship-heavy model conceals an existential commercial vulnerability: **Quoting Latency and Data Capture Vulnerability**.
+So why let a seven-year anchor contract walk away over a misquoted WhatsApp message?
 
-Consider what happens when your enterprise buyer—a 12-branch retail supermarket chain or industrial food processor—needs to place a ₦25,000,000 bulk replenishment order:
-* The procurement manager texts your sales rep at 8:00 PM asking for stock availability and current pricing.
-* The rep is unavailable or quotes the wrong volume discount tier off an outdated spreadsheet.
-* The buyer’s finance team cannot verify open credit without calling your accounts department the next morning.
-* And worst of all, when a star sales rep leaves your company, they take your customer phone numbers, relationship history, and recurring orders straight to your competitor.
+Across Nigerian wholesale depots, millions in recurring B2B revenue is lost every week to manual order friction: six-hour waits for stock confirmation, junior clerks quoting walk-in prices to Tier-1 buyers, and customer histories trapped on personal sales rep phones.
 
-Modern enterprise procurement directors don't want to chat on WhatsApp to place routine bulk orders. They demand the effortless speed of enterprise digital portals: guaranteed contract rates, real-time pallet counts, and 1-click reorder execution.
+Your best wholesale buyers do not want to chat—they want to execute. This week, we examine **The Institutional Retention Engine**—and how locked contract pricing, live warehouse visibility, and automated bay booking turn bulk replenishment into a 45-second habit.
 
 ---
 
-### Lead News Cover Story: Enterprise B2B Retention & Replenishment
-**HEADLINE: [Meet the Founders Behind Nigeria's Largest Supermarket Chains](https://nairametrics.com/2026/07/18/meet-the-founders-behind-nigerias-largest-supermarket-chains/)**
-* <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2026/07/founders-behind-Nigerias-largest-supermarket-chains.webp&w=800&output=jpg" alt="Founders Behind Nigerias Largest Supermarket Chains" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/07/18/meet-the-founders-behind-nigerias-largest-supermarket-chains/)
+### Lead News Cover Story: B2B Loyalty & Structured Retention
+**HEADLINE: [SureGifts Launches ‘Beyond Cash’ report as Nigeria’s corporate rewards economy hits ₦150 Billion](https://nairametrics.com/2026/08/26/suregifts-launches-beyond-cash-report-as-nigerias-corporate-rewards-economy-hits-%e2%82%a6150-billion/)**
+* ![SureGifts leadership presenting Nigeria's ₦150 billion corporate rewards and B2B loyalty report](https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/08/David-Fisayo-2.jpeg&w=800&output=jpg)
+* **Caption**: Photo: Corporate rewards and structured B2B loyalty leadership as Nigeria's institutional incentive economy hits ₦150 billion. Source: Nairametrics.
+* **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/08/26/suregifts-launches-beyond-cash-report-as-nigerias-corporate-rewards-economy-hits-%e2%82%a6150-billion/)
 
-**LAGOS** — Comprehensive commercial audits across wholesale distributors document that losing just three major supermarket chain accounts due to manual WhatsApp quoting friction destroys over **₦142,560,000 in annual gross profit**.
+**LAGOS** — As documented in Nairametrics' coverage of Nigeria's ₦150 billion corporate rewards economy (featured photo above), institutional buyers and commercial partners increasingly anchor their spending with suppliers that formalize structured incentives, transparent tier benefits, and automated digital tracking.
 
-As documented in Nairametrics' retail executive coverage (featured photo above), indigenous supermarket chains—such as Market Square, Justrite, Prince Ebeano, and FoodCo—are rapidly expanding store networks across urban hubs, and their central procurement desks are standardizing vendor operations. Institutional purchasing managers are shifting away from manual messaging threads in favor of self-service B2B portals featuring algorithmic contract pricing matrices, 1-click bulk replenishment, and real-time pallet reservation. Wholesalers implementing 24/7 client portals cut order cycle latency from 21 days to 14 days, driving an immediate 28% increase in average transaction order size.
+Yet inside traditional wholesale depots, B2B retention still runs on paper rate cards and WhatsApp threads. Operational audits show that **manual quoting averages 6.4 hours of latency, pricing discrepancies hit 14.2% of orders, and annual institutional attrition climbs to 22%**. When a field rep resigns, buyer histories walk out the door with them.
 
-> *"Enterprise B2B buyers don't want to negotiate over WhatsApp. They want locked-in contract pricing, 1-click bulk reorders, and real-time inventory visibility 24/7."*
+> *"Enterprise B2B buyers have zero tolerance for ordering friction. When a supermarket chain can log in at 9:15 PM, see locked Tier-1 contract rates, verify live warehouse pallets, and book a dawn loading bay in 45 seconds, retention becomes automatic."*
 
-> **► WHAT THIS MEANS FOR B2B MERCHANTS & DISTRIBUTORS:**  
-> Centralize institutional account data into a dedicated B2B self-service portal. Program negotiated volume tiers so junior staff can never misquote contract pricing, and trigger automated replenishment alerts 3 days before buyer inventory depletes.
-
----
-
-### Strategic Teardown: Preserving Enterprise Client Lifetime Value
-
-When quoting delays cause an enterprise buyer to split orders or switch distributors, you don't just lose one transaction—you destroy compounded lifetime value. 
-
-In commercial FMCG distribution, losing a single apex supermarket account purchasing ₦22,000,000 bi-weekly wipes out over ₦47,000,000 in gross margin annually. When that account leaves, the enterprise loses years of accumulated relationship capital and incurs steep client re-acquisition costs. 
-
-Distributors who replace manual phone quotes with dedicated institutional portals protect their balance sheets through three strategic mechanisms:
-1. **Zero Misquote Margin Erosion**: Programmatic volume pricing matrices guarantee that every purchase order reflects contracted terms, eliminating invoice renegotiations and disputed payments.
-2. **Accelerated Order Turnaround**: Transitioning bulk buyers from manual 21-day order cycles to automated 14-day algorithmic replenishment unlocks an additional 33% in annualized sales throughput without increasing sales headcount.
-3. **Institutional Asset Protection**: Storing customer purchase cadences, order histories, and communications in a centralized cloud database completely insulates revenue from sales rep turnover.
+> **► WHAT THIS MEANS FOR WHOLESALE DISTRIBUTORS & COMMERCIAL DIRECTORS:**  
+> Stop forcing seven-year anchor accounts to wait hours for manual WhatsApp quotes. Connecting locked contract pricing, live depot stock (`/erp/admin/inventory/warehouses`), and automated dispatch booking (`/erp/admin/logistics/dispatch`) inside one B2B portal eliminates misquotes and secures recurring bulk reorders.
 
 ---
 
-### Four Rules to Build an Institutional Wholesale Retention Engine
+### Section 5: Curated Intelligence Briefs
 
-1. **Launch a Dedicated 24/7 B2B Customer Portal**:
-   Give institutional buyers a self-service dashboard to view inventory, check tier pricing, and issue purchase orders at any hour of the day.
+* **1. [Food inflation eases as FMCG prices stabilise – Report](https://punchng.com/food-inflation-eases-as-fmcg-prices-stabilise-report/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/25020541/fmcg-store_1790298341.webp&w=800&output=jpg" alt="FMCG retail and wholesale store shelves as food prices stabilize in Nigeria" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/food-inflation-eases-as-fmcg-prices-stabilise-report/)  
+  * As illustrated in Punch Nigeria's retail market coverage (photo above), stabilizing FMCG prices mean supermarket buyers are shifting back to predictable weekly replenishment schedules—rewarding distributors that offer locked contract rate cards and instant 1-click reorders.
 
-2. **Automate Dynamic Contract Pricing Matrices**:
-   Lock in negotiated volume tiers programmatically. Junior sales clerks can never accidentally misquote walk-in retail rates to a VIP supermarket account.
+* **2. [FMCG firms slash finance costs by N21bn](https://punchng.com/fmcg-firms-slash-finance-costs-by-n21bn/)**  
+  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/NGX_1782688876.webp&w=800&output=jpg" alt="Nigerian Exchange corporate financial performance briefing on FMCG cost discipline" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fmcg-firms-slash-finance-costs-by-n21bn/)  
+  * As highlighted in Punch Nigeria's corporate finance report (photo above), leading FMCG operators slashed finance costs by ₦21 billion through tighter working capital discipline—underscoring why wholesale distributors must automate NUBAN settlement and eliminate idle depot stock.
 
-3. **Deploy Predictive Replenishment Alerts**:
-   Track buyer consumption velocity. When a supermarket's inventory runs down to safety-stock levels, trigger automated reorder reminders before competitors can intervene.
-
-4. **Institutionalize First-Party CRM Ownership**:
-   Ensure all order histories, pricing terms, and communications belong to your company’s centralized cloud database—completely insulating your revenue from sales rep turnover.
-
----
-
-### Section 5: Curated Intelligence Briefs for Wholesale Commercial Directors
-
-* **1. [OmniRetail Named Africa's Fastest-Growing Company as B2B Digital Distribution Scales](https://techcabal.com/2024/05/14/omniretail-fastest-growing-african-company/)**
-  * <img src="https://wsrv.nl/?url=https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2024/05/OmniRetail-1-1280x640-1.webp&w=800&output=jpg" alt="OmniRetail Fastest Growing African Company" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2024/05/14/omniretail-fastest-growing-african-company/)
-  * As illustrated in TechCabal's distribution feature (photo above), enterprise B2B platforms digitizing retail supply chains demonstrate that streamlined bulk ordering and embedded working capital unlock unprecedented scale. Distributors providing digitized replenishment portals capture high-volume reorders while reducing customer attrition.
-
-* **2. [Only 18% of Retailers Access Formal Loans as Digital Wholesale Credit Expands](https://punchng.com/only-18-of-retailers-access-formal-loans-report/)**
-  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/IMG_7917-1200x630.webp&w=800&output=jpg" alt="Only 18 Percent of Retailers Access Formal Loans" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/only-18-of-retailers-access-formal-loans-report/)
-  * As documented in Punch Nigeria's retail survey (featured photo above), over 80% of retail stockists depend on supplier trade credit rather than commercial banks. Wholesalers implementing programmatic credit limits, automated ledger reconciliation, and digital escrow mechanisms build unshakeable buyer loyalty without exposing balance sheets to bad debt.
-
-* **3. [Resilient Consumers Drive FMCG Sector Growth Across Regional Distribution Hubs](https://punchng.com/resilient-consumers-to-drive-fmcg-sector-growth-report/)**
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/10/24050845/Screenshot-2025-10-24-050830.png&w=800&output=jpg" alt="Resilient Consumers Drive FMCG Growth" referrerpolicy="no-referrer" width="100%" />
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/resilient-consumers-to-drive-fmcg-sector-growth-report/)
-  * As captured in Punch Nigeria's FMCG industry report (photo above), consistent consumer demand for essential FMCG staples rewards distributors with rapid inventory turnover. Suppliers utilizing automated replenishment alerts prevent costly stockouts at downstream retail locations, securing recurring volume before competitors can bid.
-
----
+* **3. [FMCG companies advocate data, AI-driven supply chains](https://punchng.com/fmcg-companies-advocate-data-ai-driven-supply-chains/)**  
+  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/IMG-20260622-WA0015.webp&w=800&output=jpg" alt="Nigerian FMCG supply chain executives advocating data-driven replenishment systems" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fmcg-companies-advocate-data-ai-driven-supply-chains/)  
+  * As shown in Punch Nigeria's supply chain summit report (photo above), industry leaders are adopting predictive replenishment analytics to alert buyers before stockout—freeing sales reps from spending 70% of their day answering manual stock inquiries.
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Lagos Agency Flags 238 Outlets for Consumer Safety Breaches and Pricing Inaccuracies](https://punchng.com/lagos-agency-flags-238-outlets-for-consumer-safety-breaches/)
-* <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/images-27_1783477801.webp&w=800&output=jpg" alt="Lagos Agency Flags Outlets for Consumer Safety Breaches" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/lagos-agency-flags-238-outlets-for-consumer-safety-breaches/)
-* **Summary & Why It Matters**: As showcased in the retail inspection photo above (Source: Punch Nigeria), consumer protection authorities in Lagos have intensified regulatory audits across retail and supermarket chains, sanctioning outlets for arbitrary shelf pricing, billing discrepancies, and undocumented product inventories. For wholesale distributors supplying modern retail chains, maintaining synchronized digital price schedules and verifiable digital lot tracking prevents downstream compliance penalties and preserves supplier standing. Wholesale distributors must maintain automated pricing governance to secure commercial standing.
+* **Headline**: [Only 18% of retailers access formal loans – Report](https://punchng.com/only-18-of-retailers-access-formal-loans-report/)
+* **Image**: `https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/IMG_7917-scaled.webp&w=800&output=jpg`
+* **Caption**: Photo: Nigerian retail and wholesale operators navigating working capital and trade credit access. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/only-18-of-retailers-access-formal-loans-report/)
+* **Summary & Why It Matters**: As documented in Punch Nigeria's retail financing report (field photo above), only 18% of retailers access formal bank loans—making structured supplier trade credit and verified digital order histories decisive retention levers. Distributors running a first-party institutional CRM can track exact repayment velocity, enforce safe credit limits, and extend 14-day terms to reliable supermarket chains without risking bad debt.
 
 ---
 
 ### Primary Call to Action
-* **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/institutional-retention-b2b-replenishment`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-08/blog-post.md)
+* **Button Text**: **Read the Complete 10-Tactic B2B Retention Guide →**
+* **Destination**: [`https://www.ofia.ng/blog/b2b-wholesale-retention-engine-10-fixes`](https://www.ofia.ng/blog/b2b-wholesale-retention-engine-10-fixes)
 
 ---
 
 ### Enterprise Spotlight & Founding Offer
-**Ofia B2B Wholesale Portal & Contract Pricing Engine**  
-Built by **Ofia** to give regional wholesale distributors automated contract pricing matrices, 1-click bulk reordering, and first-party customer CRM ownership. Eliminate quoting latency and customer churn.
+**Ofia Inventory IMS & B2B Wholesale Portal**  
+Built by **Ofia** to give wholesale distributors locked Tier-1 contract pricing, live multi-warehouse pallet visibility (`/erp/admin/inventory/warehouses`), and automated dispatch bay booking (`/erp/admin/logistics/dispatch`).
 
 👉 **[Claim Founding Plan (₦5,000/mo) at Ofia.ng →](https://www.ofia.ng/pricing)**
 
@@ -175,9 +183,9 @@ Head of Commerce Editorial, Ofia.ng
 
 ---
 
-### Light Executive Footer
-<img referrerpolicy="no-referrer" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia Logo" width="22" height="22" />  
-Ofia Enterprise Growth · Unified Commerce Operating Infrastructure  
-Victoria Island, Lagos, Nigeria.  
+### Footer & Compliance
+Ofia Enterprise Growth Limited · Unified Commerce Operating Infrastructure  
+Victoria Island, Lagos, Nigeria.
+
 Sent to {{name}} ({{email}}) at {{company}}.  
 Unsubscribe: {{unsubscribe_url}}

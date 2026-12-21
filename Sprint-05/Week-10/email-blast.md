@@ -1,195 +1,193 @@
 # 📰 Email Blast: The ResultsPro Institutional Dispatch — Edition #10
 
-* **Sprint & Week**: Sprint 05 (K-12 Admin) · Week 10 (Scale & Enterprise Blueprint)
-* **Author**: @Ifeanyi Felix · **Brand**: ResultsPro (`https://www.resultspro.ng`)
-* **Target Audience**: School Proprietors, Governing Boards, Chief Executive Officers, Educational Investors, Expansion Directors, School Principals
-* **Primary Brand CTA**: `https://www.resultspro.ng/schoolhub` ("Deploy ResultsPro SchoolHub at ResultsPro.ng")
+* **Sprint & Week**: Sprint 05 (K-12 School Administration) · Week 10 (Scale & Enterprise Blueprint)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
+* **Author**: @Ifeanyi Felix · **Brand**: ResultsPro.ng (`https://www.resultspro.ng`)
+* **Target Audience**: Private K-12 school proprietors, governing boards, expansion directors, principals, chief bursars
+* **Primary Brand CTA**: `https://www.resultspro.ng/schoolhub` ("Schedule an Enterprise Scaling Briefing at ResultsPro.ng")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Why opening Campus #2 destroys 80% of private school brands at {{company}} 🏫
-* **Option 2 (Curiosity Hook)**: The operational OS to scale your school group to 5,000+ students at {{company}} 🚀
-* **Option 3 (Metric Hook)**: The ₦124M annual cost of unstandardized multi-campus growth at {{company}} 📉
-* **Preview Text**: Pupils get tuition waivers as Lagos school clocks 30 — Executive operational dispatch published by ResultsPro.ng.
+* **Option 1 (Pain Hook)**: Why opening Campus #2 drains ₦124M in scaling drag at {{company}}
+* **Option 2 (Curiosity Hook)**: How leading school groups clone flagship standards in 72 hours at {{company}}
+* **Option 3 (Metric Hook)**: 99.4% grading fidelity across 5 campuses & 5,000+ students at {{company}}
+* **Preview Text**: Standardize multi-campus grading, centralize virtual account tuition, and automate parent WhatsApp digests before opening your next branch.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-### Touchpoint 1 (Day 1: Pain Hook & Operational Reality)
-* **To**: School Proprietors, Group Managing Directors & Board Trustees
-* **Subject**: Preventing multi-campus quality dilution & administrative drag at {{company}}
+* **To**: Proprietors / Directors of Schools / Board Trustees at Target K-12 School Groups
 
-```text
-Dear {{first_name|Valued Partner}},
-
-As an educational leader, you have built {{company}} into a beacon of academic distinction across your community.
-
-When you lead a single flagship campus, excellence is maintained through your personal daily presence. You walk the halls, observe teachers, review report cards, and greet parents at morning drop-off.
-
-But as you look ahead to expanding {{company}} across additional campuses—scaling toward 3,000 to 5,000 students—the founder-centric model reaches its breaking point.
-
-Without a standardized digital operating system, branch campuses drift:
-- Newly hired teachers apply divergent grading standards, causing parent complaints.
-- Administrative costs swell as you hire armies of coordinators to cross-check spreadsheets.
-- Bursary reconciliations take weeks, leaving millions in uncollected fees stranded.
-
-We built ResultsPro SchoolHub specifically for expanding multi-campus private school groups across Nigeria to preserve brand fidelity and eliminate administrative drag.
-
-Would you be open to a 10-minute briefing next Tuesday on how high-performing school networks standardize their campuses under one central operating dashboard?
-
-Warm regards,
-
-Ifeanyi Felix
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
-Central Business District, Abuja, Nigeria
-```
-
-### Touchpoint 2 (Day 4: Warning Signs & Credibility)
-* **Subject**: Re: Preventing multi-campus quality dilution & administrative drag at {{company}}
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Preventing multi-campus grading drift & administrative bloat at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-Following up on my note regarding {{company}}'s multi-campus operational expansion.
+I have been following {{company}}'s reputation and growth—maintaining high academic standards while expanding across campuses is one of the toughest leadership tests in Nigerian education.
 
-When private school networks open new branches without a centralized academic kernel, three critical points of friction consistently emerge:
-1. Continuous Assessment scores diverge widely across campuses, damaging student placement in external examinations.
-2. Campus bursars operate separate manual accounts, hiding cash collection deficits from executive leadership.
-3. Central management overhead balloons by up to 35% as administrative headcount multiplies to police paper records.
+Quick operational question: as {{company}} scales toward multiple campuses and thousands of students, how many hours do your headquarters coordinators spend manually merging branch Excel gradebooks and chasing local bank reconciliations?
 
-High-performing institutions eliminate this drag by deploying unified multi-campus infrastructure that provisions new branches in under 72 hours with locked academic templates.
+Across multi-campus school groups we audit in Lagos, Abuja, and Port Harcourt, unstandardized growth triggers three silent leaks: branch grading inflation that causes high-net-worth family churn, bloated coordination payroll, and 24-day treasury lags across separate bank accounts.
 
-If you have 10 minutes this week, I would be delighted to demonstrate our multi-campus administrative blueprint.
+We built ResultsPro SchoolHub (/schoolhub) to help {{company}} scale without losing flagship quality:
+1. 72-hour campus cloning via /classroompro so every branch uses one locked Academic Kernel.
+2. Dedicated student virtual accounts that settle all campus tuition into one central ledger in 3 seconds.
+3. Automated Friday WhatsApp academic digests and fee alerts via /admin/inbox.
+
+Could we schedule a 15-minute executive scaling walkthrough this week for {{company}}?
 
 Best regards,
 
 Ifeanyi Felix
-ResultsPro Institutional Governance
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/schoolhub
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
 ```
 
-### Touchpoint 3 (Day 8: Case Study Proof & Value Offer)
-* **Subject**: Multi-campus quality fidelity blueprint for {{company}}
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Three scaling traps hurting multi-campus school groups at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-I know how demanding managing campus expansion can be at {{company}}.
+Following up on my note earlier this week: even high-demand school networks like {{company}} lose over ₦124M annually to three quiet multi-campus leaks:
 
-When Crown Heights International Schools expanded from 3 to 5 campuses across three Nigerian states, they eliminated ₦124M in annualized administrative drag by unifying on the ResultsPro SchoolHub enterprise operating system.
+1. Grading rubric drift across cities that exposes branches on external WAEC or Cambridge exam day.
+2. Armies of administrative coordinators burning 35+ hours monthly merging branch spreadsheets.
+3. Fragmented local bank accounts trapping hundreds of millions in unmonitored tuition arrears.
 
-Their leadership achieved:
-- 99.4% academic fidelity across all branches on Day One of each term.
-- Zero manual bank reconciliation delays through student-dedicated virtual accounts.
-- Complete executive visibility across all campuses from a single mobile dashboard.
+School groups on ResultsPro SchoolHub onboard new campuses in 72 hours, maintain 99.4% academic fidelity, and monitor live 5-campus cash velocity from one Executive Cockpit.
 
-We would welcome the opportunity to conduct an Institutional Readiness Audit for {{company}}'s upcoming expansion roadmap.
+Happy to share an enterprise scaling audit tailored to {{company}}.
 
-You can schedule a brief conversation directly here: https://www.resultspro.ng/pricing
-
-Sincerely,
+Best regards,
 
 Ifeanyi Felix
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
-Central Business District, Abuja, Nigeria
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/schoolhub
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: Scaling to 5 campuses & 3,200+ students with ₦124M saved at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when Crown Heights International Schools expanded from 3 to 5 campuses across Lekki, Ikeja, Abuja, Port Harcourt, and Ibadan (3,200+ students), unifying on ResultsPro SchoolHub eliminated ₦124.2M in annual expansion drag, delivered 99.4% academic fidelity on Day One, and hit 96.8% tuition collection velocity.
+
+If {{company}} would like to codify flagship standards before opening your next campus, you can book an enterprise scaling briefing at https://www.resultspro.ng/schoolhub.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/schoolhub
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
 ```
 
 ---
 
-## Executive Newsletter Edition #10
+## Complete Newsletter Publication Edition
 
-**THE RESULTSPRO GOVERNANCE DISPATCH**  
-*Edition #10 · December 14, 2026 · 4-min operational read · ResultsPro.ng*
+### Header & Masthead
+**THE RESULTSPRO INSTITUTIONAL DISPATCH**  
+*Edition #10 · December 14, 2026 · 4-min operational read · Published by ResultsPro.ng*
 
-![ResultsPro Logo](https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png)
+---
 
+### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-Manual operational friction is the silent killer of institutional scale and school group sustainability.
+Most private school proprietors believe building their first flagship campus is the hardest test in education. It is not. The real test begins when you open Campus Two, Campus Three, and push toward 5,000 students across multiple cities.
 
-When most proprietors dream of scaling their educational institutions from one thriving campus to a network of three, five, or ten regional centers, they believe the greatest hurdle is physical construction.
+At one campus, your daily physical presence protects grading rigor, bursary discipline, and parent trust. At five campuses, you cannot clone yourself—and disconnected spreadsheets multiply coordination bloat, grading drift, and stranded tuition.
 
-**They are wrong.**
-
-The true existential trial begins when you open Campus Number Two... then Campus Number Three... and begin the journey toward 5,000 enrolled pupils.
-
-What made your original campus great was you. Your relentless daily standards. Your personal conversations with teachers and parents. Your direct inspection of report cards before Speech Day.
-
-**At five campuses across three cities, you cannot clone yourself.**
-
-Without an integrated enterprise operating system, multi-campus expansion produces **The Scaling Paradox**: the faster you open new branches, the more academic standards dilute, the more bursary leakages multiply, and the more administrative chaos threatens your legacy.
-
-Here is what happened this week—and how you should adapt.
+This week, we share **The Institutional Excellence Blueprint**: how multi-campus K-12 groups standardize curriculum delivery, centralize virtual account collections, and scale past 5,000 students on ResultsPro SchoolHub.
 
 ---
 
-### Lead News Cover Story: Multi-Campus Enterprise Scaling & Quality Fidelity
+### Lead News Cover Story: National Curriculum Alignment & Multi-Campus Governance
+**HEADLINE: [FG unveils peace curriculum to tackle extremism, hate speech in schools](https://punchng.com/fg-unveils-peace-curriculum-to-tackle-extremism-hate-speech-in-schools/)**
 
-**HEADLINE: [Pupils get tuition waivers as Lagos school clocks 30](https://punchng.com/pupils-get-tuition-waivers-as-lagos-school-clocks-30/)**  
-![Pupils get tuition waivers as Lagos school clocks 30](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/10/29003057/Lagos-map.jpg&w=800&output=jpg)  
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/pupils-get-tuition-waivers-as-lagos-school-clocks-30/)
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2FProf.-Suwaiba-Said-Ahmad_1784126407.webp&w=800&output=jpg" alt="Minister of State for Education Prof. Suwaiba Said Ahmad addressing national school curriculum rollout" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-**NATIONAL REPORT** — As highlighted in Punch Nigeria's coverage of multi-campus school anniversary celebrations across Lagos State (featured graphic above), established private education networks face complex administrative demands as they expand across municipal districts. Sector investigations confirm that organizations modernizing their operational verification pipelines achieve immediate administrative clarity, reducing reconciliation cycles from days to seconds while eliminating financial leakages.
+* **Caption**: Photo: Federal education leadership unveiling standardized national curriculum directives for Nigerian schools. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fg-unveils-peace-curriculum-to-tackle-extremism-hate-speech-in-schools/)
 
-As established private school groups celebrate major institutional milestones and embark on regional expansion, managing tuition subsidies, scholarship allocations, and fee concessions across multiple branches requires a unified financial clearinghouse infrastructure. When branch bursaries operate independently on fragmented spreadsheets, fee concessions generate undocumented deficits that compound into millions of Naira in uncollected working capital.
+**ABUJA** — As highlighted in Punch Nigeria's coverage of the Federal Government's new national curriculum rollout (featured photo above), updating academic standards across Nigerian schools requires rapid, uniform implementation at the classroom level—not months of fragmented circulars.
 
-> "Disjointed manual procedures create hidden operational traps that erode institutional credibility and enterprise margins. Transitioning to integrated automated ledgers guarantees transparency, regulatory compliance, and frictionless scaling."
+For multi-campus private school networks operating across Lagos, Abuja, Port Harcourt, and Ibadan, every national or Cambridge curriculum update exposes the same operational bottleneck: when branches manage independent syllabi and Word-document gradebooks, policy changes take terms to reach every classroom.
 
-> **► WHAT THIS MEANS FOR PROPRIETORS & ADMINISTRATORS:**  
-> Expanding across multiple cities without centralized institutional software introduces dangerous grading variations and massive administrative cost bloat. Deploy a unified multi-campus operating system to clone academic standards, centralize financial oversight, and protect your brand equity as you scale.
+> *"Scaling a school network beyond 5,000 students fails when academic standards depend on manual branch coordination. True institutional scale happens when one locked Academic Kernel pushes curriculum and grading rules to every campus in 72 hours."*
+
+> **► WHAT THIS MEANS FOR SCHOOL PROPRIETORS & BURSARS:**  
+> Codify your flagship curriculum, Continuous Assessment weights, and report card templates inside `/classroompro` and `/schoolhub`. New branches and curriculum updates deploy across all campuses in 72 hours while central virtual accounts keep group cash flow unified.
 
 ---
 
-### Section 5: Curated Industry Intelligence Briefs
+### Section 5: Curated Intelligence Briefs
 
-* **1. [NBTE approves seven ND programmes for Kebbi health college](https://punchng.com/nbte-approves-seven-nd-programmes-for-kebbi-health-college/)**  
-  ![NBTE approves seven ND programmes](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/02/20153319/b-700x300-1.webp&w=800&output=jpg)  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nbte-approves-seven-nd-programmes-for-kebbi-health-college/)  
-  * **Operational Takeaway**: As captured in the institutional accreditation announcement above (Source: Punch Nigeria), expanding academic programs across campuses requires standardized curricula and verified grading rubrics to satisfy state regulatory boards.
+* **1. [Group plans N25m solar-powered Lagos library](https://punchng.com/group-plans-n25m-solar-powered-lagos-library/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FSolar_1782802642.webp&w=800&output=jpg" alt="Solar energy panels supporting sustainable Nigerian school and library infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/group-plans-n25m-solar-powered-lagos-library/)  
+  * As illustrated in Punch Nigeria's report on solar-powered Lagos library investment (photo above), capital projects across expanding school sites require reliable cash velocity—making centralized `/schoolhub` virtual account collections vital to fund multi-campus infrastructure without bank overdrafts.
 
-* **2. [Ambassadors College wins Awosika schools contest](https://punchng.com/ambassadors-college-wins-awosika-schools-contest/)**  
-  ![Ambassadors College wins Awosika schools contest](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/02/20021159/W-Awosika-competition.jpg&w=800&output=jpg)  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/ambassadors-college-wins-awosika-schools-contest/)  
-  * **Operational Takeaway**: As shown in the inter-school championship trophy presentation above (Source: Punch Nigeria), academic distinctions reflect rigorous institutional pacing. Multi-campus networks require centralized student tracking to identify and nurture top performers across branches.
+* **2. [Akwa Ibom targets 279 schools with digital training clinic](https://punchng.com/akwa-ibom-targets-279-schools-with-digital-training-clinic/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F10%2F08182110%2FAfaha_1791480070.webp&w=800&output=jpg" alt="Nigerian students and educators participating in a multi-school digital training clinic" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/akwa-ibom-targets-279-schools-with-digital-training-clinic/)  
+  * As captured in Punch Nigeria's coverage of Akwa Ibom's 279-school digital clinic (photo above), scaling teacher digital readiness across dozens of campuses requires structured onboarding and centralized `/classroompro` workflows rather than ad-hoc branch training.
 
-* **3. [Abiodun pushes global standards in Ogun schools](https://punchng.com/abiodun-pushes-global-standards-in-ogun-schools/)**  
-  ![Abiodun pushes global standards](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/08/20235700/ABIODUN-DAPO.jpg&w=800&output=jpg)  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/abiodun-pushes-global-standards-in-ogun-schools/)  
-  * **Operational Takeaway**: As highlighted in the executive education address featuring Governor Dapo Abiodun (photo above, Source: Punch Nigeria), state authorities are demanding global benchmark compliance. Operators must deploy automated quality audits to maintain uniform teaching standards.
+* **3. [Kwara sets September 21 resumption date for 2026/2027 academic session](https://punchng.com/kwara-sets-september-21-resumption-date-for-2026-2027-academic-session/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2Funtitled-54_1783987586.webp&w=800&output=jpg" alt="Nigerian secondary school students seated in class during academic resumption" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/kwara-sets-september-21-resumption-date-for-2026-2027-academic-session/)  
+  * As shown in Punch Nigeria's academic calendar briefing (photo above), synchronized multi-state resumption dates demand that multi-campus networks dispatch uniform parent notices, fee schedules, and timetable updates across all cities simultaneously via `/admin/inbox`.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Covenant, UI, UNILAG named Nigeria’s top varsities in 2027 global ranking](https://punchng.com/full-list-covenant-ui-unilag-named-nigerias-top-varsities-in-2027-global-ranking/)
-* **Image**: `https://wsrv.nl/?url=https://cdn.punchng.com/2026/08/Covenant_1787068532.webp&w=800&output=jpg`
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/full-list-covenant-ui-unilag-named-nigerias-top-varsities-in-2027-global-ranking/)
-* **Summary & Why It Matters**: As documented in the global ranking spotlight on Covenant University (photo above, Source: Punch Nigeria), institutional reputation is driven by relentless standardization, research fidelity, and disciplined governance. For private K-12 school operators aspiring to multi-campus scale, building feeder pipelines to premier institutions requires eliminating regional quality drift and enforcing unified assessment rubrics across every operating branch.
+* **Headline**: [Funding crisis stalls Osun special-needs students’ resumption](https://punchng.com/funding-crisis-stalls-osun-special-needs-students-resumption/)
+
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F05%2F06215019%2FSt.-Vincent-De-Paul-Home-for-Children-with-Special-Needs.jpg&w=800&output=jpg" alt="Exterior of St. Vincent De Paul Home for Children with Special Needs in Osun State" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+
+* **Caption**: Photo: School facility in Osun State where funding bottlenecks disrupted student resumption timelines. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/funding-crisis-stalls-osun-special-needs-students-resumption/)
+* **Summary & Why It Matters to School Proprietors & Bursars**: As documented in Punch Nigeria's report on stalled school resumption (photo above), delayed funding and fragmented financial oversight directly disrupt classroom continuity. For expanding private school networks, leaving ₦240 million trapped in 24-day branch bank reconciliation lags creates avoidable working-capital stress. Centralizing all campus collections inside `/schoolhub` dedicated virtual accounts keeps group liquidity visible in real time across every city.
 
 ---
 
 ### Primary Call to Action
-**[READ THE FULL OPERATIONAL TEARDOWN (10 TACTICS) →](https://www.resultspro.ng/blog/schoolhub-enterprise-multi-campus-os)**  
-*Comprehensive 9-minute executive guide covering workflow architecture, automated auditing, and ledger synchronization.*
+* **Button Text**: **Read the Complete 10-Way Multi-Campus Scale Blueprint →**
+* **Destination**: [`https://www.resultspro.ng/blog/schoolhub-enterprise-multi-campus-os`](https://www.resultspro.ng/blog/schoolhub-enterprise-multi-campus-os)
 
 ---
 
-### Enterprise Spotlight & Founding Offer
-**ResultsPro Unified Operating Infrastructure**  
-Built by **ResultsPro** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+### Institutional Pilot Spotlight
+**ResultsPro K-12 Suite & SchoolHub Enterprise OS**  
+Built by **ResultsPro Educational Support** to help multi-campus K-12 groups scale beyond 5,000 students with 72-hour branch cloning (`/schoolhub`), locked cross-campus grading rubrics (`/classroompro`), and automated Friday parent WhatsApp digests (`/admin/inbox`).
 
-👉 **[Request Institutional Pilot at ResultsPro.ng →](https://www.resultspro.ng/pricing)**
+👉 **[Schedule an Enterprise Scaling Briefing at ResultsPro.ng →](https://www.resultspro.ng/schoolhub)**
 
 — **Ifeanyi Felix**  
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
+Head of Institutional Governance, ResultsPro.ng
 
 ---
 
-### Footer & CAN-SPAM Compliance
-![ResultsPro Logo](https://res.cloudinary.com/iqwyufpt/image/upload/v1795139979/9mm/resultspro_logo_sm.png)
+### Footer & Compliance
+ResultsPro Educational Support · Institutional Education ERP & Governance Infrastructure  
+Abuja & Victoria Island, Lagos, Nigeria.
 
-**ResultsPro Institutional Governance Limited · K-12 Institutional Management Infrastructure**  
-*You are receiving this institutional dispatch because you subscribed to The ResultsPro Governance Dispatch or requested updates on school administration automation.*  
-Central Business District, Abuja, Nigeria.  
-This dispatch was sent to `{{name}}` (`{{email}}`) at `{{company}}`.  
-If you no longer wish to receive these briefings, you can [unsubscribe here]({{unsubscribe_url}}).
+Sent to {{name}} ({{email}}) at {{company}}.  
+Unsubscribe: {{unsubscribe_url}}

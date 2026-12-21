@@ -6,7 +6,7 @@
 * **Target Runtime**: ~4:15 (~630 spoken words at 140 WPM)
 * **Cast**: Host (@Ifeanyi Felix), Chioma (Fashion Boutique Founder), Tunde (Customer Support Assistant), Adanna (Loyal Past Buyer in Port Harcourt)
 * **Brand in the Skit**: Chioma's Closet (Lagos Boutique)
-* **Product Pitched**: **Ofia Shopfront & First-Party Merchant CRM** (`/erp/admin/marketplace/crm`, `https://www.ofia.ng/products`)
+* **Product Pitched**: **Ofia Shopfront & First-Party Merchant CRM** (`client_slug.ofia.shop/shopfront`, `/erp/admin/marketplace`, `https://www.ofia.ng/products`)
 
 ---
 
@@ -81,29 +81,26 @@ Before transferring, her phone rings—it's her manager calling about a budget r
 
 ---
 
-### [2:30 – 3:20] TH Segment: The Mathematics of Owned Customer Equity (TH)
+### [2:30 – 3:20] TH Segment: The Economics of Owned Customer Equity (TH)
 **[VISUAL]**: IFEANYI walks forward as a comparison chart illuminates the screen.
 
 **IFEANYI (Host)**:
-"Relying entirely on third-party social algorithms is a fatal commercial strategy. We quantify this using the **Customer Acquisition Treadmill Formula**:
-
-$$Blended CAC = (Total Ad Spend + Manual Chat Labor Cost) ÷ New Customers Acquired$$
-
-When you treat social commerce as an endless cycle of cold customer acquisition:
-Every single sale requires fresh ad spend.
-Your return on ad spend steadily degrades from 4x down to 1.8x as platform ad inventory gets more competitive.
+"Relying entirely on third-party social algorithms is a fatal commercial strategy.
+Look at the numbers from Chioma's week:
+Organic reach sits at just four point two percent, forcing her to burn three hundred and fifty thousand naira on ads simply to notify her own followers.
+Meanwhile, forty-two shoppers abandoned their carts in a single afternoon—leaving over one point eight million naira sitting idle because no automated follow-up triggered.
+When you treat social commerce as an endless cycle of cold customer acquisition, every single sale requires fresh ad spend, and your return on ad spend steadily drops from four-x down to one point eight-x.
 Now compare that to an **Owned First-Party CRM Model**:
-When customers purchase through a dedicated digital storefront, software captures verified phone numbers, preferred clothing sizes, delivery cities, and average order values.
-When you launch a new drop, you don't run paid ads to reach your past buyers.
-You broadcast targeted VIP early-access links directly to their WhatsApp.
-Past customers convert at five times the rate of cold traffic—at **zero marginal advertising cost**."
+When customers purchase through a dedicated digital storefront, software captures verified phone numbers, preferred clothing sizes, delivery cities, and order values automatically.
+When you launch a new drop, you don't pay rent to reach past buyers.
+You broadcast targeted VIP early-access links directly to their WhatsApp, where past customers convert at five times the rate of cold traffic—at **zero marginal advertising cost**."
 
 ---
 
 ### [3:20 – 4:00] Scene 3: The Rewind (The VIP Early Access Drop)
 **[SFX]**: Tape rewind whoosh. Clock rolls back to 10:00 AM.
 
-**[VISUAL]**: Chioma's studio. Chioma logs into her **Ofia First-Party CRM console** (`/erp/admin/marketplace/crm`).
+**[VISUAL]**: Chioma's studio. Chioma logs into her **Ofia Merchant Console** (`/erp/admin/marketplace`) and launches a drop on `client_slug.ofia.shop/shopfront`.
 * She selects: *"Filter: Past Buyers of Size 12–16 · Total Customers: 412"*.
 * She taps: *"Send VIP Early Access Link via WhatsApp API"*.
 
@@ -120,7 +117,10 @@ She taps the link, confirms her pre-filled delivery address, and completes payme
 ---
 
 ### [4:00 – 4:15] TH Close: The Infrastructure Mandate (TH)
-**[VISUAL]**: IFEANYI returns to center frame. The Ofia CRM interface floats beside him.
+**[VISUAL]**: IFEANYI returns to center frame. The Ofia CRM interface floats beside him with on-screen feature bullets:
+* `• Verified First-Party Buyer Profiles & Sizing History`
+* `• Automated 2-Hour WhatsApp Cart Recovery`
+* `• VIP Early-Access Broadcasts · ofia.ng/products`
 
 **IFEANYI (Host)**:
 "Third-party algorithms come and go. But an owned, verified customer database is an asset that pays dividends for the life of your business.
@@ -133,5 +133,5 @@ Visit **ofia.ng/products** and start building your owned customer asset."
 ## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
 * **0:00 - 0:08 (Hook)**: "If you have 100,000 Instagram followers, you don't own your audience. Mark Zuckerberg owns your audience."
 * **0:08 - 0:25 (The Skit)**: Boutique founder complaining about spending ₦350,000 on ads to reach her own followers vs tapping one button to broadcast a VIP WhatsApp link to 500 past buyers who purchased before.
-* **0:25 - 0:45 (The Math)**: Host: "Past buyers convert at 5x the rate of cold traffic with zero ad cost. Automated 2-hour WhatsApp cart recovery recaptures up to 34% of dropped sales."
+* **0:25 - 0:45 (The Economics)**: Host: "Past buyers convert at 5x the rate of cold traffic with zero ad cost. Automated 2-hour WhatsApp cart recovery recaptures up to 34% of dropped sales."
 * **0:45 - 0:60 (Product CTA)**: "Stop renting your audience. Own your customer data at ofia.ng/products. Link in bio."

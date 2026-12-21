@@ -2,131 +2,113 @@
 
 * **Sprint & Week**: Sprint 06 (Tertiary & Campus) · Week 09 (Cost of Inaction & Financial Leaks)
 * **Topic**: The ₦180M Senate Clearance Drain: Eliminating Manual Script Chasing, Accreditation Penalties, and Transcript Backlogs
-* **Format**: Dual-Track Talking Head (TH) cut with Drama Scenes (DRAMA)
-* **Target Runtime**: ~4:15 (~635 spoken words at 140 WPM)
+* **Format**: Dual-Track Talking Head (TH) cut with Drama Skit (DRAMA)
+* **Target Runtime**: ~4:25 (~620 spoken words at 140 WPM)
 * **Cast**: Host (@Ifeanyi Felix), Prof. Adebayo (Vice-Chancellor, Apex University of Technology), Mr. Adeleke (University Bursar), Dr. Okon (Registrar / Senate Secretary), Engr. Amina (Director of Campus ICT)
 * **Brand in the Skit**: Apex University of Technology (25,000 enrolled students)
-* **Product Pitched**: **ResultsPro ExamsPRO & TranscriptsPRO Sovereign Records Engine** (`https://www.resultspro.ng/examspro`, `https://www.resultspro.ng/solutions`)
+* **Product Pitched**: **ResultsPro ExamsPRO & Campus Suite** (`/coursespro`, `/examspro`, `/dashboard`, `https://www.resultspro.ng/examspro`)
 
 ---
 
 ## Technical & Casting Notes
-* **Visual Style**: High-stakes forensic financial audit drama. Dimly lit archival storage rooms with crumbling yellow folders and water-damaged cardboard boxes, transitioning to the luminous, high-tech Governing Council boardroom where glowing digital financial ledgers turn from red deficits to vibrant green surpluses.
+* **Visual Style**: High-stakes forensic institutional audit drama. Dimly lit archival storage rooms stacked with water-damaged cardboard boxes labeled "EXAM SCRIPTS", transitioning via tape rewind to a luminous Governing Council boardroom where live digital telemetry replaces paper ledgers.
 * **Casting**:
-  * **Host (@Ifeanyi Felix)**: Direct, forensic, institutional financial governance authority. Dark charcoal suit, crisp white shirt, no tie.
-  * **Prof. Adebayo**: 60-year-old Vice-Chancellor, shocked by the hidden financial scale of administrative inefficiency.
-  * **Mr. Adeleke**: 50-year-old Chief Bursar, revealing line-item financial hemorrhages.
-  * **Dr. Okon**: 55-year-old Registrar, demonstrating how administrative delays destroy alumni goodwill.
-  * **Engr. Amina**: 38-year-old ICT Director, presenting sovereign automation solutions.
-* **Sound Design**: Heavy ledger slamming, ticking clock, low ominous drone, triumphant digital cash clearance chimes.
+  * **Host (@Ifeanyi Felix)**: Head of Institutional Governance at ResultsPro.ng. Dark charcoal suit, crisp white shirt, deep royal blue tie. Direct, forensic, authoritative delivery.
+  * **Prof. Adebayo**: 60-year-old Vice-Chancellor, commanding and meticulous, shocked by the hidden financial drain inside his own registry.
+  * **Mr. Adeleke**: 50-year-old University Bursar, revealing line-item administrative losses from paper records.
+  * **Dr. Okon**: 55-year-old Registrar and Senate Secretary, overwhelmed by missing script petitions and alumni transcript queues.
+  * **Engr. Amina**: 38-year-old Director of Campus ICT, presenting automated broadsheet and transcript infrastructure.
+* **Sound Design**: Heavy archival ledger slamming, ticking Senate clock, busy registry phones during the Crash, sharp tape rewind whoosh into Scene 3, followed by clean digital confirmation chimes.
 
 ---
 
 ## Dual-Track Master Production Script
 
-### [0:00 – 0:25] Cold Open: The Invisible Bleed (TH)
-**[VISUAL]**: IFEANYI standing center-frame. On the screen behind him, an ancient university archival basement crammed with water-damaged cardboard boxes labeled "EXAM SCRIPTS 2022-2024". A red financial meter slams across the screen: *"ANNUAL ADMINISTRATIVE DRAIN: ₦182,400,000"*.
+### [0:00 – 0:30] Cold Open: The Invisible Bleed (TH)
+**[VISUAL]**: IFEANYI standing center-frame. Behind him, a university archival basement crammed with crumbling cardboard boxes labeled "EXAM SCRIPTS 2023–2025". A bold crimson counter climbs to `₦180,000,000`.
 
 **IFEANYI (Host)**:
-"When university governing councils review their annual balance sheets, they scrutinize diesel costs, faculty salaries, and laboratory equipment.
-What they almost never see is the silent, multi-million Naira hemorrhage lurking inside their administrative corridors:
-**The Senate Clearance Drain.**
-You see a dusty cardboard box of unindexed examination scripts.
-I see four hundred hours of wasted professorial labor.
-You see an alumni transcript queue taking eight weeks.
-I see tens of millions in lost official verification fees and international accreditation penalties.
-In 2026, premier universities are bleeding hundreds of millions of Naira simply because their academic records operate on paper.
-Today, we reveal the anatomy of this hidden ₦180 Million drain—and how elite institutions eliminate it permanently."
+"When university governing councils review their annual budgets, they scrutinize diesel bills, faculty payroll, and laboratory grants. What they almost never audit is the silent financial leak inside their own administrative corridors: the Senate Clearance Drain. You see a dusty cardboard box of unindexed exam booklets. I see four hundred hours of wasted professorial labor. You see an alumni transcript queue taking eight weeks. I see sixty-two million naira in abandoned verification revenue. Today, we expose how a twenty-five-thousand-student university bleeds one hundred and eighty million naira every year on paper—and how ResultsPro ExamsPRO turns that drain into a surplus."
 
 ---
 
-### [0:26 – 1:12] Skit Scene 1: The Year-End Audit Reckoning (DRAMA)
-**[SCENE START: VICE-CHANCELLOR'S EXECUTIVE SUITE - FRIDAY 4:00 PM]**
-PROF. ADEBAYO sits at a conference table with MR. ADELEKE (Bursar) and DR. OKON (Registrar). A thick forensic financial report lies open.
+### [0:30 – 1:15] Scene 1: The High (DRAMA)
+**[VISUAL]**: Governing Council boardroom, Apex University of Technology. Friday, 9:00 AM. PROF. ADEBAYO reviews convocation brochures with MR. ADELEKE and DR. OKON.
 
 **PROF. ADEBAYO**:
-"Mr. Adeleke, why is our Exams & Records administrative expenditure running ₦180 Million over budget for this academic session?"
+"Gentlemen, our twenty-five thousand students just completed final examinations, and our engineering and science admissions are at a record high. Convocation is three weeks away."
+
+**DR. OKON**:
+"Academic momentum is strong across all eight faculties, Vice-Chancellor. External examiners commended our curriculum standards, and over four thousand alumni have already applied for official transcripts for international graduate placements."
 
 **MR. ADELEKE**:
-*(Flipping through the line items, shaking his head)*
-"Vice-Chancellor, sir, look at the audited figures:
-First, **₦58 Million spent investigating 420 missing script petitions**—convening departmental panels, paying external examiners for forensic remarking, and searching manual archives.
-Second, **₦62 Million in lost alumni transcript revenue**: over 4,000 alumni abandoned official transcript requests because our manual registry took over eight weeks to process them!
-Third, **₦42 Million in regulatory penalties and emergency accreditation consulting** when our broadsheet records failed NUC audit inspections.
-And **₦20 Million in staff overtime** paying clerks to manually type grades into spreadsheets!"
+"And with full tuition compliance across returning cohorts, our projected institutional cash flow looks stronger than any session in the past decade."
 
 **PROF. ADEBAYO**:
-*(Taking off his glasses, stunned)*
-"One hundred and eighty million Naira... wasted on paper and manual searching?"
+"Excellent. Now confirm that our Senate broadsheets are cleared and our Exams and Records budget is on target before noon."
 
 ---
 
-### [1:13 – 1:58] Diagnostic: The 4 Hemorrhages of the Senate Drain (TH)
-**[VISUAL]**: IFEANYI walks past an interactive wall displaying the four structural leaks in university records administration.
+### [1:15 – 2:20] Scene 2: The Crash (DRAMA)
+**[VISUAL]**: Clock jumps to 11:50 AM. DR. OKON's desk is buried under missing-script petitions. MR. ADELEKE holds a red-flagged forensic variance report.
+
+**DR. OKON**:
+"Vice-Chancellor, Senate clearance is stalled. Faculty clerks are still digging through unindexed boxes for four hundred and twenty missing exam scripts, and our alumni transcript backlog has crossed eight weeks."
+
+**MR. ADELEKE**:
+"And the financial cost is worse, sir. Our Exams and Records unit is running one hundred and eighty million naira over budget: fifty-eight million on missing-script panels and forensic remarking, sixty-two million in lost alumni transcript fees after four thousand graduates gave up, forty million in accreditation remediation penalties, and twenty million in clerical overtime."
+
+**PROF. ADEBAYO**:
+"One hundred and eighty million naira lost to cardboard boxes, manual broadsheets, and delayed transcripts?"
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Manual Paper Registry)*: Clerks sifting through dusty script cartons for six weeks, professors retyping broadsheet spreadsheets at midnight, and alumni abandoning eight-week transcript queues.
+* *RIGHT (ResultsPro ExamsPRO)*: Engr. Amina opens `/examspro` and `/dashboard`. Encrypted 2D barcodes track every booklet at the hall door while Senate broadsheets compile in 2.8 seconds.
+
+**[SFX]**: Heavy static drop and paper shuffle on the left; crisp digital confirmation tone on the right.
+
+---
+
+### [2:20 – 3:05] TH Segment: The Operational Economics of the Senate Drain (TH)
+**[VISUAL]**: IFEANYI walks beside an executive governance wall displaying three institutional leak vectors.
 
 **IFEANYI (Host)**:
-"Where does the ₦180 Million disappear?
-**Hemorrhage 1: The Archival Search Trap.**
-Clerks spend four to six weeks physically digging through unindexed cardboard boxes to find a single missing exam script.
-**Hemorrhage 2: The Abandoned Transcript Black Hole.**
-Alumni wait months for transcripts. Over 40% abandon official channels, costing the university millions in lucrative verification fees.
-**Hemorrhage 3: Regulatory Compliance Fines.**
-When the NUC or professional accreditation bodies discover broadsheet transcription errors, programs face probation and heavy remediation costs.
-**Hemorrhage 4: The Clerical Overtime Spiral.**
-Universities pay hundreds of administrative personnel overtime to manually collate paper broadsheets before Senate meetings."
+"Where does one hundred and eighty million naira disappear inside a manual university registry? First, the archival search trap: faculty and clerks burn four to six weeks hunting missing booklets, costing fifty-eight million naira in panels and remarking fees. Second, the abandoned transcript black hole: when alumni wait over eight weeks, more than forty percent walk away, forfeiting sixty-two million naira in verification revenue. Third, accreditation and overtime exposure: broadsheet transcription errors trigger forty million naira in regulatory remediation plus twenty million naira in clerical overtime. You do not need more temporary clerks. You need verifiable digital custody."
 
 ---
 
-### [1:59 – 2:44] Skit Scene 2: Turning a Drain into a Revenue Engine (DRAMA)
-**[SCENE START: EXAMS & RECORDS - ONE SESSION LATER]**
-The office is completely transformed. No dusty boxes. Modern dual-screen terminals. ENGR. AMINA and DR. OKON present live analytics to PROF. ADEBAYO.
+### [3:05 – 3:50] Scene 3: The Rewind (DRAMA)
+**[SFX]**: Tape rewind whoosh. Clock resets to Friday, 9:05 AM.
+
+**[VISUAL]**: Boardroom screen switches to live `/examspro`, `/coursespro`, and `/dashboard` telemetry. ENGR. AMINA and MR. ADELEKE brief PROF. ADEBAYO.
 
 **ENGR. AMINA**:
-"Under **ResultsPro ExamsPRO & TranscriptsPRO**, every single answer booklet was scanned at the examination hall door with an encrypted 2D barcode.
-Senate broadsheets for 25,000 students compiled algorithmically in **2.8 seconds**.
-Zero missing scripts.
-And look at our new Self-Service Alumni Transcript Clearinghouse:
-Alumni order online, payments settle instantly via bank APIs, and PKI-signed digital transcripts dispatch directly to WES and foreign universities in **under 60 seconds**."
+"Vice-Chancellor, under ResultsPro ExamsPRO, every answer booklet was scanned with an encrypted two-dimensional barcode at the examination hall door. Zero scripts are missing. Senate broadsheets for all twenty-five thousand students compiled on `/dashboard` in two point eight seconds, and PKI-signed digital transcripts now dispatch to WES and foreign universities in under sixty seconds."
 
 **MR. ADELEKE**:
-*(Smiling broadly, showing the live treasury ledger)*
-"Vice-Chancellor, not only did we eliminate the ₦180 Million drain, but our digital transcript clearinghouse has generated **over ₦85 Million in net new revenue** for the university treasury this session alone!"
+"And the financial turnaround is immediate, sir. We eliminated the one hundred and eighty million naira clearance drain, and our automated alumni transcript portal has already generated eighty-five million naira in net new revenue this session."
 
 **PROF. ADEBAYO**:
-"From an administrative sinkhole into a high-margin institutional asset."
+"From an administrative sinkhole into a sovereign institutional asset in a single academic session. Every Nigerian Vice-Chancellor should demand this level of records clarity before Senate sits."
 
 ---
 
-### [2:45 – 3:35] Framework: The 3 Pillars of Recovery (TH)
-**[VISUAL]**: Animated schematic showing ResultsPro ExamsPRO sovereign infrastructure.
+### [3:50 – 4:25] TH Close: The Infrastructure Mandate (TH)
+**[VISUAL]**: IFEANYI returns center-frame beside the ResultsPro ExamsPRO console with on-screen canonical routes:
+* `• 2D Barcode Script Custody & Broadsheet Engine (/examspro)`
+* `• Curriculum & Continuous Assessment Sync (/coursespro)`
+* `• Live Senate Clearance & Transcript Telemetry (/dashboard)`
+* `• resultspro.ng/examspro`
 
 **IFEANYI (Host)**:
-"ResultsPro recovers institutional capital across three sovereign rails:
-**1. 2D Barcode Script Ingestion:**
-Eliminates missing scripts and expensive forensic panels by establishing an unbroken digital chain of custody from the examination hall.
-**2. Automated Algorithmic Broadsheets:**
-Eliminates human transcription errors, clerical overtime, and Senate deadlocks with 2.8-second compilation.
-**3. Self-Service Digital Transcript Clearinghouse:**
-Transforms slow, paper-based records offices into rapid, profitable digital credential hubs dispatching verified transcripts in under 60 seconds."
+"Stop allowing paper broadsheets, missing exam scripts, and eight-week transcript queues to drain your university treasury. Deploy **ResultsPro ExamsPRO** to lock in 2D barcode script custody, compile Senate broadsheets for twenty-five thousand students in two point eight seconds, and dispatch verified digital alumni transcripts in under sixty seconds. Eliminate the one hundred and eighty million naira Senate Clearance Drain, safeguard your NUC accreditation standing, and turn your records office into an eighty-five million naira revenue engine. Visit **resultspro.ng/examspro** to schedule your executive institutional audit today."
+
+**[GRAPHIC: ResultsPro Logo · "Eliminate the ₦180M Senate Clearance Drain" · www.resultspro.ng/examspro · ResultsPro Educational Support]**
 
 ---
 
-### [3:36 – 4:15] Call to Action (TH)
-**[VISUAL]**: IFEANYI holding tablet displaying ResultsPro ExamsPRO portal.
-
-**IFEANYI (Host)**:
-"Stop allowing archaic paper broadsheets and missing scripts to drain your university's treasury.
-Eliminate the ₦180 Million Senate Clearance Drain, protect your accreditation standing, and transform your records office into an efficient, revenue-generating powerhouse.
-Deploy **ResultsPro ExamsPRO & TranscriptsPRO** across your university today.
-Visit **resultspro.ng/examspro** to schedule an executive institutional financial audit."
-
-**[GRAPHIC: ResultsPro Logo · "Eliminate the ₦180M Records Drain" · www.resultspro.ng/examspro · info@resultspro.ng]**
-
----
-
-## 60-Second Short Cutdown (TikTok / Reels / Shorts)
-
-* **[0:00 - 0:12] Hook**: "Your university is losing over ₦180,000,000 a year to missing exam scripts, broadsheet errors, and delayed paper transcripts."
-* **[0:13 - 0:25] Crisis**: Prof. Adebayo and Mr. Adeleke uncover massive unbudgeted expenses from manual broadsheet collation, forensic panels, and lost alumni fees.
-* **[0:26 - 0:45] Payoff**: "With ResultsPro ExamsPRO, exams are tracked with 2D barcodes, broadsheets compile in 2.8s, and alumni get digital transcripts in 60s—turning a ₦180M drain into an ₦85M revenue engine."
-* **[0:46 - 0:60] CTA**: "Stop the institutional drain. Visit resultspro.ng/examspro."
+## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
+* **0:00 - 0:10 (Hook)**: "Your university is bleeding ₦180 million every year inside its own Exams and Records office—and most Governing Councils never see it."
+* **0:10 - 0:25 (The Skit)**: Prof. Adebayo and Bursar Mr. Adeleke uncover 420 missing script petitions, 4,000 abandoned alumni transcripts, and ₦180M in unbudgeted waste—until the rewind opens ResultsPro ExamsPRO.
+* **0:25 - 0:45 (The Economics)**: Host: "Manual registries lose ₦58M to missing-script panels, ₦62M in abandoned transcripts, ₦40M in accreditation penalties, and ₦20M in overtime. ExamsPRO tracks booklets via 2D barcodes, compiles Senate broadsheets in 2.8 seconds, and dispatches PKI transcripts in under 60 seconds—generating ₦85M in net new revenue."
+* **0:45 - 0:60 (Product CTA)**: "Stop the Senate Clearance Drain. Visit resultspro.ng/examspro."

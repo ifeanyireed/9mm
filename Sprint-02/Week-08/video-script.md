@@ -6,7 +6,7 @@
 * **Target Runtime**: ~4:15 (~630 spoken words at 140 WPM)
 * **Cast**: Host (@Ifeanyi Felix), Alhaji Sanusi (MD, Apex Wholesale), Emeka (Sales Operations Lead), Madam Grace (Owner of Grace Supermarket Chain - 12 branches)
 * **Brand in the Skit**: Apex Wholesale & Logistics Ltd
-* **Product Pitched**: **Ofia B2B Wholesale Portal & Contract Pricing Engine** (`/erp/admin/customers`, `https://www.ofia.ng/products`)
+* **Product Pitched**: **Ofia Inventory IMS & B2B Wholesale Portal** (`/erp/admin/inventory/warehouses`, `/erp/admin/logistics/dispatch`, `https://www.ofia.ng/products`)
 
 ---
 
@@ -35,90 +35,92 @@ They quietly switch to your competitor."
 
 ---
 
-### [0:26 – 1:05] Skit Scene 1: The Misquoted Bulk Contract (DRAMA)
-**[SCENE START: APEX WHOLESALE SALES TRADING FLOOR - 2:30 PM]**
-EMEKA is pressed between two ringing desk phones while typing furiously on WhatsApp. ALHAJI SANUSI storms out of his office holding a printed purchase order.
-
-**ALHAJI SANUSI**:
-*(Infuriated)*
-"Emeka! Why did Madam Grace just cancel her 500-bag rice order for her 12 supermarket branches?! That's a ₦32,000,000 weekly contract!"
+### [0:25 – 1:15] Scene 1: The High — The Sunday Bulk Surge (DRAMA)
+**[SCENE START: APEX WHOLESALE SALES TRADING FLOOR - MONDAY 8:30 AM]**
+EMEKA is pressed between two ringing desk phones while typing furiously on WhatsApp, surrounded by stacks of paper rate cards.
 
 **EMEKA**:
-*(Stammering, dropping one receiver)*
-"Alhaji... she sent a WhatsApp message on Sunday night asking for her Tier-1 discount. I was in church, then on Monday morning our junior sales clerk quoted her the walk-in retail price of ₦78,000 instead of her negotiated contract price of ₦71,500!"
+*(Excited, juggling receivers)*
+"We hit peak replenishment volume this morning! Madam Grace's twelve supermarket branches just sent in a Sunday night request for five hundred bags of rice—a thirty-two million naira weekly order! Plus three bakery chains are waiting for flour quotes!"
+
+**ALHAJI SANUSI** *(stepping out of his office, beaming)*:
+"Five hundred bags from Madam Grace? Good! She is our most reliable anchor account—seven years running. Make sure she gets her locked Tier-1 contract rate of seventy-one thousand five hundred naira per bag, verify our Ikeja pallet count, and reserve Bay 2 at the depot for dawn loading!"
+
+**EMEKA** *(wiping his brow as another phone rings)*:
+"Yes, Alhaji—let me scroll through the weekend chats and check which junior clerk picked up her WhatsApp message while I was in church yesterday..."
+
+---
+
+### [1:15 – 2:30] Scene 2: The Crash — The Misquoted Contract (DRAMA)
+**[SCENE START: APEX WHOLESALE SALES TRADING FLOOR - 2:30 PM]**
+ALHAJI SANUSI storms out of his office holding a cancelled purchase order.
+
+**ALHAJI SANUSI** *(infuriated)*:
+"Emeka! Why did Madam Grace just cancel her five-hundred-bag rice order for her twelve supermarket branches?! That is a thirty-two million naira weekly contract!"
+
+**EMEKA** *(stammering, dropping one receiver)*:
+"Alhaji... she sent a WhatsApp message on Sunday night asking for her Tier-1 discount. On Monday morning, our junior sales clerk quoted her the walk-in retail price of seventy-eight thousand naira instead of her negotiated contract price of seventy-one thousand five hundred!"
 
 **ALHAJI SANUSI**:
 "Walk-in price?! Madam Grace has been buying from us for seven years! She thought we were cheating her!"
 
 **EMEKA**:
-"I called her back to apologize, Alhaji, but she said Crown Logistics already confirmed her order on their automated buyer portal in two minutes. The goods are already on their trucks."
+"I called her back to apologize, Alhaji, but she said Crown Logistics already confirmed her order on their automated buyer portal in two minutes. Their trucks are already loading."
 
-**ALHAJI SANUSI**:
-*(Collapsing into a chair)*
+**ALHAJI SANUSI** *(collapsing into a chair)*:
 "Seven years of loyalty... destroyed by a misquoted WhatsApp message."
-**[SCENE END]**
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Manual Wholesale Desk)*: Exhausted reps juggling three phones, misquoting paper rate cards, and losing ₦32M contracts while buyers wait 6 hours for stock checks.
+* *RIGHT (Automated Ofia B2B Portal)*: Buyer logs in at 9:15 PM, sees locked Tier-1 contract pricing, live warehouse pallet counts (`/erp/admin/inventory/warehouses`), and books `/erp/admin/logistics/dispatch` in 45 seconds.
+
+**[SFX]**: Harsh phone disconnect buzz on the left; crisp digital order-confirmation chime on the right.
 
 ---
 
-### [1:06 – 1:40] Talking Head Breakdown: The True Cost of Manual B2B Sales (TH)
+### [2:30 – 3:20] TH Segment: The Economics of B2B Retention (TH)
 **[VISUAL]**: IFEANYI returns. Graphic on screen breaks down the "B2B Friction Cycle": Quoting Latency (6.4 hours), Pricing Discrepancies (14.2% of orders), and Client Churn (22% annual attrition).
 
 **IFEANYI (Host)**:
 "Enterprise B2B buyers have zero tolerance for operational friction.
-When you manage bulk replenishment manually:
-Your sales reps spend 70% of their day answering repetitive 'Is this in stock?' messages instead of acquiring new regional accounts.
-Pricing errors lead to messy credit notes and billing disputes.
-And worst of all, when a sales rep leaves your company, they take your customer phone numbers and relationships with them.
-To scale past ₦500,000,000 a month, you must replace human order-taking with an **Institutional Retention Engine**."
+When you manage bulk replenishment over WhatsApp, quoting latency averages six point four hours, pricing errors hit fourteen point two percent of orders, and annual client attrition climbs to twenty-two percent.
+Your sales reps waste seventy percent of their day answering repetitive 'Is this in stock?' messages instead of acquiring new regional accounts.
+And when a field rep resigns, your customer relationships and order histories walk out the door with them.
+To scale past five hundred million naira monthly, modern distributors lock in institutional loyalty on three pillars:
+First: **Dynamic Contract Pricing Tiers** that apply volume rebates and contracted rates automatically with zero clerk errors.
+Second: **Algorithmic Predictive Replenishment** that alerts purchasing managers with a pre-filled one-click reorder basket three days before stockout.
+Third: **First-Party Institutional CRM** so every buyer profile, credit limit, and payment history stays inside your company ledger."
 
 ---
 
-### [1:41 – 2:30] Skit Scene 2: The Automated Wholesale Portal (DRAMA)
-**[SCENE START: 4 WEEKS LATER - MADAM GRACE’S EXECUTIVE OFFICE - 9:15 PM]**
-MADAM GRACE sits in her elegant office with a tablet open to the **Ofia B2B Client Portal**.
+### [3:20 – 4:00] Scene 3: The Rewind — The 45-Second Portal Reorder (DRAMA)
+**[SFX]**: High-speed tape rewind whoosh. Clock rolls back to Sunday 9:15 PM.
 
-**MADAM GRACE**:
-*(Talking to her procurement officer)*
-"Look at this. Apex Wholesale finally upgraded to the Ofia system. I just log in with our company ID..."
+**[SCENE START: MADAM GRACE'S EXECUTIVE OFFICE - SUNDAY 9:15 PM]**
+MADAM GRACE sits in her office with a tablet open to the **Ofia B2B Wholesale Portal** synced with `/erp/admin/inventory/warehouses`.
 
-On the tablet screen, her personalized portal displays: *"Grace Supermarket Group - Tier 1 Enterprise Pricing Active"*.
+**MADAM GRACE** *(talking to her procurement officer)*:
+"Look at this. Apex Wholesale finally upgraded to Ofia. I log in with our company ID, and all our Tier-1 contracted rates are locked in—seventy-one thousand five hundred naira per bag, live warehouse pallet counts verified across Ikeja and Ibadan, and an automated prompt reminding us to reorder sugar to maintain our fourteen-day safety stock buffer."
 
-**MADAM GRACE**:
-"See? All our contracted rates are locked in. 1-Click Reorder for last week's 500 bags. Real-time warehouse pallet counts. And look here—an automated prompt: *'Reorder Sugar now to maintain 14-day safety stock buffer.'*"
+**[SFX]**: Crisp digital chime and green authorization checkmark.
 
-**[SOUND CUE: Crisp digital chime and green authorization checkmark]**
-MADAM GRACE taps **"Approve & Fund via Virtual Escrow"**.
+MADAM GRACE taps **"Approve & Fund via Virtual Escrow"**. The screen flashes: *"Order #8841 Confirmed. `/erp/admin/logistics/dispatch` — Ikeja Depot Bay 2 Reserved for 7:00 AM."*
 
-The screen flashes: *"Order #8841 Confirmed. Ikeja Depot Bay 2 Reserved for Dispatch Tomorrow 7:00 AM."*
-
-**MADAM GRACE**:
-*(Smiling with satisfaction)*
-"No WhatsApp calls. No waiting for a quotation. Done in 45 seconds."
-**[SCENE END]**
+**MADAM GRACE** *(smiling)*:
+"No WhatsApp calls. No waiting six hours for a quotation. Five hundred bags confirmed and scheduled for dawn loading in forty-five seconds flat."
 
 ---
 
-### [2:31 – 3:30] Deep-Dive: The Three Pillars of B2B Wholesale Retention (TH)
-**[VISUAL]**: IFEANYI standing with sleek animated callouts showcasing the Ofia Wholesale Portal features.
+### [4:00 – 4:15] TH Close: The Infrastructure Mandate (TH)
+**[VISUAL]**: IFEANYI steps forward. The Ofia Inventory IMS & B2B Portal floats beside him with on-screen feature bullets:
+* `• Locked Tier-1 Contract Pricing Matrices`
+* `• Live Multi-Warehouse Pallet Visibility (/erp/admin/inventory/warehouses)`
+* `• Automated Dispatch Bay Booking (/erp/admin/logistics/dispatch) · ofia.ng/products`
 
 **IFEANYI (Host)**:
-"Here is how modern wholesale distributors build institutional loyalty with the Ofia Wholesale Retention Engine:
-1. **Dynamic Contract Pricing Tiers**:
-   Lock in customized wholesale price matrices per buyer tier. Volume rebates, prompt payment discounts, and promotional allowances apply programmatically without clerk errors.
-2. **Algorithmic Predictive Replenishment**:
-   The engine analyzes your buyers' historical consumption patterns. When a supermarket chain is 3 days away from stockout, automated prompts notify their purchasing manager with a pre-filled 1-click reorder basket.
-3. **First-Party Institutional CRM**:
-   Own your customer relationships. Every order, conversation, and payment history is locked inside your company database—protecting your revenue even if field reps resign."
-
----
-
-### [3:31 – 4:15] Outro & Call to Action (TH)
-**[VISUAL]**: IFEANYI steps forward. The Ofia logo and URL glow beneath him.
-
-**IFEANYI (Host)**:
-"Your best wholesale customers don't want to chat. They want to execute.
-Free your sales team to hunt for new enterprise accounts, lock in institutional client loyalty, and make reordering as effortless as tapping a button.
-Deploy the **Ofia B2B Wholesale Portal & Contract Pricing Engine** today.
+"Your best wholesale customers do not want to chat. They want to execute.
+Free your sales team to hunt for new enterprise accounts and make bulk reordering effortless.
+Deploy **Ofia Inventory IMS & B2B Wholesale Portal** today.
 Visit **ofia.ng/products** and schedule your enterprise commerce consultation right now.
 I'm Ifeanyi Felix. Build smart. Retain with precision."
 
@@ -128,5 +130,5 @@ I'm Ifeanyi Felix. Build smart. Retain with precision."
 
 * **[0:00 - 0:08] Hook (TH)**: "If your wholesale clients have to message your sales reps on WhatsApp to place a ₦20,000,000 order, you are actively losing customers."
 * **[0:09 - 0:24] Skit Highlight**: Cut to Alhaji screaming: *"Why did Madam Grace cancel her ₦32M contract?!"* Emeka: *"Our clerk quoted the retail walk-in price on WhatsApp by mistake, Alhaji..."*
-* **[0:25 - 0:42] The Solution**: Cut to Madam Grace tapping "1-Click Reorder" on the Ofia B2B Portal at 9:00 PM: *"Tier-1 Contract Price locked. Dispatch bay reserved. Zero calls."*
+* **[0:25 - 0:42] The Solution**: Cut to Madam Grace tapping "1-Click Reorder" on the Ofia B2B Portal at 9:15 PM: *"Tier-1 Contract Price locked. Dispatch bay reserved in 45 seconds. Zero calls."*
 * **[0:43 - 0:60] CTA**: "Automate B2B replenishment and lock in institutional buyers. Visit ofia.ng/products."

@@ -1,49 +1,44 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #58
 
 * **Sprint & Week**: Sprint 03 (Marketplaces) · Week 08 (Retention, First-Party CRM & Reorders)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-08/email-blast.html)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
-* **Target Audience**: DTC Brand Founders, E-Commerce Growth Directors, Consumer Goods Retailers, Chief Marketing Officers
-* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Launch Your Sovereign Storefront at Ofia.ng")
+* **Target Audience**: Independent merchants, DTC founders, marketplace sellers, electronics & skincare operators
+* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Niche Marketplace & First-Party CRM")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Stop paying ads to re-acquire your own customers at {{company}}
-* **Option 2 (Curiosity Hook)**: How to convert one-time marketplace buyers into direct lifetime subscribers
-* **Option 3 (Metric Hook)**: ₦4,090,000 lost monthly: The true cost of the paid acquisition hamster wheel for {{company}}
-* **Preview Text**: Paying ₦3,500 in ad spend every time a loyal customer reorders is financial madness. Here is how unboxing QR funnels turn shoppers into zero-CAC subscribers.
+* **Option 1 (Pain Hook)**: Why are you still paying ads to reach past buyers at {{company}}?
+* **Option 2 (Curiosity Hook)**: The 100% open-rate funnel: Owning the marketplace buyer at {{company}}
+* **Option 3 (Metric Hook)**: ₦4,000 per click vs. ₦0 reorders: Stopping repeat commission bleed at {{company}}
+* **Preview Text**: How unboxing QR funnels and automated Day-28 WhatsApp replenishment convert one-time marketplace shoppers into direct repeat subscribers.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: DTC Brand Founders, E-Commerce Growth Directors & CMOs
-* **Subject**: Preventing repeat CAC bleed & customer data masking at {{company}}
+* **To**: Founders / Growth Leads at Marketplace-Dependent Merchants & DTC Brands (e.g., *ChukaTech Electronics*, *Tola Organics*)
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Paying twice to reach your own past buyers at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-I was reviewing the commercial momentum of {{company}}—building a dedicated customer base and scaling product distribution in your retail category is a huge milestone.
+I have been following {{company}}'s catalog traction across Nigerian marketplaces—your product reviews and repeat demand are strong.
 
-A quick, direct commercial question:
+One quick operational question: when a customer buys from {{company}} through an aggregator marketplace, do you actually own their email or WhatsApp contact—or are those details masked behind proxy relays?
 
-When a customer who bought your product on an e-commerce platform or through a Meta ad runs out of stock 30 days later, do they reorder directly from {{company}} on WhatsApp at zero ad cost—or do you have to pay ad networks to re-acquire them?
+In our latest merchant retention audit, we found that sellers routinely spend up to ₦450,000 a week on retargeting ads—paying ₦4,000 per click—just to reach shoppers who already bought from them six months ago, or losing another 12% to 22% in repeat marketplace commissions.
 
-In our recent audit of high-growth consumer retail brands scaling past ₦15M/month, we found that:
-- Over 45% of customer ad clicks on retargeting campaigns come from buyers who have already purchased from the brand within the last 12 months.
-- Brands burn an average of ₦4,000,000 monthly paying advertising tolls to sell to customers who already know and love their products.
-- Masked marketplace contact data prevents brands from building genuine first-party enterprise valuation.
+We built Ofia Niche Marketplace & First-Party CRM to solve this for {{company}}:
+1. Turns every outbound parcel's 100% open rate into an unboxing QR funnel via ofia.ng/[niche] and /book/nexa-verified.
+2. Converts 24% of anonymous marketplace buyers into verified first-party WhatsApp profiles.
+3. Triggers automated Day-28 replenishment prompts timed to your product's usage cycle.
+4. Settles 1-click repeat orders with live tracking at /booking/[ref]/track at ₦0 marginal ad spend.
 
-We engineered the Ofia First-Party CRM & Automated Reorder Engine (https://www.ofia.ng/products) to solve this:
-1. Unboxing QR Ingestion Funnels: Elegant package insert cards offering warranty activation and store credits convert 24% of marketplace parcels into verified direct customer profiles.
-2. 1-Click WhatsApp Profile Enrollment: Automatically captures customer phone numbers, names, and purchase histories in under 2 seconds.
-3. Algorithmic Predictive Replenishment: Calculates the exact depletion lifecycle per SKU and triggers automated WhatsApp reorder prompts 3 days before exhaustion.
-4. 1-Click Native Social Reorder: Customers reorder in one tap with pre-filled shipping and saved payment methods.
-
-Brands deploying Ofia's retention engine lift 90-day repeat purchase rates by 42% and slash customer re-acquisition costs to near zero for {{company}}.
-
-Could we schedule a 10-minute operational call this week to review {{company}}'s direct channels and share our marketplace migration benchmarks?
+Could we schedule a 10-minute operational call this week to review {{company}}'s post-unboxing retention flow?
 
 Best regards,
 
@@ -57,139 +52,127 @@ Sent to {{name}} ({{email}}) at {{company}}
 Unsubscribe: {{unsubscribe_url}}
 ```
 
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Hidden repeat commissions & masked buyer data at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: fast-growing merchants at {{company}} often lose repeat margin silently after delivery due to three retention leaks:
+
+1. Masked marketplace proxy emails and hidden phone numbers that block direct follow-up.
+2. Plain paper till receipts and empty delivery boxes with zero warranty or QR reorder path.
+3. Paying Meta retargeting fees or 15% marketplace commissions every time a loyal buyer needs a refill.
+
+Merchants using Ofia Niche Marketplace & First-Party CRM capture 24% of marketplace buyers at unboxing and drive automated Day-28 WhatsApp reorders at ₦0 ad cost.
+
+Happy to share a 2-minute walkthrough of how it works for {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 480 direct reorders at ₦0 ad cost for {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when Nigerian electronics and skincare founders replace empty parcels with Ofia's VIP warranty QR cards and Day-28 WhatsApp replenishment flows, merchants hit up to 480 monthly repeat reorders at ₦0 retargeting ad cost and 100% net margin retained.
+
+If {{company}} wants to benchmark its repeat-buyer migration rate and eliminate recurring marketplace commissions, you can claim your retention blueprint directly at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
 ---
 
-## Part 3: Complete Newsletter Editorial (Edition #58)
+## Complete Newsletter Publication Edition
 
-### THE OFIA COMMERCE BRIEF · ISSUE #58
-*Monday, January 18, 2027 · Lagos, Nigeria*
+### Header & Masthead
+**THE OFIA COMMERCE BRIEF**  
+*Edition #58 · January 18, 2027 · 4-min operational read · Published by Ofia.ng*
 
 ---
 
-### Editor's Opening Letter
+### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-Let us examine the economic reality of modern consumer retail.
+If you have to pay Meta, Google, or an aggregator marketplace every single time a customer buys from you, you do not own a brand. You are running on an acquisition hamster wheel.
 
-Digital ad costs on Meta, Google, and TikTok have surged by over 45% in the last 12 months. Sponsoring your brand on marketplace search feeds costs an extra 5% to 8%.
+A shopper discovers your store, places an order, and loves the product. Two months later, they need a refill or an accessory. Because their marketplace email was masked and their parcel contained no direct reorder path, they go right back to the aggregator search bar—where a competitor's sponsored ad intercepts them, or you pay another 15% commission to serve your own customer.
 
-Yet most e-commerce merchants are stuck in a vicious commercial cycle:
-* You spend ₦3,500 on ads to acquire a customer for a ₦15,000 product.
-* The customer receives the package, loves the product, and uses it every single day.
-* Thirty days later, the bottle runs out.
-* The customer does not remember your website address because they discovered you on a generic marketplace feed.
-* They go back to search, and to get that second sale, you must pay Meta or the aggregator platform **another ₦3,500**!
-
-If you must repeatedly pay marketing tolls to sell to people who *already love your brand*, you don't have a sustainable business.
-You are running on a customer acquisition hamster wheel.
-
-Durable enterprise equity is not built on first-time transactions.
-It is built on **compounded repeat retention at zero marginal acquisition cost**.
+Acquisition gets you sales. Retention builds wealth. This week, we examine how top merchants turn the physical delivery box—with its 100% open rate—into a sovereign first-party subscriber engine.
 
 ---
 
-### Lead News Cover Story: First-Party CRM & Automated WhatsApp Reorders
-**HEADLINE: [Rising Digital Ad Costs Force African DTC Brands to Transition from Acquisition to WhatsApp CRM Retention](https://techcabal.com/2026/01/18/moniepoint-social-merchants-virtual-pos/)**
+### Lead News Cover Story: Direct Checkout & Buyer Retention
+**HEADLINE: [Greenwallet solves the naira card problem costing nigerians every time they shop online](https://nairametrics.com/2026/08/26/greenwallet-solves-the-naira-card-problem-costing-nigerians-every-time-they-shop-online/)**
+* <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/08/Green-Wallet.jpeg&w=800&output=jpg" alt="Nigerian digital wallet and online checkout solution eliminating payment friction for direct repeat shoppers" referrerpolicy="no-referrer" width="100%" />
+* **Caption**: Photo: Digital wallet and direct online checkout enablement for Nigerian shoppers, removing payment friction when merchants migrate buyers off third-party marketplaces. Source: Nairametrics.
+* **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/08/26/greenwallet-solves-the-naira-card-problem-costing-nigerians-every-time-they-shop-online/)
 
-<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/14021541/Screenshot-2026-04-14-021517.png&w=800&output=jpg" alt="African DTC retail analytics and conversational commerce dashboards" referrerpolicy="no-referrer" width="100%" />
+**LAGOS** — As documented in Nairametrics' digital commerce coverage (featured photo above), payment friction has historically pushed Nigerian online shoppers toward large aggregator platforms, even when buyers would prefer to reorder directly from trusted specialist brands.
 
-* **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2026/01/18/moniepoint-social-merchants-virtual-pos/)
+Yet operational audits show that merchants who rely solely on marketplaces pay a steep recurring tax: **masked buyer emails, 12% to 22% repeat commissions, and up to ₦4,000 per click in Meta retargeting fees** to reach customers who already trust them. By pairing frictionless direct payment links with an unboxing VIP warranty QR card (`/book/nexa-verified`), independent sellers convert 24% of marketplace shoppers into verified first-party WhatsApp subscribers.
 
-**LAGOS** — As illustrated in retail technology and subscriber analytics dashboards (featured photo above, Source: TechCabal / Punch Nigeria), with digital ad costs across social platforms surging by over 45% year-on-year, direct-to-consumer brands in Nigeria are abandoning the paid acquisition treadmill in favor of first-party WhatsApp retention automation.
+> *"The single most underutilized marketing asset in e-commerce is the inside of your delivery box. Your physical parcel has a 100% open rate—turning unboxing into a direct subscription funnel lets you retain 100% of your repeat margin."*
 
-Retail growth audits reveal that brands capturing customer phone numbers at checkout and triggering automated Day-30 replenishment prompts over WhatsApp achieve 38% repeat conversion rates at near-zero marginal cost, outperforming traditional email marketing by more than 400%.
-
-> **► WHAT THIS MEANS FOR ESCROW PLATFORMS & MERCHANTS:**  
-> Paying ad networks repeatedly to re-acquire your existing customers drains enterprise cash flow. Ingest verified buyer phone numbers onto your sovereign storefront and deploy automated WhatsApp reorder workflows to build recurring revenue at zero ad cost.
-
----
-
-### The Mathematical Reality: The Customer Re-Acquisition Bleed (CLV-RAW)
-
-When brands fail to ingest first-party customer data, repeat ad spend devours their profit margins. 
-
-**Re-Acquisition Bleed Formula**: Repeat Buyers × (Retargeting Ad CAC + Platform Commission) − Direct WhatsApp Cost.
-
-Consider a consumer brand acquiring **1,500 customers monthly** with a 45% natural repeat rate (675 reorders):
-* Retargeting Ad CAC: ₦3,200 per order
-* Marketplace Commission: 16% on ₦18,000 order = ₦2,880
-* Blended re-acquisition friction per repeat buyer: **₦6,080**
-* Cost of direct automated WhatsApp replenishment: **₦20 per message**
-
-Total monthly bleed: **₦4,090,500**.
-Over **₦49,000,000 per year** vanished into paying for customers you already owned!
+> **► WHAT THIS MEANS FOR INDEPENDENT MERCHANTS & DTC FOUNDERS:**  
+> Do not let an aggregator marketplace own your customer's second purchase. Slip a VIP warranty and reorder QR card linking to `ofia.ng/[niche]` inside every outbound parcel, capture verified WhatsApp profiles, and trigger automated Day-28 replenishment prompts at ₦0 ad cost.
 
 ---
 
-### Four Rules to Build an Autonomous First-Party Retention Flywheel
+### Section 5: Curated Intelligence Briefs
 
-1. **Leverage the Unboxing Moment (100% Open Rate)**:
-   Email open rates average 20%. But your physical delivery package has a 100% open rate! Include an exquisite gold-foiled card in every parcel: *"Scan to register your official 12-Month Warranty and unlock ₦2,000 VIP Credit on your next direct order at our official brand store."*
+* **1. [FirstBank, Visa launch Signature and Naira Debit Cards to boost cashless payments](https://nairametrics.com/2026/05/19/firstbank-visa-launch-signature-and-naira-debit-cards-to-boost-cashless-payments/)**  
+  * <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2026/05/shared-image.jpg&w=800&output=jpg" alt="FirstBank and Visa cashless card launch supporting frictionless direct merchant checkouts in Nigeria" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/05/19/firstbank-visa-launch-signature-and-naira-debit-cards-to-boost-cashless-payments/)  
+  * As illustrated in Nairametrics' banking partnership report (photo above), expanded Naira debit card acceptance makes 1-click direct reorders on independent merchant storefronts faster and more reliable, removing the checkout drop-offs that once kept repeat buyers trapped on marketplaces.
 
-2. **Automate 1-Click WhatsApp Profile Enrollment**:
-   Eliminate tedious registration forms. When a customer scans the QR code, it opens a pre-populated WhatsApp message to your official brand number. One tap, and their verified profile is enrolled.
+* **2. [NEPC targets 200 SMEs annually for exports through Jumia](https://punchng.com/nepc-targets-200-smes-annually-for-exports-through-jumia/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/12/11080602/796602_1796972762-scaled.webp&w=800&output=jpg" alt="Nigerian Export Promotion Council and marketplace SME onboarding briefing" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nepc-targets-200-smes-annually-for-exports-through-jumia/)  
+  * As highlighted in Punch Nigeria's export trade coverage (photo above), marketplaces are powerful top-of-funnel discovery engines for Nigerian SMEs—provided merchants pair that initial reach with first-party QR intake so repeat buyers transition to owned channels.
 
-3. **Deploy Algorithmic Predictive Replenishment**:
-   Track depletion cycles. If a 50ml serum or coffee bag lasts 30 days, trigger a personalized WhatsApp replenishment alert on Day 27: *"Your bottle is on its final drops! Tap below to reorder with your exclusive 10% VIP replenishment discount."*
-
-4. **Enable 1-Click Native Social Checkout**:
-   Remove all checkout friction. The customer taps the link in WhatsApp, and their shipping address, payment method, and VIP credit are already pre-filled. They confirm the refill in 15 seconds.
-
----
-
-### 💡 Tactical Brand Growth Hack: The Unboxing Capture Index
-
-**First-Party Migration Rate Benchmark**: Calculated as (WhatsApp Profile Enrollments / Total Shipped Packages) × 100%.
-
-By offering tangible instant store credits (e.g., ₦2,000 off next order) alongside official warranty registration on unboxing cards, top consumer brands capture **22% to 28% of third-party marketplace shoppers** directly into their own CRM database within 60 days.
-
----
-
-### 📊 Curated Intelligence Briefs for DTC & Growth Leaders
-
-* **1. [WhatsApp Commerce Surpasses Email Marketing Engagement Across Urban African Shoppers](https://businessday.ng/technology/article/customer-analytics-growth/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/14021939/WhatsApp-Image-2026-04-14-at-2.18.30-AM.jpeg&w=800&output=jpg" alt="Conversational commerce and mobile retail interaction" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/technology/article/customer-analytics-growth/)  
-  * As captured in the conversational retail study (featured photo above, Source: BusinessDay / Punch Nigeria), transactional WhatsApp messages achieve an 89% open rate and a 38% conversion rate—outperforming email marketing by over 4x across urban African shoppers.
-
-* **2. [Digital Ad Spend Inflation Drives Surge in Direct First-Party Subscription Models](https://punchng.com/fccpc-directs-social-media-merchants-to-display-prices-publicly/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/14022116/WhatsApp-Image-2026-04-14-at-2.20.15-AM.jpeg&w=800&output=jpg" alt="Digital advertising benchmarks and performance metrics" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fccpc-directs-social-media-merchants-to-display-prices-publicly/)  
-  * As illustrated in the digital advertising sector report (photo above, Source: Punch Nigeria), rising digital ad spend is forcing consumer brands to prioritize first-party retention and repeat subscriptions to maintain profitability.
-
-* **3. [Private Equity Investors Assign 2.4X Valuation Premium to Direct Customer Relationships](https://nairametrics.com/2026/07/founders-behind-nigerias-largest-supermarket-chains/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/14022456/Screenshot-2026-04-14-022415.png&w=800&output=jpg" alt="Private equity and enterprise valuation growth models" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/07/founders-behind-nigerias-largest-supermarket-chains/)  
-  * As documented in institutional financial filings (featured photo above, Source: Nairametrics / Punch Nigeria), DTC brands with verified first-party customer databases and recurring WhatsApp reorder funnels trade at a 2.4x higher valuation multiple compared to marketplace-dependent sellers.
-
----
-
-### Ready to Turn One-Time Buyers into Lifetime Subscribers?
-
-Stop paying ad networks and aggregator platforms for customers you already earned. Reclaim your buyer relationships, own your customer data, and turn your brand into an autonomous recurring revenue machine.
-
-👉 **[Deploy the Ofia First-Party CRM & Automated Reorder Engine](https://www.ofia.ng/products)**
-Or reply directly to this email to book an executive retention consultation with our growth architects.
-
----
+* **3. [Jumia flags trust gap as biggest barrier to e-commerce](https://punchng.com/jumia-flags-trust-gap-as-biggest-barrier-to-e-commerce/)**  
+  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2016/03/29060509/Jumia_CLIENT.jpg&w=800&output=jpg" alt="Nigerian e-commerce fulfillment operations addressing consumer trust and verified delivery tracking" referrerpolicy="no-referrer" width="100%" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/jumia-flags-trust-gap-as-biggest-barrier-to-e-commerce/)  
+  * As documented in Punch Nigeria's sector report (photo above), buyer trust remains the decisive factor in online repeat purchasing; offering `/book/nexa-verified` authenticity checks and live `/booking/[ref]/track` visibility gives independent merchants marketplace-grade credibility on their own domain.
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Unreliable electricity threatens Africa’s digital future — Expert](https://punchng.com/unreliable-electricity-threatens-africas-digital-future-expert/)
-* **Image**: <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/06/10082426/3.webp&w=800&output=jpg" alt="Critical infrastructure and energy systems review" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/unreliable-electricity-threatens-africas-digital-future-expert/)
-* **Summary & Why It Matters**: As highlighted in the infrastructure review (featured photo above, Source: Punch Nigeria), enterprise resiliency requires automated, multi-redundant systems. Merchandisers migrating customer retention onto autonomous direct-messaging rails insulate their sales pipelines from third-party marketplace disruptions. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
+* **Headline**: [Oxygen X takes loans to local markets, meeting traders right where they are](https://nairametrics.com/2026/09/11/oxygen-x-takes-loans-to-local-markets-meeting-traders-right-where-they-are/)
+* **Image**: <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/09/Oxygen.jpg&w=800&output=jpg" alt="Nigerian market merchants adopting digital financial tools directly at commercial trading hubs" referrerpolicy="no-referrer" width="100%" />
+* **Caption**: Photo: Local market traders engaging with digital commerce and credit rails in Nigeria. Source: Nairametrics.
+* **Source**: Nairametrics · [Read Full Report →](https://nairametrics.com/2026/09/11/oxygen-x-takes-loans-to-local-markets-meeting-traders-right-where-they-are/)
+* **Summary & Why It Matters**: As captured in Nairametrics' market outreach dispatch (photo above), Nigerian commerce platforms are meeting local traders directly where transactions happen rather than waiting for formal portals. For independent electronics and lifestyle merchants like *ChukaTech* and *Tola Organics*, meeting buyers inside their WhatsApp inbox via unboxing QR intake and 1-click replenishment is the fastest way to protect gross margin and build lasting customer equity.
 
 ---
 
 ### Primary Call to Action
 * **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/owning-the-buyer-marketplace-to-crm`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-08/blog-post.md)
+* **Destination**: [`https://www.ofia.ng/blog/owning-the-buyer-marketplace-retention-10-fixes`](https://www.ofia.ng/blog/owning-the-buyer-marketplace-retention-10-fixes)
 
 ---
 
 ### Enterprise Spotlight & Founding Offer
-**Ofia Unified Operating Infrastructure**  
-Built by **Ofia** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+**Ofia Niche Marketplace & First-Party CRM**  
+Built by **Ofia** to give independent merchants unboxing QR intake (`ofia.ng/[niche]` & `/book/nexa-verified`), automated Day-28 WhatsApp replenishment, and zero-commission repeat checkout with live tracking (`/booking/[ref]/track`).
 
 👉 **[Claim Founding Plan (₦5,000/mo) at Ofia.ng →](https://www.ofia.ng/pricing)**
 
@@ -199,7 +182,7 @@ Head of Commerce Editorial, Ofia.ng
 ---
 
 ### Footer & Compliance
-Ofia Enterprise Growth · Unified Commerce Operating Infrastructure  
+Ofia Enterprise Growth Limited · Unified Commerce Operating Infrastructure  
 Victoria Island, Lagos, Nigeria.
 
 Sent to {{name}} ({{email}}) at {{company}}.  

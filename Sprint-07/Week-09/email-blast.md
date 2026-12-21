@@ -1,49 +1,96 @@
-# 📧 Email Blast Strategy & Full Copy: Edition #13
+# 📰 Email Blast: The ResultsPro Institutional Dispatch — Edition #13
 
-* **Sprint**: 07 — EdTech Scale & LMS Platforms
-* **Week**: 09 — Cost of Inaction / Financial Leaks
-* **Campaign Edition**: Edition #13
-* **Send Date**: Monday, December 07, 2026 at 08:30 AM WAT
-* **Target Audience**: Coding Bootcamp Founders, Chief Financial Officers (CFOs), Chief Learning Officers (CLOs), Academic Directors, and EdTech Investors (`rp-group-e`, `rp-group-j`)
-* **Primary Topic**: Financial forensic audit of bootcamp churn, uncollected tuition recovery, instructional gross margin expansion, and automated grading ROI.
-* **Featured Product**: **ResultsPro CoursesPRO Financial Retention & Autograder Engine** (`https://www.resultspro.ng/coursespro`, `https://www.resultspro.ng/solutions`)
-* **Primary Brand CTA**: `https://www.resultspro.ng/coursespro` ("Deploy ResultsPro CoursesPRO at ResultsPro.ng")
+* **Sprint & Week**: Sprint 07 (EdTech Scale) · Week 09 (Cost of Inaction / Financial Leaks)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
+* **Author**: @Ifeanyi Felix · **Brand**: ResultsPro.ng (`https://www.resultspro.ng`)
+* **Target Audience**: Coding bootcamp founders, EdTech academy directors, technical curriculum leads, online cohort operators
+* **Primary Brand CTA**: `https://www.resultspro.ng/coursespro` ("Explore ResultsPro CoursesPRO & TutorsPro")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: The ₦96M cohort churn bleed on your balance sheet at {{company}}
-* **Option 2 (Curiosity Hook)**: Expanding EdTech gross margins from 32% to 68%
-* **Option 3 (Metric Hook)**: Your marketing didn’t fail, your grading queue did: The cost of 14-day code backlog
-* **Preview Text**: Why 60% of students cancel debit cards at Week 6, and how automating code reviews to 4.2 seconds eliminates ₦36M in incinerated performance ad spend.
+* **Option 1 (Pain Hook)**: Bleeding ₦96.4M in cohort churn? The 14-day grading trap at {{company}}
+* **Option 2 (Curiosity Hook)**: Why 60% of coding students cancel payment plans by Week 6 at {{company}}
+* **Option 3 (Metric Hook)**: 4.2-second code reviews & 91% cohort completion: Protecting tuition at {{company}}
+* **Preview Text**: Your bootcamp is not losing ₦96.4M because of weak ads. It is losing it inside a 14-day manual code review backlog.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: Coding Bootcamp Founders, Chief Financial Officers & Academic Directors
-* **Subject**: Preventing ₦96M cohort churn bleeds & Week-6 installment defaults at {{company}}
+* **To**: Founders / Academy Directors / Curriculum Leads at Coding Bootcamps & Digital Academies
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: The 14-day grading backlog & cohort churn at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-If {{company}} relies on milestone payment plans, ISAs, or deferred tuition installments, your biggest financial leak isn't marketing acquisition—it's Week-6 installment defaults.
+I have been following {{company}}'s technical training cohorts—your curriculum depth and learner acquisition momentum stand out.
 
-In most technical bootcamps, 60% to 70% of enrolled students quietly cancel payment cards right before installment #2. The root cause is almost never tuition price—it's grading queue latency. When learners wait 14 days for pull request reviews, learning momentum collapses and marketing spend is incinerated.
+One quick operational question: when Cohort Week 4 arrives at {{company}}, how many days do your learners wait for feedback on their coding projects—and how much instructor overtime is spent manually running repositories?
 
-We built ResultsPro CoursesPRO to plug this financial bleed:
-1. Automates code evaluation with sandboxed Docker runners, returning full test results in 4.2 seconds.
-2. Slashes instructional grading payroll by over 80%, collapsing module grading costs.
-3. Deploys predictive retention alarms that intervene before students disengage from {{company}}'s curriculum.
-4. Secures milestone completion velocity, expanding instructional gross margins beyond 65%.
+Across 1,500-learner academies we benchmark, a 14-day manual code review backlog triggers 60% mid-cohort attrition by Week 6, wiping out ₦96.4M in uncollected tuition installments while burning ₦11M in instructor overtime at ₦18,000/hour.
 
-Could we schedule a 10-minute briefing this week to review {{company}}'s asynchronous assessment workflows and share our EdTech scale benchmarks?
+We built ResultsPro CoursesPRO and TutorsPro to give {{company}} automated cohort scale:
+1. Sandboxed Docker autograders (/coursespro) that return full-stack test feedback in 4.2 seconds.
+2. 12-day early churn risk alerts that route struggling learners to live mentors (/tutorspro).
+3. Automated tracking that lifts cohort completion from 35% to 91% and installment collection to 94.8%.
+
+Could we schedule a 15-minute platform audit this week for {{company}}?
 
 Best regards,
 
 Ifeanyi Felix
-Head of Educational Technology, ResultsPro Educational Support
-Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Three silent tuition leaks inside scaling bootcamps at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: scaling academies at {{company}} rarely lose revenue at enrollment—they lose it through three quiet operational leaks:
+
+1. Deferred tuition defaults when learners wait 14 days for capstone feedback and cancel their cards.
+2. Incinerated ₦30,000–₦50,000 customer acquisition spend every time a Week 5 student silently drops out.
+3. Senior engineers burning 330+ hours weekly on manual syntax checks instead of high-value mentorship.
+
+Academies running ResultsPro CoursesPRO automate 500 instructor hours per module, cut overtime by 84%, and hold chargebacks down to 0.2%.
+
+Happy to walk through a live sandboxed autograder demo tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: ₦96.4M recovered & 91% completion at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when AltCamp Africa moved its 1,500-learner cohorts onto ResultsPro CoursesPRO (/coursespro) and TutorsPro (/tutorspro), 92% of students passed their capstones on time, installment collection reached 94.8%, and the academy recovered ₦96.4M in retained tuition with 68% gross margins.
+
+If {{company}} would like to eliminate manual grading backlogs before your next cohort intake, you can schedule a live audit at https://www.resultspro.ng/coursespro.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
 https://www.resultspro.ng/coursespro
 
 ---
@@ -53,147 +100,94 @@ Unsubscribe: {{unsubscribe_url}}
 
 ---
 
-## 📰 Full Newsletter Editorial Copy: Edition #13
+## Complete Newsletter Publication Edition
 
-### Utility Bar
-`RESULTSPRO EDTECH INTELLIGENCE BRIEF` · `EDITION #13` · `CIRCULATION: 14,800 ACADEMY EXECUTIVES`
+### Header & Masthead
+**THE RESULTSPRO INSTITUTIONAL DISPATCH**  
+*Edition #13 · December 07, 2026 · 4-min operational read · Published by ResultsPro.ng*
 
 ---
 
-### Editor's Opening Letter
+### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-In the technology education sector, student enrollment is celebrated as the ultimate victory.
+Ninety-six million naira. That is not a theoretical projection—it is the exact capital a scaling African coding bootcamp bleeds every year when its graduation rate stalls at 35%. You spend ₦40 million acquiring 1,500 learners through Meta and Google ads, collect ₦42 million in upfront deposits, and then watch 60% of your cohort silently stop submitting projects and cancel their payment plans by Week 6.
 
-Founders announce record intakes on LinkedIn. Marketing teams celebrate low cost-per-click metrics. 
+Over 70% of defaulting learners give the exact same reason: they waited 14 days for feedback on a coding capstone while instructors burned 330+ weekly hours reviewing repositories by hand.
 
-Then the financial reckoning arrives at Week 6.
-
-In flexible milestone payment plans or Income Share Agreements—which represent over 80% of student enrollments in Africa—an academy collects only a modest deposit upfront. The real revenue sits in future milestone installments.
-
-When an enrolled cohort hits Week 5:
-* Assignments become complex (microservices, database indexing).
-* Instructors get swamped with hundreds of pull requests, and grading turnaround blows out to 14 days.
-* Students lose momentum, experience imposter syndrome, and assume the academy is unsupported.
-* When the bursary attempts to debit installment #2 on Day 42, **over 60% of students quietly cancel their debit cards, freeze accounts, or dispute charges.**
-
-For a scaling academy with 1,500 students, this single leak drains **over ₦96,000,000 in cash flow** every single year.
-
-Your marketing team spent ₦36,000,000 acquiring those students through the front door, while your grading backlog pushed them straight out the back window.
+This week, we examine **The ₦96M Cohort Churn Bleed**: how 4.2-second sandboxed Docker autograders and 12-day early churn alerts turn enrollment volume into 91% completion and 94.8% tuition collection.
 
 ---
 
-### Lead News Cover Story: EdTech Financial Operations & Tuition Churn Economics
-**HEADLINE: [NECO, WAEC Shift to CBT Exams by 2026 – Education Minister](https://punchng.com/fg-to-shift-all-waec-neco-exams-to-cbt-by-2026/)**
+### Lead News Cover Story: Youth Digital Skills & Academy Scale
+**HEADLINE: [Don: Youth digital skills key to next economy](https://punchng.com/don-youth-digital-skills-key-to-next-economy/)**
 
-<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/04/14223446/Students-at-MAU-CBT-centre-Yola-on-Thursday.jpg&w=800&output=jpg" alt="Students sitting computer-based testing examinations in Nigerian educational center" referrerpolicy="no-referrer" width="100%" />
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F10%2F25232210%2FDon_1792966930.webp&w=800&output=jpg" alt="Nigerian university professor Prof. Abiodun Aibinu speaking on youth digital skills and economic readiness" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fg-to-shift-all-waec-neco-exams-to-cbt-by-2026/)
+* **Caption**: Photo: Prof. Abiodun Aibinu addressing youth digital capability as the foundation of Nigeria's next economy. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/don-youth-digital-skills-key-to-next-economy/)
 
-**ABUJA** — As documented in Punch Nigeria's coverage of secondary assessment modernization (featured photo above), the Federal Ministry of Education has announced that the Senior School Certificate Examinations administered by NECO and WAEC will fully transition to Computer-Based Testing by 2026, mandating localized and automated evaluation architecture nationwide.
+**LAGOS** — As documented in Punch Nigeria's report featuring Prof. Abiodun Aibinu (featured photo above), equipping Nigeria's youth with real digital capabilities is the foundation of the country's next economic phase.
 
-Financial audits across digital training providers reveal that institutions offering flexible milestone payment plans lose over ₦96M annually when evaluation bottlenecks stretch past ten days, triggering mid-cohort disengagement and widespread installment debit defaults. Leading academies are protecting revenue by linking automated bursary debit rails directly to containerized autograder test suites, ensuring instant student validation upon submission and cutting chargeback dispute rates by 85%.
+For coding bootcamp founders and EdTech directors, however, rising demand exposes a painful operational ceiling. When 1,500 learners submit weekly full-stack projects, manual grading collapses under volume—forcing students to wait two weeks for feedback while senior engineers burn ₦11 million in overtime at ₦18,000 per hour.
 
-> **► WHAT THIS MEANS FOR EXAMINATION DIRECTORS & COMMISSIONERS:**  
-> Spending heavily on student acquisition while allowing a 14-day grading backlog to fester destroys your tuition collection economics. Connect curriculum milestones directly to automated CI/CD autograding: keep students motivated and protect remaining installment receivables before defaults occur.
+> *"You do not have a marketing problem when 60% of learners vanish by Week 6. You have a feedback latency leak that turns ₦96.4 million in earned tuition installments into silent card cancellations."*
 
----
-
-### 1. The Ghost in Your P&L: The ₦96M Cohort Churn Bleed
-
----
-
-### 2. The 3 Compounding Financial Leaks Destroying EdTech Margins
-
-1. **Deferred Tuition Installment Defaults**: When students drop out before completing capstones, remaining installment receivables vanish into the churn graveyard.
-2. **Wasted Customer Acquisition Spend**: Burning ₦35,000 to ₦50,000 in marketing acquisition spend per learner without realizing full lifetime value destroys unit economics.
-3. **Senior Faculty Payroll Drag**: Paying senior software engineers to act as human compilers burns millions in payroll that should be driving high-margin corporate placement or mentorship.
+> **► WHAT THIS MEANS FOR EDTECH FOUNDERS & ACADEMY DIRECTORS:**  
+> Replace 14-day manual code review queues with 4.2-second sandboxed Docker autograders on `/coursespro` and 12-day early churn escalation workflows on `/tutorspro`—automating 500 instructor hours per module and lifting tuition collection to 94.8%.
 
 ---
 
-### 3. Case Study Spotlight: AltCamp Africa
-* **Active Students**: 1,500 Software Engineering Learners across 4 African nations.
-* **The Crisis**: 64.2% drop-off at Week 6; ₦96,300,000 in uncollected tuition installment receivables; 32.4% gross margins.
-* **The Solution**: Deployment of the **ResultsPro CoursesPRO Platform**.
-* **The Verified Financial Transformation**:
-  * Mid-cohort drop-off collapsed from **64.2% down to 8.6%**.
-  * Net recovered milestone tuition: **₦83,400,000 in immediate cash flow**.
-  * Reclaimed wasted marketing ad spend: **₦31,692,000**.
-  * Automated Docker runners cut grading labor costs by **84%**.
-  * Institutional gross margins expanded from **32.4% to 68.6%**.
-  * First-year platform return on investment: **18.4x Net ROI**.
+### Section 5: Curated Intelligence Briefs
 
-> *"Before ResultsPro, we celebrated enrolling 1,500 students, only to watch ₦96M evaporate when students dropped out at Week 6. ResultsPro plugged our retention leaks in 30 days. It literally saved our academy's balance sheet."*  
-> — **Funke**, Founder & CEO, AltCamp Africa
+* **1. [Schooled Afrika wins N10m Bet9ja Foundation business prize](https://punchng.com/schooled-afrika-wins-n10m-bet9ja-foundation-business-prize/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_1514%40-666653948_1785797868.webp&w=800&output=jpg" alt="Schooled Afrika EdTech founders receiving the N10m Bet9ja Foundation ScaleUp prize" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/schooled-afrika-wins-n10m-bet9ja-foundation-business-prize/)  
+  * As covered in Punch Nigeria's startup prize report (featured photo above), investor backing for Nigerian EdTech increasingly rewards operational discipline—requiring academies to prove unit-economic retention and low chargeback rates rather than raw sign-ups.
 
----
+* **2. [CcHUB, Mastercard Foundation conclude EdTech fellowship](https://punchng.com/cchub-mastercard-foundation-conclude-edtech-fellowship/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F12%2F09051538%2F7a5b4c94-6eb0-4c45-a5ab-4ec9e0765545.jpeg&w=800&output=jpg" alt="CcHUB and Mastercard Foundation EdTech Fellowship cohort leaders and fellows in Nigeria" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/cchub-mastercard-foundation-conclude-edtech-fellowship/)  
+  * As illustrated in Punch Nigeria's coverage of the 12-startup fellowship reaching over 21,000 underserved learners (featured photo above), scaling across thousands of students requires automated grading and mentor routing that never breaks under cohort volume.
 
-### 4. The Operational Impact: Total Cost of Inaction & Unit Economics
-
-* **Plugging the Installment Leak**: Automating student project evaluations eliminates the 14-day cognitive deadlock that drives 60% of learners to cancel debit cards at Week 6.
-* **Reclaiming Sunk Marketing Capital**: Retaining mid-cohort learners preserves ₦36M in upfront student acquisition spend, preventing marketing budgets from being wasted.
-* **Liberating Senior Faculty Payroll**: Ephemeral Docker autograders handle functional evaluation in 4.2 seconds, reducing grading payroll drag by 84% and expanding gross margins beyond 68%.
-
----
-
-### 5. Curated EdTech & Financial Intelligence Briefs
-
-* **1. [Are Nigerian Schools Ready for 2026 Computer-Based SSCE?](https://punchng.com/schools-not-ready-for-2026-computer-based-ssce-exams/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/02/27000555/Ebenezer-Mbamalu-1200x630.jpg&w=800&output=jpg" alt="Are Nigerian Schools Ready for 2026 Computer-Based SSCE" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/schools-not-ready-for-2026-computer-based-ssce-exams/)  
-  * As captured in Punch Nigeria's CBT preparedness investigation (thumbnail above), transitioning mass assessments to computer-based formats requires robust local caching and power resilience to prevent mid-exam candidate disqualification.
-
-* **2. [CcHUB, Mastercard Foundation Select 12 Startups for Fourth EdTech Fellowship Cohort](https://techcabal.com/2026/08/04/cchub-mastercard-foundation-select-12-startups-for-fourth-edtech-fellowship-cohort/)**  
-  * <img src="https://wsrv.nl/?url=https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/08/IMG-20260803-WA0008.jpg&w=800&output=jpg" alt="CcHUB Mastercard Foundation EdTech Fellowship cohort" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2026/08/04/cchub-mastercard-foundation-select-12-startups-for-fourth-edtech-fellowship-cohort/)  
-  * As documented in the fellowship announcement photo above (Source: TechCabal), institutional backing for scalable digital learning accelerators demonstrates a permanent market shift toward automated competency verification over manual instruction.
-
-* **3. [Nigeria’s EdTech Fellowship Reaches 21,000 Learners and 7,000 Teachers](https://businessday.ng/news/article/nigerias-edtech-fellowship-reaches-21000-learners-and-7000-teachers/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2025/12/768.png&w=800&output=jpg" alt="Nigeria EdTech Fellowship impact and reach" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/news/article/nigerias-edtech-fellowship-reaches-21000-learners-and-7000-teachers/)  
-  * As highlighted in BusinessDay's national learning report (photo above), scaling digital learning platforms past 20,000 participants demands automated evaluation pipelines to prevent teacher burnout and learner attrition.
-
----
-
-### 6. Take Action: Stop the ₦96M Bleed
-
-Stop letting manual grading queues and uncollected installment defaults drain your academy's profits. Secure your revenue with the automated operating system built for scale.
-
-👉 **[Schedule a Confidential Financial & Churn Audit](https://www.resultspro.ng/coursespro)**  
-👉 **[Explore ResultsPro Solutions Portfolio](https://www.resultspro.ng/solutions)**  
-
-*Want to model your academy’s specific tuition retention ROI? Reply directly to this email to speak with our EdTech financial systems team.*
+* **3. [Nigerian data analyst wins Africa’s hackathon](https://punchng.com/nigerian-data-analyst-wins-africas-hackathon/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F12%2F08001934%2F1003129466.jpg&w=800&output=jpg" alt="Nigerian data analyst Somtochukwu Uzodufa recognized at the 10Alytics Africa EdTech hackathon" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nigerian-data-analyst-wins-africas-hackathon/)  
+  * As highlighted in Punch Nigeria's report on Somtochukwu Uzodufa's 10Alytics hackathon victory (featured photo above), applied data and coding cohorts produce standout talent when learners receive rapid, project-based technical evaluation.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Minister Inspects Schools Test-Running WAEC CBT Initiative, Emphasizes Digital Security](https://dailytrust.com/you-are-bound-to-fail-if-you-follow-short-cut-minister-tells-waec-candidates/)
-* <img src="https://wsrv.nl/?url=https://dailytrust.com/wp-content/uploads/2025/04/minister-of-education-dr-tunji-alausa.jpg&w=800&output=jpg" alt="Minister of Education inspects computer-based test centers" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Daily Trust · [Read Full Report →](https://dailytrust.com/you-are-bound-to-fail-if-you-follow-short-cut-minister-tells-waec-candidates/)
-* **Summary & Why It Matters**: As documented during the official ministerial inspection (spotlight photo above, Source: Daily Trust), federal authorities are mandating localized LAN-based CBT test architecture across examination centers nationwide. Relying on vulnerable public networks or manual paper processes invites regulatory sanctions, while unified offline-first test runners ensure bulletproof exam integrity.
+* **Headline**: [NITDA trains lawmakers’ spouses on digital governance](https://punchng.com/nitda-trains-lawmakers-spouses-on-digital-governance/)
+
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F02%2F16230348%2FThe-wife-of-the-Speaker-of-the-House-of-Representatives-Fatima-Tajudeen-Abbas.jpg&w=800&output=jpg" alt="NITDA and HORSA digital governance and cybersecurity training participants in Abuja" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+
+* **Caption**: Photo: Participants at the NITDA and HORSA digital governance, literacy, and cybersecurity training programme in Abuja. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nitda-trains-lawmakers-spouses-on-digital-governance/)
+* **Summary & Why It Matters to EdTech Founders & Academy Directors**: As captured in Punch Nigeria's Abuja training report (photo above), institutional digital literacy programmes are expanding rapidly across public and private cohorts. For academy operators, scaling enrollment safely requires automated assessment runners and structured milestone tracking so completion rates remain verifiable at 91% without linear payroll expansion.
 
 ---
 
 ### Primary Call to Action
-* **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.resultspro.ng/blog/96m-cohort-churn-bleed-eliminating-code-review-drag`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-09/blog-post.md)
+* **Button Text**: **Read the Complete 10-Tactic Cohort Retention Guide →**
+* **Destination**: [`https://www.resultspro.ng/blog/cohort-churn-bleed-edtech-autograder-10-fixes`](https://www.resultspro.ng/blog/cohort-churn-bleed-edtech-autograder-10-fixes)
 
 ---
 
-### Enterprise Spotlight & Founding Offer
-**ResultsPro Unified Operating Infrastructure**  
-Built by **ResultsPro** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+### Product Spotlight
+**ResultsPro CoursesPRO & TutorsPro**  
+Built by **ResultsPro Educational Support** to give coding bootcamps and digital academies 4.2-second sandboxed Docker autograders (`/coursespro`), 12-day early churn escalation to live mentors (`/tutorspro`), and 94.8% tuition installment collection visibility.
 
-👉 **[Request Institutional Pilot at ResultsPro.ng →](https://www.resultspro.ng/pricing)**
+👉 **[Schedule a Live Platform Audit at ResultsPro.ng →](https://www.resultspro.ng/coursespro)**
 
 — **Ifeanyi Felix**  
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
+Head of Institutional Governance, ResultsPro.ng
 
 ---
 
 ### Footer & Compliance
-ResultsPro Educational Support · EdTech Scaling & Asynchronous Learning Infrastructure  
-Victoria Island, Lagos, Nigeria.
+ResultsPro Educational Support · Institutional Education ERP & EdTech Scale Infrastructure  
+Abuja & Victoria Island, Lagos, Nigeria.
 
 Sent to {{name}} ({{email}}) at {{company}}.  
 Unsubscribe: {{unsubscribe_url}}

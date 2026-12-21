@@ -1,49 +1,43 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #52
 
-* **Sprint & Week**: Sprint 02 (Supply Chain B2B) · Week 09 (Financial Reconciliation & Margin Bleed)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-09/email-blast.html)
+* **Sprint & Week**: Sprint 02 (Supply Chain B2B) · Week 09 (Freight & Demurrage Reconciliation)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
-* **Target Audience**: Wholesale Distributors, Chief Financial Officers (CFOs), Financial Controllers, Commercial Directors, Supply Chain Principals
-* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Deploy Ofia Freight Ledger Engine")
+* **Target Audience**: Supply chain directors, wholesale distributors, CFOs, fleet & warehouse managers
+* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Automated Freight Ledger")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Are unallocated haulage and demurrage leaks wiping out profit at {{company}}?
-* **Option 2 (Curiosity Hook)**: How you sold ₦480,000,000 in goods and still lost money
-* **Option 3 (Metric Hook)**: ₦40,700,000 lost to unallocated haulage and hidden demurrage bills
-* **Preview Text**: When third-party haulier bills arrive 30 days post-delivery and demurrage goes unbilled, your entire net profit vanishes. Here is how automated freight ledgers fix it.
+* **Option 1 (Pain Hook)**: Why ₦48M in wholesale profit vanished at {{company}}
+* **Option 2 (Curiosity Hook)**: The month-end haulage leak draining net margins at {{company}}
+* **Option 3 (Metric Hook)**: ₦41.2M margin recovery with daily freight reconciliation at {{company}}
+* **Preview Text**: Record ₦480M gross sales mean nothing if unallocated haulage and delayed demurrage bills erase your profit. See how real-time freight reconciliation protects wholesale margins.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: CFOs, Financial Controllers & Wholesale MDs at Regional Distributors
-* **Subject**: Preventing unallocated haulage leaks & demurrage bleed at {{company}}
+* **To**: Managing Directors / CFOs / Supply Chain Directors at Multi-Depot Distributors
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Plugging unallocated haulage and demurrage leaks at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-I was reviewing the commercial distribution velocity of {{company}}—moving hundreds of metric tonnes monthly across multi-depot logistics networks is a formidable commercial operation.
+I have been following {{company}}'s multi-warehouse distribution footprint across Nigeria—your volume across regional depots is impressive.
 
-A candid financial question for your executive team:
+One quick operational question: when {{company}} closes the books at month-end, how much of your projected gross margin is quietly eaten by third-party diesel escalations, unbilled inter-depot shuttle transfers, and late demurrage claims that arrived weeks after customer invoices closed?
 
-At month-end close, how much of your projected operating margin is wiped out by unallocated inter-depot freight, retroactive haulier fuel surcharges, and unbilled customer demurrage penalties?
+Across Nigerian wholesale distributors we benchmark, a company can record ₦480,000,000 in gross sales and ₦48,000,000 in projected margin, only to finish with a ₦2,400,000 net loss because freight costs were reconciled in paper binders once a month.
 
-In our recent supply chain financial audit across regional distribution enterprises, we discovered that:
-- Over ₦40,000,000 in monthly gross profit evaporates across mid-sized distributors due to unallocated transport expenses.
-- Demurrage penalties billed by haulage contractors are recovered from retail customers less than 15% of the time.
-- Inter-depot shuttles to cover localized stockouts are absorbed as general corporate overhead rather than factored into regional unit pricing.
+We built the Ofia Automated Freight Ledger & Reconciliation Engine to eliminate that leak for {{company}}:
+1. Allocates live fuel indices and inter-depot transfer costs inside `/erp/admin/inventory/warehouses` before quotes are approved.
+2. Uses GPS dock geofencing inside `/erp/admin/logistics/fleet` to timestamp offloading windows and issue automated demurrage tickets.
+3. Matches haulier manifests against digital ePOD timestamps inside `/erp/admin/logistics/dispatch` every 24 hours.
 
-We engineered the Ofia Automated Freight Ledger & Reconciliation Engine (https://www.ofia.ng/products) to solve this:
-1. Dynamic Pallet Landed Cost: Allocates origin freight, handling, and fuel indices dynamically per pallet before sales reps quote orders.
-2. Automated Geofence Detention Clocks: Starts a digital demurrage timer the moment a trailer enters a customer yard, generating itemized surcharge tickets automatically.
-3. 24-Hour Daily Haulier Reconciliation: Matches carrier invoices against verified digital ePOD timestamps daily, eliminating paper binder chaos.
-4. Programmatic Inter-Depot Cost Tagging: Ensures transport repositioning costs are directly captured against fulfillment batches.
-
-Distributors deploying Ofia’s Freight Ledger recover up to 8.4% in net operating margin and eliminate month-end financial reconciliation shocks.
-
-Could we schedule a 10-minute operational call this week to review {{company}}'s wholesale ordering workflows and share our B2B procurement benchmarks?
+Could we schedule a 10-minute walkthrough this week to review {{company}}'s freight reconciliation workflow?
 
 Best regards,
 
@@ -57,135 +51,131 @@ Sent to {{name}} ({{email}}) at {{company}}
 Unsubscribe: {{unsubscribe_url}}
 ```
 
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Three silent freight leaks draining wholesale margins at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: fast-moving wholesale operations at {{company}} often watch healthy gross margins turn negative at month-end due to three quiet leaks:
+
+1. Handwritten diesel and bridge toll surcharges approved without checking live refinery gantry benchmarks.
+2. Emergency inter-depot shuttle transfers absorbed silently instead of being added to destination SKU landed cost.
+3. Union demurrage invoices arriving 14 days after commercial invoices closed—with no GPS dock timestamp to prove fault.
+
+Distributors running Ofia's connected freight ledger reconcile every waybill against digital ePODs every 24 hours, blocking bogus detention claims and recovering valid dock delays automatically.
+
+Happy to share a 2-minute walkthrough tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: ₦41.2M net margin recovery from daily freight control at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when multi-depot Nigerian distributors connect warehouse transfers (`/erp/admin/inventory/warehouses`), dispatch ePODs (`/erp/admin/logistics/dispatch`), and dock geofencing (`/erp/admin/logistics/fleet`), they stop subsidizing buyer detention and haulier padding—recovering up to ₦41.2M in monthly net margin while billing ₦180,000+ demurrage tickets automatically under contract.
+
+If {{company}} wants to audit its current haulage and demurrage reconciliation setup, you can book a 10-minute session directly at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
 ---
 
 ## Complete Newsletter Publication Edition
 
-**THE OFIA COMMERCE BRIEF** · *Issue #52 · December 07, 2026*
+### Header & Masthead
+**THE OFIA COMMERCE BRIEF**  
+*Edition #52 · December 07, 2026 · 4-min operational read · Published by Ofia.ng*
+
+---
 
 ### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-It is 5:00 PM on the final Friday of the month.
+You can close the highest gross sales month in your company's history—₦480,000,000 in wholesale turnover—and still watch your CFO walk into the boardroom on Friday evening with a ₦2,400,000 net loss.
 
-Your commercial sales director walks into the boardroom with a triumphant smile:
-* Gross sales hit a record ₦480,000,000.
-* Fleets operated around the clock.
-* Sales reps achieved 115% of their monthly quotas.
+That is the reality of **The Haulage Leak**. When diesel surcharges, inter-depot shuttle transfers, and dock detention claims are reconciled in paper binders once a month, your company quietly subsidizes third-party hauliers and retail receiving delays out of its own equity.
 
-Projected gross operating margin: a comfortable ₦48,000,000 (10%).
-
-Then your Chief Financial Officer closes the audited books:
-Realized net margin is **negative ₦2,400,000**.
-Your bank overdraft facility is maxed out, and cash flow is frozen.
-
-How can a company move half a billion naira in goods and end up poorer at the end of the month?
-
-Your inventory was not stolen. Your prices were not under cost.
-Your profit leaked through the unmonitored cracks of the **Haulage Ledger**.
+This week, we break down how connecting warehouse landed costing, GPS dock geofencing, and 24-hour ePOD manifest matching keeps every naira of your wholesale margin intact.
 
 ---
 
-### Lead News Cover Story: Profit Architecture & Haulage Ledgers
-**HEADLINE: [The Haulage Leak: Plugging Multi-Warehouse Freight & Demurrage Discrepancies](https://punchng.com/manufacturers-energy-raw-materials-cost-surges-21-to-n1-01tn/)**
+### Lead News Cover Story: Integrating Finance and Logistics
+**HEADLINE: [Supply Chain Experts Seek Integration to Boost Nigeria's Productivity](https://punchng.com/supply-chain-experts-seek-integration-to-boost-nigerias-productivity/)**
 
-<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/12/08202610/G6hmCheWYAAS4nS.jpeg&w=800&output=jpg" alt="Manufacturers Costs and Haulage Tariffs Surge" referrerpolicy="no-referrer" width="100%" />
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F12%2F01012943%2FIMG-20261130-WA0042_1796084983.webp&w=800&output=jpg" alt="Nigerian supply chain leadership summit speakers urging integration across finance, procurement, and logistics" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/manufacturers-energy-raw-materials-cost-surges-21-to-n1-01tn/)
+* **Caption**: Photo: Industry leaders at the Nigerian Supply Chain Leadership Summit in Lagos calling for tight integration between finance, procurement, and logistics operations. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/supply-chain-experts-seek-integration-to-boost-nigerias-productivity/)
 
-**IKEJA** — As documented in Punch Nigeria's industrial cost investigation (featured photo above), comprehensive commercial audits across wholesale distributors document that treating haulage and warehouse demurrage as generic overheads routinely wipes out entire monthly profit margins.
+**LAGOS** — As captured at the Nigerian Supply Chain Leadership Summit in Punch Nigeria's coverage (featured photo above), senior logistics and procurement leaders are warning that fragmented operations across finance, warehousing, and transport are quietly eroding Nigeria's commercial productivity.
 
-A distributor generating ₦480,000,000 in monthly turnover bled **₦40,720,000 in unallocated freight leakage**: ₦8.5M in inter-depot shuttles, ₦12.8M in unbilled customer dock detention, and ₦19.4M in retroactive haulier fuel surcharges. Migrating from paper freight binders to daily automated landed-cost balancing and GPS geofence detention billing restores over 7.8% in net operating margin.
+When sales quotes, inter-depot transfers, and haulage invoices live in disconnected spreadsheets, record turnover hides severe margin bleed. A distributor moving goods across Apapa, Ikeja, and Kano can lose ₦19,400,000 to unbilled fuel escalations, ₦18,200,000 to unallocated shuttle transfers, and ₦12,800,000 to delayed demurrage claims—turning a ₦48,000,000 projected profit into a ₦2,400,000 loss.
 
-> *"Gross turnover is vanity; cleared net margin is sanity. Absorbing unbudgeted inter-depot shuttles and allowing customer demurrage to go unbilled wipes out millions in profit before month-end."*
+> *"Record turnover means nothing if unallocated haulage costs bleed your profit line dry. When finance and dispatch reconcile on one live ledger, what you sell is finally what you keep."*
 
-> **► WHAT THIS MEANS FOR B2B MERCHANTS & DISTRIBUTORS:**  
-> Calculate dynamic landed cost per pallet before sales quotes are authorized. Automate GPS geofence dock timers so detention tickets post directly to customer accounts without emotional sales pushback, and reconcile haulier manifests against digital ePOD timestamps every 24 hours.
-
----
-
-### Executive Strategic Teardown: Margin Friction & The Unallocated Haulage Bleed
-
-When wholesale enterprises treat freight as an undifferentiated operational overhead rather than allocating transport costs dynamically per SKU and pallet, logistics friction quietly cannibalizes operating margins. 
-
-A standard mid-market distributor moving ₦480,000,000 in monthly throughput routinely bleeds over ₦40,700,000 across three unmonitored failure modes:
-1. **Unallocated Inter-Depot Repositioning**: Shuttling inventory between regional distribution hubs to cover localized stockouts without adjusting regional price books (absorbing 100% of transport surcharges internally).
-2. **Unbilled Customer Receiving Detention**: Supermarket and retail receiving bays detaining 30-ton trailers for 48 to 72 hours, with commercial sales teams waiving haulier demurrage invoices to prevent client tension.
-3. **Delayed Haulier Fuel Surcharges**: Third-party trucking syndicates submitting paper invoices for diesel spikes, interstate transit levies, and bridge tolls 30 days after customer billing accounts have closed.
-
-On a 10% target margin (₦48,000,000), unallocated haulage leakage of ₦40,720,000 eliminates over 84% of operating cash flow, turning profitable gross velocity into an end-of-month cash deficit. Distributing organizations that enforce automated landed cost tagging and digital demurrage detention clocks protect 7.8% to 8.4% in net operating margin.
+> **► WHAT THIS MEANS FOR SUPPLY CHAIN & LOGISTICS DIRECTORS:**  
+> Stop reconciling haulage costs from paper binders 14 days after commercial invoices close. Connect `/erp/admin/inventory/warehouses`, `/erp/admin/logistics/dispatch`, and `/erp/admin/logistics/fleet` so landed costs update before quotes are issued and demurrage tickets post automatically via GPS dock geofencing.
 
 ---
 
-### Four Rules to Eliminate Wholesale Haulage Bleed
+### Section 5: Curated Intelligence Briefs
 
-1. **Calculate Dynamic Landed Cost per Pallet**:
-   Never price wholesale stock based solely on factory purchase price. Incorporate real-time origin freight, handling, and fuel indices before quotes are authorized.
+* **1. [Chevron Trains UNILAG Students in Oil, Gas Supply Chain](https://punchng.com/chevron-trains-unilag-students-in-oil-gas-supply-chain/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2F1-3_1785387559.webp&w=800&output=jpg" alt="Chevron Nigeria supply chain training session for UNILAG postgraduate participants" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/chevron-trains-unilag-students-in-oil-gas-supply-chain/)  
+  * As shown in Punch Nigeria's industry training report (photo above), enterprise energy operators prioritize disciplined supply chain cost modeling and contract governance—practices wholesale distributors need to audit fuel escalations and carrier SLAs daily.
 
-2. **Automate GPS Geofence Demurrage Billing**:
-   Remove sales rep emotion from detention billing. When a customer holds a trailer past the 4-hour window, the system automatically posts an itemized demurrage surcharge ticket to their open ledger.
+* **2. [Daylong Group Seeks to End Agric Supply Chain Fragmentation](https://punchng.com/daylong-group-seeks-to-end-agric-supply-chain-fragmentation/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2F1-3_1782347190.webp&w=800&output=jpg" alt="Daylong Group executives addressing Nigerian supply chain traceability and fragmentation" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/daylong-group-seeks-to-end-agric-supply-chain-fragmentation/)  
+  * As documented in Punch Nigeria's traceability coverage (photo above), eliminating fragmentation between regional depots and transit corridors requires end-to-end chain-of-custody records rather than manual paper waybills.
 
-3. **Reconcile Haulier Invoices Every 24 Hours**:
-   Stop waiting for month-end paper binders. Match carrier manifests against cryptographic digital ePOD timestamps daily. Reject unverified delays within 24 hours.
-
-4. **Tag Inter-Depot Repositioning to Orders**:
-   When stock is moved between regional depots to fulfill an order, tag the freight cost directly to that fulfillment batch so you see true net margin per transaction.
-
----
-
-### 💡 Tactical Wholesale Margin Guard: Automated Landed-Cost Gating
-
-Rather than evaluating profitability on arbitrary gross trade discounts, enterprise distributors enforce dynamic landed-cost rules directly within their order-entry workflows. Every pallet quotation automatically aggregates factory baseline acquisition, destination freight indices, port terminal demurrage risk factors, and regional handling tariffs before commercial sales reps can finalize pricing. By automating landed-cost calculations at quote generation, distributors systematically prevent sales reps from closing high-volume contracts that inadvertently generate net operating losses.
-
----
-
-### Curated Intelligence Briefs for Wholesale CFOs & Controllers
-
-* **1. [Trapped Cargoes & Border Clearance Demurrage Stall Distribution Chains](https://businessday.ng/maritime/article/cargoes-trapped-demurrage-pile-up-as-nesrea-intercepts-cleared-containers-at-ports/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/2019/09/import-cargoes.jpg&w=800&output=jpg" alt="Port container demurrage and trapped distribution cargo" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/maritime/article/cargoes-trapped-demurrage-pile-up-as-nesrea-intercepts-cleared-containers-at-ports/)  
-  * As documented in BusinessDay's maritime trade review (photo above), prolonged port terminal delays and inter-agency clearance hurdles drive daily detention penalties up to ₦120,000 per container, forcing commercial distributors to absorb multi-million naira logistics surcharges unless automated demurrage billing is enforced.
-
-* **2. [Kobo360 Restructures Operations to Tackle Mounting Haulier Freight Debts](https://techcabal.com/2025/03/10/obi-ozor-returns-to-kobo360/)**  
-  * <img src="https://wsrv.nl/?url=https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2019/08/Obi-Ozor-Ife-Oyedele-II-Kobo360-Co-founders-Apapa-Shot-Low-res-300x197.jpg&w=800&output=jpg" alt="Digital freight logistics leadership and transport debt balancing" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2025/03/10/obi-ozor-returns-to-kobo360/)  
-  * As captured in the freight operations analysis (featured photo above, Source: TechCabal), digital freight platforms demonstrate that 30-to-60-day freight payment delays cripple logistics cash flow without instant digital ledger balancing.
-
-* **3. [NPA Extends Port Demurrage-Free Windows to Relieve Shippers](https://businessday.ng/maritime/article/npa-raises-demurrage-rent-free-days-to-cut-financial-suffering-of-importers/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/2018/12/apapa-port-terminal.jpg&w=800&output=jpg" alt="Commercial shipping terminal operations and container dispatch" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/maritime/article/npa-raises-demurrage-rent-free-days-to-cut-financial-suffering-of-importers/)  
-  * As shown in the port terminal operations pictured above, regulatory adjustments to container storage windows highlight mounting systemic costs across maritime gateways, where distributors adopting 24-hour ePOD reconciliation capture accurate demurrage allocations before billing windows close.
-
----
-
-### Ready to Plug Your Haulage Leaks and Protect Net Margin?
-
-Stop letting unallocated freight costs and unbilled customer demurrage rob you of your operating profit. Gain total visibility over landed costs and automate your logistics reconciliation.
-
-👉 **[Deploy the Ofia Automated Freight Ledger & Reconciliation Engine](https://www.ofia.ng/products)**
-Or reply directly to this email to book an executive financial consultation with our supply chain trade analysts.
-
----
+* **3. [NLNG Train 7 Programme Graduates 70 Professionals](https://punchng.com/nlng-train-7-programme-graduates-70-professionals/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FNLNG.webp&w=800&output=jpg" alt="NLNG Train 7 supply chain and data analysis graduates in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nlng-train-7-programme-graduates-70-professionals/)  
+  * As highlighted in Punch Nigeria's workforce report (photo above), combining data analysis with supply chain execution is fast becoming the standard for Nigerian logistics teams seeking real-time freight visibility and zero-leak reconciliation.
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Interstate Transit Tariffs Escalate as Corridor Delays Strain Fleet Turnaround](https://businessday.ng/transport/article/huge-haulage-apapa-gridlock-escalates-transit-tariffs/)
-* **Image**: <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/2020/03/Huge-haulage-Apapa.jpg&w=800&output=jpg" alt="Interstate Transit Tariffs Escalate as Corridor Delays Strain Fleet Turnaround" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
-* **Source**: BusinessDay · [Read Full Report →](https://businessday.ng/transport/article/huge-haulage-apapa-gridlock-escalates-transit-tariffs/)
-* **Summary & Why It Matters**: As illustrated in the transit corridor photo above, commercial haulage tariffs on major Nigerian freight arteries have surged sharply due to road congestion, vehicle turnaround delays, and fluctuating transit security levies. For wholesale distributors moving high-tonnage goods, failing to separate base merchandise pricing from dedicated dynamic logistics surcharges directly erodes operating profit. Deploying automated freight ledgers with route-distance fuel adjustments guarantees complete cost recovery on every shipment.
+* **Headline**: [Nigerian Breweries Strengthens Operations Against Macro Risks](https://punchng.com/nigerian-breweries-strengthens-operations-against-macro-risks/)
+* <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2024%2F04%2F03203009%2FNigerian-Breweries-Plc.jpg&w=800&output=jpg" alt="Nigerian Breweries Plc industrial distribution and supply chain resilience operations" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+* **Caption**: Photo: Nigerian Breweries Plc industrial operations navigating currency volatility, inflation, and national distribution risks. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/nigerian-breweries-strengthens-operations-against-macro-risks/)
+* **Summary & Why It Matters**: As illustrated in Punch Nigeria's corporate resilience report (photo above), major Nigerian manufacturers are tightening supply chain controls to absorb inflation and distribution cost shocks. For multi-depot wholesale distributors, real-time landed cost allocation and automated 24-hour ePOD matching protect up to ₦41.2M in monthly net margin before freight discrepancies erode working capital.
 
 ---
 
 ### Primary Call to Action
-* **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/haulage-leak-multi-warehouse-reconciliation`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-09/blog-post.md)
+* **Button Text**: **Read the Complete 10-Fix Freight Reconciliation Guide →**
+* **Destination**: [`https://www.ofia.ng/blog/haulage-leak-freight-demurrage-reconciliation-10-fixes`](https://www.ofia.ng/blog/haulage-leak-freight-demurrage-reconciliation-10-fixes)
 
 ---
 
 ### Enterprise Spotlight & Founding Offer
-**Ofia Unified Operating Infrastructure**  
-Built by **Ofia** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+**Ofia Automated Freight Ledger & Reconciliation Engine**  
+Built by **Ofia** to give multi-warehouse distributors live regional landed costing (`/erp/admin/inventory/warehouses`), 24-hour ePOD dispatch matching (`/erp/admin/logistics/dispatch`), and GPS dock geofence demurrage capture (`/erp/admin/logistics/fleet`).
 
-👉 **[Claim Founding Plan (₦5,000/mo) at Ofia.ng →](https://www.ofia.ng/pricing)**
+👉 **[Explore Ofia Supply Chain & Freight Solutions at Ofia.ng →](https://www.ofia.ng/products)**
 
 — **Ifeanyi Felix**  
 Head of Commerce Editorial, Ofia.ng
@@ -193,7 +183,7 @@ Head of Commerce Editorial, Ofia.ng
 ---
 
 ### Footer & Compliance
-Ofia Enterprise Growth · Unified Commerce Operating Infrastructure  
+Ofia Enterprise Growth Limited · Unified Commerce Operating Infrastructure  
 Victoria Island, Lagos, Nigeria.
 
 Sent to {{name}} ({{email}}) at {{company}}.  

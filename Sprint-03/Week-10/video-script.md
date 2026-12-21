@@ -1,140 +1,125 @@
 # 🎬 Video Script: "The Sovereign Marketplace"
 
 * **Sprint & Week**: Sprint 03 (Marketplaces) · Week 10 (Scale Blueprint & Enterprise Flywheel)
-* **Topic**: The Sovereign Marketplace: Building a ₦200M/Month Vertical Marketplace Ecosystem on Ofia Rails (The Master Blueprint)
+* **Topic**: The Sovereign Marketplace: Building a ₦200M/Month Vertical Marketplace Ecosystem on Ofia Rails
 * **Format**: Dual-Track Talking Head (TH) cut with Drama Skit (DRAMA)
-* **Target Runtime**: ~4:15 (~630 spoken words at 140 WPM)
+* **Target Runtime**: ~4:15 (~625 spoken words at 140 WPM)
 * **Cast**: Host (@Ifeanyi Felix), Amaka (CEO, African Artisan Collective), Chuka (Premier Merchant Partner), Tola (Brand Founder), Tunde (Corporate Buyer)
-* **Brand in the Skit**: African Artisan Collective (`artisan.ofia.shop`)
-* **Product Pitched**: **Ofia Multi-Vendor Marketplace OS — The Sovereign Ecosystem Suite** (`/marketplace/admin`, `https://www.ofia.ng/products`)
+* **Brand in the Skit**: African Artisan Collective (`ofia.ng/artisans`)
+* **Product Pitched**: **Ofia Niche Marketplace & Escrow** (`ofia.ng/[niche]`, `/book/nexa-verified`, `/booking/[ref]/track`, `https://www.ofia.ng/products`)
 
 ---
 
 ## Technical & Casting Notes
-* **Visual Style**: Cinematic, high-scale master production. Sweeping views of modern artisan design studios, micro-fulfillment cross-dock hubs, bustling delivery fleets, and a high-tech marketplace command center.
+* **Visual Style**: High-contrast documentary-meets-drama production. Sweeping views of Lagos artisan studios, micro-fulfillment cross-dock hubs, and a bright executive command center. Split-screen contrasting a stressed merchant trapped in a 15% horizontal aggregator's 21-day payout freeze against a sovereign vertical marketplace settling directly in under 24 hours.
 * **Casting**:
-  * **Host (@Ifeanyi Felix)**: Visionary marketplace architect. Modern tailored navy unstructured blazer over a crisp white tee, authoritative and inspiring.
-  * **Amaka**: 32-year-old marketplace CEO, calm, poised, running a thriving ₦200M/mo vertical artisan ecosystem with 250 verified merchants.
-  * **Chuka**: 34-year-old apex merchant partner, beaming as his seller dashboard reports instant daily payouts and zero commissions.
-  * **Tola**: 32-year-old brand founder, packing direct subscriber refills.
-  * **Tunde**: 30-year-old corporate buyer, holding a single luxury consolidated delivery box with a smile.
-* **Sound Design**: Driving, triumphant corporate orchestral synth, crisp barcode scan confirmation chimes, smooth digital payment register chimes, and a rich, resonant closing chord.
+  * **Host (@Ifeanyi Felix)**: Visionary marketplace architect. Tailored navy unstructured blazer over crisp white tee, calm and authoritative.
+  * **Amaka**: 32-year-old marketplace CEO, poised and sharp, scaling *African Artisan Collective* to ₦218.4M/month across 250 verified merchants.
+  * **Chuka**: 34-year-old apex merchant partner, frustrated at first by legacy aggregator fees, then relieved by instant OTP-verified settlements.
+  * **Tola**: 32-year-old artisan brand founder managing direct repeat buyer orders.
+  * **Tunde**: 30-year-old corporate procurement lead ordering 300 executive gift sets.
+* **Sound Design**: Tight electronic pulse under TH segments. Busy studio ambient sound. Sharp alert chime on payout freeze, dramatic rewind whoosh before Scene 3, and clean digital confirmation bell when split-escrow settles to merchant bank accounts.
 
 ---
 
 ## Dual-Track Master Production Script
 
-### [0:00 – 0:25] Cold Open: The Rise of the Vertical Predator (TH)
-**[VISUAL]**: IFEANYI standing center-frame. On the screen behind him, a massive digital network graph pulses with bright electric blue and emerald green nodes connecting hundreds of independent merchants to thousands of urban shoppers: *"Monthly GMV: ₦214,800,000"*, *"Merchant Commission: 0%"*, *"Payout Settlement: < 24 Hours"*, *"Repeat Retention: 58.4%"*.
+### [0:00 – 0:25] Cold Open: The Aggregator Landlord Trap (TH)
+**[VISUAL]**: IFEANYI standing center-frame in a clean light-toned studio. Behind him, a bold graphic compares *"Legacy Aggregator: 15% Commission · 21-Day Payout Hold · Masked Buyer Data"* against *"Sovereign Marketplace: ₦218.4M/Month GMV · 0% Core Commission · Direct Buyer CRM"*.
 
 **IFEANYI (Host)**:
-"For the past decade, horizontal aggregator marketplaces treated merchants like disposable tenants.
-They charged fifteen to twenty percent commissions.
-They froze payouts for twenty-one days.
-They hid customer data and cloned best-selling products.
-Today, that dinosaur model is dying.
-The future of commerce in Africa does not belong to generic aggregators selling everything from car tyres to toothbrushes.
-It belongs to **Sovereign Vertical Marketplaces**:
-Curated digital ecosystems built on zero-commission rails, instant delivery-triggered escrow, and complete merchant data ownership.
-Today, we are handing you the master blueprint to build a ₦200,000,000-a-month marketplace empire."
+"For the past decade, horizontal aggregator marketplaces treated Nigerian merchants like disposable tenants.
+They charged fifteen to twenty percent commissions on every sale.
+They froze merchant payouts for twenty-one days.
+They hid customer phone numbers and cloned best-selling products.
+Today, that extractive model is failing across Lagos and Abuja.
+You do not own an e-commerce business if a marketplace landlord charges you a fifteen percent tax, locks up your working capital, and conceals your buyers.
+The future belongs to Sovereign Vertical Marketplaces: curated ecosystems built on zero-commission rails, delivery-triggered escrow, and complete merchant data ownership.
+Today, we are handing you the master blueprint to build a two-hundred-million-naira-a-month marketplace empire."
 
 ---
 
-### [0:26 – 1:05] Skit Scene 1: The Sovereign Command Center (DRAMA)
-**[SCENE START: AFRICAN ARTISAN COLLECTIVE COMMAND HEADQUARTERS - 10:00 AM]**
-The office is sleek, open, and vibrant with African contemporary design. On the wall-mounted ultra-wide dashboard, live transaction flows and fulfillment nodes pulse across Lagos, Abuja, and Accra: *"Monthly GMV: ₦218,400,000"*.
+### [0:25 – 1:15] Scene 1: The High — ₦218.4M/Month Demand Surge (DRAMA)
+**[SCENE START: AFRICAN ARTISAN COLLECTIVE COMMAND HUB - 10:00 AM]**
+A bright Lagos studio filled with handwoven textiles, leather goods, and packed luxury boxes. On the wall screen, *African Artisan Collective* (`ofia.ng/artisans`) displays *"Monthly GMV: ₦218,400,000 · 250 Verified Merchants"*.
 
-AMAKA stands reviewing the live analytics with CHUKA and TOLA.
+**AMAKA** *(pointing to the live order feed)*:
+"Chuka, Tola, we just crossed two hundred and eighteen point four million naira in monthly volume! Two hundred and fifty independent artisans are live on the platform, and corporate demand is climbing every single week."
 
-**AMAKA**:
-*(Turning to Chuka and Tola, beaming)*
-"Remember six months ago? When we were wondering if independent merchants would ever trust a new marketplace platform?"
+**CHUKA** *(grinning, holding his tablet)*:
+"Amaka, six months ago I swore I would never join another marketplace. On the big horizontal platforms, I lost fifteen percent of every sale and waited twenty-one days for my cash to clear!"
 
-**CHUKA**:
-*(Laughing, holding his tablet)*
-"Amaka, you offered us what Jumia and Amazon could never offer:
-Zero percent commission.
-Our money deposited directly into our Zenith Bank account within 60 seconds of customer delivery.
-And 100% ownership of our buyer data.
-We moved 250 merchants onto your platform in ninety days!"
+**TOLA** *(packing a corporate order)*:
+"And look at repeat buyers—fifty-eight percent of our shoppers reorder every month because we actually own our customer relationships and contact records."
+
+**TUNDE** *(walking in with a purchase order)*:
+"Amaka, we need three hundred executive gift sets from five different artisans for our banking summit in Victoria Island—one single checkout, one consolidated delivery, delivered in four hours."
+
+---
+
+### [1:15 – 2:35] Scene 2: The Crash — What Legacy Platforms Break (DRAMA)
+**[VISUAL]**: Flashback to six months earlier. Chuka sits in his workshop staring at a frozen aggregator seller portal.
+
+**CHUKA** *(frustrated, tapping his laptop)*:
+"Look at this mess! We delivered forty leather bags two weeks ago, and our settlement is still locked for twenty-one days while my leather supplier is demanding cash upfront. Worse, a customer opened a fake dispute, and the platform refunded them without verifying delivery. I cannot even call the buyer because their phone number is masked!"
+
+**TOLA** *(shaking her head)*:
+"And when a corporate buyer orders from five of us at once on a legacy site, they pay five separate shipping fees and receive five ragged polythene bags days apart. Half of those carts get abandoned before payment, and our verified brands end up looking amateur!"
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Legacy Aggregator Merchant)*: Seller trapped in 15% commission deductions, 21-day cash freezes, masked customer contacts, and fragmented multi-vendor shipping.
+* *RIGHT (Sovereign Ofia Marketplace)*: Merchant verified on `/book/nexa-verified`, split-escrow settled in under 24 hours, buyer tracking live via `/booking/[ref]/track`, and consolidated hub-and-spoke delivery.
+
+**[SFX]**: Heavy metallic lock clank on the left; crisp digital settlement chime on the right.
+
+---
+
+### [2:35 – 3:15] TH Segment: The Economics of the Sovereign Flywheel (TH)
+**[VISUAL]**: IFEANYI walks forward as clean financial cards animate beside him.
+
+**IFEANYI (Host)**:
+"Look at the numbers behind that contrast.
+On fifty million naira in annual sales, a fifteen percent aggregator commission drains thirty-seven point five million naira over five years—while leaving the merchant with zero customer data and twenty-one-day cash freezes.
+When a vertical founder launches on sovereign rails instead, zero core commission attracts the top ten percent of verified Nigerian artisans.
+Strict onboarding screens out counterfeit sellers, while curated catalog depth brings high-intent retail and corporate buyers.
+Consolidated hub-and-spoke delivery cuts split-cart abandonment by sixty percent.
+And instead of taxing merchant sales, the platform earns predictable recurring revenue from verified seller subscriptions, cross-dock logistics coordination, and premium enterprise tools."
+
+---
+
+### [3:15 – 3:55] Scene 3: The Rewind — Sovereign Execution on Ofia Rails (DRAMA)
+**[SFX]**: Rapid rewind whoosh. Time snaps back to the present command hub.
+
+**[VISUAL]**: Amaka opens `ofia.ng/artisans` alongside `/book/nexa-verified` and `/booking/[ref]/track`.
+* Screen displays: *"Split Escrow Active · 0% Core Commission · Settlement < 24 Hours"*.
+
+**AMAKA** *(smiling calmly)*:
+"Tunde, your three hundred sets are routed through one single checkout, verified across five artisan studios, tracked end to end on our booking tracker, and consolidated at our Ikeja cross-dock hub into one luxury box."
+
+**CHUKA** *(checking his phone alert)*:
+"My Zenith Bank alert just hit within sixty seconds of OTP delivery confirmation—zero frozen cash, zero hidden deductions, and every buyer contact stays directly in my CRM for our next collection launch."
 
 **TOLA**:
-"And look at our customer retention—over 58% of shoppers reorder every single month because the unboxing experience is consolidated into one luxury box!"
-
-**[DOOR OPENS]**
-TUNDE walks in holding a branded artisan gift box, smiling warmly.
-
-**TUNDE**:
-"Amaka! We just ordered 300 corporate executive gift sets from five different artisans on your marketplace for our banking summit. One single checkout, one flat delivery fee, delivered to our boardroom in four hours!"
-**[SCENE END]**
+"No twenty-one-day wait. No masked customers. No split-cart headaches. Just clean, predictable growth across every single order we fulfill."
 
 ---
 
-### [1:06 – 1:40] Talking Head Breakdown: The Sovereign Flywheel (TH)
-**[VISUAL]**: IFEANYI returns. Graphic on screen visualizes the "Self-Reinforcing Sovereign Marketplace Flywheel": 0% Commission Attraction -> Premier Merchant Cohort -> Exclusive Deep Catalog -> Frictionless Hub-and-Spoke Unboxing -> 1-Click WhatsApp Retention -> High-Margin Ecosystem Monetization.
+### [3:55 – 4:15] TH Close: Own Your Industry Ecosystem (TH)
+**[VISUAL]**: IFEANYI returns center-frame. The Ofia logo and canonical routes appear on screen:
+* `• Zero-Commission Vertical Rails (ofia.ng/[niche])`
+* `• Verified Merchant Escrow (/book/nexa-verified)`
+* `• Live Delivery & OTP Tracking (/booking/[ref]/track) · ofia.ng/products`
 
 **IFEANYI (Host)**:
-"Look at the mechanics of why this works:
-Because Amaka charges 0% commission on core product sales, she attracts the top ten percent of verified merchants in her industry.
-Because she has the best merchants, her catalog depth is unbeatable.
-Because her Hub-and-Spoke logistics consolidates split orders into a single delivery box, cart abandonment drops by sixty percent.
-And because she monetizes through premium SaaS subscriptions, verified merchant badges, and fulfillment logistics, her platform generates predictable, high-margin software revenues without exploiting her sellers.
-This is the Sovereign Marketplace Flywheel."
-
----
-
-### [1:41 – 2:30] Skit Scene 2: The Rewind & The Revelation (DRAMA)
-**[SCENE START: EXECUTIVE BOARDROOM - INVESTOR STRATEGY SESSION]**
-AMAKA addresses a panel of commercial institutional investors.
-
-**AMAKA**:
-"Six months ago, traditional venture capitalists told us:
-*'You cannot compete with horizontal giants. You cannot build split-payout escrow. You cannot solve multi-vendor shipping in Lagos.'*
-They were thinking in the old paradigm.
-We deployed the Ofia Marketplace OS.
-Today, we are moving ₦200,000,000 a month with negative working capital, zero warehouse lease debt, and an industry-leading Net Promoter Score of 78."
-
-**INVESTOR (Cameo)**:
-*(Nodding with intense respect)*
-"Because you didn't build a shopping mall. You built the financial and logistical rails for your entire industry."
-**[SCENE END]**
-
----
-
-### [2:31 – 3:30] Deep-Dive: The Five Pillars of the Sovereign Marketplace Suite (TH)
-**[VISUAL]**: IFEANYI standing center-frame with sleek animated callouts showcasing the Ofia Sovereign Marketplace Architecture.
-
-**IFEANYI (Host)**:
-"Here is the master architecture that powers the Sovereign Marketplace:
-1. **Programmatic Multi-Party Split Escrow**:
-   A single consumer checkout is sliced into discrete merchant wallets, courier fees, and platform treasury in under 200ms.
-2. **Cryptographic Delivery Handshake (OTP)**:
-   Escrow funds unlock directly to merchant bank accounts the exact second the customer confirms delivery. Zero 21-day holding periods.
-3. **Hub-and-Spoke Micro-Consolidation**:
-   Scheduled intra-city sweeps bundle multi-vendor split carts into a single luxury box, slashing shipping friction by 62%.
-4. **First-Party Customer CRM Sovereignty**:
-   Both platform and merchants own buyer contacts, driving automated WhatsApp replenishment loops at zero ad cost.
-5. **100% Transparent Financial Ledger**:
-   Continuous 1-to-1 line-item reconciliation, zero hidden gateway markups, and barcode scan-gated return refunds."
-
----
-
-### [3:31 – 4:15] Outro & Call to Action (TH)
-**[VISUAL]**: IFEANYI steps forward. The Ofia logo and URL glow boldly on screen.
-
-**IFEANYI (Host)**:
-"The era of extractive aggregator marketplaces is ending.
-The entrepreneurs who dominate the next decade of African commerce will be those who build sovereign ecosystems that empower merchants and delight buyers.
-Are you ready to build the definitive vertical marketplace for your industry?
-Deploy the complete **Ofia Multi-Vendor Marketplace OS** today.
-Head over to **ofia.ng/products** and request your Sovereign Marketplace Master Blueprint right now.
+"Stop paying a fifteen percent landlord tax to horizontal platforms that hide your customers, clone your bestsellers, and hold your cash for twenty-one days.
+Deploy Ofia Niche Marketplace and Escrow to launch a curated vertical ecosystem with zero core commission, instant delivery-triggered settlements, consolidated cross-dock fulfillment, and full buyer data ownership.
+Visit **ofia.ng/products** today and request your Sovereign Marketplace Blueprint so your best merchants never leave your platform again.
 I'm Ifeanyi Felix. Build smart. Own the ecosystem."
 
 ---
 
-## 📱 Short-Form Cutdown (60-Second Vertical Reel / TikTok / Shorts)
-
-* **[0:00 - 0:08] Hook (TH)**: "The era of paying 15% marketplace commissions is over. Here is how to build a ₦200M/month sovereign marketplace on digital rails."
-* **[0:09 - 0:24] Skit Highlight**: Cut to Amaka's command center: *"₦218,000,000 in monthly GMV. 250 merchants onboarded. 0% commission. Payouts in 60 seconds."* Cut to Chuka: *"You gave us what Jumia and Amazon never could: our money and our customer data!"*
-* **[0:25 - 0:42] The Master Solution**: Cut to the Ofia Multi-Vendor Suite: Programmatic split-escrow, hub-and-spoke single-box fulfillment, and automated WhatsApp CRM retention.
-* **[0:43 - 0:60] CTA**: "Launch the definitive marketplace for your industry. Visit ofia.ng/products."
+## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
+* **0:00 - 0:08 (Hook)**: "Paying 15% commission to a marketplace that hides your customers' phone numbers is a trap. Here is how founders build a ₦200M/month Sovereign Marketplace."
+* **0:08 - 0:25 (The Skit)**: Split-screen: Chuka furious over a 21-day payout freeze and 15% fee on a legacy aggregator vs Amaka's command hub showing ₦218.4M monthly GMV, 250 verified merchants, and 60-second OTP-triggered bank payouts.
+* **0:25 - 0:45 (The Economics)**: Host: "A 15% commission drains ₦37.5M over five years on ₦50M annual sales. Sovereign vertical marketplaces charge 0% core commission, consolidate multi-vendor shipping, and give merchants 100% buyer CRM ownership."
+* **0:45 - 0:60 (Product CTA)**: "Launch your vertical marketplace on Ofia rails. Visit ofia.ng/products."

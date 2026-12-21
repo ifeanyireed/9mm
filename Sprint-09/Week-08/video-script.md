@@ -1,143 +1,107 @@
 # 🎬 Video Script: "The 5 Boardroom Questions"
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 08 (The Executive Questions / Boardroom Corporate Standing Scorecard)
-* **Format**: Talking Head (TH) cut with Corporate Real-Life Drama / Screen Action (DRAMA)
-* **Target Runtime**: ~4:30 (680 spoken words)
-* **Cast**: Host (TH), Chief Raymond (Board Chairman, Crestview Holdings), Mr. Bello (Managing Director), Barrister Amina (Head of Corporate Governance, ComplianceHub), Bank Relationship Director (Commercial Bank)
-* **Brand in the Skit**: Crestview Holdings Nigeria Limited (Victoria Island, Lagos)
-* **Target Audience Focus**: Board Chairmen, Managing Directors, In-House General Counsel, Company Secretaries, Non-Executive Board Members (`ch-group-a`, `ch-group-b`)
-* **Product Pitched in CTA**: **ComplianceHub HubCorporate Suite & Boardroom Scorecard** (`https://www.compliancehub.ng/corporate-audit`)
+* **Topic**: The 5 Boardroom Questions: CAC Standing, CAMA 2020 Annual Returns, Form CAC 7A/2A/3, Section 119 PSC Disclosures, and Bank KYC Freezes
+* **Format**: Dual-Track Talking Head (TH) cut with Drama Skit (DRAMA)
+* **Target Runtime**: ~4:25 (~625 spoken words at 140 WPM)
+* **Cast**: Host (@Ifeanyi Felix), Chief Raymond (Board Chairman, Crestview Holdings Nigeria Limited), Mr. Bello (Managing Director), Barrister Amina (Corporate Governance Counsel, ComplianceHub)
+* **Brand in the Skit**: Crestview Holdings Nigeria Limited (Ikoyi & Victoria Island, Lagos)
+* **Product Pitched**: **ComplianceHub Corporate Governance Suite** (`/corporate-audit`, `/modules/cac-governance`, `https://www.compliancehub.ng`)
 
 ---
 
-## Script Breakdown
-
-### COLD OPEN: TH (0:00 – 0:35)
-
-**Visual**: Host stands in a high-rise executive boardroom overlooking Lagos Marina at dawn. Behind him, a massive ultra-wide boardroom display shows an intimidating red alert from a tier-1 Nigerian commercial bank: *"CREDIT DRAWDOWN SUSPENDED: BORROWER STATUS ON CAC CRP PORTAL FLAGGED 'INACTIVE' · ACCRUED STATUTORY PENALTIES DETECTED"*.
-
-**HOST**:
-At your next quarterly board meeting, your directors will review audited financial statements.
-You will debate EBITDA margins, marketing spend, and multi-billion Naira expansion plans.
-
-Champagne will be poured. Resolutions will be unanimously adopted.
-
-And yet, while your board is celebrating:
-In Abuja, the Corporate Affairs Commission's digital surveillance engine may already have placed your company on the **"INACTIVE"** blacklist.
-
-Under CAMA 2020, corporate compliance is no longer a clerical formality.
-Default penalties attach **personally and severally** to you as a director.
-
-Before you approve another quarterly dividend, there are **five questions** every Chairman and Managing Director must ask.
-
-Let me show you what happens when a board assumes everything is handled.
+## Technical & Casting Notes
+* **Visual Style**: High-contrast executive boardroom realism. Clean studio set for Host with floating CAMA 2020 telemetry rings; intercut with Crestview Holdings' marble boardroom in Ikoyi/Victoria Island, Lagos.
+* **Casting**:
+  * **Host (@Ifeanyi Felix)**: Head of Regulatory Affairs & Corporate Compliance at ComplianceHub.ng. Charcoal suit, sovereign emerald tie, calm and authoritative delivery.
+  * **Chief Raymond**: 62-year-old Board Chairman in an embroidered agbada, commanding and meticulous.
+  * **Mr. Bello**: 48-year-old Managing Director, juggling bank credit lines and Apapa Port letters of credit.
+  * **Barrister Amina**: Corporate Governance Counsel, crisp and analytical with her tablet scorecard.
+* **Sound Design**: Crisp orchestral pulse under TH segments. Urgent phone chimes and heavy static drop during the Crash. Tape rewind whoosh into Scene 3, followed by a clean digital chime when the CAC CRP standing syncs.
 
 ---
 
-### ACT I: DRAMA — THE ₦800M FREEZE (0:35 – 1:35)
+## Dual-Track Master Production Script
 
-**Visual**: An opulent, marble-table boardroom in Ikoyi. Chief Raymond, an imposing 62-year-old Chairman in an embroidered agbada, is tapping his gold fountain pen impatiently. Across the table, Mr. Bello, the Managing Director, is sweating through his shirt, staring at his iPad.
+### [0:00 – 0:30] Cold Open: The Silent Boardroom Trap (TH)
+**[VISUAL]**: IFEANYI standing center-frame. Behind him, a massive boardroom display flashes a tier-1 commercial bank alert: *"CREDIT DRAWDOWN SUSPENDED: CAC CRP STATUS FLAGGED INACTIVE · STATUTORY PENALTIES DETECTED"*.
+
+**IFEANYI (Host)**:
+"At your next quarterly board meeting, your directors will review audited financial statements, debate EBITDA margins, and approve multi-billion naira expansion plans. Resolutions will be adopted and champagne will be poured. Yet while your board celebrates, the Corporate Affairs Commission's digital engine in Abuja may have already flagged your company as inactive. Under CAMA 2020, corporate compliance is no longer clerical paperwork. Default penalties attach personally and severally to every director on record. Before you approve another dividend, there are five boardroom questions every Chairman and Managing Director must ask."
+
+---
+
+### [0:30 – 1:15] Scene 1: The High (DRAMA)
+**[VISUAL]**: Crestview Holdings boardroom, Ikoyi, Lagos. Monday, 9:00 AM. CHIEF RAYMOND reviews expansion briefs with MR. BELLO.
 
 **CHIEF RAYMOND**:
-*(Voice echoing)*
-Bello, explain to me how an eight hundred million Naira credit facility—approved by our bank's credit committee on Friday—is frozen on Monday morning! We have letters of credit expiring at Apapa Port in forty-eight hours!
+"Bello, our eight hundred million naira credit facility passed the bank's credit committee on Friday. With four hundred staff on payroll and two hundred million paid in corporate tax last quarter, Crestview Holdings is entering its strongest expansion year."
 
 **MR. BELLO**:
-Chairman, the relationship director called twenty minutes ago. Their automated compliance sweep pulled our profile directly from the CAC portal. It flagged Crestview Holdings as **"INACTIVE"**.
+"Agreed, Chairman. Our Apapa Port letters of credit are lined up for Wednesday, and our two new international directors from March are already advising on regional distribution."
 
 **CHIEF RAYMOND**:
-Inactive?! We employ four hundred staff! We paid two hundred million in corporate income tax last quarter! How on earth can we be inactive?!
+"Excellent. Confirm with our bank relationship director that drawdown clears this morning so treasury can release vendor payments."
+
+---
+
+### [1:15 – 2:20] Scene 2: The Crash (DRAMA)
+**[VISUAL]**: Clock jumps to 11:30 AM. MR. BELLO stares at an urgent bank notice on his tablet as CHIEF RAYMOND taps his gold fountain pen.
 
 **MR. BELLO**:
-The bank said our last two years of annual returns are showing unfiled on the CRP database. And the two international directors we appointed in March? The CAC never received Form CAC 7A. The statutory fourteen-day deadline passed eight months ago.
+"Chairman, the bank just suspended our eight hundred million naira drawdown. Their automated CBN compliance sweep pulled our profile from the CAC CRP portal and flagged Crestview Holdings as inactive."
 
 **CHIEF RAYMOND**:
-*(Slamming his pen on the marble)*
-We pay an external law firm four million Naira every single year on secretarial retainer! What did they do with our money?!
+"Inactive? We pay an external law firm four million naira a year on secretarial retainer! How can our Apapa Port letters of credit freeze in forty-eight hours?"
+
+**MR. BELLO**:
+"Two consecutive annual returns show unfiled due to an unresolved balance sheet query, and Form CAC 7A for our March directors was never submitted. The fourteen-day deadline passed eight months ago."
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Manual Secretarial Retainer)*: Paper resolutions sitting in folders, missed 14-day Form CAC 7A deadlines, unfiled Section 119 PSC disclosures, and sudden commercial bank KYC freezes.
+* *RIGHT (ComplianceHub Corporate Governance Suite)*: Barrister Amina opens `/corporate-audit` and `/modules/cac-governance`. Live CAC CRP status, director rosters, and PSC registers sync automatically.
+
+**[SFX]**: Heavy static drop and paper shuffle on the left; crisp telemetry confirmation tone on the right.
 
 ---
 
-### ACT II: TH — THE SECRETARIAL VOID (1:35 – 2:30)
+### [2:20 – 3:05] TH Segment: The Operational Economics of Secretarial Latency (TH)
+**[VISUAL]**: IFEANYI walks beside an executive governance board displaying three CAMA 2020 statutory exposures.
 
-**Visual**: Cut back to Host in the modern studio, with crisp holographic graphic elements outlining CAMA 2020 legal provisions.
-
-**HOST**:
-Chief Raymond just discovered what thousands of Nigerian corporate boards learn the hard way:
-**The Secretarial Void.**
-
-You approve director appointments in your boardroom. You file the paper in your corporate binder.
-But under Section 321 of CAMA 2020:
-Notice of change in directors must be delivered to the Corporate Affairs Commission within **fourteen calendar days**.
-
-If it isn't filed:
-Statutory late penalties compound daily against the company—**and against every individual director on record**.
-
-Under Section 119, failure to disclose Persons with Significant Control (PSC) holding 5% equity attracts fines of up to **five million Naira**.
-
-And if your company fails to file annual returns for two consecutive years:
-The CAC strikes your status to **"INACTIVE"**.
-Under Central Bank supervisory guidelines, commercial banks must automatically restrict credit lines for inactive corporate entities.
-
-Don't wait for your commercial bank to drop the axe on your corporate accounts.
-Here are the **five questions** you must table at your next meeting.
+**IFEANYI (Host)**:
+"Chief Raymond just hit the secretarial void. Under Section 321 of CAMA 2020, Form CAC 7A director changes must be filed within fourteen calendar days, or daily penalties compound against both the company and each individual director. Under Section 119, failing to disclose Persons with Significant Control holding five percent or more triggers fines up to five million naira. And under Section 124, unissued shares block new bank debentures. Meanwhile, two missed annual returns flip your CAC status to inactive—triggering automatic bank KYC freezes across Nigeria."
 
 ---
 
-### ACT III: DRAMA — THE 5 BOARDROOM QUESTIONS (2:30 – 3:35)
+### [3:05 – 3:50] Scene 3: The Rewind (DRAMA)
+**[SFX]**: Tape rewind whoosh. Clock resets to Monday, 9:05 AM.
 
-**Visual**: Back to the Crestview boardroom. Barrister Amina, Chief Corporate Governance Architect at ComplianceHub, walks in carrying a sleek tablet. She connects wirelessly to the boardroom screen.
-
-**BARRISTER AMINA**:
-Chief Raymond, Mr. Bello, stop guessing. Here is the **ComplianceHub Boardroom Standing Scorecard**. Five questions:
-
-*(She taps the screen. Five sleek cards illuminate in obsidian and gold)*
+**[VISUAL]**: Crestview boardroom. BARRISTER AMINA projects `/corporate-audit` and `/modules/cac-governance` onto the wall screen.
 
 **BARRISTER AMINA**:
-**Question One**: *What is our exact live status on the CAC public search portal today?*
-Not what your secretarial clerk told you last month. We pull the live API right now. Crestview showed "INACTIVE" because of an un-reconciled 2024 balance sheet query.
+"Chief Raymond, stop guessing and run the five boardroom questions on ComplianceHub. First, what is our live CAC portal status? Our automated check caught the 2024 balance sheet query before it turned inactive. Second, does our CAC Form CAC 7A roster match the boardroom? Both March directors were filed within fourteen days. Third, are Section 119 PSC tokens certified? Your eighteen percent equity partner is verified. Fourth, are issued shares fully paid on Form CAC 2A? Zero unissued capital remains. Fifth, are we monitoring continuously? Every statutory deadline is automated."
 
-**Question Two**: *Are our registered directors on CAC 100% identical to our boardroom roster?*
-Your two new directors were never uploaded. We have forty-two days of accrued penalties.
-
-**Question Three**: *Have we officially certified our Persons with Significant Control?*
-Your private equity partner holds 18% voting rights, but their PSC token was never generated. That's a five million Naira statutory exposure.
-
-**Question Four**: *Are all issued shares fully paid up?*
-Under Section 124, authorized capital is dead. You still carry forty million in unissued shares, which prevents you from registering any new bank debentures.
-
-**Question Five**: *Do we rely on periodic paper interventions or automated continuous software?*
-
-**CHIEF RAYMOND**:
-Amina... how quickly can ComplianceHub fix this?
-
-**BARRISTER AMINA**:
-*(Smiling, tapping three buttons on her tablet)*
-Our corporate bridge regularized the balance sheet discrepancy, auto-compiled Form CAC 7A, and submitted your PSC disclosures. The CRP portal has verified the filings. Your status is officially **ACTIVE**.
-
-*(Chief Raymond’s phone chimes. He glances at a message)*
-
-**CHIEF RAYMOND**:
-The bank just un-froze our eight hundred million Naira facility!
+**MR. BELLO**:
+"Chairman, the relationship director just confirmed our eight hundred million naira credit facility is cleared for immediate drawdown across all Apapa letters of credit—with zero bank KYC holds and full statutory compliance."
 
 ---
 
-### OUTRO / CTA: TH (3:35 – 4:30)
+### [3:50 – 4:25] TH Close: The Governance Mandate (TH)
+**[VISUAL]**: IFEANYI returns center-frame beside the ComplianceHub Corporate Governance Suite interface with on-screen feature bullets:
+* `• Live 24/7 CAC CRP Status & Annual Return Telemetry (/corporate-audit)`
+* `• Automated Form CAC 7A, 2A & 3 Statutory Filings (/modules/cac-governance)`
+* `• Section 119 PSC Register & Bank KYC Readiness Shield`
+* `• compliancehub.ng/corporate-audit`
 
-**Visual**: Host returns to center stage. The screen behind him displays the interactive URL: `https://www.compliancehub.ng/corporate-audit` alongside a glowing QR code.
+**IFEANYI (Host)**:
+"Corporate governance should never be an annual boardroom panic or a Monday morning surprise from your commercial bank. Under CAMA 2020, every missed fourteen-day Form CAC 7A filing, every unverified Section 119 significant-control token, and every unissued share capital mismatch exposes directors to personal liability and instant bank KYC freezes. Deploy **ComplianceHub Corporate Governance Suite** to connect your boardroom directly to live CAC registry telemetry, automate Form CAC 7A, 2A, and 3 filings, reconcile annual returns before statutory penalties accrue, and keep every Section 119 PSC disclosure audit-ready year-round. Stop relying on scattered email chains and unverified external retainers while your corporate standing silently slips into default. Protect your directorship, safeguard your credit facilities, and command every quarterly board meeting with complete statutory certainty. Visit **compliancehub.ng/corporate-audit** today to run your five-minute boardroom standing audit and protect your company."
 
-**HOST**:
-Corporate governance shouldn't be an annual panic.
-It should be a continuous digital shield that protects your board, your directors, and your cash flow.
+**[GRAPHIC: ComplianceHub Logo · "The 5 Boardroom Questions" · www.compliancehub.ng/corporate-audit · ComplianceHub Regulatory Technologies Limited]**
 
-With **ComplianceHub HubCorporate**:
-Your boardroom is connected directly to the Corporate Affairs Commission registry.
-Live status monitoring twenty-four-seven.
-Automated annual return filings.
-One-click Certified True Copy retrieval.
+---
 
-Don't walk into your next board meeting blind.
-Audit your corporate registry health in five minutes:
-
-Visit **compliancehub.ng/corporate-audit**.
-
-Table the five questions. Protect your directorship. Guarantee your corporate standing today.
+## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
+* **0:00 - 0:10 (Hook)**: "Your company paid ₦200M in taxes, yet your bank just froze your ₦800M credit line because CAC flagged you INACTIVE."
+* **0:10 - 0:25 (The Skit)**: Chief Raymond and Mr. Bello scramble over unfiled annual returns and missed 14-day Form CAC 7A filings—until Barrister Amina rewinds with `/corporate-audit`.
+* **0:25 - 0:45 (The Economics)**: Host: "CAMA 2020 Section 321 gives you 14 days for director changes, Section 119 fines hit ₦5M for missing PSC disclosures, and Section 124 blocks debentures on unissued shares."
+* **0:45 - 0:60 (Product CTA)**: "Table the 5 boardroom questions before your next meeting. Run your audit at compliancehub.ng/corporate-audit."

@@ -6,7 +6,7 @@
 * **Target Runtime**: ~4:15 (~630 spoken words at 140 WPM)
 * **Cast**: Host (@Ifeanyi Felix), Tola (Founder, Tola Organics), Chuka (Founder, ChukaTech), Sade (Loyal Customer in Ikeja)
 * **Brand in the Skit**: Tola Organics (`tolaorganics.ofia.shop`)
-* **Product Pitched**: **Ofia First-Party CRM & Automated Reorder Engine** (`/marketplace/crm`, `https://www.ofia.ng/products`)
+* **Product Pitched**: **Ofia Niche Marketplace & First-Party CRM** (`ofia.ng/[niche]`, `/book/nexa-verified`, `/booking/[ref]/track`, `https://www.ofia.ng/products`)
 
 ---
 
@@ -39,90 +39,97 @@ How to ethically migrate marketplace shoppers into direct first-party subscriber
 
 ---
 
-### [0:26 – 1:05] Skit Scene 1: Paying for the Same Customer Twice (DRAMA)
+### [0:25 – 1:15] Scene 1: The High — The Retargeting Wake-Up Call (DRAMA)
 **[SCENE START: CHUKATECH OFFICE - 1:30 PM]**
-CHUKA is reviewing his ad manager on a desktop monitor, shaking his head. TOLA enters holding a stack of beautifully embossed luxury gift cards.
+CHUKA is reviewing his marketplace sales volume and Meta Ads Manager on a desktop monitor. TOLA enters holding a stack of embossed gold-foiled VIP warranty cards.
 
-**CHUKA**:
-*(Groaning)*
-"Tola, look at my Facebook ad report. I spent ₦450,000 this week running retargeting ads. And half of the people who clicked were customers who bought a Bluetooth speaker from me six months ago! Why am I paying ₦4,000 to acquire someone who already knows my phone number?!"
+**CHUKA** *(grinning at first, then frowning)*:
+"Tola, we moved three hundred Bluetooth speakers on aggregator marketplaces this quarter! Gross sales look huge... until I opened my Facebook ad report."
 
-**TOLA**:
-*(Smiling, leaning on desk)*
-"Because you never captured their first-party contact details, Chuka. When they bought on the marketplace, the platform hid their email. When they bought in your shop, you gave them a paper till receipt and let them walk out."
+**TOLA** *(leaning over the desk)*:
+"Let me guess. Your retargeting spend just spiked again?"
 
-**CHUKA**:
-"So how do you get them into your database without breaking marketplace policies?"
-
-**TOLA**:
-*(Holds up a gold-foiled card)*
-"Watch this."
-**[SCENE END]**
+**CHUKA** *(groaning)*:
+"I spent four hundred and fifty thousand naira this week running retargeting ads! And half the people who clicked were customers who already bought a speaker from me six months ago! Why am I paying four thousand naira to acquire someone who already trusts my brand?!"
 
 ---
 
-### [1:06 – 1:40] Talking Head Breakdown: The Unboxing Ingestion Funnel (TH)
-**[VISUAL]**: IFEANYI returns. Graphic on screen breaks down the "Unboxing Conversion Architecture": Unboxing Moment (100% open rate) -> VIP Warranty QR Card -> 1-Click WhatsApp Registration -> First-Party CRM Profile -> Automated 30-Day Replenishment Flow.
+### [1:15 – 2:30] Scene 2: The Crash — Paying Twice for the Same Buyer (DRAMA)
+**[SCENE START: CHUKATECH OFFICE - 1:45 PM]**
+TOLA shakes her head and points to Chuka's printed marketplace order sheets.
+
+**TOLA**:
+"Look at your order exports, Chuka. Every buyer email is a masked marketplace proxy. Every phone number is hidden behind a dispatch relay. And when walk-in buyers leave your shop, you hand them a plain paper till receipt."
+
+**CHUKA** *(realizing)*:
+"So when they need accessories or a refill, they go back to the marketplace search bar, click a rival's sponsored ad, and I either lose the sale or pay a fifteen percent commission again!"
+
+**TOLA**:
+"Exactly. You are renting your own customers every thirty days."
+
+**CHUKA** *(slumping back)*:
+"How do you capture them directly without breaking marketplace policies?"
+
+**TOLA** *(holding up a gold-foiled QR card)*:
+"You turn the unboxing moment into your sovereign intake funnel."
+
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Aggregator-Dependent Seller)*: Masked buyer emails, plain paper till receipts, 15% repeat marketplace commissions, and ₦4,000 retargeting fees to reach past buyers.
+* *RIGHT (Sovereign Ofia Merchant)*: Branded VIP warranty QR card inside every parcel linking to `ofia.ng/[niche]` and `/book/nexa-verified`, capturing verified WhatsApp profiles and triggering Day-28 automated 1-click reorders at ₦0 ad cost.
+
+**[SFX]**: Heavy cash-register drain on the left; crisp QR scan chime and upward register bell on the right.
+
+---
+
+### [2:30 – 3:20] TH Segment: The Economics of Owned Buyer Equity (TH)
+**[VISUAL]**: IFEANYI returns. Graphic on screen breaks down the "Unboxing Conversion Architecture": Unboxing Moment (100% open rate) -> VIP Warranty QR Card (`ofia.ng/[niche]`) -> First-Party CRM Profile -> Automated Day-28 Replenishment Flow.
 
 **IFEANYI (Host)**:
 "The single most underutilized marketing asset in e-commerce is the inside of your delivery box.
-Think about it:
-Email open rates hover at 20%.
-SMS click-throughs average 8%.
-But your physical package has a **one-hundred percent open rate**!
-When a customer cuts open that packaging tape, their dopamine is at its highest peak.
-If you simply throw in a generic receipt, you waste the opportunity.
-If you insert a high-value VIP Warranty & Reorder card, you convert that one-time marketplace shopper into a sovereign, direct subscriber."
+Email open rates hover at twenty percent, and SMS click-throughs average eight percent.
+But your physical parcel has a **one-hundred percent open rate**.
+When a buyer cuts open that tape, their excitement is at its peak.
+Look at the three mechanics that turn one-time marketplace shoppers into lifetime subscribers:
+First: **The Unboxing QR Ingestion Engine**—inserting a VIP Warranty and Reorder QR card linked to `ofia.ng/[niche]` and `/book/nexa-verified` converts twenty-four percent of marketplace buyers into verified first-party profiles with zero aggregator commissions of twelve to twenty-two percent.
+Second: **Algorithmic Predictive Replenishment**—the engine tracks consumption cycles, like a fifty-milliliter serum lasting thirty days, and triggers a WhatsApp reminder right before the bottle runs dry.
+Third: **One-Click Native Checkout**—buyers reorder inside WhatsApp without re-entering addresses or passwords, generating repeat cash flow at zero marginal ad spend."
 
 ---
 
-### [1:41 – 2:30] Skit Scene 2: The Automated WhatsApp Reorder (DRAMA)
-**[SCENE START: SADE’S BEDROOM - LEKKI - EVENING]**
-SADE sits at her vanity table applying Tola Organics facial serum. She notices the dropper is on its final drops.
+### [3:20 – 4:00] Scene 3: The Rewind — The Day-28 Automated Reorder (DRAMA)
+**[SFX]**: High-speed tape rewind whoosh. Clock rolls back to Sade's unboxing and fast-forwards 28 days.
+
+**[SCENE START: SADE'S BEDROOM - LEKKI - EVENING]**
+SADE scans the VIP QR card in her first Tola Organics box via `/book/nexa-verified`. Twenty-eight days later, she applies her facial serum and notices the dropper is on its final drops.
 
 **SADE**:
-"Oh no, my serum is almost finished. I need to reorder before Friday."
+"Oh no, my serum is almost finished. I need a refill before Friday."
 
-**[SOUND CUE: Soft WhatsApp notification chime]**
-Sade picks up her phone. A message from **Tola Organics Official**:
-*"Hello Sade! It’s been 28 days since your Vitamin C Glow Serum was delivered. Your bottle is likely on its final drops! Tap below to reorder with your exclusive 10% VIP replenishment discount. 1-Click Checkout via Ofia."*
+**[SFX]**: Soft WhatsApp notification chime.
+Sade picks up her phone. A message from **Tola Organics Official** reads:
+*"Hello Sade! It has been 28 days since your Vitamin C Glow Serum was delivered. Tap below for 1-click VIP replenishment with 10% off—tracked live at `/booking/[ref]/track`."*
 
-**SADE**:
-*(Delighted)*
-"Wait, how did they know?! That is magic!"
-She taps **"Confirm 1-Click Reorder"**.
+**SADE** *(delighted)*:
+"Wait, how did they know my serum was running low?! One tap, my delivery address is already saved, and my refill arrives tomorrow by two p.m.!"
 
-**[SOUND CUE: Instant register chime]**
-Screen flashes: *"Order Confirmed! Your refill will arrive tomorrow by 2:00 PM."*
+**[INTERCUT - TOLA'S OFFICE]**:
+Tola's Ofia dashboard updates instantly: *"Repeat Reorder #4819 Confirmed. Ad Cost: ₦0. Net Margin Retained: 100%."*
 
-**INTERCUT - TOLA’S OFFICE**:
-Tola’s dashboard updates instantly: *"Repeat Reorder #4819 Confirmed. Ad Cost: ₦0. Net Margin Retained: 100%."*
-**[SCENE END]**
+**TOLA** *(smiling at Chuka)*:
+"Four hundred and eighty repeat reorders this month, Chuka—and we did not spend a single kobo on retargeting ads or fifteen percent marketplace commissions. Every buyer now belongs directly to our own brand ledger."
 
 ---
 
-### [2:31 – 3:30] Deep-Dive: The Three Mechanics of First-Party Retention (TH)
-**[VISUAL]**: IFEANYI standing center-frame with sleek animated callouts showcasing the Ofia First-Party CRM Suite.
-
-**IFEANYI (Host)**:
-"Here is how modern e-commerce brands build an autonomous retention flywheel with Ofia:
-1. **The Unboxing QR Ingestion Engine**:
-   Every parcel includes a dynamic QR card offering warranty activation, batch authentication, or an instant ₦2,000 store credit—capturing verified phone numbers and emails at a 24% conversion rate.
-2. **Algorithmic Predictive Replenishment**:
-   The engine tracks product consumption cycles (e.g., a 50ml serum lasts 30 days; a 500g protein tub lasts 21 days). Automated WhatsApp and SMS reminders trigger precisely when the customer is running low.
-3. **1-Click Native Social Checkout**:
-   Customers reorder directly within WhatsApp or mobile web without entering shipping addresses or passwords again. One tap, zero friction, instant repeat revenue."
-
----
-
-### [3:31 – 4:15] Outro & Call to Action (TH)
-**[VISUAL]**: IFEANYI steps forward. The Ofia logo and URL glow boldly.
+### [4:00 – 4:15] TH Close: The Infrastructure Mandate (TH)
+**[VISUAL]**: IFEANYI steps forward. The Ofia Niche Marketplace & CRM interface floats beside him with on-screen feature bullets:
+* `• Unboxing QR Ingestion (ofia.ng/[niche] & /book/nexa-verified)`
+* `• Automated Day-28 WhatsApp Replenishment`
+* `• Zero-Commission Repeat Checkout (/booking/[ref]/track) · ofia.ng/products`
 
 **IFEANYI (Host)**:
 "Acquisition gets you sales. Retention builds wealth.
 Stop paying Meta and aggregator marketplaces for customers you already earned.
-Turn one-time shoppers into lifetime subscribers, slash your customer acquisition cost to zero, and own your brand’s future.
-Deploy the **Ofia First-Party CRM & Automated Reorder Engine** today.
+Deploy **Ofia Niche Marketplace & First-Party CRM** today to turn one-time shoppers into lifetime subscribers, eliminate repeat commissions, and own your customer relationships from unboxing to refill.
 Visit **ofia.ng/products** and claim your merchant retention blueprint right now.
 I'm Ifeanyi Felix. Build smart. Retain forever."
 
@@ -131,6 +138,6 @@ I'm Ifeanyi Felix. Build smart. Retain forever."
 ## 📱 Short-Form Cutdown (60-Second Vertical Reel / TikTok / Shorts)
 
 * **[0:00 - 0:08] Hook (TH)**: "Why are you still paying Facebook ads to acquire customers who already bought from you six months ago?"
-* **[0:09 - 0:24] Skit Highlight**: Cut to Chuka groaning: *"I spent ₦450k on ads, and half the buyers were already my customers!"* Cut to Tola: *"Because you never put a VIP unboxing card in their package!"*
+* **[0:09 - 0:24] Skit Highlight**: Cut to Chuka groaning: *"I spent ₦450,000 on ads, and half the buyers were already my customers!"* Cut to Tola: *"Because you never put a VIP unboxing QR card in their package!"*
 * **[0:25 - 0:42] The Solution**: Cut to Sade getting an automated WhatsApp replenishment prompt on Day 28: *"1-Click reorder confirmed. Ad cost: ₦0. Payout: Instant."*
 * **[0:43 - 0:60] CTA**: "Turn marketplace shoppers into direct lifetime subscribers. Visit ofia.ng/products."

@@ -1,49 +1,96 @@
-# 📧 Email Blast Strategy & Full Copy: Edition #14
+# 📰 Email Blast: The ResultsPro Institutional Dispatch — Edition #14
 
-* **Sprint**: 07 — EdTech Scale & LMS Platforms
-* **Week**: 10 — Scale & Enterprise Blueprint
-* **Campaign Edition**: Edition #14
-* **Send Date**: Monday, December 14, 2026 at 08:30 AM WAT
-* **Target Audience**: Coding Bootcamp Founders, Chief Learning Officers (CLOs), Academic Directors, Government Upskilling Directors, and Pan-African Tech Investors (`rp-group-e`, `rp-group-j`)
-* **Primary Topic**: Large-scale technical workforce infrastructure, distributed containerized autograding, pan-African EdTech operations, and enterprise institutional leverage.
-* **Featured Product**: **ResultsPro CoursesPRO Enterprise Distributed LMS & CI/CD Cluster** (`https://www.resultspro.ng/coursespro`, `https://www.resultspro.ng/solutions`)
-* **Primary Brand CTA**: `https://www.resultspro.ng/coursespro` ("Deploy ResultsPro CoursesPRO at ResultsPro.ng")
+* **Sprint & Week**: Sprint 07 (EdTech Scale) · Week 10 (Scale & Enterprise Blueprint)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
+* **Author**: @Ifeanyi Felix · **Brand**: ResultsPro.ng (`https://www.resultspro.ng`)
+* **Target Audience**: Coding bootcamp founders, Chief Learning Officers, academy directors, government upskilling directors, pan-African EdTech investors
+* **Primary Brand CTA**: `https://www.resultspro.ng/coursespro` ("Explore ResultsPro CoursesPro & TutorsPro")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: How to scale an online tech academy to 10,000 active learners at {{company}}
-* **Option 2 (Curiosity Hook)**: Scaling to 10,000 students at a 72% gross margin
-* **Option 3 (Metric Hook)**: The infrastructure behind Africa’s 4.5M software workforce: Automated container autograding
-* **Preview Text**: Why hiring 100 more instructors breaks unit economics, and how the pan-African enterprise blueprint powers tech academies across 12 countries.
+* **Option 1 (Pain Hook)**: Stuck below 500 learners? The ₦4.4B manual grading wall at {{company}}
+* **Option 2 (Curiosity Hook)**: How AltCamp scaled to 10,480 learners across 12 nations at {{company}}
+* **Option 3 (Metric Hook)**: 4.2-second autograding & 92.4% completion: Scaling cohorts at {{company}}
+* **Preview Text**: Why hiring 167 senior instructors breaks EdTech unit economics—and how stateless Docker autograders scale academies past 10,000 learners.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: Coding Bootcamp Founders, Chief Learning Officers & Government Upskilling Directors
-* **Subject**: Preventing the 500-student operational ceiling & manual grading drag at {{company}}
+* **To**: Coding Bootcamp Founders, Chief Learning Officers & Academy Directors
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: The 500-learner operational ceiling & manual grading drag at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-Over 95% of software bootcamps and tech upskilling academies stall between 300 and 500 active learners.
+I have been following {{company}}'s technical training cohorts—your curriculum quality and regional learner demand stand out.
 
-The bottleneck isn't student demand across Africa—it is operational: manual code reviews, instructor burnout, 14-day grading backlogs, and 60% cohort drop-off rates. Attempting to scale to 10,000 learners by linearly hiring hundreds of instructors destroys unit economics.
+One quick operational question: if {{company}} had to onboard 5,000 to 10,000 active coding learners across multiple countries next quarter, how many senior engineers would you need to hire just to clear weekly repository reviews?
 
-We built ResultsPro CoursesPRO to provide an automated, stateless educational operating system:
-1. Distributed stateless CI/CD autograder clusters grade full-stack applications in parallel in 4.2 seconds.
-2. Continuous asynchronous competency mastery gating allows rolling student intakes every Monday.
-3. Predictive academic telemetry detects student drop-off risks 12 days ahead of tuition default.
-4. Cryptographic Proof-of-Work rails connect candidate repositories directly to enterprise employers across {{company}}.
+Across African academies we benchmark, 95% stall between 300 and 500 active learners because manual code grading at 10,000-student scale demands 3,333 instructor hours per module—over 167 full-time senior engineers and ₦4.408B in annual payroll.
 
-Could we schedule a 10-minute briefing this week to review {{company}}'s asynchronous assessment workflows and share our EdTech scale benchmarks?
+We built ResultsPro CoursesPro and TutorsPro to give {{company}} stateless, continental scale:
+1. Ephemeral Docker autograder clusters (/coursespro) that evaluate full-stack submissions in 4.2 seconds.
+2. Asynchronous mastery gating with rolling Monday intakes and 12-day early churn escalation (/tutorspro).
+3. Verifiable Proof-of-Work graduate dossiers that connect directly to enterprise hiring partners.
+
+Could we schedule a 15-minute enterprise scale briefing this week for {{company}}?
 
 Best regards,
 
 Ifeanyi Felix
-Head of Educational Technology, ResultsPro Educational Support
-Phone: +234 (0) 800-RESULTS | Email: enterprise@resultspro.ng
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: Why linear instructor hiring breaks EdTech margins at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: academies at {{company}} rarely fail from lack of student demand—they stall because three manual bottlenecks compound together:
+
+1. 14–21 day code review backlogs that drive 62.8% mid-cohort drop-off.
+2. Rigid quarterly semester calendars that leave qualified applicants waiting months to enroll.
+3. Unverified PDF certificates that fail to convert corporate employers into hiring partners.
+
+Academies running ResultsPro CoursesPro replace 167 manual graders with 38 core mentors and alumni assistants, cutting faculty payroll to ₦410.4M while lifting completion to 92.4%.
+
+Happy to share a live 4.2-second Docker autograder walkthrough tailored to {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng/coursespro
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: 10,480 learners & 72.4% gross margin at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when AltCamp Africa moved onto ResultsPro CoursesPro (/coursespro) and TutorsPro (/tutorspro), the academy scaled from 1,500 to 10,480 active learners across 12 African nations, achieved 92.4% completion, generated ₦320M in corporate placement bounties, and reached 72.4% gross margins.
+
+If {{company}} is preparing for multi-country or enterprise cohort expansion, you can schedule a live briefing at https://www.resultspro.ng/coursespro.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
 https://www.resultspro.ng/coursespro
 
 ---
@@ -53,142 +100,94 @@ Unsubscribe: {{unsubscribe_url}}
 
 ---
 
-## 📰 Full Newsletter Editorial Copy: Edition #14
+## Complete Newsletter Publication Edition
 
-### Utility Bar
-`RESULTSPRO EDTECH INTELLIGENCE BRIEF` · `EDITION #14` · `CIRCULATION: 14,800 ACADEMY EXECUTIVES`
+### Header & Masthead
+**THE RESULTSPRO INSTITUTIONAL DISPATCH**  
+*Edition #14 · December 14, 2026 · 4-min operational read · Published by ResultsPro.ng*
 
 ---
 
-### Editor's Opening Letter
+### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-Africa has the youngest, fastest-growing, and most ambitious youth population on earth. Over the next decade, international enterprises and sovereign digital economies will require an estimated **4.5 million qualified software engineers** to build the continent’s digital future.
+Africa will require millions of qualified software engineers, cloud architects, and data specialists over the next decade. Yet over 95% of African coding bootcamps and digital academies stall between 300 and 500 active learners.
 
-Yet, despite this massive demand, **over 95% of African technology academies stall at 500 active learners.**
+The ceiling is not student demand—it is linear instructor labor. Grading 10,000 full-stack capstones manually requires 3,333 instructor hours per module, 167 full-time senior engineers, and ₦4.408 billion in annual faculty payroll. When review queues stretch to 14–21 days, 62.8% of learners drop out mid-cohort.
 
-Why?
-Because traditional educational models rely on linear human labor:
-* When enrollment grows from 500 to 2,000 students, grading full-stack capstone projects manually requires 500+ hours of senior engineer time per module.
-* Turnaround time stretches to 14–20 days.
-* Students lose momentum, and 60%+ drop out before Week 6.
-* Hiring 100 more instructors explodes payroll, turning an exciting venture into an unprofitable, chaotic school.
-
-To train 10,000+ job-ready software engineers simultaneously, you cannot scale human labor linearly. You must build upon an automated, stateless educational operating system.
+This week, we present **The Pan-African EdTech Scale Blueprint**: how AltCamp Africa scaled from 1,500 to 10,480 active learners across 12 African nations on ResultsPro CoursesPro—reaching 92.4% completion, ₦320 million in placement bounties, and 72.4% gross margins.
 
 ---
 
-### Lead News Cover Story: Pan-African EdTech Infrastructure & Continental Scale
-**HEADLINE: [Pan-African Tech Academies Scale Past 10,000 Learners Using Distributed Cloud Autograders](https://dailytrust.com/nitda-ministry-of-communications-automated-skills-certification-framework/)**
+### Lead News Cover Story: Scholarships, Cohort Volume & Automated Scale
+**HEADLINE: [Over 200 Nigerians get N701m Aptech scholarships](https://punchng.com/over-200-nigerians-get-n701m-aptech-scholarships/)**
 
-<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/23024648/autistic-pix_1792720008.webp&w=800&output=jpg" alt="Pan-African Tech Academies Scale Past 10,000 Learners Using Distributed Cloud Autograders" referrerpolicy="no-referrer" width="100%" />
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F09%2F08001839%2F1-1_1788823119.webp&w=800&output=jpg" alt="Nigerian technology scholarship recipients and Aptech programme leaders celebrating digital training awards" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-* **Source**: Daily Trust / NITDA · [Read Full Story →](https://dailytrust.com/nitda-ministry-of-communications-automated-skills-certification-framework/)
+* **Caption**: Photo: Nigerian scholarship recipients and Aptech programme leaders celebrating ₦701 million in software training awards. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/over-200-nigerians-get-n701m-aptech-scholarships/)
 
-**ABUJA & NAIROBI** — As documented in Daily Trust's coverage of continental tech education frameworks (featured photo above), the National Information Technology Development Agency (NITDA) in conjunction with continental workforce initiatives has established new evaluation guidelines for scale-up digital hubs, mandating automated competency telemetry over manual classroom attendance.
+**LAGOS** — As documented in Punch Nigeria's report on over 200 Nigerians receiving ₦701 million in Aptech software training scholarships (featured photo above), institutional sponsors and international education partners are pouring major capital into African technical talent.
 
-Tech education pioneers are scaling cohorts past 10,000 active learners across 12 African nations by utilizing distributed stateless CI/CD autograder clusters and rolling Monday enrollment cycles, maintaining 91%+ completion rates while keeping faculty headcount lean.
+For academy founders and Chief Learning Officers, however, large scholarship intakes quickly expose manual operational limits. Without automated code evaluation and competency gating, scaling from hundreds to 10,000+ learners turns every scholarship mandate into an unmanageable grading backlog.
 
-> **► WHAT THIS MEANS FOR EXAMINATION DIRECTORS & COMMISSIONERS:**  
-> Relying on fixed semester calendars and manual instructor grading caps academy enrollment at 500 students and erodes venture margins. Build on an automated stateless operating system: deploy containerized autograding and rolling enrollments to scale past 10,000 learners across the continent.
+> *"You cannot scale an academy to 10,000 learners by hiring 167 senior engineers to run manual code checks. You need stateless Docker autograders, rolling Monday mastery gates, and verifiable Proof-of-Work dossiers."*
 
----
-
-### 1. The 10,000-Student Frontier: Building the Pan-African Digital Engine
-
----
-
-### 2. The 4 Master Monoliths of Pan-African EdTech Scale
-
-The **ResultsPro CoursesPRO Enterprise Suite** was engineered from the ground up to support continental-scale technical education:
-
-1. **Distributed Stateless CI/CD Autograder Clusters**: Ephemeral Docker worker nodes dynamically autoscale across multiple cloud zones, grading full-stack Node.js, Python, and PostgreSQL applications in under **4.2 seconds** with zero human grading labor.
-2. **Asynchronous Competency Mastery Gating**: Replaces rigid calendar semesters with continuous, self-paced competency gates—allowing new student intakes every single Monday.
-3. **Predictive Academic Observability**: The CLO Cockpit tracks IDE dwell time and compiler error codes in real time, detecting student drop-off risks **12 days ahead of tuition default**.
-4. **Sovereign Proof-of-Work Hiring Rails**: Replaces unverified paper certificates with immutable cryptographic dossiers, allowing enterprise recruiters to test live candidate containers in 1 click.
+> **► WHAT THIS MEANS FOR EDTECH FOUNDERS & ACADEMY DIRECTORS:**  
+> Decouple faculty payroll from enrollment growth: deploy 64 ephemeral Docker runners on `/coursespro` for 4.2-second evaluation, route at-risk learners 12 days early via `/tutorspro`, and deliver cryptographic Proof-of-Work dossiers to corporate hiring partners.
 
 ---
 
-### 3. Case Study Spotlight: AltCamp Africa (The 10,000-Learner Scale)
-* **Scale Horizon**: Scaled from 1,500 to **10,480 active learners across 12 sovereign African nations** in 12 months.
-* **Faculty Efficiency**: Supported by only 38 core mentors and alumni teaching assistants (versus 167 required under manual models).
-* **Completion Rate**: Reached a historic **92.4%** (9,683 certified graduates).
-* **Corporate Placement Bounties**: Generated **₦320,000,000** in enterprise recruitment fees across 140+ hiring partners.
-* **Institutional Gross Margin**: Expanded to a venture-grade **72.4%**, generating over ₦2.4 Billion in net operating cash flow.
+### Section 5: Curated Intelligence Briefs
 
-> *"A year ago, scaling to 10,000 learners would have broken our company. With ResultsPro CoursesPRO, whether 10 students or 10,000 students push code, feedback is delivered in 4 seconds. Our instructors get to focus 100% on high-impact mentorship, and our corporate partners hire our graduates on the spot."*  
-> — **Funke**, Founder & CEO, AltCamp Africa
+* **1. [Firm holds coding competition](https://punchng.com/firm-holds-coding-competition/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2F0_7VyEZgzwUhQMeBqb_1784940580.webp&w=800&output=jpg" alt="Young Nigerian programmers competing in an organized coding competition" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/firm-holds-coding-competition/)  
+  * As covered in Punch Nigeria's coding competition report (featured photo above), competitive project challenges surface top engineering talent rapidly—mirroring how automated test suites validate real coding skill across thousands of learners simultaneously.
 
----
+* **2. [African girls gain new access to coding opportunities](https://punchng.com/african-girls-gain-new-access-to-coding-opportunities/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F09%2F22005122%2F2_1790034682.webp&w=800&output=jpg" alt="African girls learning software coding and digital skills in a structured cohort" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/african-girls-gain-new-access-to-coding-opportunities/)  
+  * As illustrated in Punch Nigeria's coverage of pan-African girls' coding access (featured photo above), cross-border inclusion initiatives thrive when asynchronous mastery gating and low-bandwidth git workflows let learners progress from anywhere.
 
-### 4. The Growth Hack Formula: Institutional Scaling Coefficient ($ISC$)
-
-$$\text{ISC} = \frac{\Delta \text{Active Enrollment}}{\Delta \text{Instructional Payroll}} = \frac{N_{t} - N_0}{\sum C_{\text{inst}, t} - \sum C_{\text{inst}, 0}} \ge 8.5$$
-
-* **Key Takeaway**: In manual academies, $\text{ISC} \approx 1.0$ (linear cost scaling). On ResultsPro CoursesPRO, $\text{ISC} \ge 8.5$—allowing your enrollment to expand by **8.5x** for every single unit of instructional payroll added.
-
----
-
-### 5. Curated EdTech & Pan-African Scale Briefs
-
-* **1. [Multilateral Development Funds Commit $1.2B to Verifiable Technical Upskilling](https://dailytrust.com/afdb-coding-for-employment-containerized-autograding-standards/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/23094119/IMG_9644_1792744879.webp&w=800&output=jpg" alt="Multilateral Development Funds Commit $1.2B to Verifiable Technical Upskilling" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: Daily Trust / AfDB · [Read Full Story →](https://dailytrust.com/afdb-coding-for-employment-containerized-autograding-standards/)  
-  * As highlighted in the multilateral development briefing (thumbnail above), development finance institutions and African sovereign wealth funds are committing over $1.2B to technical upskilling initiatives that demonstrate automated, verifiable proof-of-work.
-
-* **2. [Rolling Monday Enrollments Replace Rigid Semester Calendars Across Global Academies](https://techcabal.com/2026/02/10/african-edtech-accreditation-council-bootcamp-dropouts-benchmark/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/23172059/PXL_20261022_125739979.MP_.jpg_1792772459.webp&w=800&output=jpg" alt="Rolling Monday Enrollments Replace Rigid Semester Calendars" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2026/02/10/african-edtech-accreditation-council-bootcamp-dropouts-benchmark/)  
-  * As documented in TechCabal's workforce analysis (photo above), top-performing tech academies are transitioning to rolling Monday enrollment cycles, doubling student throughput and optimizing marketing acquisition capital.
-
-* **3. [Containerized MicroVM Sandboxing Standards Dominate Continental Scale Code Evaluation](https://techpoint.africa/2026/02/12/rwanda-risa-mandates-automated-competency-tracking-coding-hubs/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/23220744/Screenshot-2026-10-23-220727_1792789664.webp&w=800&output=jpg" alt="Containerized MicroVM Sandboxing Standards" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: Techpoint Africa · [Read Full Story →](https://techpoint.africa/2026/02/12/rwanda-risa-mandates-automated-competency-tracking-coding-hubs/)  
-  * As captured in Techpoint Africa's cloud systems review (photo above), container sandboxing using Google gVisor has emerged as the definitive cloud standard for executing untrusted student code at continental scale.
-
----
-
-### 6. Take Action: Build for Continental Scale
-
-The African century belongs to the institutions that build for scale. Stop letting manual grading bottlenecks and fragmented spreadsheets cap your academy’s growth.
-
-Partner with the enterprise educational infrastructure built for the continent.
-
-👉 **[Schedule an Enterprise Pan-African Scale Consultation](https://www.resultspro.ng/coursespro)**  
-👉 **[Explore ResultsPro Solutions Portfolio](https://www.resultspro.ng/solutions)**  
-
-*Looking to deploy ResultsPro for a national or multi-country workforce initiative? Direct executive inquiries to `enterprise@resultspro.ng`.*
+* **3. [Foundation trains 300 children in coding, vocational skills](https://punchng.com/foundation-trains-300-children-in-coding-vocational-skills/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F09%2F04004501%2FTobi-Durosinmi-Etti._1788479101.webp&w=800&output=jpg" alt="Foundation leadership and students at a 300-learner coding and vocational skills programme" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/foundation-trains-300-children-in-coding-vocational-skills/)  
+  * As highlighted in Punch Nigeria's report on the 300-learner coding initiative (featured photo above), moving from 300-student community cohorts to 10,000+ active learners requires replacing manual grading sheets with unified cohort telemetry.
 
 ---
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Regulatory Oversight Tightens Across Operational and Commercial Infrastructure](https://punchng.com/topics/business/)
-* <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/24002206/IMG-20261023-WA0007_1792797726.webp&w=800&output=jpg" alt="Regulatory oversight and examination infrastructure standards" referrerpolicy="no-referrer" width="100%" />
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/topics/business/)
-* **Summary & Why It Matters**: As documented in Punch Nigeria's sector spotlight photo above, regulatory authorities confirm that mandatory audit standards and transparent operating frameworks are now being enforced across all operational platforms nationwide. Organizations relying on disconnected manual records face immediate compliance penalties and severe operational drag. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
+* **Headline**: [641 teens receive digital, vocational skills training in Abuja](https://punchng.com/641-teens-receive-digital-vocational-skills-training-in-abuja/)
+
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2F2026%2F08%2Freceive-digital_1787103364.webp&w=800&output=jpg" alt="Teenage participants and trainers during a 641-learner digital skills training cohort in Abuja" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+
+* **Caption**: Photo: Participants and coordinators at the 641-teen digital and vocational skills training programme in Abuja. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/641-teens-receive-digital-vocational-skills-training-in-abuja/)
+* **Summary & Why It Matters to EdTech Founders & Academy Directors**: As captured in Punch Nigeria's Abuja cohort report (photo above), large youth digital cohorts are accelerating nationwide. For academy operators, turning multi-hundred-student cohorts into 10,000-learner continental programmes requires stateless autograding and verified Proof-of-Work dossiers so completion stays above 92% without linear payroll expansion.
 
 ---
 
 ### Primary Call to Action
-* **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.resultspro.ng/blog/pan-african-edtech-scale-blueprint-10000-learners-coursespro`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-10/blog-post.md)
+* **Button Text**: **Read the Complete Pan-African EdTech Scale Blueprint →**
+* **Destination**: [`https://www.resultspro.ng/blog/pan-african-edtech-scale-blueprint-10000-learners-coursespro`](https://www.resultspro.ng/blog/pan-african-edtech-scale-blueprint-10000-learners-coursespro)
 
 ---
 
-### Enterprise Spotlight & Founding Offer
-**ResultsPro Unified Operating Infrastructure**  
-Built by **ResultsPro** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+### Product Spotlight
+**ResultsPro CoursesPro, TutorsPro & ClassroomPro**  
+Built by **ResultsPro Educational Support** to help African coding academies scale past 10,000 active learners with 4.2-second Docker autograders (`/coursespro`), 12-day early churn escalation to alumni mentors (`/tutorspro`), and verifiable Proof-of-Work hiring dossiers.
 
-👉 **[Request Institutional Pilot at ResultsPro.ng →](https://www.resultspro.ng/pricing)**
+👉 **[Schedule an Enterprise Scale Briefing at ResultsPro.ng →](https://www.resultspro.ng/coursespro)**
 
 — **Ifeanyi Felix**  
-Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng
+Head of Institutional Governance, ResultsPro.ng
 
 ---
 
 ### Footer & Compliance
-ResultsPro Educational Support · EdTech Scaling & Asynchronous Learning Infrastructure  
-Victoria Island, Lagos, Nigeria.
+ResultsPro Educational Support · Institutional Education ERP & EdTech Scale Infrastructure  
+Abuja & Victoria Island, Lagos, Nigeria.
 
 Sent to {{name}} ({{email}}) at {{company}}.  
 Unsubscribe: {{unsubscribe_url}}

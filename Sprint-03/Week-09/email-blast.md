@@ -1,49 +1,43 @@
 # 📰 Email Blast: The Ofia Commerce Brief — Edition #59
 
 * **Sprint & Week**: Sprint 03 (Marketplaces) · Week 09 (Financial Reconciliation & Margin Bleed)
-* **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-09/email-blast.html)
+* **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
 * **Author**: @Ifeanyi Felix · **Brand**: Ofia (`https://www.ofia.ng`)
-* **Target Audience**: High-Volume Merchants, E-Commerce CFOs, Financial Controllers, Multi-Vendor Marketplace Operators
-* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Launch Your Sovereign Storefront at Ofia.ng")
+* **Target Audience**: Marketplace electronics vendors, independent Nigerian merchants, e-commerce finance controllers, niche operators
+* **Primary Brand CTA**: `https://www.ofia.ng/products` ("Explore Ofia Niche Marketplace & Escrow")
 
 ---
 
 ## Subject Line Matrix
-* **Option 1 (Pain Hook)**: Why your 15% marketplace commission is actually costing you 27% at {{company}}
-* **Option 2 (Curiosity Hook)**: Stop getting robbed on marketplace payouts: How to eliminate hidden deductions
-* **Option 3 (Metric Hook)**: ₦2,710,000 vanished: The truth behind marketplace payout deductions at {{company}}
-* **Preview Text**: When return clawbacks are deducted without returned inventory and gateway markups hide in CSV files, profits vanish. Here is how cryptographic settlement rails fix it.
+* **Option 1 (Pain Hook)**: Why ₦6.56M vanishes from marketplace payouts before settlement at {{company}}
+* **Option 2 (Curiosity Hook)**: The unreturned-laptop clawback draining merchant cash at {{company}}
+* **Option 3 (Metric Hook)**: 0% commission and 24-hour escrow settlement: Recovering ₦4.5M/mo at {{company}}
+* **Preview Text**: Stop losing net cash to opaque 5,000-row CSV deductions and unverified return clawbacks. See how 1-to-1 escrow reconciliation protects merchant margins.
 
 ---
 
-## Direct 1-to-1 Cold Outreach Sequence (Sales Outreach to Leads)
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-* **To**: High-Volume Merchants, E-Commerce CFOs & Financial Controllers
-* **Subject**: Preventing hidden marketplace deductions & payout leaks at {{company}}
+* **To**: Founders / Finance Controllers at Target Marketplace Merchants (e.g., `@chukatech`, `@slotsystems`)
+
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Auditing hidden marketplace payout deductions & return clawbacks at {{company}}
 
 ```text
 Dear {{first_name|Valued Partner}},
 
-I was reviewing the commercial volume of {{company}} across digital retail—generating high-frequency sales across major online platforms is a major commercial feat.
+I have been following {{company}}'s electronics and marketplace growth across Lagos—your catalog depth and fulfillment speed stand out.
 
-A direct financial question for your executive team:
+One quick operational question: when {{company}} receives a bi-weekly marketplace payout statement, how many hours does your finance team spend reconciling bundled 5,000-row CSVs—and how much cash disappears into unverified "customer return clawbacks" and vague operating adjustments?
 
-When your bi-weekly marketplace payout statement arrives, have you audited how much of {{company}}'s gross sales disappears into "unverified return clawbacks," "gateway spread markups," and "operational adjustments" beyond your agreed commission?
+Across high-ticket Nigerian merchants we benchmark, selling ₦22.4M in monthly gross turnover on third-party aggregators often yields only ₦15.84M in net payout after 15% commissions, handling markups, and unreturned hardware refunds.
 
-In our recent forensic accounting audit of mid-to-large merchants selling on regional aggregator platforms, we discovered that:
-- While merchants contract for a 15% headline commission, the actual realized platform take-rate averages 27.1% after hidden deductions.
-- Over 80% of customer return clawbacks deducted from seller balances correspond to items that were never physically returned to the merchant's warehouse.
-- Aggregators withhold sales proceeds for 21 days, forcing merchants to finance inventory through expensive 28% bank overdrafts.
+We built Ofia Niche Marketplace & Escrow (`ofia.ng/[niche]`) to solve this for {{company}}:
+1. Maps every order 1-to-1 to its exact settlement ledger with 0% platform commission and a transparent 1.5% gateway fee.
+2. Locks customer return refunds inside `/booking/[ref]/track` until buyers upload serial-number photos and your warehouse scans the returned barcode.
+3. Settles verified funds directly to your corporate bank account within 24 hours of delivery OTP confirmation.
 
-We engineered the Ofia Sovereign Marketplace Financial Ledger (https://www.ofia.ng/products) to establish absolute financial clarity:
-1. Cryptographic 1-to-1 Line-Item Reconciliation: Every single deposit links directly to its verified transaction—zero mysterious lump-sum adjustments.
-2. Barcode Scan-Gated Return Refunds: Customer refunds are locked in escrow and cannot be released until your warehouse physically scans the returned item back into stock.
-3. Transparent Wholesale Interchange Rails: Direct 1.5% payment gateway processing with zero hidden currency or platform markups.
-4. 24-Hour Direct Bank Settlement: Funds land in your corporate account the day delivery is confirmed.
-
-Merchants migrating to Ofia recover an average of 12.1% in net operating margin and eliminate payout reconciliation friction completely for {{company}}.
-
-Could we schedule a 10-minute operational call this week to review {{company}}'s direct channels and share our marketplace migration benchmarks?
+Could we schedule a 10-minute walkthrough this week to look at {{company}}'s payout reconciliation workflow?
 
 Best regards,
 
@@ -57,134 +51,131 @@ Sent to {{name}} ({{email}}) at {{company}}
 Unsubscribe: {{unsubscribe_url}}
 ```
 
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: The hidden cost of 5,000-row payout CSVs at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Following up on my note earlier this week: fast-growing marketplace vendors at {{company}} often miss critical margin leaks because of three silent ledger gaps:
+
+1. Relying on bundled bi-weekly payouts that hide ₦840K in handling markups and ₦680K in vague "operating level adjustments."
+2. Absorbing ₦1.12M+ in return clawbacks when aggregators refund buyers from merchant cash before hardware ever returns to the depot.
+3. Waiting 14 days for settlement while Apapa port demurrage and distributor credit deadlines require cash today.
+
+Merchants moving their primary catalog onto Ofia Niche Marketplace & Escrow (`/book/nexa-verified` and `ofia.ng/[niche]`) verify every kobo on a 1-to-1 ledger and settle within 24 hours.
+
+Happy to share a 2-minute demo of how it works for {{company}}.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Case study: ₦4.5M monthly net cash recovered via 24-hour escrow at {{company}}
+
+```text
+Dear {{first_name|Valued Partner}},
+
+Quick final note—when Computer Village merchant ChukaTech Electronics migrated its catalog to Ofia Niche Marketplace & Escrow, every ₦1,850,000 MacBook Pro order settled at ₦1,822,250 net (0% commission, 1.5% transparent gateway fee) within 24 hours, eliminating phantom return clawbacks and recovering ₦4.5M in monthly net cash.
+
+If {{company}} wants to audit its current marketplace payout deductions and return-escrow setup, you can book a 10-minute session directly at https://www.ofia.ng/products.
+
+Best regards,
+
+Ifeanyi Felix
+Head of Commerce Editorial, Ofia.ng
+https://www.ofia.ng/products
+
+---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
+
 ---
 
-## Part 3: Complete Newsletter Editorial (Edition #59)
+## Complete Newsletter Publication Edition
 
-### THE OFIA COMMERCE BRIEF · ISSUE #59
-*Monday, January 25, 2027 · Lagos, Nigeria*
+### Header & Masthead
+**THE OFIA COMMERCE BRIEF**  
+*Edition #59 · January 25, 2027 · 4-min operational read · Published by Ofia.ng*
 
 ---
 
-### Editor's Opening Letter
+### Editor's Note
 **Dear {{first_name|Valued Partner}},**
 
-It is the 15th of the month.
-Your seller dashboard displays a proud milestone:
-* Gross sales hit **₦22,400,000**.
-* You fulfilled hundreds of customer orders.
-* Your warehouse operated double shifts.
+You sold ₦22.4 million worth of goods on an aggregator marketplace this month. Your warehouse team worked weekends, and you bought inventory on credit from distributors. Then the payout statement arrives—and ₦6.56 million has vanished before settlement.
 
-Based on your contracted 15% category commission, you expected a net bank deposit of roughly **₦19,000,000**.
+Across Nigerian electronics and niche merchants, gross turnover is increasingly a hallucination. Between 15% headline commissions, opaque handling fees, vague operating adjustments, and return clawbacks for items that never returned to the depot, merchants routinely face sudden Friday afternoon cash shortfalls.
 
-Then your bank notification rings:
-The actual deposit is **₦15,840,000**.
-
-Over **₦6,500,000** has evaporated before you could touch a single kobo!
-
-When your accountant downloads the 5,000-row CSV statement, the nightmare begins:
-* Line 48: ₦1,120,000 deducted for "Customer Return Clawbacks"—yet eight of those laptops were never returned to your warehouse. The customer kept the product, the platform refunded them from your balance, and you lost both the goods and the cash!
-* Line 92: ₦560,000 in "Payment Processing Surcharges" that were never disclosed in the sales pitch.
-* Line 114: ₦672,000 in "Operational Administrative Penalties."
-
-You thought your commission was 15%.
-In reality, the platform extracted **27.1% of your gross turnover**—completely wiping out your entire net operating profit.
+This week, we examine **The Payout Trap**: how 1-to-1 escrow ledger mapping, barcode-gated returns, and 24-hour direct bank settlement keep net cash inside your business.
 
 ---
 
-### Lead News Cover Story: Hidden Marketplace Deductions & Settlement Audits
-**HEADLINE: [Audits Uncover 11.4% Discrepancy in Marketplace Seller Payouts Beyond Stated Commission Rates](https://nairametrics.com/2026/02/12/ecommerce-merchant-survey-commissions-margins/)**
+### Lead News Cover Story: Transparent Settlement & Cross-Border Fintech Rails
+**HEADLINE: [Blink Positions for Emerging Travel Fintech Market in Nigeria](https://punchng.com/blink-positions-for-emerging-travel-fintech-market-in-nigeria/)**
 
-<img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/19115934/Robot.webp&w=800&output=jpg" alt="Automated financial auditing and forensic ledger robotics" referrerpolicy="no-referrer" width="100%" />
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F11%2F03045505%2FBlink-Travel-Card_1793678105.webp&w=800&output=jpg" alt="Nigerian fintech payment card launch highlighting transparent digital settlement infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-* **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/02/12/ecommerce-merchant-survey-commissions-margins/)
+* **Caption**: Photo: 03 Capital's Blink Travel Card launch in Nigeria, illustrating how specialized payment rails are replacing opaque legacy intermediaries. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/blink-positions-for-emerging-travel-fintech-market-in-nigeria/)
 
-**LAGOS** — As illustrated in automated settlement and robotics auditing systems (featured photo above, Source: Nairametrics / Punch Nigeria), forensic financial reviews across 250 enterprise retail vendors operating on multi-vendor e-commerce platforms reveal that undisclosed payment gateway surcharges, disputed return clawbacks, and arbitrary administrative fees drain an extra 11.4% from net merchant deposits.
+**LAGOS** — As documented in Punch Nigeria's fintech coverage (featured photo above), specialized Nigerian payment operators are building dedicated financial rails to eliminate hidden cross-border markups and settlement friction.
 
-Finance directors are responding by shifting high-volume product lines to sovereign storefront architectures backed by automated ledger synchronization and sub-second payment splitting, ensuring that gross earnings settle transparently without hidden aggregator deductions.
+For independent marketplace merchants, that same demand for fee transparency is urgent at home. When third-party aggregators bundle 15% commissions, ₦840,000 in fulfillment handling, ₦560,000 in processing fees, ₦680,000 in "operating adjustments," and ₦1.12M in unreturned-laptop clawbacks into a 5,000-row CSV, merchants absorb massive losses silently. On a sovereign Ofia storefront (`ofia.ng/[niche]`), every order settles with 0% commission and a transparent 1.5% gateway fee.
 
-> **► WHAT THIS MEANS FOR ESCROW PLATFORMS & MERCHANTS:**  
-> If you are only looking at your top-line marketplace dashboard, you are missing hidden clawbacks and return debits that silently destroy your bottom line. Migrate to a transparent sovereign ledger where every deduction is auditable and net earnings are deposited into your corporate account in 24 hours.
+> *"You cannot build a scalable business when your primary financial partner operates an opaque ledger. Every kobo of sales revenue must map 1-to-1 to physical inventory and verified bank settlement."*
 
----
-
-### Strategic Economic Reality: The Marketplace Net Payout Discrepancy
-
-When merchants evaluate marketplace profitability based solely on gross invoiced volume, they miss the invisible bleed of post-transaction deductions. Arbitrary return clawbacks on unreturned stock, padded gateway markups, and extended multi-week settlement delays silently consume up to 12% of total turnover beyond stated take-rates.
-
-By migrating high-velocity product lines to an owned sovereign storefront with programmatic 1-to-1 ledger mapping, high-volume sellers eliminate unaccounted debits, protect physical inventory during return cycles, and secure automated 24-hour bank deposits upon delivery confirmation.
-
----
-
-### Four Rules to Eliminate Marketplace Payout Leaks
-
-1. **Demand 1-to-1 Cryptographic Line-Item Matching**:
-   Never accept aggregated lump-sum bank deposits. Every settlement must be mapped programmatically to its specific order ID, delivery timestamp, and wholesale interchange fee.
-
-2. **Lock Return Refunds Behind Physical WMS Scans**:
-   Stop letting platforms refund customers with your money before goods are returned. In a sovereign system, escrow funds are only released after your warehouse scans the physical barcode back into inventory.
-
-3. **Pass Through Direct Wholesale Payment Interchange**:
-   Eliminate arbitrary 3.5% processing surcharges. Connect directly to regulated payment rails (Paystack/Flutterwave/NIBSS) at transparent 1.5% interchange rates.
-
-4. **Settle Direct to Bank in 24 Hours**:
-   Stop acting as an interest-free lending facility for aggregator platforms. Require daily automated bank payouts the second customer delivery OTPs are verified.
-
----
-
-### 💡 Tactical Margin Growth Hack: Physical Barcode Return Gating
-
-By mandating that return refunds remain cryptographically locked in escrow until the returned parcel undergoes a verified 2D barcode scan at the receiving warehouse, merchants eliminate phantom return clawbacks. This operational safeguard prevents unverified inventory write-offs and protects net operating cash flow across all fulfillment channels.
+> **► WHAT THIS MEANS FOR MARKETPLACE VENDORS & NICHE OPERATORS:**  
+> Stop funding 14-day aggregator suspense accounts and unverified buyer refunds. Route orders through `ofia.ng/[niche]` and `/book/nexa-verified` so escrow refunds remain locked in `/booking/[ref]/track` until your warehouse scans the returned barcode, and verified payouts settle to your bank within 24 hours.
 
 ---
 
 ### Section 5: Curated Intelligence Briefs
 
-* **1. [E-Commerce Aggregator Statements Exhibit 11.4% Payout Discrepancy](https://techcabal.com/2026/02/12/ecommerce-aggregators-commission-fees-hike/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/19163331/Kwara-airlift-pilgrims-for-2026-Hajj-860x484-1.png&w=800&output=jpg" alt="Commercial transport logistics and financial reconciliation audits" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2026/02/12/ecommerce-aggregators-commission-fees-hike/)  
-  * As documented in the commercial operations audit (featured photo above, Source: TechCabal / Punch Nigeria), independent forensic evaluations of top African e-commerce aggregator statements indicate an average 11.4% discrepancy between gross sales and net deposits beyond contracted take-rates.
+* **1. [OPay Raises $304m in NYSE Debut, Targets Nigerian Investors](https://punchng.com/opay-raises-304m-in-nyse-debut-targets-nigerian-investors/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F10%2F31003316%2FOpay_1793403196.webp&w=800&output=jpg" alt="OPay digital payment infrastructure expansion following $304m NYSE debut" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/opay-raises-304m-in-nyse-debut-targets-nigerian-investors/)  
+  * As covered in Punch Nigeria's capital markets report (photo above), Nigerian digital payment infrastructure is attracting global institutional capital because transparent transaction ledgers scale—reminding merchants to demand auditable 1-to-1 settlement records from every sales channel.
 
-* **2. [Return Fraud Surges Across Urban Retail Corridors Without Barcode Verification](https://punchng.com/fccpc-directs-online-marketplaces-disclose-merchant-identities/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/20213317/Ilorin-tech-hub.jpg&w=800&output=jpg" alt="Digital retail logistics hubs and verification scanning systems" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fccpc-directs-online-marketplaces-disclose-merchant-identities/)  
-  * As highlighted in technology infrastructure reviews (photo above, Source: Punch Nigeria), fraudulent return claims where customers return empty boxes or fake serial numbers have risen by 38% on platforms lacking physical barcode verification.
+* **2. [Paga Processes $1.5bn Monthly, Unfazed by Fintech Competition — CEO](https://punchng.com/paga-processes-1-5bn-monthly-unfazed-by-fintech-competition-ceo/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F10%2F30094914%2F02F7ADF2-91C4-416E-B3D5-97B0C8253ADA_1793350154.webp&w=800&output=jpg" alt="Paga executive leadership discussing $1.5bn monthly digital transaction volume" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/paga-processes-1-5bn-monthly-unfazed-by-fintech-competition-ceo/)  
+  * As illustrated in Punch Nigeria's executive interview (photo above), high-volume payment rails win merchant loyalty through reliable, fast settlement—proving independent sellers no longer need to tolerate 14-day aggregator payout holds.
 
-* **3. [Enterprise Retailers Mandate Programmatic Split-Ledger APIs for Settlement](https://businessday.ng/technology/article/dtc-ecommerce-brands-customer-lifetime-value/)**  
-  * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/20213629/Lag-tourism-adviser.jpg&w=800&output=jpg" alt="Enterprise financial advisory and commercial ledger governance" referrerpolicy="no-referrer" width="100%" />  
-  * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/technology/article/dtc-ecommerce-brands-customer-lifetime-value/)  
-  * As captured in executive briefings (featured photo above, Source: BusinessDay / Punch Nigeria), over 62% of mid-to-large digital retailers now mandate programmatic API ledger synchronization to eliminate manual month-end CSV reconciliation errors.
-
----
-
-### Ready to Plug Payout Leaks and Reclaim Your Net Margin?
-
-Stop letting opaque platform deductions and phantom return clawbacks devour your operating profit. Gain 100% financial transparency and get paid in 24 hours.
-
-👉 **[Deploy the Ofia Sovereign Financial Ledger Today](https://www.ofia.ng/products)**
-Or reply directly to this email to schedule an executive financial audit with our trade settlement analysts.
-
----
+* **3. [Fintech Company Exits Agent Banking but Stays in Nigeria](https://punchng.com/fintech-company-exits-agent-banking-but-stays-in-nigeria/)**  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F10%2F16142522%2F92e21f86-a6bf-4196-aff1-34449c1dfb17_1792157122.webp&w=800&output=jpg" alt="Nigerian fintech restructuring operations amid rising cost pressures" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fintech-company-exits-agent-banking-but-stays-in-nigeria/)  
+  * As highlighted in Punch Nigeria's operational report (photo above), rising costs and currency pressure are forcing intermediaries to shut down low-margin lines—warning marketplace merchants not to leave their working capital exposed to third-party platform policy shifts.
 
 ### Industry News Spotlight: Sector Intelligence Worthy of Note
-* **Headline**: [Loma Bank expands digital finance access for SMEs](https://punchng.com/loma-bank-expands-digital-finance-access-for-smes/)
-* **Image**: <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/05/26061214/Loma.webp&w=800&output=jpg" alt="Loma Bank digital banking leadership" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
-* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/loma-bank-expands-digital-finance-access-for-smes/)
-* **Summary & Why It Matters**: As highlighted in Loma Bank's SME digital financing initiative (featured photo above, Source: Punch Nigeria), automated banking integrations provide transparent, real-time credit and settlement facilities for fast-growing merchants. Upgrading to unified digital workflows eliminates discrepancies and guarantees continuous compliance.
+* **Headline**: [NGX Targets Broader Ownership as OPay Considers Local IPO](https://punchng.com/ngx-targets-broader-ownership-as-opay-considers-local-ipo/)
+* <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2FNGXX_1784765528.webp&w=800&output=jpg" alt="Nigerian Exchange leadership advancing local equity ownership and institutional transparency" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+* **Caption**: Photo: Nigerian Exchange (NGX) leadership promoting broader market ownership and transparent financial reporting in Nigeria. Source: Punch Nigeria.
+* **Source**: Punch Nigeria · [Read Full Report →](https://punchng.com/ngx-targets-broader-ownership-as-opay-considers-local-ipo/)
+* **Summary & Why It Matters**: As captured in Punch Nigeria's capital market coverage (photo above), Nigeria's exchange leadership is pushing for broader ownership and auditable financial transparency across fast-growing digital enterprises. For marketplace vendors and niche operators, migrating from opaque 5,000-row CSV statements onto Ofia Niche Marketplace & Escrow ensures every ₦1,850,000 order reconciles 1-to-1 with zero hidden adjustments and 24-hour bank payouts.
 
 ---
 
 ### Primary Call to Action
-* **Button Text**: **Read the Complete 10-Tactic Guide →**
-* **Destination**: [`https://www.ofia.ng/blog/marketplace-payout-trap-hidden-deductions`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-09/blog-post.md)
+* **Button Text**: **Read the Complete 10-Fix Reconciliation Guide →**
+* **Destination**: [`https://www.ofia.ng/blog/payout-trap-marketplace-reconciliation-10-fixes`](https://www.ofia.ng/blog/payout-trap-marketplace-reconciliation-10-fixes)
 
 ---
 
 ### Enterprise Spotlight & Founding Offer
-**Ofia Unified Operating Infrastructure**  
-Built by **Ofia** to give forward-thinking operators automated transaction tracking, instant reconciliation, and institutional-grade operational controls.
+**Ofia Niche Marketplace & Escrow**  
+Built by **Ofia** to give independent merchants 0% platform commission, 1-to-1 cryptographic escrow reconciliation, barcode-gated returns, and 24-hour direct bank settlement.
 
-👉 **[Claim Founding Plan (₦5,000/mo) at Ofia.ng →](https://www.ofia.ng/pricing)**
+👉 **[Deploy Ofia Niche Marketplace & Escrow →](https://www.ofia.ng/products)**
 
 — **Ifeanyi Felix**  
 Head of Commerce Editorial, Ofia.ng
@@ -192,7 +183,7 @@ Head of Commerce Editorial, Ofia.ng
 ---
 
 ### Footer & Compliance
-Ofia Enterprise Growth · Unified Commerce Operating Infrastructure  
+Ofia Enterprise Growth Limited · Unified Commerce Operating Infrastructure  
 Victoria Island, Lagos, Nigeria.
 
 Sent to {{name}} ({{email}}) at {{company}}.  

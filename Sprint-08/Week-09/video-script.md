@@ -3,160 +3,117 @@
 * **Sprint & Week**: Sprint 08 (Gov & Corp Matrix) · Week 09 (Cost of Inaction / Financial Leaks)
 * **Topic**: The ₦2.4B Public Treasury Drain: Eliminating Manual Nominal Rolls, Unaccredited Schools, and Pension File Fraud
 * **Format**: Dual-Track Talking Head (TH) cut with Drama Scenes (DRAMA)
-* **Target Runtime**: ~4:15 (~630 spoken words at 140 WPM)
-* **Cast**: Host (@Ifeanyi Felix), Dr. Farouk (Permanent Secretary, Ministry of Education), Hajia Amina (Director of Internal Audit), Mallam Sanusi (State Payroll Officer)
+* **Target Runtime**: ~4:20 (~622 spoken words at 140 WPM)
+* **Cast**: Host (@Ifeanyi Felix), Dr. Farouk (Permanent Secretary, Ministry of Education), Hajia Amina (Director of Internal Audit), Mallam Sanusi (Senior Payroll Officer)
 * **Brand in the Skit**: Central State Ministry of Education & Office of the State Auditor-General
-* **Product Pitched**: **ResultsPro Forensic Treasury Audit Engine & Sovereign Identity Ledger** (`https://www.resultspro.ng/solutions`, `https://www.resultspro.ng/onboard`, `https://www.resultspro.ng/schoolhub`)
+* **Product Pitched**: **ResultsPro Institutional Compliance Matrix & Ledger** (`/erp/md`, `/erp/accountant/statutory-remittances`, `/admin/audit-logs`, `https://www.resultspro.ng/solutions`)
 
 ---
 
 ## Technical & Casting Notes
-* **Visual Style**: High-stakes financial investigative thriller inside a state government audit chamber. Harsh shadows, dramatic desk lamps illuminating forensic binders tagged with red evidence labels, contrasted with high-tech algorithmic anomaly visualization screens exposing fraudulent payroll vectors in crimson wireframes.
+* **Visual Style**: High-stakes financial investigative realism inside a state government audit chamber. Harsh desk lamps illuminating manila nominal roll binders tagged with red evidence labels, contrasted with clean ResultsPro biometric deduplication telemetry on executive displays.
 * **Casting**:
-  * **Host (@Ifeanyi Felix)**: Visionary public sector financial systems specialist. Impeccable charcoal grey suit, penetrating gaze, delivering cold, forensic calculations directly to public finance executives.
-  * **Dr. Farouk**: Permanent Secretary. Solemn, determined to protect the state purse from entrenched cartels, wearing a rich navy agbada.
-  * **Hajia Amina**: Director of Internal Audit. Relentless, analytical, holding forensic printouts and bank verification spreadsheets.
-  * **Mallam Sanusi**: Senior Payroll Officer. Shaken by the magnitude of manual ledger vulnerabilities, holding an old cardboard nominal roll binder.
-* **Sound Design**: Heavy thud of archive binders, mechanical calculator keystrokes, subtle tension drone, transitioning into an urgent digital alert chime when duplicate biometric hashes are identified.
+  * **Host (@Ifeanyi Felix)**: Head of Public Sector Strategy at ResultsPro.ng. Charcoal grey suit, royal blue tie, calm and authoritative delivery.
+  * **Dr. Farouk**: Permanent Secretary. Solemn, decisive, wearing a navy agbada.
+  * **Hajia Amina**: Director of Internal Audit. Analytical, holding forensic bank schedules and pension archives.
+  * **Mallam Sanusi**: Senior Payroll Officer. Shaken by manual ledger vulnerabilities, holding a worn cardboard nominal roll binder.
+* **Sound Design**: Heavy thud of archive binders, subtle tension pulse during The Crash, tape rewind whoosh into Scene 3, and a crisp digital chime when biometric hashes lock.
 
 ---
 
 ## Dual-Track Master Production Script
 
-### [0:00 – 0:27] Cold Open: The Ghost in the Public Purse (TH)
-**[VISUAL]**: IFEANYI stands inside an underground ministry archive vault filled with thousands of disintegrating paper folders. He pulls a single manila file from a shelf and opens it to reveal a blank passport photo box.
+### [0:00 – 0:28] Cold Open: The Ghost in the Public Purse (TH)
+**[VISUAL]**: IFEANYI stands inside a ministry archive vault lined with disintegrating paper folders. He opens a manila file to reveal a blank passport photo box.
 
 **IFEANYI (Host)**:
-"Every single month, public treasuries across Africa disburse billions of Naira to individuals who do not exist.
-Retired principals who passed away seven years ago whose pensions are still being collected.
-'Ghost teachers' who were never hired, yet appear on three different local government nominal rolls.
-And hundreds of unaccredited private schools collecting tuition from parents while operating in total regulatory blackout, evading state education levies.
-Central State was losing two point four billion Naira every year to this silent paper bleed.
-Today, we break down the forensic mechanics of that loss—and how ResultsPro permanently plugged the drain."
+"Every single month, public treasuries across Nigeria disburse billions of naira to individuals who do not exist. Retired principals who passed away seven years ago still collect monthly pensions. Ghost teachers who never stepped into a classroom appear on three different local government nominal rolls. Meanwhile, hundreds of unaccredited private schools collect tuition while evading statutory state levies. Central State was losing two point four billion naira every year to this silent paper bleed. Today, we show how ResultsPro permanently plugged the drain."
 
 ---
 
-### [0:28 – 1:17] Skit Scene 1: The Midnight Nominal Roll (DRAMA)
-**[SCENE START: STATE MINISTRY INTERNAL AUDIT WAR-ROOM - 11:30 PM]**
-HAJIA AMINA is surrounded by high-speed scanners. DR. FAROUK enters, loosening his collar, looking exhausted. MALLAM SANUSI is staring in disbelief at an audit reconciliation spreadsheet.
+### [0:28 – 1:10] Scene 1: The High (DRAMA)
+**[VISUAL]**: Central State Ministry of Education boardroom. Monday, 9:00 AM. DR. FAROUK reviews the annual education budget allocation with HAJIA AMINA and MALLAM SANUSI.
 
 **DR. FAROUK**:
-"Amina, the Governor called me into a closed-door meeting with the State Security Council. He said our annual education wage bill has grown by ₦800 Million, yet parent associations in five LGAs are protesting that their schools have no teachers. How is that mathematically possible?"
+"Amina, the State Executive Council just approved our largest basic education budget in ten years. With over fifty thousand civil service records and fourteen thousand pensioners under our supervision, every rural school should have qualified teachers and textbooks this term."
 
 **HAJIA AMINA**:
-"Because our payroll isn't reflecting actual teachers, Dr. Farouk. It is reflecting a manual paper nominal roll that has been tampered with for a decade. Look at this."
-(She thrusts a spreadsheet toward him)
-"Mallam Sanusi and I ran a forensic cross-reference between the Ministry's paper service books and the State Pension Board archive. We found 412 deceased teachers whose pension files were quietly cloned into active classroom nominal rolls in rural zones!"
+"The allocation is historic, Permanent Secretary. If every naira reaches verified classroom staff and registered schools, our learning outcomes across all twenty local governments will transform."
+
+**DR. FAROUK**:
+"Good. Now bring me the verified payroll reconciliation before the Governor's noon security briefing."
+
+---
+
+### [1:10 – 2:15] Scene 2: The Crash (DRAMA)
+**[VISUAL]**: Clock jumps to 11:45 AM. HAJIA AMINA's desk is covered in archive binders. MALLAM SANUSI stares in shock at a bank schedule printout.
+
+**DR. FAROUK**:
+"Amina, the Governor just called. Our annual wage bill jumped by eight hundred million naira, yet parent associations in five local governments are protesting empty classrooms. How is that possible?"
+
+**HAJIA AMINA**:
+"Because our payroll reflects tampered paper nominal rolls, sir. Mallam Sanusi and I cross-referenced the Ministry's service books with the State Pension Board archive. We found four hundred and twelve deceased teachers whose pension files were cloned into active rural classroom payrolls!"
 
 **MALLAM SANUSI**:
-(Voice trembling)
-"And sir... look at the banking schedules. The salaries for all 412 cloned teachers are routed into just eighteen commercial bank accounts in the state capital. Over ₦38 Million a month... diverted by a single syndicate inside the registry!"
+"And sir, all four hundred and twelve cloned salaries route into just eighteen commercial bank accounts in the state capital. Over thirty-eight million naira every month is diverted by one registry syndicate!"
 
 **DR. FAROUK**:
-(Horrified, gripping the desk)
-"They are cashing salaries on behalf of ghosts while children sit in empty classrooms without books or teachers. How long has this been going on?!"
+"They are cashing salaries for ghosts while children sit without teachers! How long has this continued?"
 
 **HAJIA AMINA**:
-"Since the nominal rolls were kept on physical paper, sir. As long as records depend on cardboard folders and ink signatures, the cartel will always find a way."
+"As long as nominal rolls live on cardboard folders and ink signatures, cartels will always clone them."
 
-**[SCENE END]**
+**[VISUAL: SPLIT-SCREEN CONTRAST]**:
+* *LEFT (Manual Paper Nominal Rolls)*: Clerks flipping through 60-day rural inspection dossiers, duplicate names across local government sheets, and ₦2.4 billion leaking annually.
+* *RIGHT (ResultsPro Institutional Compliance Matrix)*: Dr. Farouk opens `/erp/md` and `/erp/accountant/statutory-remittances`. Live NIN, BVN, and 10-print biometric deduplication freezes 412 ghost profiles in 0.4 seconds.
+
+**[SFX]**: Heavy static drop on the left; crisp verification tone on the right.
 
 ---
 
-### [1:18 – 2:05] Host Deep Dive: The Three Vectors of Treasury Bleed (TH)
-**[VISUAL]**: Cut back to IFEANYI. Behind him, three massive red financial counters ignite: *1. Cloned Pension Files (₦980M)*, *2. Multi-LGA Nominal Duplication (₦860M)*, *3. Unaccredited School Levy Evasion (₦560M)*.
+### [2:15 – 3:00] TH Segment: The Three Vectors of Treasury Bleed (TH)
+**[VISUAL]**: IFEANYI walks beside a governance display showing three red counters: *Cloned Pension Files (₦980M)*, *Multi-LGA Duplication (₦860M)*, *Unaccredited School Levy Evasion (₦560M)*.
 
 **IFEANYI (Host)**:
-"What Dr. Farouk uncovered in Central State is not an isolated crime.
-It is the mathematical certainty of manual public finance administration.
-There are three structural vectors of treasury leakage:
-First: **Pension File Cloning**. When an employee retires or passes away, manual paper files are retained by rogue clerks who continue generating salary mandates.
-Second: **Multi-LGA Duplication**. In a paper-based system without sovereign biometric anchoring, a single individual can easily appear on three different local government payrolls under slight name variations.
-And third: **The Unaccredited School Shadow Sector**. Thousands of commercial schools operate without state accreditation, paying zero regulatory levies while diverting public school students into substandard facilities.
-Together, these three vectors cost Central State ₦2.4 Billion every fiscal year.
-Here is how the **ResultsPro Forensic Treasury Audit Engine** eliminated all three in ninety days."
+"What Dr. Farouk uncovered is not an isolated crime. It is the mathematical certainty of paper public administration. Treasury leakage strikes through three structural vectors. First, pension file cloning, where deceased or retired staff records remain active in rural classroom payrolls and route millions into private bank accounts. Second, multi-LGA duplication, where one person collects three salaries across neighboring local governments under slight name variations. Third, unaccredited shadow schools operating outside state registries while evading statutory accreditation levies. Together, these three leaks drain two point four billion naira every fiscal year. Ministries of Education do not lack funding; they lack real-time biometric audit infrastructure."
 
 ---
 
-### [2:06 – 2:56] Skit Scene 2: The Cryptographic Purge (DRAMA)
-**[SCENE START: AUDIT CHAMBER - NINETY DAYS LATER]**
-DR. FAROUK and HAJIA AMINA stand before an illuminated ResultsPro Sovereign Audit Console. 
-MALLAM SANUSI is smiling, operating a digital cryptographic scanner.
+### [3:00 – 3:45] Scene 3: The Rewind (DRAMA)
+**[SFX]**: Tape rewind whoosh. Clock resets to Monday, 9:05 AM.
 
-**[SCREEN RECORDING INSERT]**
-The ResultsPro Forensic Engine completes a state-wide biometric deduplication scan:
-`🔍 Ingesting 50,420 Civil Service Records + 14,200 Pension Files`  
-`🔒 Multi-Vector Cryptographic Matching: NIN + BVN + 10-Print Minutiae Vectors`  
-`🚨 412 Deceased Cloned Profiles: IDENTIFIED & FROZEN (0.4s)`  
-`🚨 286 Multi-LGA Duplicate Identities: DECOUPLED & BLOCKED`  
-`🏫 640 Unaccredited Private Schools: GEOTAGGED & BROUGHT ON-LEDGER`  
-`💰 Monthly Treasury Savings: ₦202,400,000 (₦2.428B Annualized) LOCKED`.
+**[VISUAL]**: Audit chamber. HAJIA AMINA opens `/erp/md` and `/admin/audit-logs` on the wall display.
 
 **HAJIA AMINA**:
-"Dr. Farouk, the deduplication engine just executed across every civil servant and pensioner in Central State. All 412 ghost identities have been permanently purged from the banking disbursement gateway. The syndicate is completely dismantled."
+"Dr. Farouk, the ResultsPro biometric deduplication engine just scanned fifty thousand four hundred and twenty civil service records and fourteen thousand two hundred pension files against NIN, BVN, and ten-print minutiae. Four hundred and twelve deceased cloned profiles were frozen in zero point four seconds, and two hundred and eighty-six multi-LGA duplicates were blocked."
 
 **MALLAM SANUSI**:
-"And the commercial banks have already confirmed receipt of the frozen accounts dossier for the Economic and Financial Crimes Commission."
-
-**DR. FAROUK**:
-"And what about the unaccredited schools?"
+"And our `/erp/accountant/statutory-remittances` gateway already exported the frozen bank schedule dossier for recovery."
 
 **HAJIA AMINA**:
-"Our zonal inspectors used the ResultsPro mobile registry to geofence and register 640 previously shadow institutions. That added ₦560 Million in legitimate statutory accreditation levies directly into our state education trust fund."
+"Plus, zonal inspectors geotagged six hundred and forty unaccredited private schools onto the state ledger, adding five hundred and sixty million naira in statutory levies."
 
 **DR. FAROUK**:
-(Taking a deep breath of relief)
-"Two point four billion Naira... returned to the classrooms where it belongs."
-
-**[SCENE END]**
+"Two hundred and two point four million naira saved every month—two point four two eight billion annualized returned to our classrooms."
 
 ---
 
-### [2:57 – 3:34] Host Analysis: The Moral Imperative of Forensic Gating (TH)
-**[VISUAL]**: Cut back to IFEANYI. He steps forward into dramatic spotlight.
+### [3:45 – 4:20] TH Close: The Infrastructure Mandate (TH)
+**[VISUAL]**: IFEANYI stands beside the ResultsPro Institutional Compliance Matrix interface with on-screen feature bullets:
+* `• State-Wide Biometric & NIN/BVN Deduplication (/erp/md)`
+* `• Automated Statutory Remittance & Payroll Gating (/erp/accountant/statutory-remittances)`
+* `• Immutable Forensic Inspection Trail (/admin/audit-logs)`
+* `• resultspro.ng/solutions`
 
 **IFEANYI (Host)**:
-"Public sector payroll fraud is not just a financial crime.
-It is an assault on public welfare.
-Every ghost teacher collecting ₦80,000 a month represents twenty children sitting without a mathematics instructor.
-Every fraudulent pension voucher represents an abandoned school laboratory.
-When state ministries replace fragile paper files with ResultsPro's immutable biometric ledger:
-Treasury leaks collapse to absolute zero.
-Ghost cartels are permanently eradicated.
-And public funds are restored to the children, teachers, and pensioners who actually earned them."
+"Public payroll fraud steals directly from children waiting in understaffed classrooms. Every ghost teacher collecting eighty thousand naira a month represents twenty pupils sitting without a mathematics instructor. Deploy the **ResultsPro Institutional Compliance Matrix and Ledger** to unify state-wide teacher biometric audits, statutory remittance gating, and geotagged school accreditation registries on one immutable ledger. Stop funding ghosts, protect genuine educators, and reclaim billions for real classrooms in ninety days. Visit **resultspro.ng/solutions** to schedule an executive forensic demonstration today and safeguard your state purse."
+
+**[GRAPHIC: ResultsPro Logo · "The ₦2.4B Public Treasury Drain" · www.resultspro.ng/solutions · ResultsPro Educational Support]**
 
 ---
 
-### [3:35 – 4:15] Outro & Strategic Call to Action (TH)
-**[VISUAL]**: The ResultsPro forensic audit engine interface displays on screen, showing booking and consultation credentials.
-
-**IFEANYI (Host)**:
-"If you are a State Accountant-General, Auditor-General, Commissioner of Finance, or Permanent Secretary ready to reclaim lost billions from manual payrolls:
-Visit **resultspro.ng/solutions** to schedule an executive forensic demonstration.
-Or explore **resultspro.ng/onboard** to initiate an institutional nominal roll vulnerability audit.
-Stop funding ghosts.
-Secure your public treasury with ResultsPro.
-I’m Ifeanyi Felix. Let's safeguard the state purse."
-
-**[FADE OUT]**
-
----
-
-## 60-Second Social Cutdown (Short / Reel / TikTok)
-
-**[0:00 – 0:08] HOOK**:
-*Visual*: Hajia Amina slapping a massive red audit folder onto Dr. Farouk’s desk.
-*Hajia Amina*: "We found 412 deceased teachers whose pension files were cloned to cash active monthly salaries!"
-*Dr. Farouk*: "Over ₦38 Million a month diverted into eighteen bank accounts?!"
-
-**[0:08 – 0:24] THE PAIN**:
-*Visual*: Rapid cuts of blank employee identity cards, crumbling archives, and empty rural classrooms.
-*Ifeanyi Felix (VO)*: "Manual paper nominal rolls bleed public treasuries dry. Between ghost workers, duplicate files, and unaccredited schools, states lose billions every year."
-
-**[0:24 – 0:44] THE SOLUTION**:
-*Visual*: ResultsPro Forensic Audit Engine running in real time. Red alerts flash, then lock into green verified accounts: 412 ghosts purged, ₦2.4B saved.
-*Ifeanyi Felix*: "With ResultsPro, state treasuries run automated cryptographic deduplication across biometric, NIN, and BVN vectors in under two seconds."
-
-**[0:44 – 1:00] CTA**:
-*Dr. Farouk*: "Two point four billion Naira returned to our classrooms."
-*Ifeanyi Felix*: "Protect your public treasury today. Visit **resultspro.ng/solutions**."
+## 60-Second Short-Form Cutdown (TikTok / Instagram Reels / YouTube Shorts)
+* **0:00 – 0:10 (Hook)**: "Central State lost ₦2.4 billion in one year to ghost teachers and cloned pension files—here is how the audit caught them."
+* **0:10 – 0:25 (The Skit)**: Hajia Amina slams the audit dossier on Dr. Farouk's desk: 412 deceased teachers cloned into rural payrolls, routing ₦38M a month into 18 bank accounts—until the rewind opens `/erp/md`.
+* **0:25 – 0:45 (The Economics)**: Host: "Paper nominal rolls hide cloned pensions, 286 multi-LGA duplicates, and 640 unaccredited schools. ResultsPro cross-checks NIN, BVN, and 10-print biometrics in 0.4 seconds."
+* **0:45 – 1:00 (Product CTA)**: "₦2.428 billion annualized returned to classrooms. Protect your state treasury at resultspro.ng/solutions."
