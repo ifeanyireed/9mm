@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 11 Week 03
+# 📱 Social Media & Carousel Pack: MLA 2022 Cash Limits & Smurfing Defense Guide
 
 * **Sprint & Week:** Sprint 11 (High-Scrutiny Sector Clearances) · Week 03 (The Tangible Pains)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

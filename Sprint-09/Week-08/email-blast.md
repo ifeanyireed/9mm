@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08: 5 Boardroom CAMA 2020 Compliance Questions
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 08 (The Executive Questions / Boardroom Corporate Standing Scorecard)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

@@ -1,4 +1,4 @@
-# 🎬 Video Script: "The 5 Tender Questions"
+# 🎬 Video Script: The 5 Tender Questions That Decide Billion-Naira Pre-Qualification
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 08 (The Executive Questions / Federal Bid Preliminary Evaluation Scorecard)
 * **Topic**: The 5 Tender Questions every Managing Director must verify before sealing a federal bid: Statutory Quad validity (FIRS TCC, PenCom, ITF, NSITF), BPP IRR classification, and PRA 2014 gross payroll audits

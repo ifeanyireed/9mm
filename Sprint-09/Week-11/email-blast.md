@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11: The 48-Hour CAC Restoration Walkthrough
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 11 (BOFU / 48-Hour Corporate Restoration Walkthrough)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

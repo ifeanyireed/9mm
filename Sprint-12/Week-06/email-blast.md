@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #06
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #06: The ₦48M FinTech Staging Remediation Case Study
 
 * **Sprint & Week**: Sprint 12 (Enterprise Governance & Data Privacy) · Week 06 (Transformation / Case Study)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

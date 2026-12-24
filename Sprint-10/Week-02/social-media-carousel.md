@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 10 Week 02
+# 📱 Social Media & Carousel Pack: The 4-Certificate Perpetual Tender Architecture
 
 * **Sprint & Week:** Sprint 10 (Statutory Quad & Tender Readiness) · Week 02 (The Core Vision)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

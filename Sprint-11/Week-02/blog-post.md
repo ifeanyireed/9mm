@@ -1,4 +1,4 @@
-# Why High-Value Customer Payments Freeze Real Estate and DNFBP Bank Accounts: 10 Ways to Build an Institutional SCUML and AML Office
+# Building an Institutional SCUML & AML Compliance Desk: 10 Controls for High-Value DNFBP Transactions
 
 Your real estate development firm or luxury auto showroom just closed a landmark ₦45 million deal, so why did your commercial bank suddenly freeze your operating account on Post-No-Debit the very next morning? Discover how top Nigerian DNFBPs move beyond a wall-framed SCUML certificate to build an automated AML/CFT office covering PEP screening, 7-day NFIU reporting, and bank KYC clearance.
 

@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #04
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #01: Nigeria's March 15 NDPA 2023 Audit Cliff
 
 * **Sprint & Week**: Sprint 12 (Enterprise Governance & Data Privacy) · Week 01 (The Core Problem)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)
@@ -112,7 +112,7 @@ ComplianceHub Regulatory Technologies Limited · [compliancehub.ng](https://www.
 ```text
 ========================================================================================
 THE COMPLIANCEHUB REGULATORY BRIEF | ENTERPRISE DATA PRIVACY & STATUTORY AUDITING
-EDITION #04 | 30 NOVEMBER 2026 | CIRCULATION: 18,500+ DIRECTORS & GENERAL COUNSEL
+EDITION #01 | 30 NOVEMBER 2026 | CIRCULATION: 18,500+ DIRECTORS & GENERAL COUNSEL
 ========================================================================================
 ```
 

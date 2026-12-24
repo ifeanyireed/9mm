@@ -1,4 +1,4 @@
-# Why Nigerian Boards Struggle to Protect CAC Standing: 10 Ways to Answer the 5 Boardroom Questions
+# The 5 CAMA 2020 Questions Every Nigerian Board Must Answer Before Its Next Bank KYC Sweep
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 08 (The Executive Questions / Boardroom Corporate Standing Scorecard)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

@@ -1,4 +1,4 @@
-# 📱 Multi-Channel Social Distribution Pack: Week 05
+# 📱 Social Media & Carousel Pack: 3 Transaction Flags That Trigger DNFBP AML Audits
 
 * **Sprint**: 11 — High-Scrutiny Sector Clearances (AML / SCUML)
 * **Week**: 05 — The Warning Signs

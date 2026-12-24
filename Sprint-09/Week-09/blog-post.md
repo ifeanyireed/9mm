@@ -1,4 +1,4 @@
-# Why Nigerian Companies Struggle to Lift CAC "INACTIVE" Status: 10 Ways to Clear Annual Return Arrears
+# Clearing Multi-Year CAC Annual Return Arrears: A Step-by-Step Regularization Playbook
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 09 (The Beginner's Guide / Corporate Regularization Roadmap)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

@@ -1,4 +1,4 @@
-# Video Production Script: Sprint 12 Week 02
+# 🎬 Video Script: The March 15 Audit Shock: Replacing Static Privacy Policies with a Living RoPA
 
 * **Title:** The March 15 Audit Shock: Why Static Website Privacy Policies Fail and How Nigerian CTOs Build a Living RoPA
 * **Sprint & Week:** Sprint 12 (Enterprise Governance & Data Privacy) · Week 02 (The Core Vision)

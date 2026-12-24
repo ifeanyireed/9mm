@@ -1,4 +1,4 @@
-# 📱 Multi-Channel Social Distribution Pack: Week 05
+# 📱 Social Media & Carousel Pack: 3 Red Flags Before CAC Strike-Off
 
 * **Sprint**: 09 — CAC Corporate Governance (CAMA 2020)
 * **Week**: 05 — Risk, Vulnerability & Churn Diagnostic

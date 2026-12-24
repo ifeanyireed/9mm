@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07: Boardroom-to-CAC Registry Synchronization
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 07 (Framework & Tactics / Board-to-Registry Synchronization)
 * **Live Portal**: [`https://www.compliancehub.ng`](https://www.compliancehub.ng) (Production-ready responsive HTML companion)

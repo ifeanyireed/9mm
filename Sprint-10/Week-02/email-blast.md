@@ -1,4 +1,4 @@
-# The ComplianceHub Regulatory Brief: Sprint 10 Week 02
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #02: Synchronizing PenCom, ITF, NSITF & FIRS
 
 ## Part 1: Subject Line Matrix
 
@@ -94,7 +94,7 @@ ComplianceHub Regulatory Technologies Limited
 
 ### Top Utility Bar & Executive Masthead
 
-* **EDITION #92** | October 2026 | 4 Min Read | [www.compliancehub.ng](https://www.compliancehub.ng)
+* **EDITION #02** | October 2026 | 4 Min Read | [www.compliancehub.ng](https://www.compliancehub.ng)
 
 ```html
 <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 24px;">

@@ -1,4 +1,4 @@
-# Why Nigerian Companies Struggle With Stalled CAC Filings: 10 Ways to Clear CRP Approvals in 24 Hours
+# Inside the CAC CRP Portal: 10 Ways to Clear Stalled Post-Incorporation Approvals in 24 Hours
 
 * **Sprint & Week**: Sprint 09 (CAC Corporate Governance) · Week 04 (Authority / Behind the Scenes)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

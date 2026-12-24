@@ -6,7 +6,7 @@
   </div>
 </div>
 
-# Why 400,000 Nigerian Businesses Face Account Freezes: 10 Fixes for the CAC "Inactive" Crisis
+# Why 400,000 Nigerian Companies Risk Bank Freezes: Fixing the CAC "Inactive" Crisis
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 01 (The Core Problem)
 * **Published**: 09 Nov 2026 · **Author**: @Ifeanyi Felix · **Read Time**: 9 min · **Category**: Corporate Governance & Statutory Compliance

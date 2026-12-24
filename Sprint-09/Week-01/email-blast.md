@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #01
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #01: The CAC "Inactive" Account Freeze Crisis
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 01 (The Core Problem)
 * **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-01/email-blast.html) (Production-ready responsive HTML with inline CSS)

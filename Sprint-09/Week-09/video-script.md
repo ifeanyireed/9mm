@@ -1,4 +1,4 @@
-# 🎬 Video Script: "The Corporate Regularization Roadmap"
+# 🎬 Video Script: Clearing Five Years of CAC Arrears Without Stalling Operations
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 09 (The Beginner's Guide / Corporate Regularization Roadmap)
 * **Topic**: Lifting CAC "INACTIVE" Status, Clearing Multi-Year Annual Return Arrears, Section 119 PSC Disclosures, and Restoring Frozen Bank Accounts

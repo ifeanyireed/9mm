@@ -1,4 +1,4 @@
-# Why High-Value Nigerian Businesses Trigger EFCC & SCUML Audits: 10 Ways to Protect Your Bank Accounts
+# 3 Transaction Patterns That Trigger EFCC & SCUML Audits (And 10 Defenses for DNFBP Accounts)
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances / AML) · Week 05 (The Warning Signs)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

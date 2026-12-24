@@ -1,4 +1,4 @@
-# Why 65% of Federal Bids Fail Preliminary Tender Screening: 10 Ways to Pass BPP Statutory Quad Audits
+# 3 Silent Red Flags That Disqualify Federal Bids at Preliminary Screening (And 10 Audit Safeguards)
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 05 (Risk, Vulnerability & Churn Diagnostic)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

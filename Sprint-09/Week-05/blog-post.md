@@ -1,4 +1,4 @@
-# Why 100,000+ Nigerian Companies Slip Into CAC Inactive Status: 10 Ways to Prevent Bank Account Freezes and Strike-Off
+# 3 Warning Signs Your Company Is Headed for CAC Delisting and Strike-Off (And 10 Safeguards)
 
 * **Sprint & Week**: Sprint 09 (CAC Corporate Governance) · Week 05 (Risk, Vulnerability & Churn Diagnostic)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

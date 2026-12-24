@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07: Automated DNFBP-to-Bank AML Pre-Clearance
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances / AML) · Week 07 (Framework & Tactics / The Unified AML-Banking Bridge)
 * **HTML Version**: [`email-blast.html`](https://www.compliancehub.ng/briefings/sprint-11-week-07) (Production-ready responsive HTML with inline CSS)

@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #02
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #01: Harmonizing the Statutory Quad for BPP Tenders
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 01 (The Core Problem)
 * **HTML Version**: [`email-blast.html`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-01/email-blast.html) (Production-ready responsive HTML with inline CSS)
@@ -127,7 +127,7 @@ https://www.compliancehub.ng/pricing
     <strong style="font-size: 18px; color: #064E3B; display: block;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
   </div>
 </div>
-*Edition #02 · Public Procurement, Statutory Quad & Tender Readiness · November 16, 2026 · 4-min Regulatory Read · Published by [ComplianceHub.ng](https://www.compliancehub.ng)*
+*Edition #01 · Public Procurement, Statutory Quad & Tender Readiness · November 16, 2026 · 4-min Regulatory Read · Published by [ComplianceHub.ng](https://www.compliancehub.ng)*
 
 ---
 

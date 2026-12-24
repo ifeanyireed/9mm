@@ -1,4 +1,4 @@
-# 🎬 Video Script: "7-Day NDPC Audit Walkthrough"
+# 🎬 Video Script: Inside a 7-Day NDPC Audit Turnaround for a Lagos FinTech
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy — NDPA 2023 & NDPC Audits) · Week 11 (BOFU / 7-Day NDPC Audit Walkthrough)
 * **Topic**: Automated Generation of an Audit-Ready NDPA 2023 Compliance Dossier & 7-Day DPCO Certification

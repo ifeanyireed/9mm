@@ -1,4 +1,4 @@
-# Why Nigerian Contractors Lose Federal Tenders at Stage 1: 10 Ways to Synchronize Your Statutory Quad and Win Multi-Billion Naira Contracts
+# How an Abuja EPC Firm Protected a ₦2.4 Billion Federal Tender: 10 Statutory Quad Alignment Moves
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 06 (Transformation Case Study)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

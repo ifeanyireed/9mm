@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08: 5 Critical BPP Tender Readiness Questions
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 08 (The Executive Questions)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

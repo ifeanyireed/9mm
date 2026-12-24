@@ -1,4 +1,4 @@
-# Video Production Script: Sprint 09 Week 03
+# 🎬 Video Script: The Boardroom Deadlock: Unrecorded CAMA 2020 Changes That Freeze Corporate Accounts
 
 * **Title:** The Boardroom Deadlock: How Unrecorded Director Changes and Share Allotments Freeze Corporate Bank Accounts Under CAMA 2020
 * **Sprint & Week:** Sprint 09 (CAC Governance) · Week 03 (The Tangible Pains)

@@ -1,4 +1,4 @@
-# 📱 Multi-Channel Social Distribution Pack: Week 05
+# 📱 Social Media & Carousel Pack: 3 Early Signs Your Federal Bid Will Fail Stage 1
 
 * **Sprint**: 10 — Statutory Quad & Tender Readiness
 * **Week**: 05 — Risk, Vulnerability & Churn Diagnostic

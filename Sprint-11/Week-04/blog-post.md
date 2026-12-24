@@ -1,4 +1,4 @@
-# Why High-Value Nigerian Businesses Face Sudden Bank Freezes: 10 Ways to Automate NFIU goAML and SCUML Compliance
+# Inside NFIU goAML & SCUML Reporting: 10 Ways High-Value Nigerian Businesses Prevent Banking Freezes
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances / AML) · Week 04 (Authority / Behind the Scenes)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

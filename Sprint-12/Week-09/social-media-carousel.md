@@ -1,4 +1,4 @@
-# 📱 Social Media & Carousel Pack: Building Privacy-First Tech
+# 📱 Social Media & Carousel Pack: Building Privacy-First Tech Under NDPA 2023
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 09 (The Beginner's Guide / Tech Startup Privacy Guide)
 * **Theme**: Building Privacy-First Tech: NDPA 2023 Privacy-by-Design, Data Minimization, Section 28 DPIAs, DSAR APIs & DCMI Registration

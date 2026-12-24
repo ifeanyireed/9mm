@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11: Assembling BPP Bid Packages in 5 Minutes
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Federal Procurement) · Week 11 (BOFU / Product Walkthrough)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

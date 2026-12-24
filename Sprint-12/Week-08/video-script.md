@@ -1,4 +1,4 @@
-# 🎬 Video Script: "The 5 Privacy Questions"
+# 🎬 Video Script: The 5 Privacy Questions Every FinTech CTO Faces in a DPCO Audit
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 08 (The Executive Questions / Enterprise Data Privacy Governance Scorecard)
 * **Topic**: The 5 Privacy Questions: NDPA 2023 DCMI Registration, Shadow Data Pipelines, Unvetted SDKs, Cross-Border Transfers, and 2% Turnover NDPC Penalties

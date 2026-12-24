@@ -1,4 +1,4 @@
-# Why Nigerian Tech Scaleups Trigger ₦10M NDPC Enforcement Actions: 10 Ways to Secure Data Privacy
+# 3 Engineering Habits That Trigger NDPC Enforcement Actions (And 10 Staging Data Safeguards)
 
 * **Sprint & Week**: Sprint 12 (Enterprise Governance & Data Privacy) · Week 05 (The Warning Signs)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

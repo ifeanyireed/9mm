@@ -1,4 +1,4 @@
-# The ComplianceHub Regulatory Brief: Sprint 10 Week 04 (Edition #04)
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #04: Inside the 3-Minute BPP Verification Gate
 
 ## Part 1: Subject Line Matrix
 

@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 12 Week 02
+# 📱 Social Media & Carousel Pack: Living Data Inventory (RoPA) Blueprint for Nigerian CTOs
 
 * **Sprint & Week:** Sprint 12 (Enterprise Governance & Data Privacy) · Week 02 (The Core Vision)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

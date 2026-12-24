@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #07: Live Statutory Sync to the BPP Database
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 07 (Framework & Tactics / Statutory Quad & BPP Synchronization)
 * **HTML Version**: [`email-blast.html`](https://www.compliancehub.ng/briefings/sprint-10-week-07) (Production-ready responsive HTML with inline CSS)

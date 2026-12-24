@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08: 5 Boardroom AML/CFT & PND Questions
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 08 (Authority & Community)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

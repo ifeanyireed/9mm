@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12: STR Filing Triggers & NFIU/SCUML FAQ
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances — DNFBP AML/SCUML/NFIU) · Week 12
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

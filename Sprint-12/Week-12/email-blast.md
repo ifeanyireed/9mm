@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12: DPO Appointment Rules & Year-Round NDPA FAQ
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy — NDPA 2023 & NDPC Audits) · Week 12
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

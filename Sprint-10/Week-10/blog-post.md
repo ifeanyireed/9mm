@@ -1,4 +1,4 @@
-# Why Federal Bids Get Disqualified Before Financial Opening: 10 Ways to Bulletproof Your Technical Bid Envelope
+# Bulletproofing Your Technical Bid Envelope: 10 Ways to Avoid Disqualification Before Financial Opening
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Federal Procurement) · Week 10 (MOFU / Technical Bid Envelope Pitfalls)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

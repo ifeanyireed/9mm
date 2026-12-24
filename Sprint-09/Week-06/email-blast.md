@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #06
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #06: 24-Hour CAC Bank Unfreeze Case Study
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 06 (Transformation / Case Study)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

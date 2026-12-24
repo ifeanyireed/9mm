@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10: Avoiding Share Capital & Allotment Queries
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs. Transfer Pitfalls)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

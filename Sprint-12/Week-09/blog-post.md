@@ -1,4 +1,4 @@
-# Why Nigerian Tech Startups Struggle to Ship Compliant Apps: 10 Ways to Build Privacy-First Tech
+# Privacy-by-Design for Nigerian Startups: 10 Engineering Practices for Shipping NDPA-Compliant Apps
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 09 (The Beginner's Guide / Tech Startup Privacy Guide)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

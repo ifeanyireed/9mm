@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #09
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #09: Multi-Year Annual Return Regularization
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 09 (The Beginner's Guide / Corporate Regularization Roadmap)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

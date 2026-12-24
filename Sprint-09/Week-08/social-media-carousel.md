@@ -1,4 +1,4 @@
-# 📱 Social Media & Carousel Pack: The 5 Boardroom Questions
+# 📱 Social Media & Carousel Pack: Boardroom CAMA 2020 Q&A Carousel
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 08 (The Executive Questions / Boardroom Corporate Standing Scorecard)
 * **Theme**: The 5 Boardroom Questions: CAC Standing, CAMA 2020 Annual Returns, Form CAC 7A/2A/3, Section 119 PSC & Bank KYC Freezes

@@ -1,4 +1,4 @@
-# 📱 Social Media & Carousel Pack: The 5 Tender Questions
+# 📱 Social Media & Carousel Pack: Federal Contractor Tender Readiness Q&A
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 08 (The Executive Questions)
 * **Theme**: The 5 Tender Questions every Managing Director must verify before sealing a federal bid: Statutory Quad validity (FIRS TCC, PenCom, ITF, NSITF), BPP IRR classification, and PRA 2014 gross payroll audits

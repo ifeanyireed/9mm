@@ -1,4 +1,4 @@
-# 📱 Multi-Channel Social Distribution Pack: Week 05
+# 📱 Social Media & Carousel Pack: 3 Staging & Support Ticket Leaks That Fail NDPC Audits
 
 * **Sprint**: 12 — Enterprise Governance & Data Privacy (NDPA 2023)
 * **Week**: 05 — The Warning Signs

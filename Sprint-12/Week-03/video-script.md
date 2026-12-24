@@ -1,4 +1,4 @@
-# Video Production Script: Sprint 12 Week 03
+# 🎬 Video Script: The Phantom Leak: 5 Shadow Data Pipelines Exposing Tech Scaleups to NDPC Fines
 
 * **Title:** The Phantom Leak: 5 Shadow Data Pipelines Exposing Nigerian Tech Scaleups to ₦10M NDPC Penalties
 * **Sprint & Week:** Sprint 12 (Enterprise Governance & Data Privacy) · Week 03 (The Tangible Pains)

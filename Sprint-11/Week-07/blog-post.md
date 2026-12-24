@@ -1,4 +1,4 @@
-# Why High-Value DNFBP Accounts Get Frozen Overnight: 10 Ways to Automate AML, SCUML & goAML Compliance
+# Bridging DNFBP Sales Desks and Bank Financial Crime Teams: 10 Automated Pre-Clearance Workflows
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances / AML) · Week 07 (Framework & Tactics / The Unified AML-Banking Bridge)
 * **Published**: 04 Jan 2027 · **Author**: @Ifeanyi Felix · **Read Time**: 10 min · **Platform**: ComplianceHub.ng (`https://www.compliancehub.ng`)

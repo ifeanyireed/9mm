@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12: 365-Day Statutory Quad Validity & Tender FAQ
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Federal Procurement) · Week 12 (BOFU / 365-Day Statutory Quad Calendar & FAQ Framework)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

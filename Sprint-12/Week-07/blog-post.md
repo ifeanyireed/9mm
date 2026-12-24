@@ -1,4 +1,4 @@
-# Why Nigerian Tech Platforms Fail NDPA 2023 Audits: 10 Ways to Connect CI/CD Pipelines to the NDPC Registry
+# Connecting CI/CD Release Pipelines to the NDPC Audit Registry: 10 Automated Privacy Gates
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 07 (Framework & Tactics / Privacy-Engineering Bridge & NDPC Synchronization)
 * **Published**: 28 Dec 2026 · **Author**: @Ifeanyi Felix · **Read Time**: 10 min · **Platform**: ComplianceHub.ng (`https://www.compliancehub.ng`)

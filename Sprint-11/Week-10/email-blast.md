@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10: Bulletproofing Quarterly DNFBP & SCUML Returns
 
 * **Sprint & Week**: Sprint 11 (Specialist Regulatory Clearances & DNFBP AML) · Week 10 (MOFU / Quarterly DNFBP Returns & On-Site SCUML Audits)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

@@ -1,4 +1,4 @@
-# Why Nigerian Companies Get Frozen by Banks Overnight: 10 Ways to Fix CAC Inactive Status and Protect Your Corporate Standing
+# How a Lagos Industrial Group Lifted an Overnight Bank Freeze in 24 Hours: 10 CAC Recovery Steps
 
 * **Sprint & Week**: Sprint 09 (CAC Corporate Governance) · Week 06 (Transformation Case Study)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

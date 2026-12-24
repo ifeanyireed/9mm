@@ -6,7 +6,7 @@
   </div>
 </div>
 
-# Why Federal Bidding Contractors Struggle to Pass Technical Pre-Qualification: 10 Ways to Harmonize the Statutory Quad
+# Harmonizing Nigeria's Statutory Quad: 10 Controls for Passing Federal BPP Pre-Qualification
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 01 (The Core Problem)
 * **Published**: 16 Nov 2026 · **Author**: @Ifeanyi Felix · **Read Time**: 11 min · **Category**: Public Procurement & Regulatory Compliance

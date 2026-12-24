@@ -1,4 +1,4 @@
-# Why Nigerian Tech Companies Fail NDPA 2023 Audits: 10 Ways to Engineer Zero-Vulnerability Data Privacy
+# Engineering Zero-Vulnerability Data Privacy Under NDPA 2023: 10 Architecture Controls for CTOs
 
 * **Sprint & Week**: Sprint 12 (Enterprise Governance & Data Privacy) · Week 04 (Authority / Behind the Scenes)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

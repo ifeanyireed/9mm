@@ -1,4 +1,4 @@
-# Why 85% of Federal Bids Fail in the First 3 Minutes: 10 Ways to Pass BPP Statutory Quad Screening
+# The 3-Minute BPP Screening Gate: 10 Ways Contractors Survive Automated Statutory Quad Verification
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 04 (Authority / Behind the Scenes)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

@@ -1,4 +1,4 @@
-# Why Federal Contractors Lose Billion-Naira Bids in 60 Seconds: 10 Ways to Answer the 5 Tender Questions
+# The 5 Procurement Compliance Questions Every Federal Bidding CFO Must Answer Before Submission
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 08 (The Executive Questions)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

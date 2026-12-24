@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #09
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #09: The EPC Pre-Qualification Playbook
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Federal Procurement) · Week 09 (The Beginner's Guide / Master Preliminary Document Checklist)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

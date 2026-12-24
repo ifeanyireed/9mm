@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #08: 5 CTO & DPO Questions for DPCO Audits
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 08 (The Executive Questions / Enterprise Data Privacy Governance Scorecard)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

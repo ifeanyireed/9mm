@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #09
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #09: Shipping Privacy-First Apps Under NDPA 2023
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 09 (The Beginner's Guide / Tech Startup Privacy Guide)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

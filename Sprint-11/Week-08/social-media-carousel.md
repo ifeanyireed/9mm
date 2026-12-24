@@ -1,4 +1,4 @@
-# 📱 Social Media & Carousel Pack: The 5 AML Questions
+# 📱 Social Media & Carousel Pack: DNFBP AML & Bank PND Defense Q&A
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 08 (Authority & Community)
 * **Theme**: The 5 AML Questions: DNFBP MLA 2022 Cash Thresholds (₦5M/₦10M), Structuring/Smurfing Traps, SCUML & NFIU goAML CTR/STR Reporting, and Bank PND Freezes

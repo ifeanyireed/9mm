@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 09 Week 03
+# 📱 Social Media & Carousel Pack: Form CAC 7A, 2A & Section 119 PSC Pitfalls
 
 * **Sprint & Week:** Sprint 09 (CAC Governance) · Week 03 (The Tangible Pains)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

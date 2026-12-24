@@ -1,4 +1,4 @@
-# 📱 Social Media & Carousel Pack: 7-Day NDPC Audit Walkthrough
+# 📱 Social Media & Carousel Pack: 7-Day NDPC Audit Readiness Checklist
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy — NDPA 2023 & NDPC Audits) · Week 11 (BOFU / 7-Day NDPC Audit Walkthrough)
 * **Theme**: From Regulatory Inquiry to Certified Compliance — How a Lagos FinTech Achieved Clean DPCO Audit Certification in 7 Days

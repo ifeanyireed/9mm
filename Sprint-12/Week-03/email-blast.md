@@ -1,4 +1,4 @@
-# The ComplianceHub Regulatory Brief: Sprint 12 Week 03
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #03: Closing 5 Shadow Data Pipelines Under NDPA 2023
 
 ## Part 1: Subject Line Matrix
 
@@ -92,7 +92,7 @@ Sent to {{email}} | Unsubscribe: {{unsubscribe_url}}
 
 ### Top Utility Bar & Executive Masthead
 
-* **EDITION #113** | December 2026 | 4 Min Read | [www.compliancehub.ng](https://www.compliancehub.ng)
+* **EDITION #03** | December 2026 | 4 Min Read | [www.compliancehub.ng](https://www.compliancehub.ng)
 * **Logo:** ![ComplianceHub Logo](https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png) (44px)
 * **Masthead:** **THE COMPLIANCEHUB REGULATORY BRIEF** — NDPA 2023, Shadow Data Governance & Tech Scaleup Compliance
 

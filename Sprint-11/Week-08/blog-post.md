@@ -1,4 +1,4 @@
-# Why Nigerian DNFBP Directors Struggle to Prevent Bank PND Freezes: 10 Ways to Answer the 5 AML Questions
+# 5 Critical AML/CFT Questions for Nigerian DNFBP Directors Facing a Bank PND Audit
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 08 (Authority & Community)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

@@ -1,4 +1,4 @@
-# Why Nigerian Fintechs Risk ₦48M NDPC Fines Over Staging Databases: 10 Ways to Automate NDPA 2023 Compliance
+# How a Lagos FinTech Averted a ₦48M NDPC Sanction Over Staging Databases: 10 Remediation Moves
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy / NDPA 2023) · Week 06 (Transformation Case Study)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

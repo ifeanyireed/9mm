@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 11 Week 02
+# 📱 Social Media & Carousel Pack: From Wall-Framed SCUML Certificates to a Live AML Office
 
 * **Sprint & Week:** Sprint 11 (High-Scrutiny Sector Clearances) · Week 02 (The Core Vision)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

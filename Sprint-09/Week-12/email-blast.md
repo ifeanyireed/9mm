@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #12: Director Liability & Autonomous Governance FAQ
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 12 (FAQ / Director Liability & CAMA 2020 Enforcement)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

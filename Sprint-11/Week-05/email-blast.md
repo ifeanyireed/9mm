@@ -1,4 +1,4 @@
-# The ComplianceHub Regulatory Brief: Sprint 11 Week 05 (Edition #05)
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #05: 3 Patterns That Trigger EFCC & SCUML Audits
 
 ## Part 1: Subject Line Matrix
 

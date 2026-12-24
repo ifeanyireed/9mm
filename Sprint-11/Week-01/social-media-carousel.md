@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 11 Week 01
+# 📱 Social Media & Carousel Pack: The SCUML Dragnet & DNFBP Bank Freeze Playbook
 
 * **Sprint & Week:** Sprint 11 (High-Scrutiny Sector Clearances) · Week 01 (The Core Problem)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

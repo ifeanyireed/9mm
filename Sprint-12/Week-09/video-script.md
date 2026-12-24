@@ -1,4 +1,4 @@
-# 🎬 Video Script: "Building Privacy-First Tech"
+# 🎬 Video Script: Shipping Privacy-First FinTech Products Without Slowing Releases
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 09 (The Beginner's Guide / Tech Startup Privacy Guide)
 * **Topic**: Building Privacy-First Tech: NDPA 2023 Privacy-by-Design, Data Minimization, Section 28 DPIAs, DSAR APIs, and DCMI Registration

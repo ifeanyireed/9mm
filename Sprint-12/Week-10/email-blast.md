@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10: Replacing Copy-Pasted US Terms with NDPA Clauses
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 10 (Privacy Policy Pitfalls & Legal Drafting Errors)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

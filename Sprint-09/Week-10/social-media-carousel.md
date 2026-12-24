@@ -1,4 +1,4 @@
-# 📱 Social Media & Carousel Pack: The Share Allotment vs. Transfer Trap
+# 📱 Social Media & Carousel Pack: Share Capital & Allotment Filing Checklist
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs. Transfer Pitfalls)
 * **Theme**: Avoiding Form CAC 2B vs. Form CAC 2A Conflation, FIRS 0.75% Nominal Stamp Duty Overpayments, and the 30-Day Section 119 PSC Penalty Cliff

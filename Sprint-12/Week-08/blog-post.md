@@ -1,4 +1,4 @@
-# Why FinTech CTOs & Founders Struggle to Pass NDPC Audits: 10 Ways to Answer the 5 Privacy Questions
+# The 5 NDPA 2023 Questions Every FinTech CTO & DPO Must Answer Before a DPCO Audit
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy & NDPA 2023) · Week 08 (The Executive Questions / Enterprise Data Privacy Governance Scorecard)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

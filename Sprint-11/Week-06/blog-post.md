@@ -1,4 +1,4 @@
-# Why Nigerian Real Estate Firms & DNFBPs Get Frozen by AML Flags: 10 Ways to Automate SCUML & goAML Reporting
+# How a Lagos Property Group Cleared a ₦300M AML Escrow Freeze: 10 goAML & SCUML Turnaround Steps
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances / AML) · Week 06 (Transformation Case Study)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

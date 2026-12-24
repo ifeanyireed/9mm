@@ -1,4 +1,4 @@
-# Why Nigerian EPC Contractors Struggle to Survive Stage 1 Screening: 10 Ways to Master the Tender Pre-Qualification Blueprint
+# The EPC Tender Pre-Qualification Playbook: 10 Controls for Zero Statutory Disqualifications
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Federal Procurement) · Week 09 (The Beginner's Guide / Master Preliminary Document Checklist)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

@@ -1,4 +1,4 @@
-# Why Corporate Secretarial Teams Miss CAC Deadlines: 10 Ways to Sync Board Decisions with the Registry
+# Syncing Board Resolutions to the CAC Registry: 10 Secretarial Workflows That Eliminate Filing Lag
 
 * **Sprint & Week**: Sprint 09 (CAC Corporate Governance) · Week 07 (Framework & Tactics / Board-to-Registry Synchronization)
 * **Published**: December 21, 2026 · **Author**: @Ifeanyi Felix · **Read Time**: 10 min · **Brand**: [ComplianceHub.ng](https://www.compliancehub.ng) (`ComplianceHub Corporate Governance Suite`)

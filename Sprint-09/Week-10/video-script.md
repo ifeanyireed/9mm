@@ -1,4 +1,4 @@
-# 🎬 Video Script: "The Share Allotment vs. Transfer Trap"
+# 🎬 Video Script: The Share Allotment vs. Transfer Trap That Stalls Capital Raises
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs. Transfer Pitfalls)
 * **Topic**: Avoiding Form CAC 2B vs. Form CAC 2A Conflation, FIRS 0.75% Nominal Stamp Duty Overpayments, and the 30-Day Section 119 PSC Penalty Cliff

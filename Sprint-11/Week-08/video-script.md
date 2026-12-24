@@ -1,4 +1,4 @@
-# 🎬 Video Script: "The 5 AML Questions"
+# 🎬 Video Script: The 5 AML Questions That Protect High-Value Collection Accounts
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances) · Week 08 (Authority & Community)
 * **Topic**: The 5 AML Questions: DNFBP MLA 2022 Cash Thresholds (₦5M/₦10M), Structuring/Smurfing Traps, SCUML & NFIU goAML CTR/STR Reporting, and Bank PND Freezes

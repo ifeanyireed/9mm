@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 09 Week 02
+# 📱 Social Media & Carousel Pack: The Continuous Annual Returns Blueprint
 
 * **Sprint & Week:** Sprint 09 (CAC Governance) · Week 02 (The Core Vision)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

@@ -1,4 +1,4 @@
-# Why Nigerian DNFBPs Struggle to Protect Bank Accounts: 10 Ways to Complete the SCUML Regularization Roadmap
+# The SCUML Regularization Roadmap: 10 Steps to Bring Legacy DNFBP Filings Up to Date
 
 * **Sprint & Week**: Sprint 11 (Specialist Regulatory Clearances & DNFBP AML) · Week 09 (The Beginner's Guide / DNFBP AML Regularization Roadmap)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

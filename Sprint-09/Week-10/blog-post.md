@@ -1,4 +1,4 @@
-# Why Nigerian Companies Trigger CAC Queries When Increasing Share Capital: 10 Ways to Avoid the Allotment vs. Transfer Trap
+# Share Allotment vs. Share Transfer Under CAMA 2020: 10 Ways to Avoid Costly CAC Examiner Queries
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 10 (MOFU / Share Allotment vs. Transfer Pitfalls)
 * **Author**: @Ifeanyi Felix (Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng)

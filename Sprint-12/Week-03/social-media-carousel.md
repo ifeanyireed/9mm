@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 12 Week 03
+# 📱 Social Media & Carousel Pack: 5 Shadow Data Leaks Hiding in FinTech Engineering Stacks
 
 * **Sprint & Week:** Sprint 12 (Enterprise Governance & Data Privacy) · Week 03 (The Tangible Pains)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

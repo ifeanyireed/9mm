@@ -1,4 +1,4 @@
-# The ComplianceHub Regulatory Brief: Sprint 12 Week 05 (Edition #05)
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #05: 3 Engineering Leaks That Trigger NDPC Fines
 
 ## Part 1: Subject Line Matrix
 

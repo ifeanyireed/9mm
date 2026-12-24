@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #10: Bulletproofing Your Technical Bid Envelope
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Federal Procurement) · Week 10 (MOFU / Technical Bid Envelope Pitfalls)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

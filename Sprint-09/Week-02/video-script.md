@@ -1,4 +1,4 @@
-# Video Production Script: Sprint 09 Week 02
+# 🎬 Video Script: Frozen on Payroll Morning: Escaping the CAC Inactive Status Trap
 
 * **Title:** Frozen on Payroll Morning: How Growing Nigerian Companies Escape the CAC Inactive Status Trap
 * **Sprint & Week:** Sprint 09 (CAC Governance) · Week 02 (The Core Vision)

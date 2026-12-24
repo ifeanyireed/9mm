@@ -1,4 +1,4 @@
-# Social Media & Omnichannel Content Pack: Sprint 10 Week 03
+# 📱 Social Media & Carousel Pack: 3 Payroll Audit Traps That Trigger Retroactive Penalties
 
 * **Sprint & Week:** Sprint 10 (Statutory Quad & Tender Readiness) · Week 03 (The Tangible Pains)
 * **Brand:** ComplianceHub.ng (`https://www.compliancehub.ng`)

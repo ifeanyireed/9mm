@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11: The 7-Day NDPC Audit Walkthrough
 
 * **Sprint & Week**: Sprint 12 (Enterprise Data Privacy — NDPA 2023 & NDPC Audits) · Week 11 (BOFU / 7-Day NDPC Audit Walkthrough)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

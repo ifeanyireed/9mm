@@ -1,4 +1,4 @@
-# The ComplianceHub Regulatory Brief: Sprint 11 Week 04 (Edition #04)
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #04: Inside NFIU goAML & SCUML Architecture
 
 ## Part 1: Subject Line Matrix
 

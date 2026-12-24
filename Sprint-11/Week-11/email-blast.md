@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #11: The 72-Hour AML Account Unfreeze Walkthrough
 
 * **Sprint & Week**: Sprint 11 (High-Scrutiny Sector Clearances — DNFBP AML/SCUML/NFIU) · Week 11 (BOFU / 72-Hour Bank Account Unfreezing Walkthrough)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)

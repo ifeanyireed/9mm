@@ -1,4 +1,4 @@
-# 🎬 Video Script: "The 5 Boardroom Questions"
+# 🎬 Video Script: The 5 Boardroom Questions Behind Every Corporate KYC Audit
 
 * **Sprint & Week**: Sprint 09 (CAC Governance) · Week 08 (The Executive Questions / Boardroom Corporate Standing Scorecard)
 * **Topic**: The 5 Boardroom Questions: CAC Standing, CAMA 2020 Annual Returns, Form CAC 7A/2A/3, Section 119 PSC Disclosures, and Bank KYC Freezes

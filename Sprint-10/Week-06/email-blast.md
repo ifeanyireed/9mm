@@ -1,4 +1,4 @@
-# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #06
+# 📰 Email Blast: The ComplianceHub Regulatory Brief — Edition #06: The ₦2.4B Federal Tender Case Study
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 06 (Transformation / Case Study)
 * **HTML Version**: `email-blast.html` (Production-ready responsive HTML with inline CSS)
