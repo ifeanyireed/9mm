@@ -155,7 +155,8 @@ For every Designated Non-Financial Business and Profession (DNFBP) handling mult
 
 * **2. [Otti, Osinbajo urge lawyers to embrace technology](https://punchng.com/otti-osinbajo-urge-lawyers-to-embrace-technology/)**
   <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/17220751/Osinbajo-lawyer_1794949671.webp&w=800&output=jpg" alt="Former Vice President Yemi Osinbajo and legal leaders urging Nigerian law firms to adopt modern compliance and legal technology" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/17220751/Osinbajo-lawyer_1794949671.webp&w=800&output=jpg" alt="Former Vice President Prof. Yemi Osinbajo and legal leaders urging Nigerian law firms to adopt modern compliance and legal technology" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Former Vice President Prof. Yemi Osinbajo and legal leaders urging Nigerian law firms to adopt modern compliance and legal technology. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/otti-osinbajo-urge-lawyers-to-embrace-technology/)
   * **Operational Takeaway:** As underscored by former Vice President Yemi Osinbajo and Abia Governor Alex Otti urging Nigerian lawyers to embrace technology (photo above), legal practitioners and corporate escrow counsel are statutorily regulated as DNFBPs. Replacing manual KYC paper files with automated PEP, UBO, and 7-day NFIU CTR software is now the fastest path to audit-proof legal and commercial practice.

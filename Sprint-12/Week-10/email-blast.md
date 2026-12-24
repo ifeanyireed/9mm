@@ -154,6 +154,7 @@ For FinTech CTOs and Data Protection Officers, the operational takeaway is unmis
 
 * **3. [Katsina unveils data-driven plan for sustainable development](https://punchng.com/katsina-unveils-data-driven-plan-for-sustainable-development/)**  
   * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FKatsina-State-Governor-Dikko-Radda.webp&w=800&output=jpg" alt="Katsina State Governor Dikko Radda presenting a data-driven governance framework" referrerpolicy="no-referrer" width="100%" style="border-radius: 0px !important;" />  
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Katsina State Governor Dikko Radda presenting a data-driven governance framework for sustainable development. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/katsina-unveils-data-driven-plan-for-sustainable-development/)  
   * **Operational Takeaway**: As captured in Punch Nigeria's report on Katsina's data-driven governance plan (photo above), institutional data programs across Nigeria increasingly demand structured accountability—underscoring why digital operators must document lawful basis and local data governance.
 

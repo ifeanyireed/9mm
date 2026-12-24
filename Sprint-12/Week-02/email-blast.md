@@ -125,8 +125,8 @@ In this edition, we review surging Nigerian cyberattack metrics, fintech and pub
 **HEADLINE: [NDPC records 1,500 cyberattack attempts — Why Enterprise Boards Need a Living Data Inventory and 72-Hour Breach Playbook](https://punchng.com/ndpc-records-1500-cyberattack-attempts-says-official/)**
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2022/10/30171209/Vincent-Olatunji-531x299-1.jpg&w=800&output=jpg" alt="NDPC National Commissioner Dr Vincent Olatunji addressing surging cyberattack attempts and statutory breach reporting" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Nigeria Data Protection Commission leadership warning enterprises to fortify database controls amid 1,500 recorded cyberattack attempts. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2022/10/30171209/Vincent-Olatunji-531x299-1.jpg&w=800&output=jpg" alt="NDPC National Commissioner Dr. Vincent Olatunji addressing surging cyberattack attempts and statutory breach reporting" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">NDPC National Commissioner Dr. Vincent Olatunji warning enterprises to fortify database controls amid 1,500 recorded cyberattack attempts. (Photo: Punch Nigeria)</p>
 </div>
 
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/ndpc-records-1500-cyberattack-attempts-says-official/)
@@ -174,9 +174,10 @@ When a security incident hits—or when an accredited DPCO begins your mandatory
   <div style="font-size: 16px; font-weight: 700; color: #064E3B; margin-bottom: 12px;">
     <a href="https://punchng.com/tinubu-allocates-efcc-recovered-property-as-new-ndpc-headquarters/" style="color: #064E3B; text-decoration: none;">Federal Government Allocates Permanent NDPC Headquarters — Institutionalizing Nationwide Privacy Audits</a>
   </div>
-  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
-    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/2026/08/Tinubu_1787008926.webp&w=800&output=jpg" alt="Federal executive leadership backing permanent institutional headquarters for the Nigeria Data Protection Commission NDPC" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 6px;">
+    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/2026/08/Tinubu_1787008926.webp&w=800&output=jpg" alt="President Bola Tinubu backing permanent institutional headquarters for the Nigeria Data Protection Commission NDPC" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
   </div>
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">President Bola Tinubu backing the allocation of a permanent institutional headquarters for the Nigeria Data Protection Commission (NDPC). (Photo: Punch Nigeria)</p>
   <p style="font-size: 13px; color: #475569; line-height: 1.6; margin-bottom: 10px;">
     As reported by Punch Nigeria (spotlight photo above), the allocation of a permanent Abuja headquarters to the Nigeria Data Protection Commission signals long-term institutional expansion of statutory privacy enforcement. Corporate boards that automate RoPA inventories, pre-launch DPIAs, and self-service DSAR portals today insulate themselves permanently ahead of every March 15 filing cycle.
   </p>

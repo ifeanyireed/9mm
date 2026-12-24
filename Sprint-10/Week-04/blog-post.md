@@ -158,7 +158,7 @@ Engaging temporary project labor through accredited HR subcontracting partners c
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/07/Omolola.webp&w=800&output=jpg" alt="PenCom Director-General Omolola Oloworaran reviewing employer pension remittance compliance trends across Nigeria" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">With PenCom closely tracking employer remittance timelines, submitting renewal dossiers early prevents January BPP registration lapses. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">PenCom Director-General Omolola Oloworaran; with PenCom closely tracking employer remittance timelines, submitting renewal dossiers early prevents January BPP registration lapses. (Photo: Nairametrics)</p>
 </div>
 
 PenCom and ITF compliance certificates expire strictly on **December 31st** every year regardless of when you obtained them. Waiting until January means competing firms miss Q1 federal tenders while stuck in agency renewal queues.

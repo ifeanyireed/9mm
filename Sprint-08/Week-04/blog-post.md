@@ -47,7 +47,7 @@ Multi-billion-Naira ghost worker discoveries, federal court forfeitures, UBEC co
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/12/10135420/Adeleke.jpeg&w=800&output=jpg" alt="Osun State Governor Ademola Adeleke following an audit uncovering 8,452 ghost workers on the state civil service payroll" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Payroll audits at the state level keep exposing thousands of phantom entries—reinforcing why one-off reviews must give way to continuous biometric verification. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Osun State Governor Ademola Adeleke reviewing state payroll audit findings—reinforcing why one-off reviews must give way to continuous biometric verification. (Photo: Punch Nigeria)</p>
 </div>
 
 In [January 2026, Punch Nigeria reported](https://punchng.com/consultant-uncovers-8452-ghost-workers-in-osun/) that an external payroll audit in Osun State (under state leadership pictured above) uncovered 8,452 ghost workers embedded across public rolls. Periodic reviews expose massive leakage long after billions have already left state accounts.

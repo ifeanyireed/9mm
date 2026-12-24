@@ -135,7 +135,7 @@ Link verified school-gate clock-ins directly to `/erp/accountant/statutory-remit
 ### 5. Unify SUBEB, Ministry, Civil Service Commission, and Treasury Workflows
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FKaduna-State-Governor-Uba-Sani_1782234987.webp&w=800&output=jpg" alt="Kaduna State Governor Uba Sani presenting capital-focused budget governance priorities" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">State executive leadership prioritizing capital project execution (69% of proposed budget); cross-agency workflow sync eliminates committee bottlenecks between ministries and the treasury. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Kaduna State Governor Uba Sani prioritizing capital project execution (69% of proposed budget); cross-agency workflow sync eliminates committee bottlenecks between ministries and the treasury. (Photo: Punch Nigeria)</p>
 </div>
 
 Territorial committee meetings drain months of executive time and millions in hotel per diems just to reconcile staff transfers and capital approvals—delaying capital-intensive state budgets like the 69% CapEx allocation covered in [Punch Nigeria's Kaduna budget report](https://punchng.com/kaduna-proposes-n990-5bn-budget-capital-projects-get-69/) (featured above).

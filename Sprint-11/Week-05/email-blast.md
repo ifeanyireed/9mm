@@ -169,9 +169,10 @@ Because opaque property purchases, unverified corporate shells, and split transf
   <div style="font-size: 16px; font-weight: 700; color: #14151F; margin-bottom: 12px;">
     <a href="https://nairametrics.com/2025/11/29/fatf-exit-saves-nigeria-30-billion-potential-investment-loss-cardoso/" style="color: #14151F; text-decoration: none;">FATF Exit Saves Nigeria $30 Billion Potential Investment Loss — Cardoso</a>
   </div>
-  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
+  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 6px;">
     <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2024/11/Cardosoooo-scaled.jpg&w=800&output=jpg" alt="CBN Governor Olayemi Cardoso addressing financial leaders on sustaining Nigeria's post-FATF grey-list AML compliance" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
   </div>
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Central Bank of Nigeria (CBN) Governor Olayemi Cardoso addressing financial leaders on sustaining Nigeria's post-FATF grey-list AML compliance. (Photo: Nairametrics)</p>
   <p style="font-size: 13px; color: #1E293B; line-height: 1.6; margin-bottom: 10px;">
     As CBN Governor Olayemi Cardoso highlighted in Nairametrics' coverage pictured above, Nigeria's removal from the Financial Action Task Force (FATF) grey list protected billions in cross-border capital—and locked in permanent expectations for automated AML/CFT enforcement across both banks and DNFBPs.
   </p>

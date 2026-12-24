@@ -152,6 +152,7 @@ When hundreds of parents remit fees simultaneously into a single generic school 
 
 * **3. [Wike waives C of O fees for Nigerian Law School in Abuja](https://punchng.com/wike-waives-c-of-o-fees-for-nigerian-law-school-in-abuja/)**  
   * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F08%2F04125037%2FIMG_7087.jpeg&w=800&output=jpg" alt="FCT Minister Nyesom Wike addressing institutional fee waivers and Abuja campus infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">FCT Minister Nyesom Wike addressing institutional fee waivers and Abuja campus infrastructure, underscoring why formal fee concessions require documented executive approvals. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/wike-waives-c-of-o-fees-for-nigerian-law-school-in-abuja/)  
   * As covered in Punch Nigeria's Abuja infrastructure briefing (photo above), formal fee waivers and institutional concessions must be backed by documented executive approvals—never informal bursary notes that distort revenue reporting.
 

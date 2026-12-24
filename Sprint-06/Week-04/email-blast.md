@@ -140,6 +140,7 @@ Yet strong classroom rigor is undermined the moment a university's Exams and Rec
 * **1. [SEC DG Proposes Investment Funds to Finance University Hostels](https://nairametrics.com/2026/10/10/sec-dg-proposes-investment-funds-to-finance-university-hostels/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/07/Emomotimi-Agama-e1774383306953.webp&w=800&output=jpg" alt="SEC Director-General Dr. Emomotimi Agama proposing structured investment funds for Nigerian university infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">SEC Director-General Dr. Emomotimi Agama proposing structured investment funds for Nigerian university infrastructure, underscoring why audited digital campus records attract institutional capital. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/10/10/sec-dg-proposes-investment-funds-to-finance-university-hostels/)
   * **Operational Takeaway:** As outlined by SEC Director-General Dr. Emomotimi Agama in Nairametrics' October 2026 coverage pictured above, unlocking capital-market funding for Nigerian campuses requires audited operational transparency. Digitizing student enrollment, examination records, and self-service transcript revenue demonstrates institutional governance investors trust.

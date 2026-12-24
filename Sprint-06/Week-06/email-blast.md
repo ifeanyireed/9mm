@@ -144,6 +144,7 @@ Weeks turn into months. By the time clearance cards receive rubber ink stamps, N
 
 * **2. [NUC pushes universities toward entrepreneurship, innovation](https://punchng.com/nuc-pushes-universities-toward-entrepreneurship-innovation/)**
   * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/06/09150746/The-Executive-Secretary-of-the-National-Universities-Commission-Professor-Abdullahi-Ribadu.webp&w=800&output=jpg" alt="NUC Executive Secretary Prof. Abdullahi Ribadu addressing university curriculum innovation" referrerpolicy="no-referrer" width="100%" />
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">NUC Executive Secretary Prof. Abdullahi Ribadu addressing university curriculum innovation, highlighting the need for dynamic academic broadsheets. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nuc-pushes-universities-toward-entrepreneurship-innovation/)
   * As underscored by NUC leadership during the tertiary innovation summit (featured photo above, Source: Punch Nigeria), regulatory mandates urging curricular modernizations require dynamic academic broadsheets that automatically track entrepreneurial course credits without manual compilation errors.
 

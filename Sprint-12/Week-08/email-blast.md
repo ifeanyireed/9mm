@@ -147,6 +147,7 @@ For Nigerian FinTechs, HealthTechs, and enterprise platforms, that same converge
 
 * **2. [CBN deepens fintech regulation with second sandbox cohort](https://punchng.com/cbn-deepens-fintech-regulation-with-second-sandbox-cohort/)**  
   * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/The-Governor-of-the-Central-Bank-of-Nigeria-Mr-Olayemi-Cardoso.webp&w=800&output=jpg" alt="Central Bank of Nigeria Governor Olayemi Cardoso advancing structured FinTech regulatory oversight" referrerpolicy="no-referrer" width="100%" />  
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Central Bank of Nigeria Governor Olayemi Cardoso advancing structured FinTech regulatory oversight. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/cbn-deepens-fintech-regulation-with-second-sandbox-cohort/)  
   * As illustrated in Punch Nigeria's coverage of CBN's second FinTech sandbox cohort (photo above), financial regulators expect product innovation to ship alongside documented risk controls, including Section 28 DPIAs for biometric KYC and credit scoring.
 

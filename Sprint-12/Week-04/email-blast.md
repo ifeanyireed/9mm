@@ -144,6 +144,7 @@ Under NDPA 2023 Sections 39, 40, and 49, size is no defence once a platform cros
 **SPOTLIGHT: [FG Rallies NIMC, CAC, NIPOST to Build Nigeria's Digital Address System](https://nairametrics.com/2026/08/25/fg-rallies-nimc-cac-nipost-to-build-nigerias-digital-address-system/)**
 
 <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/08/Shet.jpg&w=800&output=jpg" alt="Vice President Kashim Shettima coordinating NIMC, CAC, and NIPOST on Nigeria's national digital address infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+<p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Vice President Kashim Shettima coordinating NIMC, CAC, and NIPOST on Nigeria's national digital address infrastructure. (Photo: Nairametrics)</p>
 
 * **Source**: Nairametrics (August 25, 2026) · [Read Full Story →](https://nairametrics.com/2026/08/25/fg-rallies-nimc-cac-nipost-to-build-nigerias-digital-address-system/)
 

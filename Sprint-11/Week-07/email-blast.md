@@ -114,6 +114,7 @@ Developers who accept undocumented cash or miss 7-day goAML CTR filings risk imm
 
 * **1. [Lagos Property Pipeline Highlights High-Value Off-Plan Escrow Scrutiny](https://punchng.com/lagos-housing-supply-lags-despite-34800-units-pipeline/)**
   * ![Lagos State Governor Babajide Sanwo-Olu addressing formal housing supply and real estate regulatory transparency](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/01/28001742/Babajide-Sanwo-Olu-1200x630.jpg&w=800&output=jpg)
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Lagos State Governor Babajide Sanwo-Olu addressing formal housing supply and real estate regulatory transparency. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/lagos-housing-supply-lags-despite-34800-units-pipeline/)
   * **Operational Takeaway**: As shown in Punch Nigeria's coverage of Lagos's 34,800-unit development pipeline above, luxury off-plan deposits attract heightened bank AML scrutiny requiring instant source-of-funds verification.
 
@@ -123,7 +124,8 @@ Developers who accept undocumented cash or miss 7-day goAML CTR filings risk imm
   * **Operational Takeaway**: As documented in Punch Nigeria's mortgage allocation report (pictured above), structured property buyers expect bank-grade KYC and traceable escrow receipts from day one.
 
 * **3. [Flexible Mortgage Financing Hinges on Verified Developer Governance](https://punchng.com/sanwo-olu-advocates-flexible-mortgages-to-boost-homeownership/)**
-  * ![Lagos State executive briefing on flexible mortgage financing and regulated property development](https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/sanwo-olu-2026-july_1783809761.webp&w=800&output=jpg)
+  * ![Lagos State Governor Babajide Sanwo-Olu briefing on flexible mortgage financing and regulated property development](https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/sanwo-olu-2026-july_1783809761.webp&w=800&output=jpg)
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Lagos State Governor Babajide Sanwo-Olu advocating flexible mortgage financing and regulated property development. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/sanwo-olu-advocates-flexible-mortgages-to-boost-homeownership/)
   * **Operational Takeaway**: As highlighted in Punch Nigeria's mortgage financing coverage above, mortgage banks will only partner with DNFBPs that maintain active SCUML standing and clean AML audit logs.
 

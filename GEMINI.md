@@ -26,6 +26,7 @@
 - Every image (Hero Cover, Figure 1, Figure 2, newsletter cover, Curated Briefs 1–3, and Industry Spotlight) must be actively cited and contextualized in the surrounding prose (e.g., *"As illustrated in Punch's coverage of secondary school examinations (featured photo above)..."*).
 - Every image must be tied to empirical arguments, sector statistics, or concrete regulatory developments.
 - Blog images must be formatted in responsive centered containers (`max-width: 720px; margin: 24px auto; text-align: center;`) with descriptive journalistic captions and image proxy wrapping (`https://wsrv.nl/?url=...` with `referrerpolicy="no-referrer"`).
+- **Mandatory Named-Person Photojournalism Identification (`IMG-06`)**: Whenever an embedded photo depicts an identifiable, named individual (e.g., governors, ministers, presidents, regulators, agency heads, founders, executives, or academics), BOTH the `alt` attribute AND the visible `<p>` caption beneath the image (in both blog posts and `email-blast.html` / `email-blast.md`) MUST explicitly state the person's full name and title/role—never vague placeholders like *"Lagos State leadership"* or *"Federal leadership"*. For future weeks (Weeks 13–36), prefer authentic scene/action photojournalism over standalone portrait headshots whenever available.
 
 ## 4. Curated Industry Intelligence Briefs (Section 5) — Mandatory on All Campaigns
 - Mandatory across all 120 email campaigns (Ofia.ng Sprints 01–04, ResultsPro.ng Sprints 05–08, and ComplianceHub.ng Sprints 09–12).

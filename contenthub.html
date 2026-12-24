@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Content Hub</title>
 <style>
@@ -1293,6 +1294,8 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
           <button class="filter-btn" data-week="Week 08" onclick="setWeekFilter('Week 08')">Week 08</button>
           <button class="filter-btn" data-week="Week 09" onclick="setWeekFilter('Week 09')">Week 09</button>
           <button class="filter-btn" data-week="Week 10" onclick="setWeekFilter('Week 10')">Week 10</button>
+          <button class="filter-btn" data-week="Week 11" onclick="setWeekFilter('Week 11')">Week 11</button>
+          <button class="filter-btn" data-week="Week 12" onclick="setWeekFilter('Week 12')">Week 12</button>
         </div>
       </div>
 
@@ -1309,7 +1312,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
         </div>
 
         <div class="toolbar-actions">
-          <span id="hubResultsCount" style="font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--text-heading);">Showing 600 assets</span>
+          <span id="hubResultsCount" style="font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--text-heading);">Showing 720 assets</span>
           <button class="tool-text-btn active" id="btn-view-single" onclick="setHubViewMode('single')">Single Asset</button>
           <button class="tool-text-btn" id="btn-view-feed" onclick="setHubViewMode('feed')">All Assets</button>
           <button class="tool-text-btn" onclick="resetFilters()">Reset</button>
@@ -2005,6 +2008,7 @@ function renderHubView() {
       </div>
     `;
   }
+  attachImageFallbacks(mainContent);
 }
 
 function createCardHtml(item, isSingleView) {
@@ -2059,7 +2063,7 @@ function createCardHtml(item, isSingleView) {
       <div class="preview-pane">
         ${isHtml ? `
           <div class="email-iframe-wrapper" id="pane-email-${item.id}">
-            <iframe class="email-iframe" id="iframe-${item.id}" srcdoc="${escapeAttr(item.content)}" frameborder="0"></iframe>
+            <iframe class="email-iframe" id="iframe-${item.id}" srcdoc="${escapeAttr(prepareEmailSrcdoc(item.content))}" frameborder="0"></iframe>
           </div>
         ` : ''}
 
@@ -2125,13 +2129,80 @@ function cleanMath(content) {
     .replace(/\\%/g, '%');
 }
 
+function extractOriginFromProxy(url) {
+  if (!url) return '';
+  try {
+    const parsed = new URL(url, window.location.href);
+    if (parsed.hostname === 'wsrv.nl' || parsed.hostname === 'images.weserv.nl') {
+      const origin = parsed.searchParams.get('url');
+      if (origin && /^https?:\/\//i.test(origin)) {
+        return origin;
+      }
+    }
+  } catch (e) {}
+  return '';
+}
+
+function buildWeservMirror(originUrl) {
+  return 'https://images.weserv.nl/?url=' + encodeURIComponent(originUrl) + '&w=800&output=jpg';
+}
+
+function prepareEmailSrcdoc(html) {
+  if (!html) return '';
+  let out = html;
+  if (!/name=["']referrer["']/i.test(out)) {
+    out = out.replace(/<head([^>]*)>/i, '<head$1>\n  <meta name="referrer" content="no-referrer">');
+  }
+  out = out.replace(/(<img\b[^>]*?\bsrc=["'])(https:\/\/(?:wsrv\.nl|images\.weserv\.nl)\/[^"']+)(["'][^>]*>)/gi, (full, pre, proxyUrl, post) => {
+    const originUrl = extractOriginFromProxy(proxyUrl);
+    if (!originUrl) return full;
+    const mirrorUrl = buildWeservMirror(originUrl);
+    const onerr = `if(!this.dataset.fb){this.dataset.fb='1';this.src='${mirrorUrl.replace(/'/g, "\\'")}';}else if(this.dataset.fb==='1'){this.dataset.fb='2';this.src='${proxyUrl.replace(/'/g, "\\'")}';}else{this.onerror=null;}`;
+    let tag = pre + originUrl + post;
+    if (!/referrerpolicy=/i.test(tag)) {
+      tag = tag.replace(/<img/i, '<img referrerpolicy="no-referrer"');
+    }
+    if (!/onerror=/i.test(tag)) {
+      tag = tag.replace(/<img/i, `<img onerror="${onerr}"`);
+    }
+    return tag;
+  });
+  return out;
+}
+
+function attachImageFallbacks(rootEl) {
+  if (!rootEl) return;
+  const imgs = rootEl.querySelectorAll('.formatted-preview img');
+  imgs.forEach(img => {
+    img.setAttribute('referrerpolicy', 'no-referrer');
+    img.referrerPolicy = 'no-referrer';
+    const rawSrc = img.getAttribute('src') || img.src || '';
+    const originUrl = extractOriginFromProxy(rawSrc);
+    if (!originUrl) return;
+    const mirrorUrl = buildWeservMirror(originUrl);
+    img.addEventListener('error', function onImgErr() {
+      const stage = img.dataset.fb || '';
+      if (stage === '') {
+        img.dataset.fb = '1';
+        img.src = mirrorUrl;
+      } else if (stage === '1') {
+        img.dataset.fb = '2';
+        img.src = rawSrc;
+      } else {
+        img.removeEventListener('error', onImgErr);
+      }
+    });
+    img.src = originUrl;
+  });
+}
+
 function renderFormattedContent(content, isHtml) {
   if (isHtml) {
-    return `<div style="font-family: var(--sans);"><p><strong>HTML Email Template:</strong> To view the visual rendered email, select the <em>Live Email Preview</em> tab above.</p><div style="border: 1px solid var(--line); padding: 20px; background: #FAF9F6;">${content}</div></div>`;
+    return `<div style="font-family: var(--sans);"><p><strong>HTML Email Template:</strong> To view the visual rendered email, select the <em>Live Email Preview</em> tab above.</p><div style="border: 1px solid var(--line); padding: 20px; background: #FAF9F6;">${prepareEmailSrcdoc(content)}</div></div>`;
   }
   const cleaned = cleanMath(content);
   if (typeof marked !== 'undefined' && typeof DOMPurify !== 'undefined') {
-    return DOMPurify.sanitize(marked.parse(cleaned));
+    return DOMPurify.sanitize(marked.parse(cleaned), { ADD_ATTR: ['referrerpolicy', 'loading'] });
   }
   return `<pre style="white-space: pre-wrap; font-family: var(--mono);">${escapeHtml(cleaned)}</pre>`;
 }

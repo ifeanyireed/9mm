@@ -140,6 +140,7 @@ Financial institutions, fintech switches, and settlement banks now cross-check C
 * **1. [How to Apply for Free CAC Registration Under FG’s 250,000 MSME Programme](https://punchng.com/how-to-apply-for-free-cac-registration-under-fgs-250000-msme-programme/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/President-Bola-Ahmed-Tinubu-1-1200x630.webp&w=800&output=jpg" alt="President Bola Tinubu backing Nigeria's 250,000 MSME formalization and CAC business registration programme" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">President Bola Tinubu backing Nigeria's 250,000 MSME formalization and free CAC registration initiative. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/how-to-apply-for-free-cac-registration-under-fgs-250000-msme-programme/)
   * **Operational Takeaway:** As highlighted in Punch Nigeria's coverage of federal MSME formalization pictured above, hundreds of thousands of enterprises are entering the formal CAC register—increasing regulatory scrutiny on older companies whose annual returns have lapsed into arrears.
@@ -170,6 +171,7 @@ Financial institutions, fintech switches, and settlement banks now cross-check C
   <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
     <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2024/07/Olayemi-Cardoso.png&w=800&output=jpg" alt="CBN Governor Olayemi Cardoso as Nigerian banking regulators levy ₦15 billion in AML/CFT compliance penalties across 29 banks" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
   </div>
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">CBN Governor Olayemi Cardoso as Nigerian banking regulators levy ₦15 billion in AML/CFT compliance penalties across 29 banks. (Photo: BusinessDay)</p>
   <p style="font-size: 13px; color: #1E293B; line-height: 1.6; margin-bottom: 10px;">
     As reported in BusinessDay's coverage of regulatory enforcement under CBN Governor Olayemi Cardoso pictured above, 29 financial institutions were fined ₦15 billion over anti-money laundering and Know-Your-Customer compliance lapses—driving banks to enforce zero-tolerance account restrictions on delinquent corporate profiles.
   </p>

@@ -80,7 +80,7 @@ In [August 2026, Nairametrics covered](https://nairametrics.com/2026/08/31/fg-la
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/11/Rack-Centre-CEO-Lars-Johannisson.jpg&w=800&output=jpg" alt="Rack Centre CEO Lars Johannisson highlighting surging global investment in Nigeria's low-latency cloud data centre infrastructure" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Expanding hyperscale and Tier-III cloud capacity in Nigeria, highlighted by Rack Centre leadership above, supports sub-5-second containerized autograding at scale. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Expanding hyperscale and Tier-III cloud capacity in Nigeria, highlighted by Rack Centre CEO Lars Johannisson above, supports sub-5-second containerized autograding at scale. (Photo: Nairametrics)</p>
 </div>
 
 In [November 2026, Nairametrics interviewed](https://nairametrics.com/2026/11/07/why-global-investors-are-betting-big-on-nigerias-data-centre-market-rack-centre-ceo/) Rack Centre CEO Lars Johannisson (pictured above) on why global investors are pouring capital into Nigeria's cloud data centre market. Low-latency compute is now readily accessible for African EdTech platforms running concurrent sandboxed workloads.

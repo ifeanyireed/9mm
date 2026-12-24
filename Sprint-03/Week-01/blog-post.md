@@ -53,7 +53,7 @@ Major e-commerce marketplaces in Nigeria are continuously restructuring leadersh
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/07/15224011/Temidayo-Ojo.jpg&w=800&output=jpg" alt="Jumia Nigeria Chief Executive Temidayo Ojo appointed to steer marketplace restructuring and platform efficiency" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Leadership transitions at Jumia Nigeria reflect ongoing corporate restructuring aimed at tightening marketplace unit economics. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Jumia Nigeria Chief Executive Temidayo Ojo appointed as leadership transitions reflect ongoing corporate restructuring aimed at tightening marketplace unit economics. (Photo: Punch Nigeria)</p>
 </div>
 
 As reported in [Punch Nigeria's coverage of Jumia Nigeria naming Temidayo Ojo as CEO](https://punchng.com/jumia-nigeria-names-ojo-as-new-ceo/) (July 16, 2025)—pictured in the executive profile above—aggregator platforms are intensely focused on disciplined platform monetization, logistics consolidation, and marketplace profitability. Naturally, a marketplace's fiduciary duty is to its own shareholders, not to preserving an individual merchant's gross margin or promoting an independent seller's brand identity.

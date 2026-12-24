@@ -192,7 +192,8 @@ Ready to turn your retail stores into high-speed micro-fulfillment hubs?
    * **Operational Takeaway**: As documented in the commercial real estate dark store coverage above (Source: Punch Nigeria), rising commercial industrial lease rates are pushing multi-outlet retailers to repurpose high-street showroom square footage into express dark-store micro-fulfillment hubs, maximizing return per square meter.
 
 3. **[Federal Postcode System Pushes Automated Digital Addressing for Express Delivery](https://punchng.com/fec-approves-new-digital-postcode-system-for-faster-mail-delivery/)**  
-   * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/03/31185851/Tijani-Olatunbosun.jpeg&w=800&output=jpg" alt="Federal Postcode System Pushes Automated Digital Addressing for Express Delivery" referrerpolicy="no-referrer" width="100%" />
+   * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/03/31185851/Tijani-Olatunbosun.jpeg&w=800&output=jpg" alt="Minister of Communications, Innovation and Digital Economy Dr. Bosun Tijani announcing the federal digital postcode system for express delivery" referrerpolicy="no-referrer" width="100%" />
+   <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Minister of Communications, Innovation and Digital Economy Dr. Bosun Tijani announcing the federal digital postcode system for express delivery. (Photo: Punch Nigeria)</p>
    * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fec-approves-new-digital-postcode-system-for-faster-mail-delivery/)  
    * **Operational Takeaway**: As highlighted in the digital postcode system launch photo above (Source: Punch Nigeria), automated digital geofencing and structured postcodes allow omnichannel platforms to instantly assign customer web orders to the closest physical store branch, enabling sub-15-minute pickup readiness.
 

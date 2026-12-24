@@ -9,7 +9,7 @@
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/2026/08/Tinubu-1_1786819717.webp&w=800&output=jpg" alt="President Bola Tinubu addressing federal public-sector governance and payroll audit reforms in Nigeria" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal directives ordering comprehensive civil service payroll audits highlight how paper loopholes and fake agency entries continue to drain public treasuries unless sealed digitally. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">President Bola Tinubu's federal directives ordering comprehensive civil service payroll audits highlight how paper loopholes and fake agency entries continue to drain public treasuries unless sealed digitally. (Photo: Punch Nigeria)</p>
 </div>
 
 **Your civil service archive is guarded by steel cabinets and a brass padlock, so why can an insider alter a teacher's grade level or hide an overseas resignation in ninety seconds?**
@@ -46,8 +46,8 @@ Presidential IPPIS forensic directives, anti-graft MDA investigations, state-lev
 ### 1. Federal Payroll Audits Confirm Fake Agencies and Ghost Entries Survive Manual Controls
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/MUSA-ICPC_1785023587.webp&w=800&output=jpg" alt="ICPC Chairman Musa Adamu Aliyu addressing anti-corruption enforcement against public-sector ghost worker syndicates" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">ICPC enforcement leadership pictured above exposed ₦942 million in ghost-worker and fake-MDA payroll fraud, demonstrating why static nominal rolls fail without automated audit logs. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/MUSA-ICPC_1785023587.webp&w=800&output=jpg" alt="ICPC Chairman Dr. Musa Adamu Aliyu addressing anti-corruption enforcement against public-sector ghost worker syndicates" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">ICPC Chairman Dr. Musa Adamu Aliyu pictured above exposed ₦942 million in ghost-worker and fake-MDA payroll fraud, demonstrating why static nominal rolls fail without automated audit logs. (Photo: Punch Nigeria)</p>
 </div>
 
 In [July 2026, Punch Nigeria reported](https://punchng.com/country-of-ghost-workers-ghost-mdas/) that the Independent Corrupt Practices and Other Related Offences Commission (ICPC) uncovered ₦942 million in ghost-worker and fictitious-agency fraud across federal MDAs (leadership pictured above).
@@ -79,8 +79,8 @@ When [Punch Nigeria reported](https://punchng.com/lagos-govt-shuts-neco-miracle-
 ### 4. International Education Financing Demands Verifiable Teacher and Audit Telemetry
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2024/07/Bola-Tinubu.jpg&w=800&output=jpg" alt="Nigerian federal leadership pursuing $500 million World Bank support to close teacher and healthcare staffing gaps" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Major multilateral facilities such as the $500 million World Bank human-capital drive covered by Nairametrics require auditable staffing records before funds disburse. (Photo: Nairametrics)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2024/07/Bola-Tinubu.jpg&w=800&output=jpg" alt="President Bola Tinubu pursuing $500 million World Bank support to close teacher and healthcare staffing gaps" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">President Bola Tinubu's administration pursuing major multilateral facilities such as the $500 million World Bank human-capital drive, requiring auditable staffing records before funds disburse. (Photo: Nairametrics)</p>
 </div>
 
 In [August 2024, Nairametrics reported](https://nairametrics.com/2024/08/16/nigeria-eyes-500-million-world-bank-loan-to-reduce-staffing-gaps-in-education-health-sectors/) that Nigeria targeted a $500 million World Bank loan to reduce teacher and healthcare staffing shortages (federal leadership pictured above). Global lenders expect clean, auditable personnel telemetry—not conflicting cardboard folders.
@@ -134,7 +134,7 @@ Digitizing all 50,420 historical service files—appointment letters, degree cer
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2020/02/04005937/Folashade-Yemi-Esan.jpg&w=800&output=jpg" alt="Former Head of Civil Service Dr. Folasade Yemi-Esan reviewing federal service verification records that exposed forged appointment letters" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal verification reviews led by civil service leadership pictured above uncovered over 1,600 fake appointment letters—proving identity cross-checks are essential. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal verification reviews led by former Head of Civil Service Dr. Folasade Yemi-Esan pictured above uncovered over 1,600 fake appointment letters—proving identity cross-checks are essential. (Photo: Punch Nigeria)</p>
 </div>
 
 Single-agency audits miss civil servants collecting dual salaries across two Local Government Areas or drawing active salaries alongside retirement pensions.
@@ -224,8 +224,8 @@ Generating immutable audit dossiers directly from `/erp/accountant/statutory-rem
 ## How ResultsPro Institutional Compliance Matrix Protects Your State Treasury
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Tinubu-dark-Bra_1785973000.webp&w=800&output=jpg" alt="Nigerian federal executive leadership overseeing sovereign public-sector accountability and digital payroll transparency" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">High-level public accountability mandates underscored by federal leadership pictured above require sub-national education boards to replace fragile paper cabinets with auditable digital ledgers. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Tinubu-dark-Bra_1785973000.webp&w=800&output=jpg" alt="President Bola Tinubu overseeing sovereign public-sector accountability and digital payroll transparency" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">High-level public accountability mandates underscored by President Bola Tinubu pictured above require sub-national education boards to replace fragile paper cabinets with auditable digital ledgers. (Photo: Punch Nigeria)</p>
 </div>
 
 Hajia Amina and Dr. Farouk do not need to accept annual multi-billion-Naira payroll leaks or endless screening caravans as inevitable. Answering the exact public-accountability mandate underscored by federal leadership pictured above, Central State deployed **ResultsPro Institutional Compliance Matrix & Enterprise Ledger**—sealing **50,420 civil service folios** with SHA-256 hashing, auto-freezing **312 overseas emigrant payroll accounts**, shutting down **18 fake exam syndicates**, and recovering **₦1.82 billion annually** for rural laboratories and teacher welfare.

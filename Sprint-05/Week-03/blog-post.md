@@ -152,7 +152,7 @@ Itemised billing in `/schoolhub` automatically routes core tuition to school ope
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/23194237/799831431_2815110708864354_3428863797558083738_n_1792780957.webp&w=800&output=jpg" alt="Nigerian university Vice-Chancellor Prof. Samuel Adedotun addressing secondary school tuition transparency and family expectations (Source: Punch Nigeria)" referrerpolicy="no-referrer" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">With Nigerian families scrutinising secondary tuition value (highlighted in Punch Nigeria's October 2026 education coverage above), accurate family billing and automatic sibling credits preserve goodwill. Source: Punch Nigeria.</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">Nigerian university Vice-Chancellor Prof. Samuel Adedotun addressing secondary school tuition transparency and family expectations (highlighted in Punch Nigeria's October 2026 education coverage above), underscoring why accurate family billing and automatic sibling credits preserve goodwill. (Photo: Punch Nigeria)</p>
 </div>
 
 Families with three or four children enrolled quickly lose trust when clerks forget to apply a promised 10% sibling discount—an issue amplified as parents weigh rising tuition carefully (noted in [Punch Nigeria's October 23, 2026 school-fee report](https://punchng.com/parents-paying-high-secondary-school-fees-want-free-university-education-vc/) above).

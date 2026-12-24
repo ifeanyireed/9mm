@@ -9,7 +9,7 @@ Your engineering team cloned production data into a staging bucket to debug a cr
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/01/02044235/Olatunji.png&w=800&output=jpg" alt="NDPC National Commissioner Dr. Vincent Olatunji advancing NDPA 2023 data privacy enforcement" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">NDPC leadership enforcing the Nigeria Data Protection Act (NDPA 2023) across digital lenders, banks, and technology platforms. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">NDPC National Commissioner Dr. Vincent Olatunji enforcing the Nigeria Data Protection Act (NDPA 2023) across digital lenders, banks, and technology platforms. (Photo: Punch Nigeria)</p>
 </div>
 
 **Your production servers are locked behind firewalls, so why did an unmasked staging database backup just put 2% of your fintech's annual gross turnover on the line?**

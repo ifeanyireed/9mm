@@ -53,7 +53,7 @@ Nigeria's tax authority has replaced manual paper tax clearance chasing with aut
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2020/02/Mohammed-Nami-1.jpg&w=800&output=jpg" alt="Former FIRS Executive Chairman Muhammad Nami during federal tax administration digitalisation briefings" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">Federal Inland Revenue Service leadership advancing digital tax filing and automated Tax Clearance Certificate verification via TaxPro Max. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">Former FIRS Executive Chairman Muhammad Nami advancing digital tax filing and automated Tax Clearance Certificate verification via TaxPro Max. (Photo: Nairametrics)</p>
 </div>
 
 As reported by [Nairametrics on FIRS launching its online tax filing, registration, and payment platform](https://nairametrics.com/2021/06/05/firs-launches-new-online-tax-filing-registration-payment-platform/), pictured above, corporate taxpayers now depend on TaxPro Max to generate electronic Tax Clearance Certificates (e-TCCs) only after all historical Company Income Tax, VAT, and Withholding Tax obligations clear automatically.
@@ -250,7 +250,7 @@ Engr. Babatunde's engineering firm does not need to hire a larger administrative
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/10/29022417/firs-chair-2.jpg&w=800&output=jpg" alt="FIRS Executive Chairman Zacch Adedeji discussing national revenue targets and digital corporate tax compliance" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">As Nigeria's federal revenue and procurement agencies enforce stricter digital compliance targets, connected contractors maintain effortless tender eligibility. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">FIRS Executive Chairman Zacch Adedeji; as Nigeria's federal revenue and procurement agencies enforce stricter digital compliance targets, connected contractors maintain effortless tender eligibility. (Photo: Punch Nigeria)</p>
 </div>
 
 As illustrated in [Punch Nigeria's report on Nigeria's ₦40.7 trillion federal revenue target](https://punchng.com/fg-targets-n40-7tn-revenue-in-2026/), pictured above, federal agencies are tightening digital enforcement across every corporate touchpoint. **ComplianceHub HubCalendar & Payroll Audit Shield** (`/modules/hubcalendar`) gives Nigerian contractors, EPC firms, and corporate vendors a single command center for 365-day tender eligibility.

@@ -146,7 +146,7 @@ Run a quarterly three-way reconciliation comparing General Ledger personnel cost
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Taiwo-Oyedele-595x340-1.webp&w=800&output=jpg" alt="Fiscal reform leader Taiwo Oyedele explaining why expanding structured corporate compliance drives sustainable national governance" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; max-width: 720px; height: auto; border-radius: 8px; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic; text-align: left;">Presidential fiscal reform leadership emphasizing structured compliance expansion across Nigerian enterprises—underscoring the need for organized multi-year digital audit trails. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic; text-align: left;">Presidential Fiscal Policy and Tax Reforms Committee Chairman Taiwo Oyedele emphasizing structured compliance expansion across Nigerian enterprises—underscoring the need for organized multi-year digital audit trails. (Photo: Punch Nigeria)</p>
 </div>
 
 Scrambling through dusty storeroom cartons during an unannounced inspection invites hostile best-of-judgment estimates—falling short of the structured transparency championed in Punch Nigeria's fiscal reform coverage above.

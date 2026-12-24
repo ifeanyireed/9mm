@@ -142,6 +142,7 @@ Because both PenCom PCCs and FIRS Tax Clearance Certificates expire on December 
 * **1. [FIRS Says Tax Clearance Certificate Now Available in One Click](https://nairametrics.com/2023/01/02/firs-says-tax-clearance-certificate-now-available-in-one-click/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2021/09/09121522/Muhammad-Nami.jpg&w=800&output=jpg" alt="Former FIRS Executive Chairman Muhammad Nami introducing digital one-click Tax Clearance Certificate verification" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Former FIRS Executive Chairman Muhammad Nami introducing digital one-click Tax Clearance Certificate verification. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2023/01/02/firs-says-tax-clearance-certificate-now-available-in-one-click/)
   * **Operational Takeaway:** As covered in Nairametrics' report on digital Tax Clearance Certificate automation pictured above, electronic tax verification exposes unfiled WHT/VAT returns and turnover discrepancies instantly—blocking TCC downloads until tax accounts reconcile cleanly.
@@ -149,6 +150,7 @@ Because both PenCom PCCs and FIRS Tax Clearance Certificates expire on December 
 * **2. [FIRS Waives Penalties, Interests on Outstanding Tax Liabilities](https://punchng.com/firs-waives-penalties-interests-on-outstanding-tax-liabilities/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/10/19101235/zach-adedeji.jpg&w=800&output=jpg" alt="FIRS Chairman Zacch Adedeji detailing statutory tax liability regularization and corporate clearance compliance" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">FIRS Chairman Zacch Adedeji detailing statutory tax liability regularization and corporate clearance compliance. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/firs-waives-penalties-interests-on-outstanding-tax-liabilities/)
   * **Operational Takeaway:** As highlighted under tax leadership Zacch Adedeji in Punch Nigeria's coverage pictured above, unresolved historical liabilities stall new TCC issuance—making continuous 5-year tax and audit reconciliation essential before tender season.

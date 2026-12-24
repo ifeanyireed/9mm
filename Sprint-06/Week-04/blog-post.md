@@ -47,7 +47,7 @@ Federal capital investments, rising convocation sizes, NYSC mobilization bottlen
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/08/11235522/NYSC-DG-Nafiu.jpg&w=800&output=jpg" alt="NYSC Director-General Brigadier General Olakunle Nafiu addressing graduate mobilization oversight and institutional clearance requirements" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">NYSC mobilization timelines depend directly on how accurately and quickly tertiary institutions verify and upload Senate-approved graduating lists. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">NYSC Director-General Brig.-Gen. Olakunle Nafiu overseeing mobilization standards; NYSC mobilization timelines depend directly on how accurately and quickly tertiary institutions verify and upload Senate-approved graduating lists. (Photo: Punch Nigeria)</p>
 </div>
 
 In [March 2026, Punch Nigeria reported](https://punchng.com/nysc-delay-traps-thousands-of-poly-graduates/) how clearance and documentation bottlenecks trapped thousands of Nigerian graduates waiting for NYSC mobilization, spotlighting strict institutional verification standards under NYSC leadership (pictured above). Manual re-typing of Senate lists creates mismatches that lock eligible graduates out of service batches for months.
@@ -113,7 +113,7 @@ Here are ten practical ways to modernize your university's examination and trans
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/01/18184452/Prof.-Salisu-Ogbo-Usman-the-Rector-of-Kogi-State-Polytechnic-Lokoja-Kogi-State.jpg&w=800&output=jpg" alt="Kogi State Polytechnic Rector Prof. Salisu Ogbo Usman emphasizing modern institutional infrastructure and disciplined campus record governance" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Campus chief executives prioritizing modern institutional controls, as underscored by Kogi State Polytechnic's leadership above, start by closing physical custody blind spots in examination halls. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Campus chief executives prioritizing modern institutional controls, as underscored by Kogi State Polytechnic Rector Prof. Salisu Ogbo Usman above, start by closing physical custody blind spots in examination halls. (Photo: Punch Nigeria)</p>
 </div>
 
 Imagine 400 engineering students finishing a written exam at Apex University. Invigilators bundle booklets into cardboard cartons and carry them across campus to a marking pool, where three scripts slip out unnoticed until results publish two months later.

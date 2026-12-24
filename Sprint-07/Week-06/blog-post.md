@@ -215,8 +215,8 @@ Once the autograder handles 90% of mechanical verification, your five senior eng
 ## How ResultsPro CoursesPRO Helps Bring Your Operations Together
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/The-Minister-of-Communications-Innovation-and-Digital-Economy-Dr-Bosun-Tijani.webp&w=800&output=jpg" alt="Nigerian digital economy leadership advancing scalable technical talent programmes" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Nigeria's national technical talent initiatives underscore the need for scalable, automated assessment infrastructure across academies. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/The-Minister-of-Communications-Innovation-and-Digital-Economy-Dr-Bosun-Tijani.webp&w=800&output=jpg" alt="Minister of Communications, Innovation and Digital Economy Dr. Bosun Tijani advancing scalable technical talent programmes" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Minister of Communications, Innovation and Digital Economy Dr. Bosun Tijani advancing Nigeria's national technical talent initiatives, underscoring the need for scalable, automated assessment infrastructure across academies. (Photo: Punch Nigeria)</p>
 </div>
 
 Chinedu's academy does not need to cap enrollment or burn out its senior engineers to maintain high standards. As national technical talent initiatives scale across Nigeria (highlighted above), academies that pair human mentorship with automated evaluation win on both quality and margin.

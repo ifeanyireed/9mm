@@ -220,7 +220,7 @@ Running short, documented semi-annual MLA 2022 refreshers for sales agents, acco
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/10/CBN-Governor-Olayemi-Cardoso-e1760628609377.jpg&w=800&output=jpg" alt="CBN Governor Olayemi Cardoso addressing commercial bankers on strengthening institutional AML governance and financial integrity" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Aligning corporate DNFBP operations with Central Bank financial integrity standards, underscored at the CIBN Bankers' Dinner above, protects banking continuity. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Central Bank of Nigeria (CBN) Governor Olayemi Cardoso addressing commercial bankers on strengthening institutional AML governance and financial integrity at the CIBN Bankers' Dinner. (Photo: Nairametrics)</p>
 </div>
 
 Mr. Femi's firm does not need to fear every ₦45 million milestone wire. Aligning directly with the financial integrity standards championed by Nigeria's banking regulators pictured above, BlueWater Luxury Properties deployed **ComplianceHub HubAML**—transmitting its validated goAML XML report, generating a complete bank remediation dossier in ninety seconds, lifting its PND freeze within twenty minutes, and keeping every subsequent property closing permanently unrestricted.

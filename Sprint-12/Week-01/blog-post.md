@@ -99,8 +99,8 @@ The following four macro industry developments demonstrate why corporate boards,
 ### 4. Federal Institutionalization: The Mbora Headquarters & The March 15 Audit Cutoff (Punch Nigeria)
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/27133010/tinubu-3_1793104210.webp" alt="Federal Executive Policy Directive on National Digital Public Infrastructure and Data Protection" referrerpolicy="no-referrer" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">As reported in Punch Nigeria's national governance coverage (featured photo above), President Bola Tinubu and Communications Minister Dr. Bosun Tijani commissioned the permanent NDPC headquarters, cementing annual statutory DPCO audits as an unavoidable federal requirement.</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/27133010/tinubu-3_1793104210.webp" alt="President Bola Tinubu issuing Federal Executive Policy Directive on National Digital Public Infrastructure and Data Protection" referrerpolicy="no-referrer" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">As reported in Punch Nigeria's national governance coverage (featured photo above), President Bola Tinubu and Communications Minister Dr. Bosun Tijani commissioned the permanent NDPC headquarters, cementing annual statutory DPCO audits as an unavoidable federal requirement. (Photo: Punch Nigeria)</p>
 </div>
 
 * **Publication & Date**: *Punch Nigeria* · National Policy Bulletin

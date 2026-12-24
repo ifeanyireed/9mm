@@ -119,7 +119,7 @@ This week, we examine federal IPPIS forensic audit directives, large-scale teach
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/11/Tinubu.jpg&w=800&output=jpg" alt="President Bola Tinubu ordering a comprehensive forensic audit of federal payroll systems to eliminate ghost workers and fake agencies" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">Presidential directives for forensic audits of IPPIS and federal payment systems highlight why state education ministries must replace static paper folios with cryptographic ledgers. (Photo: Nairametrics)</p>
+  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">President Bola Tinubu's directives for forensic audits of IPPIS and federal payment systems highlight why state education ministries must replace static paper folios with cryptographic ledgers. (Photo: Nairametrics)</p>
 </div>
 
 * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/08/28/tinubu-orders-forensic-audit-of-ippis-fg-systems-over-ghost-workers-fake-agencies/)
@@ -139,7 +139,8 @@ Across state Ministries of Education and SUBEB boards, the same vulnerability si
 
 * **1. [Tinubu Approves Regularisation of 3,252 PTA Teachers](https://punchng.com/tinubu-approves-regularisation-of-3252-pta-teachers/)**
   <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Tinubu-on-brown-dress_1785974126.webp&w=800&output=jpg" alt="Presidential approval briefing regularising 3,252 PTA teachers onto formal civil service education rolls" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Tinubu-on-brown-dress_1785974126.webp&w=800&output=jpg" alt="President Bola Tinubu approving regularisation of 3,252 PTA teachers onto formal civil service education rolls" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">President Bola Tinubu approving regularisation of 3,252 PTA teachers onto formal civil service education rolls. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/tinubu-approves-regularisation-of-3252-pta-teachers/)
   * **Operational Takeaway:** As shown in Punch Nigeria's regularisation briefing pictured above, absorbing thousands of contract PTA teachers into civil service payrolls requires instant biometric and BVN/NIN deduplication so phantom profiles never slip onto permanent rolls.
@@ -147,6 +148,7 @@ Across state Ministries of Education and SUBEB boards, the same vulnerability si
 * **2. [FG Unveils N-EdTech Strategy to Tackle Out-of-School Crisis, Teacher Shortage](https://businessday.ng/education/article/fg-unveils-n-edtech-strategy-to-tackle-out-of-school-crisis-teacher-shortage/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2026/04/Xqf7waN1-Alausa.jpg&w=800&output=jpg" alt="Minister of Education Dr. Maruf Tunji Alausa unveiling Nigeria's N-EdTech strategy to address teacher shortages and school oversight" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Minister of Education Dr. Maruf Tunji Alausa unveiling Nigeria's N-EdTech strategy to address teacher shortages and school oversight. (Photo: BusinessDay)</p>
   </div>
   * **Source**: BusinessDay · [Read Full Story →](https://businessday.ng/education/article/fg-unveils-n-edtech-strategy-to-tackle-out-of-school-crisis-teacher-shortage/)
   * **Operational Takeaway:** As highlighted by Minister Dr. Maruf Tunji Alausa in BusinessDay's coverage pictured above, national education modernization depends on unified digital school and teacher data rather than disconnected state paper folders.

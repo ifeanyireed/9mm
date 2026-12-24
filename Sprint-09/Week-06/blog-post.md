@@ -109,7 +109,7 @@ When these four functions are disconnected, an active, profitable company can be
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/10/temipopo3-e1761655915838.webp&w=800&output=jpg" alt="NGX Group CEO Temi Popoola on corporate governance resilience and board accountability" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Corporate governance leadership; directors must verify live statutory status directly rather than relying on old paper certificates. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">NGX Group CEO Temi Popoola on corporate governance resilience; directors must verify live statutory status directly rather than relying on old paper certificates. (Photo: Nairametrics)</p>
 </div>
 
 Imagine Engr. Tunde assuming Crestview was compliant because he held a framed Certificate of Incorporation on his office wall.

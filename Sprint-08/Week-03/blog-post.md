@@ -71,7 +71,7 @@ For Mrs. Nnamdi, moving inspection rubrics and visual proof onto online portals 
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/1001294556-1_1782741371.webp&w=800&output=jpg" alt="Ekiti State Governor Biodun Oyebanji managing executive cabinet transition and governance continuity" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; max-width: 720px; height: auto; border-radius: 8px; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic; text-align: left;">Ekiti State executive leadership winding down a term and reconstituting cabinet oversight—underscoring why institutional inspection data must live in permanent cloud registries. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic; text-align: left;">Ekiti State Governor Biodun Oyebanji winding down a term and reconstituting cabinet oversight—underscoring why institutional inspection data must live in permanent cloud registries. (Photo: Punch Nigeria)</p>
 </div>
 
 In October 2026, [Punch Nigeria covered Governor Oyebanji dissolving the Ekiti cabinet during term transition](https://punchng.com/oyebanji-winds-down-first-term-dissolves-ekiti-cabinet/) (photo above). Whenever commissioners rotate, un-digitized inspection notebooks and open repair memos stall inside drawers—leaving damaged schools untouched for years.
@@ -113,7 +113,7 @@ In public governance, delayed data is indistinguishable from no data. Here are t
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Alia_1785713582.webp&w=800&output=jpg" alt="Benue State Governor Hyacinth Alia swearing in new commissioners to accelerate public sector service delivery" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; max-width: 720px; height: auto; border-radius: 8px; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic; text-align: left;">State executive leadership inducting new cabinet commissioners tasked with modernizing public sector monitoring and field accountability, reported by Punch Nigeria. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic; text-align: left;">Benue State Governor Hyacinth Alia inducting new cabinet commissioners tasked with modernizing public sector monitoring and field accountability, reported by Punch Nigeria. (Photo: Punch Nigeria)</p>
 </div>
 
 Imagine Mrs. Nnamdi's officers driving into zero-signal rural wards with paper forms that must survive rainy motorbike rides back to town. As underscored in Punch Nigeria's coverage of state cabinet inductions (photo above), commissioners cannot execute rapid reforms while field intelligence stays trapped in brown bundles.

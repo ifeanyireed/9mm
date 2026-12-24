@@ -124,7 +124,7 @@ This week, we examine **The ₦96M Cohort Churn Bleed**: how 4.2-second sandboxe
 
 <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F10%2F25232210%2FDon_1792966930.webp&w=800&output=jpg" alt="Nigerian university professor Prof. Abiodun Aibinu speaking on youth digital skills and economic readiness" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-* **Caption**: Photo: Prof. Abiodun Aibinu addressing youth digital capability as the foundation of Nigeria's next economy. Source: Punch Nigeria.
+* **Caption**: Photo: Nigerian university professor Prof. Abiodun Aibinu addressing youth digital capability as the foundation of Nigeria's next economy. Source: Punch Nigeria.
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/don-youth-digital-skills-key-to-next-economy/)
 
 **LAGOS** — As documented in Punch Nigeria's report featuring Prof. Abiodun Aibinu (featured photo above), equipping Nigeria's youth with real digital capabilities is the foundation of the country's next economic phase.

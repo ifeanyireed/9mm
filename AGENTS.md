@@ -75,6 +75,10 @@ Weeks 4 to 10 across all 12 sprints must match the exact depth, comprehensive st
 * **Descriptive Contextual Captions & Alt Text**:
   - Never use generic labels or bare article headlines as `alt` text or captions (avoid *"Figure 1: Field investigations"* or *"Photo: Instagram"*).
   - Every caption and `alt` attribute must explain **what the photo depicts AND how it directly connects to the operational context and business lesson of that section**.
+* **Mandatory Named-Person Photojournalism Identification (`IMG-06`)**:
+  - Whenever an embedded photo depicts an identifiable, named individual (e.g., governors, ministers, presidents, regulators, agency heads, founders, executives, or academics), BOTH the `alt` attribute AND the visible `<p>` caption beneath the image MUST explicitly state the person's full name and title/role (e.g., *"Lagos State Governor Babajide Sanwo-Olu announcing..."* — never vague placeholders like *"Lagos State leadership..."* or *"Federal leadership..."*).
+  - Every editorial/portrait photo in `email-blast.html` must include a visible caption `<p>` line beneath the image matching `email-blast.md`.
+  - For all future weeks (Weeks 13–36), prefer authentic scene/action photojournalism over standalone portrait headshots whenever available.
 
 ---
 

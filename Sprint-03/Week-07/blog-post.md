@@ -73,8 +73,8 @@ In November 2026, [Punch Nigeria](https://punchng.com/nigeria-steps-up-scrutiny-
 
 ### 4. Lagos Pushes Commercial Clusters Toward Structured Value-Chain Integration
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/15002812/Governor-Babajide-Sanwo-Olu-of-Lagos-State_1792020492.webp&w=800&output=jpg" alt="Lagos State leadership addressing commercial value-chain integration and enterprise growth" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Lagos commercial policy briefing on value-chain integration; lightweight urban cross-docking keeps independent artisans competitive. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/15002812/Governor-Babajide-Sanwo-Olu-of-Lagos-State_1792020492.webp&w=800&output=jpg" alt="Lagos State Governor Babajide Sanwo-Olu addressing commercial value-chain integration and enterprise growth" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Lagos State Governor Babajide Sanwo-Olu at a Lagos commercial policy briefing on value-chain integration; lightweight urban cross-docking keeps independent artisans competitive. (Photo: Punch Nigeria)</p>
 </div>
 
 In October 2026, [Punch Nigeria](https://punchng.com/lagos-presses-investors-to-shift-from-trading-to-manufacturing/) covered Lagos State's push to strengthen local maker ecosystems (featured above), where agile artisans need low-overhead distribution rather than costly warehouse leases.

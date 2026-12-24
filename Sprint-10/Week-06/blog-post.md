@@ -146,7 +146,7 @@ Checking your live BPP contractor categorization and renewal status before every
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/09/Zacch-Adedeji.jpg&w=800&output=jpg" alt="FIRS Chairman Zacch Adedeji emphasizing verified corporate tax and statutory compliance" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal revenue leadership; synchronizing corporate tax clearances with key personnel professional licenses completes Stage 1 readiness. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">FIRS Chairman Zacch Adedeji; synchronizing corporate tax clearances with key personnel professional licenses completes Stage 1 readiness. (Photo: Nairametrics)</p>
 </div>
 
 Federal engineering and consulting bids require current practicing licenses for key personnel—such as COREN for engineers or ICAN for financial leads—alongside corporate tax compliance (emphasized by federal revenue leadership above).

@@ -45,8 +45,8 @@ Across Nigeria, commerce associations, federal trade regulators, and grassroots 
 
 ### 1. Trade Fair Tensions Show Merchants Will Resist Extractive Channels
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FLagos-police-commissioner-Tijani-Fatai_1782231148.webp&w=800&output=jpg" alt="Lagos State police leadership addressing merchant stability and commercial security around the Trade Fair Complex" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Lagos security and trade authorities stepping in around the Trade Fair Complex underscore how fragile commercial trust becomes when local traders feel undercut by competing channels. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FLagos-police-commissioner-Tijani-Fatai_1782231148.webp&w=800&output=jpg" alt="Lagos State Police Commissioner Tijani Fatai addressing merchant stability and commercial security around the Trade Fair Complex" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Lagos State Police Commissioner Tijani Fatai and security authorities stepping in around the Trade Fair Complex underscore how fragile commercial trust becomes when local traders feel undercut by competing channels. (Photo: Punch Nigeria)</p>
 </div>
 
 In September 2026, [Punch Nigeria](https://punchng.com/lagos-trade-fair-protest-was-by-few-miscreants-police/) reported on police interventions following merchant unrest at the Lagos Trade Fair Complex (featured photo above) over foreign retail competition.
@@ -201,7 +201,7 @@ Dominate a single high-margin vertical—like Nigerian artisan goods, beauty, or
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F09%2F06195252%2FThe-Executive-Vice-Chairman-and-Chief-Executive-Officer-National-Agency-for-Science-and-Engineering-Infrastructure-Khalil-Halilu._1788720772.webp&w=800&output=jpg" alt="NASENI Executive Vice Chairman Khalil Halilu showcasing Nigerian-made industrial and technology products" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Just as NASENI's showcase of over 40 Nigerian-made products demonstrates domestic manufacturing capability, Ofia's sovereign marketplace rails give local collectives the digital infrastructure to scale nationwide. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Just as NASENI Executive Vice Chairman and CEO Khalil Halilu's showcase of over 40 Nigerian-made products demonstrates domestic manufacturing capability, Ofia's sovereign marketplace rails give local collectives the digital infrastructure to scale nationwide. (Photo: Punch Nigeria)</p>
 </div>
 
 Amaka's collective did not reach ₦218.4 million in monthly GMV by copying horizontal aggregators—it succeeded by giving 250 verified Nigerian artisans sovereign digital rails to sell, settle, and ship together (supporting the same local production momentum highlighted in NASENI's Made-in-Nigeria showcase above).

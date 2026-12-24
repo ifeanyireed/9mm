@@ -9,7 +9,7 @@ Your waterfront property development just closed ₦300 million in buyer deposit
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/05/26111115/n-1200x630.jpeg&w=800&output=jpg" alt="EFCC Chairman Ola Olukoyede addressing real estate anti-money laundering enforcement" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">EFCC leadership warning real estate developers and DNFBPs on mandatory KYC, source-of-funds checks, and SCUML reporting under MLA 2022. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">EFCC Chairman Ola Olukoyede warning real estate developers and DNFBPs on mandatory KYC, source-of-funds checks, and SCUML reporting under MLA 2022. (Photo: Punch Nigeria)</p>
 </div>
 
 **Your buyers paid by bank wire and your SCUML certificate is framed on the reception wall, so why did one ₦60 million deposit freeze ₦300 million in your development escrow account?**
@@ -67,7 +67,7 @@ In [BusinessDay's coverage (December 2026)](https://businessday.ng/real-estate/a
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2026/10/Emomotimi-Agama.webp&w=800&output=jpg" alt="SEC Director-General Dr. Emomotimi Agama outlining regulatory compliance pathways" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">SEC leadership outlining clear compliance pathways and AML controls for high-value asset platforms. (Photo: Nairametrics)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">SEC Director-General Dr. Emomotimi Agama outlining clear compliance pathways and AML controls for high-value asset platforms. (Photo: Nairametrics)</p>
 </div>
 
 As documented by [Nairametrics (October 2026)](https://nairametrics.com/2026/10/07/sec-assures-fintechs-digital-asset-firms-of-clear-regulatory-pathways/), regulators expect high-value transaction operators to embed real-time KYC and AML reporting into their core operations.

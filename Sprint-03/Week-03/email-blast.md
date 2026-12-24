@@ -120,7 +120,7 @@ In this twenty-third edition of The Ofia Commerce Brief, we examine why Nigeria'
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/11/Image-85-1.webp&w=800&output=jpg" alt="Lagos Deputy Governor Obafemi Hamzat and Flutterwave CEO Gbenga Agboola championing Lagos digital commerce infrastructure (Photo: Nairametrics)" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Lagos State leadership and Flutterwave's CEO calling for deeper investment in Nigeria's digital commerce economy—underscoring why merchants should own direct payment rails. (Photo: Nairametrics)</p>
+  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Lagos Deputy Governor Obafemi Hamzat and Flutterwave CEO Gbenga Agboola calling for deeper investment in Nigeria's digital commerce economy—underscoring why merchants should own direct payment rails. (Photo: Nairametrics)</p>
 </div>
 
 * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/11/21/hamzat-gbenga-agboola-seek-stronger-corporate-investment-in-lagos-digital-economy/)

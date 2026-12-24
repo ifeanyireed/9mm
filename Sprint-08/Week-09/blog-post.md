@@ -101,7 +101,7 @@ Ministries of Education do not lack funding; they lack real-time data to stop gh
 ### 1. Cross-Check Active Nominal Rolls Against Pension and Death Registries
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20110009%2FTinubu-Kaftan-black.jpeg&w=800&output=jpg" alt="President Bola Tinubu presiding over 2026 federal budget priorities including N113.7bn for school feeding and scholarships" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal budget commitment of ₦113.7 billion for school feeding and scholarships; public education funds only achieve impact when beneficiary and staff registries are clean. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">President Bola Tinubu's federal budget commitment of ₦113.7 billion for school feeding and scholarships; public education funds only achieve impact when beneficiary and staff registries are clean. (Photo: Punch Nigeria)</p>
 </div>
 
 Mallam Sanusi cannot verify rural retirements through dusty manila books while national commitments like the ₦113.7 billion school feeding allocation in [Punch Nigeria](https://punchng.com/2026-budget-fg-earmarks-n113-7bn-for-school-feeding-scholarships/) (pictured above) depend on clean registries.
@@ -134,7 +134,7 @@ Equip zonal inspectors with offline-capable mobile checklists tied to GPS coordi
 ### 5. Bring Unaccredited Private Schools Onto a Unified State Accreditation Ledger
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F08%2F13152954%2FShettima.jpg&w=800&output=jpg" alt="Vice President Kashim Shettima and state governors pledging to close Nigeria's education funding gap and ensure safe schools" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal and state leaders committing to close education funding gaps; bringing unaccredited private schools onto state ledgers recovers vital statutory revenue. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Vice President Kashim Shettima and state governors committing to close education funding gaps; bringing unaccredited private schools onto state ledgers recovers vital statutory revenue. (Photo: Punch Nigeria)</p>
 </div>
 
 Hundreds of commercial centers operate without approval and evade statutory levies—undermining funding commitments reported in [Punch Nigeria](https://punchng.com/fg-govs-pledge-to-close-education-funding-gap-ensure-safe-schools/) (featured above).

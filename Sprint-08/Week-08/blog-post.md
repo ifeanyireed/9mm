@@ -64,7 +64,7 @@ On December 3, 2026, [Punch Nigeria](https://punchng.com/sokoto-gov-presents-%e2
 ### 3. School Perimeter Safety and Asset Audits Require Live Zonal Enforcement
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/12/01120023/1039877_1796122823.webp&w=800&output=jpg" alt="Ondo State Governor Lucky Aiyedatiwa directing enforcement to protect public school perimeters" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">State leadership ordering demolition of illegal structures around public schools; protecting school grounds requires accurate, up-to-date facility ledgers across all local governments. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Ondo State Governor Lucky Aiyedatiwa ordering demolition of illegal structures around public schools; protecting school grounds requires accurate, up-to-date facility ledgers across all local governments. (Photo: Punch Nigeria)</p>
 </div>
 
 On December 1, 2026, [Punch Nigeria](https://punchng.com/aiyedatiwa-orders-demolition-of-illegal-structures-around-public-schools/) reported that Ondo State Governor Lucky Aiyedatiwa ordered the demolition of illegal structures encroaching on public schools (illustrated above), demonstrating how quickly physical school hazards escalate without active monitoring.

@@ -161,8 +161,8 @@ A centralized digital credential vault stores every employee's verified degrees,
 ### 5. Transition From Disruptive Periodic Headcounts to Continuous System Telemetry
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/04001011/The-Chairman-of-the-Ekiti-State-Universal-Basic-Education-Board-Femi-Akinwumi._1788477011.webp&w=800&output=jpg" alt="Ekiti SUBEB Chairman Femi Akinwumi driving merit-based digital personnel verification" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Ekiti SUBEB leadership advocating merit-based recruitment and continuous personnel accountability across public education facilities. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/04001011/The-Chairman-of-the-Ekiti-State-Universal-Basic-Education-Board-Femi-Akinwumi._1788477011.webp&w=800&output=jpg" alt="Ekiti SUBEB Chairman Prof. Femi Akinwumi driving merit-based digital personnel verification" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Ekiti SUBEB Chairman Prof. Femi Akinwumi advocating merit-based recruitment and continuous personnel accountability across public education facilities. (Photo: Punch Nigeria)</p>
 </div>
 
 Physical verification censuses force thousands of teachers and civil servants to abandon classrooms and offices for weeks while queuing at state secretariats—and still fail to stop temporary stand-in fraud the moment the exercise concludes.

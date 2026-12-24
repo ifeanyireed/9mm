@@ -146,6 +146,7 @@ For Victoria Island and Yaba tech scaleups, that means paper privacy policies no
 
 * **3. [Nigeria’s digital credit access below 20% — NITDA](https://punchng.com/nigerias-digital-credit-access-below-20-nitda/)**
   * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Kashifu_1786320490.webp&w=800&output=jpg" alt="NITDA Director-General Kashifu Inuwa Abdullahi addressing digital credit penetration and trusted data governance in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">NITDA Director-General Kashifu Inuwa Abdullahi addressing digital credit penetration and trusted data governance in Nigeria. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nigerias-digital-credit-access-below-20-nitda/)
   * **Operational Takeaway:** As highlighted by NITDA Director-General Kashifu Inuwa Abdullahi on unlocking trusted digital credit across Nigeria (photo above), digital lenders and fintechs handle high-sensitivity BVN, NIN, and behavioral credit telemetry—automatically placing them in the highest DCMI scrutiny bracket under NDPA 2023. Maintaining verified consent logs and encrypted KYC vaults is non-negotiable.
 

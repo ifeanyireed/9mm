@@ -187,7 +187,8 @@ When students build projects on CoursesPRO, the platform generates an immutable,
 ### 5. Curated EdTech & Talent Intelligence Briefs
 
 * **1. [Dakuku to lead AUST’s African leadership legacy programme](https://punchng.com/dakuku-to-lead-austs-african-leadership-legacy-programme/)**
-  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Dakuku-Peterside.webp&w=800&output=jpg" alt="Dakuku to lead AUST’s African leadership legacy programme" referrerpolicy="no-referrer" width="100%" />
+  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Dakuku-Peterside.webp&w=800&output=jpg" alt="Dr. Dakuku Peterside leading AUST’s African leadership legacy programme" referrerpolicy="no-referrer" width="100%" />
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Dr. Dakuku Peterside, programme leader at AUST’s African leadership legacy programme, aligning curricula with market demands. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/dakuku-to-lead-austs-african-leadership-legacy-programme/)
   * As reported in Punch Nigeria's governance coverage (thumbnail above), academic institutions are partnering with seasoned sector leadership to align postgraduate and vocational curricula directly with market demands. Academic directors must integrate tamper-proof evaluation rails to ensure executive skill competencies are empirically validated.
 

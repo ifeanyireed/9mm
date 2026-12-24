@@ -127,8 +127,8 @@ In Edition #51, we examine fresh governance and NYSC operational headlines shapi
 **HEADLINE: [Campus Governance Friction & Academic Continuity: Why Nigerian Universities Must Insulate Exam Records and Graduation Clearance Inside Cloud ERP](https://www.resultspro.ng/blog/universities-fighting-missing-script-epidemic)**
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/Wike-new_1783596513.webp&w=800&output=jpg" alt="FCT Minister addressing University of Abuja governance and industrial dispute issues documented by Punch Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">FCT leadership addressing University of Abuja governance tensions, photographed by Punch Nigeria, highlighting why digital campus records must remain uninterrupted amid external disputes. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/Wike-new_1783596513.webp&w=800&output=jpg" alt="FCT Minister Nyesom Wike addressing University of Abuja governance and industrial dispute issues documented by Punch Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">FCT Minister Nyesom Wike addressing University of Abuja governance tensions, photographed by Punch Nigeria, highlighting why digital campus records must remain uninterrupted amid external disputes. (Photo: Punch Nigeria)</p>
 </div>
 
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/wike-dismisses-uniabuja-asuu-strike-threat-over-land-allocation/)

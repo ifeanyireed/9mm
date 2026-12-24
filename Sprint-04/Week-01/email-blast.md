@@ -127,8 +127,8 @@ In Edition #31, we unpack why Nigerian commercial cost pressures make anonymous 
 **HEADLINE: [Fiscal Discipline, Retail Margins & The Walk-In Digital Imperative: Why Nigerian Showrooms Must Monetize Every Footfall Online](https://www.ofia.ng/blog/massive-physical-showrooms-struggle-sell-online)**
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/01/28003611/Taiwo-Oyedele.jpg&w=800&output=jpg" alt="Presidential Fiscal Policy and Tax Reforms leadership addressing economic efficiency and transparent Nigerian business operations" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Nigerian fiscal policy leadership emphasizing cost efficiency and transparent commercial accountability, photographed in Punch Nigeria’s economic coverage. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/01/28003611/Taiwo-Oyedele.jpg&w=800&output=jpg" alt="Presidential Fiscal Policy and Tax Reforms Chairman Taiwo Oyedele addressing economic efficiency and transparent Nigerian business operations" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Presidential Fiscal Policy and Tax Reforms Chairman Taiwo Oyedele emphasizing cost efficiency and transparent commercial accountability, photographed in Punch Nigeria’s economic coverage. (Photo: Punch Nigeria)</p>
 </div>
 
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fuel-discount-wont-cost-government-public-funds-fg-insists/)

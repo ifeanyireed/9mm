@@ -248,7 +248,7 @@ Mr. Femi's property firm does not need to slow down high-value sales to stay saf
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/Screenshot-2026-07-03-190814_1783102118.webp&w=800&output=jpg" alt="EFCC Chairman Ola Olukoyede detailing ₦1.23 trillion recoveries and heightened AML enforcement across Nigeria" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">With EFCC recoveries exceeding ₦1.23 trillion, automated AML telemetry is essential for legitimate high-value Nigerian enterprises. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">With EFCC Chairman Ola Olukoyede reporting recoveries exceeding ₦1.23 trillion, automated AML telemetry is essential for legitimate high-value Nigerian enterprises. (Photo: Punch Nigeria)</p>
 </div>
 
 As highlighted in [Punch Nigeria's report on the EFCC recovering ₦1.23 trillion and securing 10,872 convictions](https://punchng.com/efcc-recovers-n1-23tn-684m-secures-10872-convictions-olukoyede/), pictured above, anti-money laundering enforcement in Nigeria is at an all-time high. **ComplianceHub HubAML** (`/modules/hubaml`) gives real estate developers, luxury auto dealers, jewellers, and professional firms complete protection under MLA 2022.

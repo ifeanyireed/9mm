@@ -128,7 +128,7 @@ In Edition #41, we examine fresh governance and credentialing headlines across N
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Nyesom-Wike_1782223817.webp&w=800&output=jpg" alt="FCT Minister Nyesom Wike approving large-scale staff promotions, highlighting workforce morale and institutional administration" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">FCT leadership announcing mass workforce promotions, photographed by Punch Nigeria, underscoring how institutional talent retention hinges on removing administrative friction. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">FCT Minister Nyesom Wike announcing mass workforce promotions, photographed by Punch Nigeria, underscoring how institutional talent retention hinges on removing administrative friction. (Photo: Punch Nigeria)</p>
 </div>
 
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/wike-approves-promotion-of-7714-fct-workers/)

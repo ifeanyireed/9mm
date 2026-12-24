@@ -130,7 +130,7 @@ In this edition, we unpack why manual grading breaks EdTech unit economics, revi
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/12/25234234/Mohammed.jpg&w=800&output=jpg" alt="Bauchi State Governor Bala Mohammed approving N888.5m investment in CBT examination and educational assessment infrastructure" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Bauchi State executive leadership backing ₦888.5 million in examination sponsorships and Computer-Based Testing (CBT) infrastructure. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Bauchi State Governor Bala Mohammed backing ₦888.5 million in examination sponsorships and Computer-Based Testing (CBT) infrastructure. (Photo: Punch Nigeria)</p>
 </div>
 
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/bauchi-approves-n888-5m-for-neco-jamb-fees-cbt/)
@@ -151,13 +151,15 @@ Industry research underscores how decisive evaluation velocity has become. *Tech
 * **1. [Soludo’s wife announces free computer training for youths in Anambra](https://punchng.com/soludos-wife-announces-free-computer-training-for-youths-in-anambra/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Nonye-Soludo.webp&w=800&output=jpg" alt="Anambra First Lady Nonye Soludo announcing statewide free computer and digital literacy training for youths" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Anambra First Lady Nonye Soludo announcing statewide free computer and digital literacy training for youths in Anambra State. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/soludos-wife-announces-free-computer-training-for-youths-in-anambra/)
   * **Operational Takeaway:** As highlighted in Punch Nigeria's report on Anambra's youth computer training expansion (photo above), grassroots digital literacy programs are onboarding thousands of first-time technical learners. Deploying skill-gated curriculum unlocking and instant line-by-line pedagogical hints keeps novice cohorts engaged instead of abandoning complex modules early.
 
 * **2. [IHS trains 30 Kwara youths on digital skills programme](https://punchng.com/ihs-trains-30-kwara-youths-on-digital-skills-programme/)**
   <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/kwara-governor3.webp&w=800&output=jpg" alt="Kwara State leadership and corporate telecom partners celebrating youth digital skills training graduation" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/kwara-governor3.webp&w=800&output=jpg" alt="Kwara State Governor AbdulRahman AbdulRazaq and corporate telecom partners celebrating youth digital skills training graduation" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Kwara State Governor AbdulRahman AbdulRazaq and IHS Towers partners celebrating youth digital skills training graduation in Kwara State. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/ihs-trains-30-kwara-youths-on-digital-skills-programme/)
   * **Operational Takeaway:** As documented in Punch Nigeria's coverage of IHS Towers' corporate-sponsored Kwara digital cohort (photo above), enterprise CSR and corporate training sponsors demand auditable proof of learner competency. Automated CBT transcripts and cryptographically verified QR certificates give training providers a decisive advantage when winning B2B sponsorship renewals.

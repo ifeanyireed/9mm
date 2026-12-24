@@ -54,7 +54,7 @@ In December 2026, [Punch Nigeria](https://punchng.com/depots-cut-petrol-prices-m
 ### 2. Regulatory Scrutiny Demands Transparent Pricing Pass-Through
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F08%2FTunji-Bello_1786662411.webp&w=800&output=jpg" alt="FCCPC Executive Vice Chairman Tunji Bello addressing market pricing transparency and downstream energy accountability" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">FCCPC leadership addressing fuel pricing transparency; wholesale distributors must verify actual haulier fuel indices rather than accepting unsubstantiated paper surcharge claims. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">FCCPC Executive Vice Chairman Tunji Bello addressing fuel pricing transparency; wholesale distributors must verify actual haulier fuel indices rather than accepting unsubstantiated paper surcharge claims. (Photo: Punch Nigeria)</p>
 </div>
 
 In November 2026, [Punch Nigeria](https://punchng.com/crude-price-drop-fccpc-demands-lower-petrol-prices/) covered the Federal Competition and Consumer Protection Commission's demand for oil marketers to reflect lower crude benchmarks in pump and depot pricing (pictured above).

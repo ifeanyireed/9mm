@@ -53,8 +53,8 @@ In November 2026, [Punch Nigeria](https://punchng.com/women-owned-firms-get-30-p
 
 ### 2. Industrial Training Fund Oversight Is Tightening Around Payroll Accuracy
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/16183656/Bola-Tinubu-on-blue-blue-alone_1792172216.webp&w=800&output=jpg" alt="Nigerian federal leadership context surrounding Industrial Training Fund institutional directives" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal institutional alignment around ITF compliance; reconciling 1% training levies against audited gross emoluments prevents bid rejection. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/16183656/Bola-Tinubu-on-blue-blue-alone_1792172216.webp&w=800&output=jpg" alt="President Bola Tinubu in federal institutional context surrounding Industrial Training Fund directives" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">President Bola Tinubu; federal institutional alignment around ITF compliance means reconciling 1% training levies against audited gross emoluments prevents bid rejection. (Photo: Punch Nigeria)</p>
 </div>
 
 In November 2026, [Punch Nigeria](https://punchng.com/2027-itf-boss-urges-ondo-residents-to-support-tinubu/) covered public engagement by Industrial Training Fund leadership (pictured above). For employers with five or more staff or ₦50 million in turnover, ITF certificates are verified directly against audited staff cost notes.

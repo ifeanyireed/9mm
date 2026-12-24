@@ -121,7 +121,7 @@ This week, we examine Nigeria's BVN ghost-worker discoveries, UBEC's 10-year edu
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/04/kEMI.jpg&w=800&output=jpg" alt="Former Finance Minister Kemi Adeosun detailing how Bank Verification Number integration uncovered 45,000 ghost workers on public payrolls" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">Cross-checking public nominal rolls against sovereign identity rails exposes tens of thousands of phantom payroll entries instantly. (Photo: Nairametrics)</p>
+  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">Former Finance Minister Kemi Adeosun highlighting how cross-checking public nominal rolls against sovereign identity rails exposes tens of thousands of phantom payroll entries instantly. (Photo: Nairametrics)</p>
 </div>
 
 * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/04/06/fg-uncovered-45000-ghost-workers-with-bvn-integration-kemi-adeosun/)
@@ -149,6 +149,7 @@ At the state level, Ministries of Education and SUBEB boards face the exact same
 * **2. [NG-CARES: 33 States Submit Documents for $500 Million World Bank Financing](https://nairametrics.com/2026/11/16/ng-cares-33-states-submit-documents-for-500-million-world-bank-financing/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/05/baguduu-e1772040006600.jpg&w=800&output=jpg" alt="Budget and Economic Planning Minister Atiku Bagudu reviewing state-level documentation for $500 million World Bank financing" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Budget and Economic Planning Minister Atiku Bagudu reviewing state-level documentation for $500 million World Bank financing. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/11/16/ng-cares-33-states-submit-documents-for-500-million-world-bank-financing/)
   * **Operational Takeaway:** As highlighted by Minister Atiku Bagudu in Nairametrics' November 2026 coverage pictured above, state governments competing for performance-based World Bank disbursements win faster approval when personnel and beneficiary records are backed by tamper-proof digital audit logs.
@@ -156,6 +157,7 @@ At the state level, Ministries of Education and SUBEB boards face the exact same
 * **3. [FG Introduces Nationwide Policy to Regulate Non-State Schools, Improve Education Quality](https://nairametrics.com/2025/07/16/fg-introduces-nationwide-policy-to-regulate-non-state-schools-improve-education-quality/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/01/tunji-alausa.jpeg&w=800&output=jpg" alt="Federal Minister of Education Dr. Maruf Tunji Alausa introducing nationwide regulatory oversight standards across Nigerian schools" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Federal Minister of Education Dr. Maruf Tunji Alausa introducing nationwide regulatory oversight standards across Nigerian schools. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2025/07/16/fg-introduces-nationwide-policy-to-regulate-non-state-schools-improve-education-quality/)
   * **Operational Takeaway:** As detailed by Education Minister Dr. Maruf Tunji Alausa in Nairametrics' policy briefing pictured above, state ministries are now tasked with overseeing both public and non-state institutions simultaneously—an impossible mandate without unified state-wide digital school registries.

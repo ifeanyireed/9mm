@@ -127,7 +127,7 @@ Breaking past the 100-DM ceiling does not require abandoning Instagram or losing
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/07224925/tolulope-ogunde-1_1794088165.webp&w=800&output=jpg" alt="Nigerian fashion entrepreneur Toluwalope Ogunde unveiling a structured modern fashion retail hub with transparent catalog merchandising" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Structured Nigerian fashion retail hub presentation highlighting transparent merchandising and clear customer presentation. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Nigerian fashion entrepreneur Toluwalope Ogunde unveiling a structured modern fashion retail hub, highlighting transparent merchandising and clear customer presentation. (Photo: Punch Nigeria)</p>
 </div>
 
 Many social media coaches tell founders to hide prices behind "DM for price" captions to artificially inflate comment engagement. In practice, hiding prices floods Chioma's inbox with eighty unqualified "How much?" messages from window shoppers while frustrating serious buyers who refuse to beg for basic pricing information. As highlighted in [Punch Nigeria's report on Toluwalope Ogunde unveiling a new fashion hub](https://punchng.com/toluwalope-ogunde-unveils-fashion-hub/) (November 8, 2026), pictured above, modern Nigerian fashion buyers gravitate toward transparent, professionally merchandised brands that respect their time.
@@ -172,7 +172,7 @@ With a connected digital checkout ledger, the exact second Shopper A taps "Proce
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/Hannatu-Musawa_1784638249.webp&w=800&output=jpg" alt="Minister Hannatu Musawa addressing African creative economy growth and the infrastructure needed to formalize Nigeria's fashion commerce" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Federal leadership rallying behind Africa's creative fashion economy underscores the need for formal, verifiable digital commerce rails. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Minister Hannatu Musawa rallying behind Africa's creative fashion economy underscores the need for formal, verifiable digital commerce rails. (Photo: Punch Nigeria)</p>
 </div>
 
 Asking customers to transfer money to a static corporate account number and send a screenshot via WhatsApp is both slow and dangerous. Counterfeit transfer alert apps have cost Lagos boutiques millions of Naira in stolen merchandise, while legitimate buyers grow anxious waiting an hour for the founder to "confirm alert." As reflected in [Punch Nigeria's report on Nigeria's Minister rallying African governments behind a $500bn fashion economy](https://punchng.com/minister-rallies-african-govts-behind-500bn-fashion-economy/) (November 3, 2026), pictured above, scaling creative brands into formal enterprises requires institutional-grade payment rails.

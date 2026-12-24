@@ -183,6 +183,7 @@ The Director-General emphasized that contractors must present current, verifiabl
 ### Industry News Spotlight
 **Federal Inland Revenue Service (FIRS) Modernizes Corporate Tax Clearance Verification via TaxPro-MAX Digital Gateway**  
 * <img src="https://wsrv.nl/?url=https://cdn.businessday.ng/wp-content/uploads/2025/01/Zacch-Adedeji-284x162.png&w=800&output=jpg" alt="FIRS Executive Chairman Dr. Zacch Adedeji on Digital Tax Clearance Verification via TaxPro-MAX" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px; margin-bottom: 12px; border: 1px solid #E2E8F0;" />  
+* <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">FIRS Executive Chairman Zacch Adedeji overseeing digital Tax Clearance Certificate verification via TaxPro-MAX. (Photo: BusinessDay)</p>
 * **Source**: BusinessDay Nigeria · [Read Full Story →](https://businessday.ng/news/article/firs-modernises-taxpro-max-portal-for-corporate-clearances/)  
 Under the modernized digital tax architecture overseen by FIRS Executive Chairman Dr. Zacch Adedeji, paper Tax Clearance Certificates have been completely superseded by verifiable QR codes generated directly via TaxPro-MAX. Procurement evaluation committees now scan TCC certificates via real-time database queries during tender opening. Contractors with unresolved withholding tax credit note adjustments or backlogged company income tax filings face automated rejection at the preliminary evaluation envelope.
 

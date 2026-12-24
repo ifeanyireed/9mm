@@ -167,8 +167,8 @@ Automated submission gateways run real-time structural code similarity checks ac
 ### 5. Automate One-Click Cryptographic Credentials and Verifiable LinkedIn Badges
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/05/28145903/Prof-Segun-Aina-JAMB.webp&w=800&output=jpg" alt="Higher education CBT governance leader advocating verified digital credentialing standards" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">National CBT governance leadership emphasizing tamper-proof digital assessment standards and verifiable academic credentials. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/05/28145903/Prof-Segun-Aina-JAMB.webp&w=800&output=jpg" alt="Higher education CBT governance leader Dr. Segun Aina advocating verified digital credentialing standards" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Higher education CBT governance leader Dr. Segun Aina emphasizing tamper-proof digital assessment standards and verifiable academic credentials. (Photo: Punch Nigeria)</p>
 </div>
 
 Manually designing PDF graduation certificates in Canva two weeks after cohort completion wastes staff bandwidth and misses the peak emotional moment when proud graduates want to celebrate their achievement online. Worse, static PDF files are trivially forged and impossible for international recruiters to verify quickly.

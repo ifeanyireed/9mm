@@ -146,7 +146,8 @@ For fast-growing fintechs, digital platforms, and enterprise data controllers, t
 
 * **2. [Power Brunch: Nigeria's Data Sovereignty Push Goes Beyond Local Servers](https://techcabal.com/2026/09/08/localising-nigerias-data-is-easy-building-sovereignty-is-harder/)**
   <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/09/CBN-Governor.jpeg&w=800&output=jpg" alt="CBN Governor Olayemi Cardoso speaking on Nigeria's payment infrastructure and data sovereignty governance" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <img src="https://wsrv.nl/?url=https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/09/CBN-Governor.jpeg&w=800&output=jpg" alt="Central Bank of Nigeria (CBN) Governor Olayemi Cardoso speaking on Nigeria's payment infrastructure and data sovereignty governance" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Central Bank of Nigeria (CBN) Governor Olayemi Cardoso speaking on Nigeria's payment infrastructure and data sovereignty governance. (Photo: TechCabal)</p>
   </div>
   * **Source**: TechCabal · [Read Full Story →](https://techcabal.com/2026/09/08/localising-nigerias-data-is-easy-building-sovereignty-is-harder/)
   * **Operational Takeaway:** As underscored at the payments governance summit featuring CBN Governor Olayemi Cardoso pictured above, fintechs must pair domestic infrastructure alignment with strict cross-border transfer safeguards and live RoPA telemetry.

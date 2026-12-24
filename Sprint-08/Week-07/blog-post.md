@@ -177,8 +177,8 @@ Publishing digital promotion gazettes via automated event webhooks updates the t
 ### 5. Automate Inter-Agency Transfer Handshakes Between SUBEB and the Ministry
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/30075207/Wale-Oyedele_1793343127.webp&w=800&output=jpg" alt="Nigerian public finance modernization and automated inter-agency data synchronization" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Modernizing state public finance workflows requires automated inter-agency handshakes rather than manual paper transfers. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/30075207/Wale-Oyedele_1793343127.webp&w=800&output=jpg" alt="Public finance expert Wale Oyedele highlighting Nigerian public finance modernization and automated inter-agency data synchronization" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Public finance expert Wale Oyedele emphasizing that modernizing state public finance workflows requires automated inter-agency handshakes rather than manual paper transfers. (Photo: Punch Nigeria)</p>
 </div>
 
 As illustrated in Punch Nigeria's coverage of public finance modernization (pictured above), manual handoffs between government boards create expensive reconciliation gaps.

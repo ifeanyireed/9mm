@@ -146,6 +146,7 @@ The same fragmentation cripples the Registry after graduation. Because approved 
 * **1. [Adamawa’s new NYSC camp ready for next batch, says Fintiri](https://punchng.com/adamawas-new-nysc-camp-ready-for-next-batch-says-fintiri/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Ahmadu-Fintiri_1782238723.webp&w=800&output=jpg" alt="Adamawa State Governor Ahmadu Fintiri confirming upgraded NYSC orientation readiness for upcoming graduate mobilization cohorts" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Adamawa State Governor Ahmadu Fintiri confirming upgraded NYSC orientation camp readiness for upcoming graduate mobilization cohorts. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/adamawas-new-nysc-camp-ready-for-next-batch-says-fintiri/)
   * **Operational Takeaway:** As documented in Punch Nigeria's report on Governor Ahmadu Fintiri confirming Adamawa's new orientation camp is ready for the next batch (photo above), statutory mobilization deadlines are non-negotiable. Barcode-tracked exam scripts and real-time departmental grading dashboards ensure Senate graduation lists clear on time without last-minute "Awaiting Result" holds.

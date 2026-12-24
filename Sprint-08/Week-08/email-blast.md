@@ -147,12 +147,14 @@ Yet for state Ministries of Education, sustaining these partnerships—and defen
   * As covered in Punch Nigeria's Ogun State school report (photo above), private donations of 13,500 exercise books and classroom furniture help close resource gaps—but ministries need live school asset ledgers to track where supplies and infrastructure investments actually land.
 
 * **2. [Kano Proposes ₦332bn for Education in 2027](https://punchng.com/kano-proposes-n332bn-for-education-in-2027/)**  
-  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Kano-State-Governor-Abba-Yusuff.webp&w=800&output=jpg" alt="Kano State Governor Abba Yusuf presenting state education budget priorities" referrerpolicy="no-referrer" width="100%" />  
+  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Kano-State-Governor-Abba-Yusuff.webp&w=800&output=jpg" alt="Kano State Governor Abba Kabir Yusuf presenting state education budget priorities" referrerpolicy="no-referrer" width="100%" />  
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Kano State Governor Abba Kabir Yusuf presenting state education budget priorities for 2027. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/kano-proposes-n332bn-for-education-in-2027/)  
   * As illustrated in Punch Nigeria's fiscal coverage (photo above), Kano State's proposed ₦332 billion education allocation underscores the massive public capital at stake—making automated payroll reconciliation and GPS-verified CapEx audits essential to prevent budget leakage.
 
 * **3. [4,000 Workers to Fill Identified Gaps – Eno](https://punchng.com/4000-workers-to-fill-identified-gaps-eno/)**  
   * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/09/17224309/Umo-Eno.jpg&w=800&output=jpg" alt="Akwa Ibom State Governor Umo Eno addressing civil service staffing gaps" referrerpolicy="no-referrer" width="100%" />  
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Akwa Ibom State Governor Umo Eno addressing civil service staffing gaps. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/4000-workers-to-fill-identified-gaps-eno/)  
   * As highlighted in Punch Nigeria's workforce report (photo above), recruiting 4,000 workers to close verified public sector gaps only delivers classroom impact when biometric gate telemetry confirms newly deployed staff remain at their assigned rural postings.
 

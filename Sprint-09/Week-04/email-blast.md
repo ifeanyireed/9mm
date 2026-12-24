@@ -140,6 +140,7 @@ Under CAMA 2020, every share allotment (Form CAC 2A), director appointment (Form
 * **1. [Fidelity Bank Replaces an Amazon With a Titan as Amuchie Assumes Office as MD/CEO](https://nairametrics.com/2026/11/23/fidelity-bank-replaces-an-amazon-with-a-titan-as-amuchie-assumes-office-as-md-ceo/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/11/Stanly-Chiedoziem-CEO-Fidelity-Bank.webp&w=800&output=jpg" alt="Fidelity Bank incoming Managing Director and CEO Stanley Chiedoziem Amuchie illustrating disciplined Nigerian executive board transition" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Fidelity Bank incoming Managing Director and CEO Stanley Chiedoziem Amuchie, underscoring how C-suite transitions require immediate Form CAC 7A filings. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/11/23/fidelity-bank-replaces-an-amazon-with-a-titan-as-amuchie-assumes-office-as-md-ceo/)
   * **Operational Takeaway:** As highlighted in Nairametrics' November 2026 report on Fidelity Bank's executive handover pictured above, smooth C-suite transitions require immediate Form CAC 7A filings and synchronized bank signatory updates so credit facilities and board authorizations never miss a beat.

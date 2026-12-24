@@ -117,7 +117,7 @@ This week, we examine PenCom's employer contribution directives, high-value fede
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/07/Lol.webp&w=800&output=jpg" alt="PenCom Director-General Omolola Oloworaran clarifying employer pension contribution obligations under Nigerian pension law" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">Rising regulatory scrutiny on employer pension remittances makes gross-payroll accuracy indispensable for Nigerian federal contractors. (Photo: Nairametrics)</p>
+  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">PenCom Director-General Omolola Oloworaran; rising regulatory scrutiny on employer pension remittances makes gross-payroll accuracy indispensable for Nigerian federal contractors. (Photo: Nairametrics)</p>
 </div>
 
 * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/07/22/pencom-dg-says-proposed-pension-contribution-increase-applies-only-to-employers/)

@@ -159,6 +159,7 @@ National regulatory audits highlight the steep cost of legacy paper clearance. A
 * **2. [Tinubu appoints former UNILAG VC Ogundipe as NUC Chairman](https://nairametrics.com/2026/06/22/tinubu-appoints-former-unilag-vc-ogundipe-as-nuc-chairman/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2026/06/Professor-Oluwatoyin-Ogundipe.webp&w=800&output=jpg" alt="Professor Oluwatoyin Ogundipe appointed Chairman of the National Universities Commission governing board" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">NUC Board Chairman Prof. Oluwatoyin Ogundipe, whose appointment signals heightened regulatory focus on university governance and academic record digitization. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/06/22/tinubu-appoints-former-unilag-vc-ogundipe-as-nuc-chairman/)
   * **Operational Takeaway:** As highlighted in Nairametrics' report on Prof. Oluwatoyin Ogundipe's appointment as NUC Board Chairman (photo above), regulatory scrutiny over university governance, quality assurance, and academic records digitization is intensifying. Deploying an auditable Degree Audit Engine and automated Senate broadsheet ledger keeps tertiary institutions perpetually prepared for NUC accreditation reviews.

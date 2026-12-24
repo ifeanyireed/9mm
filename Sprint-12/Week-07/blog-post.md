@@ -52,8 +52,8 @@ Examine four documented Nigerian regulatory developments that show why static PD
 The Commission has moved aggressively beyond awareness campaigns into active breach probes across fintech, telecoms, banking, and consumer platforms.
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2022/02/Vincent-Olatunji.jpg&w=800&output=jpg" alt="NDPC Commissioner Vincent Olatunji addressing regulatory probes into 110 Nigerian companies for data breaches" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">NDPC enforcement leadership reviewing active corporate data breach investigations across Nigeria's digital economy. (Photo: Nairametrics)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2022/02/Vincent-Olatunji.jpg&w=800&output=jpg" alt="NDPC National Commissioner Dr. Vincent Olatunji addressing regulatory probes into 110 Nigerian companies for data breaches" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic;">NDPC National Commissioner Dr. Vincent Olatunji reviewing active corporate data breach investigations across Nigeria's digital economy. (Photo: Nairametrics)</p>
 </div>
 
 As reported by [Nairametrics on 110 companies placed under investigation for data breaches](https://nairametrics.com/2023/02/14/nigeria-data-protection-bureau-says-110-companies-under-investigation-for-data-breach/), pictured above, organizations that fail to maintain verifiable technical safeguards and annual DPCO audit filings are prime targets for statutory probes.

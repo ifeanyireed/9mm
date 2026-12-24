@@ -156,6 +156,7 @@ Across Nigerian coding bootcamps, 3MTT training hubs, and online engineering aca
 * **3. [FG, JICA, NSIA Plan Six Funds to Finance Nigerian Startups](https://nairametrics.com/2026/11/09/fg-jica-nsia-plan-six-funds-to-finance-nigerian-startups/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2024/07/NITDAs-Director-General-Kashifu-Inuwa-Abdullahi-.png&w=800&output=jpg" alt="NITDA Director-General Kashifu Inuwa Abdullahi outlining institutional funding plans for Nigerian technology startups" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">NITDA Director-General Kashifu Inuwa Abdullahi outlining institutional funding plans for Nigerian technology startups. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/11/09/fg-jica-nsia-plan-six-funds-to-finance-nigerian-startups/)
   * **Operational Takeaway:** As detailed by NITDA Director-General Kashifu Inuwa Abdullahi in Nairametrics' November 2026 coverage pictured above, institutional backers scrutinize unit economics closely. EdTech startups that cut grading labor by 84% and push retention above 91% stand out immediately to growth funds.

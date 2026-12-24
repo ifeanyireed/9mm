@@ -157,7 +157,8 @@ For federal contractors, the implication is immediate: **over 85% of corporate b
 
 * **2. [Rivers to enrol workers in NSITF compensation scheme](https://punchng.com/rivers-to-enrol-workers-in-nsitf-compensation-scheme/)**
   <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/09/27190423/Siminalayi-Fubara.jpg&w=800&output=jpg" alt="Rivers State leadership endorsing mandatory NSITF employees compensation scheme enrollment" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/09/27190423/Siminalayi-Fubara.jpg&w=800&output=jpg" alt="Rivers State Governor Siminalayi Fubara endorsing mandatory NSITF employees compensation scheme enrollment" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Rivers State Governor Siminalayi Fubara endorsing state-wide NSITF employee compensation scheme enrollment. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/rivers-to-enrol-workers-in-nsitf-compensation-scheme/)
   * **Operational Takeaway:** As documented in Punch Nigeria's coverage of state-level NSITF adoption (photo above), both federal and sub-national tender boards now treat verified NSITF compliance certificates as mandatory pre-qualification proof. Reconciling NSITF insurable payroll strictly with your audited staff schedule prevents silent disqualification.
@@ -165,6 +166,7 @@ For federal contractors, the implication is immediate: **over 85% of corporate b
 * **3. [ITF reiterates plans to empower workers](https://punchng.com/itf-reiterates-plans-to-empower-workers/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/12/03062100/The-Director-General-of-the-Industrial-Training-Fund-Dr-Afiz-Ogun.jpg&w=800&output=jpg" alt="Industrial Training Fund Director-General Dr Afiz Ogun outlining corporate training levy compliance" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Industrial Training Fund (ITF) Director-General Dr. Afiz Ogun outlining corporate 1% training levy compliance. (Photo: Punch Nigeria)</p>
   </div>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/itf-reiterates-plans-to-empower-workers/)
   * **Operational Takeaway:** As underscored by ITF Director-General Dr. Afiz Ogun (photo above), corporate 1% statutory training contributions are audited directly against annual financial statements. Launching ITF reconciliation in October avoids the January backlog created by the December 31st annual expiration cliff.
@@ -179,8 +181,9 @@ For federal contractors, the implication is immediate: **over 85% of corporate b
     <a href="https://nairametrics.com/2026/06/12/10-biggest-tinubu-reforms-reshaping-nigerias-business-landscape/" style="color: #064E3B; text-decoration: none;">10 Federal Fiscal &amp; Regulatory Reforms Forcing Nigerian Businesses to Synchronize Statutory Operations</a>
   </div>
   <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
-    <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2026/06/President-Tinubu.jpg&w=800&output=jpg" alt="Federal executive leadership overseeing economic, tax, and public procurement reforms in Abuja" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
+    <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2026/06/President-Tinubu.jpg&w=800&output=jpg" alt="President Bola Tinubu overseeing federal economic, tax, and public procurement reforms in Abuja" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
   </div>
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">President Bola Tinubu overseeing federal fiscal, tax, and public procurement reforms in Abuja. (Photo: Nairametrics)</p>
   <p style="font-size: 13px; color: #475569; line-height: 1.6; margin-bottom: 10px;">
     As analyzed in Nairametrics' review of ten landmark federal economic and tax policy shifts (spotlight photo above), harmonized digital tax reporting, single-window procurement verification, and automated corporate compliance checks are now permanent realities. Contractors who institutionalize a unified statutory calendar win consistently while ad-hoc filers face recurring bid rejection.
   </p>

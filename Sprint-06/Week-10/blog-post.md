@@ -198,8 +198,8 @@ Require dual cryptographic authorization from both the Faculty Dean and the Regi
 ## How ResultsPro Campus & ExamsPro Scales Your University Together
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F12%2F08154151%2FTinubu-sign_1796740911.webp&w=800&output=jpg" alt="National leadership urging Nigerian universities to drive agricultural and health innovation" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Federal leadership urging universities to solve national agricultural and health challenges; freeing Vice-Chancellors from clerical chaos lets campuses focus on research impact. (Photo: Punch Nigeria)</p>
+  <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F12%2F08154151%2FTinubu-sign_1796740911.webp&w=800&output=jpg" alt="President Bola Tinubu urging Nigerian universities to drive agricultural and health innovation" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">President Bola Tinubu urging Nigerian universities to solve national agricultural and health challenges; freeing Vice-Chancellors from clerical chaos lets campuses focus on research impact. (Photo: Punch Nigeria)</p>
 </div>
 
 Prof. Adebayo's university did not need 95 extra administrative coordinators—it needed a unified cloud backbone so leadership could focus on national research impact, echoing the call for universities to [tackle Nigeria's agricultural and health challenges](https://punchng.com/tinubu-urges-universities-to-tackle-nigerias-agricultural-health-challenges/) (pictured above).

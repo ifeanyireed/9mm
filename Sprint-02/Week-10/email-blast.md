@@ -124,8 +124,7 @@ This week, we unveil **The Autonomous Distribution Hub**: the master blueprint f
 **HEADLINE: [Nigeria Gets AGOA Extension, Urged to Boost Exports](https://punchng.com/nigeria-gets-agoa-extension-urged-to-boost-exports/)**
 
 <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F09%2F11014251%2FThe-NACC-National-President-Alhaji-Sheriff-Balogun_1789087371.webp&w=800&output=jpg" alt="Nigerian-American Chamber of Commerce National President Alhaji Sheriff Balogun addressing trade bottlenecks and export distribution readiness" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-
-* **Caption**: Photo: NACC National President Alhaji Sheriff Balogun; fixing domestic trade and logistics bottlenecks is essential for Nigerian distributors to capture high-volume trade corridors. Source: Punch Nigeria.
+<p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Nigerian-American Chamber of Commerce (NACC) National President Alhaji Sheriff Balogun; fixing domestic trade and logistics bottlenecks is essential for Nigerian distributors to capture high-volume trade corridors. (Photo: Punch Nigeria)</p>
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nigeria-gets-agoa-extension-urged-to-boost-exports/)
 
 **LAGOS** — As documented in Punch Nigeria's coverage of Nigeria's AGOA trade extension and the Nigerian-American Chamber of Commerce's call to fix domestic trade bottlenecks (featured photo above), macro market access only rewards enterprises whose internal logistics actually work.

@@ -146,7 +146,8 @@ For multi-branch retailers handling millions of naira in daily transfers and car
   * As illustrated in Punch Nigeria's cashless commerce coverage (photo above), structured electronic POS records do more than speed up checkout—they give MSMEs auditable transaction histories required to unlock commercial credit.
 
 * **2. [CBN Cashless Policy Causing Nigerians Pain, Says Nasarawa Gov](https://punchng.com/cbn-cashless-policy-causing-nigerians-pain-says-nasarawa-gov/)**  
-  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2019%2F06%2F01145717%2FNasarawa-Gov-e1559397534611.jpg&w=800&output=jpg" alt="Nasarawa State Governor Abdullahi Sule addressing cashless transaction friction in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2019%2F06%2F01145717%2FNasarawa-Gov-e1559397534611.jpg&w=800&output=jpg" alt="Nasarawa State Governor Abdullahi Sule addressing cashless transaction friction in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Nasarawa State Governor Abdullahi Sule addressing cashless transaction friction in Nigeria. (Photo: Punch Nigeria)</p>  
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/cbn-cashless-policy-causing-nigerians-pain-says-nasarawa-gov/)  
   * As covered in Punch Nigeria's state policy report (photo above), payment network bottlenecks push shoppers to split transactions across multiple cards and bank transfers—making multi-tender POS binding essential for retail counters.
 

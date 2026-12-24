@@ -119,7 +119,7 @@ This week, we examine EFCC corporate compliance enforcement, global sanctions di
 
 <div style="max-width: 600px; margin: 16px 0; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2023/11/efcc-chairman.jpg&w=800&output=jpg" alt="EFCC Chairman Ola Olukoyede addressing intensified corporate financial crime investigations and statutory compliance enforcement in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">EFCC leadership has broadened corporate financial scrutiny across high-value Nigerian sectors—placing DNFBP transaction records under heightened oversight. (Photo: Nairametrics)</p>
+  <p style="font-size: 12px; color: #64748B; margin-top: 6px; text-align: left; font-style: italic;">EFCC Chairman Ola Olukoyede has broadened corporate financial scrutiny across high-value Nigerian sectors—placing DNFBP transaction records under heightened oversight. (Photo: Nairametrics)</p>
 </div>
 
 * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2024/10/04/tax-evasion-efcc-to-target-corporations-in-bid-to-boost-nigerias-revenue/)
@@ -140,6 +140,7 @@ For Designated Non-Financial Businesses and Professions (real estate developers,
 * **1. [SEC Orders Nigerian Capital Market Firms to Cut North Korea, Iran Ties](https://nairametrics.com/2026/08/15/sec-orders-nigerian-capital-market-firms-to-cut-north-korea-iran-ties/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2024/04/Emomotimi-Agama-e1771777672858.jpg&w=800&output=jpg" alt="SEC Director-General Dr. Emomotimi Agama enforcing mandatory international sanctions compliance across Nigerian regulated firms" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">SEC Director-General Dr. Emomotimi Agama enforcing mandatory international sanctions compliance across Nigerian regulated firms. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/08/15/sec-orders-nigerian-capital-market-firms-to-cut-north-korea-iran-ties/)
   * **Operational Takeaway:** As underscored by SEC leadership in Nairametrics' August 2026 directive pictured above, Nigerian regulators are actively enforcing global UN, OFAC, and FATF sanctions lists—making automated pre-contract sanctions and PEP screening non-negotiable for high-value merchants.
@@ -154,6 +155,7 @@ For Designated Non-Financial Businesses and Professions (real estate developers,
 * **3. [Blockchain Association, SiBAN, Reacts to Crypto Dealers Clampdown](https://nairametrics.com/2024/10/20/blockchain-association-siban-reacts-to-crypto-dealers-clampdown/)**
   <div style="max-width: 600px; margin: 12px 0;">
     <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2024/09/OObinna-Iwuno-President-Stakeholders-in-Blockchain-Association-of-Nigeria-SiBAN-1.webp&w=800&output=jpg" alt="SiBAN President Obinna Iwuno responding to heightened Nigerian regulatory scrutiny over informal high-value digital fund flows" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+    <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">SiBAN President Obinna Iwuno responding to heightened Nigerian regulatory scrutiny over informal high-value digital fund flows. (Photo: Nairametrics)</p>
   </div>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2024/10/20/blockchain-association-siban-reacts-to-crypto-dealers-clampdown/)
   * **Operational Takeaway:** As reflected in Nairametrics' report featuring SiBAN leadership pictured above, informal third-party and peer-to-peer payment rails face intense Nigerian AML crackdowns—reinforcing why DNFBPs must reject proxy transfers and enforce verified Tier-3 BVN/NIN matching on every settlement.

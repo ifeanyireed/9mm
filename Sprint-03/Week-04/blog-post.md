@@ -154,7 +154,7 @@ A unified multi-vendor cart lets a buyer in Abuja combine products from Lagos, E
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/Kashifu_1786320490-910x630.webp&w=800&output=jpg" alt="NITDA Director General Kashifu Inuwa advocating sovereign Nigerian digital infrastructure and local enterprise data ownership" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Sovereign digital commerce infrastructure prioritizes local data ownership rather than locking merchant customer relationships inside foreign aggregator silos. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">NITDA Director General Kashifu Inuwa advocating sovereign digital commerce infrastructure that prioritizes local data ownership rather than locking merchant customer relationships inside foreign aggregator silos. (Photo: Punch Nigeria)</p>
 </div>
 
 Horizontal aggregators hide customer phone numbers and emails so sellers remain permanently dependent on paying for sponsored search ads.

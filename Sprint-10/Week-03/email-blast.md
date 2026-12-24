@@ -133,7 +133,8 @@ For contractors and corporate employers, that enforcement wave directly powers P
 ### Section 5: Curated Industry Intelligence Briefs
 
 * **1. [Evening recap: Tinubu frees 78 suspects, only 14 states pay pensions, other stories](https://punchng.com/evening-recap-tinubu-frees-78-suspects-only-14-states-pay-pensions-other-stories/)**
-  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/tINUBU.webp&w=800&output=jpg" alt="Federal executive leadership spotlighting national pension remittance gaps across Nigerian states and institutions" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  * <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/tINUBU.webp&w=800&output=jpg" alt="President Bola Tinubu spotlighting national pension remittance gaps across Nigerian states and institutions" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">President Bola Tinubu as national briefings highlight pension remittance gaps across Nigerian states and institutions. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/evening-recap-tinubu-frees-78-suspects-only-14-states-pay-pensions-other-stories/)
   * **Operational Takeaway:** As highlighted in Punch Nigeria's national briefing noting that only 14 states consistently maintain active pension remittances (photo above), national pension deficits have placed corporate employers under intense PenCom recovery agent scrutiny. Enforcing strict 7-working-day monthly RSA transfers prevents compounding 2% monthly penalty liabilities under PRA 2014.
 
@@ -144,6 +145,7 @@ For contractors and corporate employers, that enforcement wave directly powers P
 
 * **3. [FG clears 21-month pension backlog, funds workers' benefits through December 2029](https://nairametrics.com/2026/11/12/fg-clears-21-month-pension-backlog-funds-workers-benefits-until-december-2029/)**
   * <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/09/Omolola-Oloworaran-1.jpeg&w=800&output=jpg" alt="PenCom Director-General Omolola Oloworaran confirming federal pension backlog clearance and strengthened statutory employer oversight" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">PenCom Director-General Omolola Oloworaran confirming federal pension backlog clearance and strengthened employer oversight. (Photo: Nairametrics)</p>
   * **Source**: Nairametrics · [Read Full Story →](https://nairametrics.com/2026/11/12/fg-clears-21-month-pension-backlog-funds-workers-benefits-until-december-2029/)
   * **Operational Takeaway:** As reported by Nairametrics on the Federal Government clearing a 21-month pension backlog alongside PenCom leadership (photo above), federal regulators are now holding private employers and federal contractors to equally strict zero-arrears standards. Automating monthly PFC schedules keeps your statutory ledger spotless ahead of every tender cycle.
 

@@ -138,6 +138,7 @@ Investigative reviews by *Daily Trust* reveal that over **18% of physical inspec
 
 * **2. [Zulum dissolves Borno executive council, dismisses commissioners](https://punchng.com/just-in-zulum-dissolves-borno-executive-council-dismisses-commissioners/)**
   * <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/10/17132625/Governor-Babagana-Umara-Zulum.jpeg&w=800&output=jpg" alt="Borno State Governor Babagana Umara Zulum known for unannounced field inspections and strict cabinet performance oversight" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Borno State Governor Babagana Umara Zulum, known for unannounced field inspections and strict cabinet performance oversight. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/just-in-zulum-dissolves-borno-executive-council-dismisses-commissioners/)
   * **Operational Takeaway:** As documented in Punch Nigeria's coverage of Governor Zulum's executive council overhaul in Borno State (photo above), governors who conduct unannounced field visits have zero patience for ministries blindsided by delayed zonal paperwork. Offline-first mobile telemetry ensures Permanent Secretaries and Directors know ground realities across every ward before the Governor arrives.
 

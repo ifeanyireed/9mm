@@ -44,7 +44,7 @@ Across Nigeria, federal and state agencies are replacing discretionary paper rev
 ### 1. State and Federal Procurement Bureaus Are Overhauling Evaluation Discipline
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2024%2F02%2F29121314%2FAlex-Otti-768x432-1.jpg&w=800&output=jpg" alt="Abia State Governor Alex Otti driving public procurement bureau restructuring and due process" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Executive leadership revamping public procurement bureau operations; restructured tenders boards enforce zero-waiver preliminary screening across all contractor submissions. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">Abia State Governor Alex Otti revamping public procurement bureau operations; restructured tenders boards enforce zero-waiver preliminary screening across all contractor submissions. (Photo: Punch Nigeria)</p>
 </div>
 
 In October 2024, [Punch Nigeria](https://punchng.com/otti-revamps-public-procurement-bureau/) reported on executive restructuring of public procurement bureaus to enforce strict statutory due process (featured photo above). Tenders boards operating under revamped mandates treat missing oaths and uncertified clearances as automatic non-responsiveness.

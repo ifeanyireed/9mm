@@ -142,6 +142,7 @@ For EPC contractors and federal suppliers, the operational message is direct: te
 
 * **1. [Sanwo-Olu, others support reforms in procurement practice](https://punchng.com/sanwo-olu-others-support-reforms-in-procurement-practice/)**  
   * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2025%2F06%2F20001044%2FLagos-Gov.-Sanwo-Olu.jpg&w=800&output=jpg" alt="Lagos State Governor Babajide Sanwo-Olu supporting transparent public procurement reforms" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Lagos State Governor Babajide Sanwo-Olu supporting transparent public procurement reforms. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/sanwo-olu-others-support-reforms-in-procurement-practice/)  
   * **Operational Takeaway**: As shown in Punch Nigeria's procurement reform report (photo above), state and federal procurement agencies are standardizing digital pre-qualification—making live FIRS TCC, PenCom, and BPP IRR alignment mandatory across all public infrastructure tenders.
 
@@ -162,7 +163,7 @@ For EPC contractors and federal suppliers, the operational message is direct: te
 
 <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2018%2F12%2F24122813%2FSenator-John-Owan-Enoh-1.jpg&w=800&output=jpg" alt="Federal Minister Senator John Owan Enoh advocating local industrial procurement in Nigeria" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
 
-* **Caption**: Photo: Federal industrial leadership urging public procurement preference for local Nigerian producers. Source: Punch Nigeria.
+* **Caption**: Photo: Federal Minister Senator John Owan Enoh urging public procurement preference for local Nigerian producers. Source: Punch Nigeria.
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/nigeria-must-stop-importing-what-it-can-produce-minister/)
 * **Summary & Why It Matters to EPC Contractors & Procurement CFOs**: As highlighted in Punch Nigeria's industrial policy coverage (photo above), federal ministries are prioritizing domestic manufacturers and local EPC contractors in public procurement. To capture these local-content contracts, Nigerian firms must pair domestic production capacity with spotless Statutory Quad certificates and live BPP IRR verification so bids advance smoothly into Stage 2 evaluation.
 

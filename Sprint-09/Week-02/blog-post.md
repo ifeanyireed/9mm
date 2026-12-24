@@ -244,7 +244,7 @@ Mr. Kayode's logistics enterprise does not need a sudden payroll freeze to remin
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
   <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/10/17032401/Charles-Odii.jpg&w=800&output=jpg" alt="SMEDAN Director-General Charles Odii driving Nigerian enterprise formalisation and institutional growth" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
-  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">Enterprise development leadership championing formalised corporate governance to unlock funding and scale for Nigerian businesses. (Photo: Punch Nigeria)</p>
+  <p style="font-size: 13px; color: #64748b; margin-top: 8px; font-style: italic;">SMEDAN Director-General Charles Odii championing formalised corporate governance to unlock funding and scale for Nigerian businesses. (Photo: Punch Nigeria)</p>
 </div>
 
 What growing Nigerian SMEs, mid-market firms, and corporate groups need is a dedicated corporate secretarial operating system engineered around CAMA 2020 and the CAC Company Registration Portal—automating multi-year reconciliations, 42-day AGM countdowns, Section 119 PSC updates, and proactive bank KYC packets.

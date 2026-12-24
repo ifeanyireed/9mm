@@ -261,8 +261,8 @@ Moving from manual courier filings to a connected Board-to-Registry Bridge trans
 Barrister Amina does not need to expand her legal headcount to meet every 14-day, 28-day, and 30-day CAMA 2020 deadline. She simply needs her boardroom approvals, e-signatures, cap table, and CAC filings running on one connected platform.
 
 <div style="max-width: 720px; margin: 24px auto; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2023/11/tinubu-bola.jpg&w=800&output=jpg" alt="Nigerian federal leadership advancing institutional corporate governance and regulatory transparency" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
-  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">National corporate governance reforms require enterprises to pair executive oversight with automated statutory compliance infrastructure. (Photo: Nairametrics)</p>
+  <img src="https://wsrv.nl/?url=https://cdn.nairametrics.com/wp-content/uploads/2023/11/tinubu-bola.jpg&w=800&output=jpg" alt="President Bola Tinubu advancing institutional corporate governance and regulatory transparency in Nigeria" referrerpolicy="no-referrer" loading="lazy" style="max-width: 720px; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; display: block; margin: 0 auto;" />
+  <p style="font-size: 13px; color: #64748B; margin-top: 8px; line-height: 1.5; font-style: italic; text-align: left;">President Bola Tinubu's national corporate governance reforms require enterprises to pair executive oversight with automated statutory compliance infrastructure. (Photo: Nairametrics)</p>
 </div>
 
 As highlighted in Nairametrics' coverage of Nigeria's institutional governance push (pictured above), regulatory transparency is now a board-level priority. **ComplianceHub Corporate Governance Suite** (`ComplianceHub.ng`) bridges the gap between executive boardrooms and the CAC Companies Registration Portal.

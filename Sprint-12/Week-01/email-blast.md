@@ -195,7 +195,8 @@ Organizations that neglect the March 15 statutory deadline face catastrophic ope
 #### 2. [Lotus Bank, UNILAG, and EdTech Vendor Face Regulatory Sanctions Over Unlawful Account Creation and Missing DPIAs](https://punchng.com/ndpc-probes-lotus-bank-unilag-over-data-privacy-violations/)
 * **Featured Image**: `https://cdn.punchng.com/wp-content/uploads/2023/06/18052043/Kashifu-Inuwa-Abdullahi.jpg`
 <div style="text-align: center; margin: 10px 0;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/06/18052043/Kashifu-Inuwa-Abdullahi.jpg" alt="Federal Technology and Data Governance Stakeholders Assembly" referrerpolicy="no-referrer" width="100%" style="width: 100%; max-width: 600px; height: auto; border: 1px solid #E2E8F0;" />
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/06/18052043/Kashifu-Inuwa-Abdullahi.jpg" alt="NITDA Director-General Kashifu Inuwa Abdullahi addressing Federal Technology and Data Governance Stakeholders Assembly" referrerpolicy="no-referrer" width="100%" style="width: 100%; max-width: 600px; height: auto; border: 1px solid #E2E8F0;" />
+  <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">NITDA Director-General Kashifu Inuwa Abdullahi addressing federal technology and data governance stakeholders on institutional privacy compliance. (Photo: Punch Nigeria)</p>
 </div>
 * **Source**: *Punch Nigeria* · [Read Full Story →](https://punchng.com/ndpc-probes-lotus-bank-unilag-over-data-privacy-violations/)
 * **Operational Analysis**: The NDPC commenced a joint forensic probe into Lotus Bank, the University of Lagos (UNILAG), and technology vendor Hackerbella Limited following public petitions alleging that student personal records were utilized to generate commercial bank accounts without explicit, informed consent. Regulators are evaluating whether formal Data Protection Impact Assessments (DPIAs) were executed prior to integrating the platform and whether data sharing covenants complied with Section 28 of the NDPA. For corporate product teams, this case demonstrates that partnering with public or institutional bodies does not waive privacy laws: launching automated onboarding features without pre-clearance DPIAs triggers immediate regulatory intervention.
@@ -220,7 +221,7 @@ Organizations that neglect the March 15 statutory deadline face catastrophic ope
 ```
 
 <div style="text-align: center; margin: 12px 0;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/11/17002207/Aminu-Maida-NCC-Vice-Chairman.jpg" alt="NCC Vice Chairman Aminu Maida Addressing Enterprise Cyber Governance and Data Integrity in Abuja" referrerpolicy="no-referrer" width="100%" height="180" style="width: 100%; max-width: 600px; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
+  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2023/11/17002207/Aminu-Maida-NCC-Vice-Chairman.jpg" alt="NCC Executive Vice Chairman Dr. Aminu Maida Addressing Enterprise Cyber Governance and Data Integrity in Abuja" referrerpolicy="no-referrer" width="100%" height="180" style="width: 100%; max-width: 600px; height: 180px; object-fit: cover; border: 1px solid #E2E8F0;" />
   <p style="font-size: 11px; color: #64748B; margin-top: 6px; font-style: italic;">Caption: NCC Executive Vice Chairman Dr. Aminu Maida outlines joint regulatory oversight frameworks connecting telecommunications infrastructure to NDPC data privacy standards. Source: Punch Nigeria / BusinessDay.</p>
 </div>
 

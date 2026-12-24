@@ -124,7 +124,7 @@ This week, we share **The Institutional Excellence Blueprint**: how multi-campus
 
 <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2FProf.-Suwaiba-Said-Ahmad_1784126407.webp&w=800&output=jpg" alt="Minister of State for Education Prof. Suwaiba Said Ahmad addressing national school curriculum rollout" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
 
-* **Caption**: Photo: Federal education leadership unveiling standardized national curriculum directives for Nigerian schools. Source: Punch Nigeria.
+* **Caption**: Photo: Minister of State for Education Prof. Suwaiba Said Ahmad unveiling standardized national curriculum directives for Nigerian schools. Source: Punch Nigeria.
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fg-unveils-peace-curriculum-to-tackle-extremism-hate-speech-in-schools/)
 
 **ABUJA** — As highlighted in Punch Nigeria's coverage of the Federal Government's new national curriculum rollout (featured photo above), updating academic standards across Nigerian schools requires rapid, uniform implementation at the classroom level—not months of fragmented circulars.

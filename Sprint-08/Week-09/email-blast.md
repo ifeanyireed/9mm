@@ -151,7 +151,8 @@ Inside state education ministries and SUBEB boards, the exact same vulnerability
   * As illustrated in Punch Nigeria's curriculum debate coverage (featured photo above), state ministries cannot enforce approved curriculum standards across private learning centers when 640 unaccredited shadow schools operate completely off-ledger.
 
 * **3. [Scrapping JSS-SSS separation is a start](https://punchng.com/scrapping-jss-sss-separation-is-a-start/)**  
-  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FAlausa_1782764612.webp&w=800&output=jpg" alt="Education Minister Tunji Alausa addressing Nigeria's basic and secondary school structural reform" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FAlausa_1782764612.webp&w=800&output=jpg" alt="Education Minister Dr. Maruf Tunji Alausa addressing Nigeria's basic and secondary school structural reform" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Education Minister Dr. Maruf Tunji Alausa addressing Nigeria's basic and secondary school structural reform. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/scrapping-jss-sss-separation-is-a-start/)  
   * As highlighted in Punch Nigeria's policy analysis (featured photo above), structural reforms to basic and secondary education only improve foundational learning when states pair policy shifts with verified teacher deployment and zero-leakage payrolls.
 

@@ -153,6 +153,7 @@ Yet across state ministries, trillion-naira ambitions collide with paper nominal
 
 * **3. [Radda presents N828.6bn budget, Assembly promises speedy passage](https://punchng.com/radda-presents-n828-6bn-budget-assembly-promises-speedy-passage/)**  
   * <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F04%2F21192529%2F1005099612.jpg&w=800&output=jpg" alt="Katsina State Governor Dikko Radda presenting the N828.6bn state budget to the legislature" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />  
+  * <p style="margin: 6px 0 12px 0; font-size: 12px; color: #64748B; font-style: italic; line-height: 1.45;">Katsina State Governor Dikko Radda presenting the ₦828.6bn state budget to the legislature. (Photo: Punch Nigeria)</p>
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/radda-presents-n828-6bn-budget-assembly-promises-speedy-passage/)  
   * As highlighted in Punch Nigeria's Katsina State budget report (featured photo above), rapid legislative budget passage works best when ministries back appropriation bills with 1-click IPSAS audit dossiers from `/admin/audit-logs`.
 
