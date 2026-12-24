@@ -1,6 +1,6 @@
 # 🎬 Video Script: The Phantom Leak: 5 Shadow Data Pipelines Exposing Tech Scaleups to NDPC Fines
 
-* **Title:** The Phantom Leak: 5 Shadow Data Pipelines Exposing Nigerian Tech Scaleups to ₦10M NDPC Penalties
+* **Title:** The Phantom Leak: 5 Shadow Data Pipelines Exposing Tech Scaleups to NDPC Fines
 * **Sprint & Week:** Sprint 12 (Enterprise Governance & Data Privacy) · Week 03 (The Tangible Pains)
 * **Topic:** Eliminating Developer MacBook SQL Dumps, Open Zendesk NIN/BVN Tickets, and 5 Unvetted Foreign Tracking SDKs Under NDPA 2023 Sections 24, 29, 39 & 49
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Victoria Island Tech Hub Drama, Split-Screen Contrast & ComplianceHub HubPrivacy Walkthrough

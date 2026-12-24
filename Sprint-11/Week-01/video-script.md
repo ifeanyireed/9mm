@@ -1,6 +1,6 @@
 # 🎬 Video Script: Caught in the SCUML Dragnet: Automating AML/CFT for Real Estate & DNFBPs
 
-* **Title:** Caught in the SCUML Dragnet: Why Real Estate, Auto Dealers, and DNFBPs Face Sudden Account Freezes—And How to Automate AML/CFT Compliance
+* **Title:** Caught in the SCUML Dragnet: Automating AML/CFT for Real Estate & DNFBPs
 * **Sprint & Week:** Sprint 11 (High-Scrutiny Sector Clearances) · Week 01 (The Core Problem)
 * **Topic:** Preventing Sudden EFCC/SCUML Escrow Post-No-Debit Freezes Under MLA 2022 via Automated SCUML Tracking, 7-Day NFIU CTR Staging, and 60-Second PEP/UBO Buyer Screening
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Lekki Real Estate & Luxury Auto Showroom Drama & HubAML Console Walkthrough

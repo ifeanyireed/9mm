@@ -1,6 +1,6 @@
 # 🎬 Video Script: Frozen on Payroll Morning: Escaping the CAC Inactive Status Trap
 
-* **Title:** Frozen on Payroll Morning: How Growing Nigerian Companies Escape the CAC Inactive Status Trap
+* **Title:** Frozen on Payroll Morning: Escaping the CAC Inactive Status Trap
 * **Sprint & Week:** Sprint 09 (CAC Governance) · Week 02 (The Core Vision)
 * **Topic:** Shifting From Crisis Remediation to a Continuous CAMA 2020 Annual Returns, Section 119 PSC, and Proactive Bank KYC Roadmap
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Victoria Island Boardroom Drama & ComplianceHub Dashboard Walkthrough

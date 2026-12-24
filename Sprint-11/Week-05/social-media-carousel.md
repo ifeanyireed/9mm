@@ -2,7 +2,7 @@
 
 * **Sprint**: 11 — High-Scrutiny Sector Clearances (AML / SCUML)
 * **Week**: 05 — The Warning Signs
-* **Campaign Focus**: Why High-Value Nigerian Businesses Trigger EFCC & SCUML Audits: 10 Ways to Protect Your Bank Accounts
+* **Campaign Focus**: 3 Transaction Patterns That Trigger EFCC & SCUML Audits (And 10 Defenses for DNFBP Accounts)
 * **Featured Product**: **ComplianceHub HubAML & SCUML Automation Suite** (`https://www.compliancehub.ng/modules/hubaml`, `https://www.compliancehub.ng/onboarding?module=hubaml`)
 * **Target Audience**: Real Estate Developers, Luxury Auto Dealers, Jewellers, Legal Practitioners, Chartered Accountants, DNFBPs (`ch-group-d`)
 

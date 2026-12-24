@@ -1,6 +1,6 @@
 # 🎬 Video Script: Decline the ₦20M Briefcase: Escaping the MLA 2022 Cash & Structuring Trap
 
-* **Title:** Decline the ₦20M Briefcase: How Real Estate Developers & DNFBPs Escape the MLA 2022 Cash & Structuring Trap
+* **Title:** Decline the ₦20M Briefcase: Escaping the MLA 2022 Cash & Structuring Trap
 * **Sprint & Week:** Sprint 11 (High-Scrutiny Sector Clearances) · Week 03 (The Tangible Pains)
 * **Topic:** Eliminating ₦20M–₦35M Physical Cash Acceptance & ₦4.5M Family-Split "Smurfing" Traps Under MLA 2022 Sections 2, 13 & 18 (SCUML / NFIU / EFCC Enforcement)
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Lekki Showroom Confrontation, Split-Screen Contrast & ComplianceHub HubAML Walkthrough

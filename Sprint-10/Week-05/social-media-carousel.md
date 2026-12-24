@@ -2,7 +2,7 @@
 
 * **Sprint**: 10 — Statutory Quad & Tender Readiness
 * **Week**: 05 — Risk, Vulnerability & Churn Diagnostic
-* **Campaign Focus**: Why 65% of Federal Bids Fail Preliminary Tender Screening: 10 Ways to Pass BPP Statutory Quad Audits
+* **Campaign Focus**: 3 Silent Red Flags That Disqualify Federal Bids at Preliminary Screening (And 10 Audit Safeguards)
 * **Featured Product**: **ComplianceHub HubCalendar & Payroll Audit Shield** (`https://www.compliancehub.ng/modules/hubcalendar`, `https://www.compliancehub.ng/onboarding?module=hubcalendar`)
 * **Target Audience**: EPC Contractors, Federal Suppliers, CFOs, Bid Directors, Compliance Leads (`ch-group-c`)
 

@@ -1,6 +1,6 @@
 # 🎬 Video Script: Disqualified in 90 Seconds: Synchronizing the Statutory Quad for BPP Readiness
 
-* **Title:** Disqualified in 90 Seconds: How Contractors Synchronize PenCom, ITF, NSITF, and FIRS for Perpetual BPP Tender Readiness
+* **Title:** Disqualified in 90 Seconds: Synchronizing the Statutory Quad for BPP Readiness
 * **Sprint & Week:** Sprint 10 (Statutory Quad & Tender Readiness) · Week 02 (The Core Vision)
 * **Topic:** Eliminating Cross-Agency Headcount & Payroll Contradictions Across the Statutory Quad Using the Unified Payroll Synchronization Model
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Abuja Tender-Hall Drama & ComplianceHub Dashboard Walkthrough

@@ -1,6 +1,6 @@
 # 🎬 Video Script: The ₦42.5M Knock at the Door: Surviving PenCom & ITF Payroll Inspections
 
-* **Title:** The ₦42.5M Knock at the Door: Surviving Unannounced PenCom & ITF On-Site Payroll Inspections
+* **Title:** The ₦42.5M Knock at the Door: Surviving PenCom & ITF Payroll Inspections
 * **Sprint & Week:** Sprint 10 (Statutory Quad & Tender Readiness) · Week 03 (The Tangible Pains)
 * **Topic:** Eliminating the 3 Deadliest Payroll Audit Traps ("Basic Salary Only", 2%/Month Late Remittances, and Casual Site Labor) Across PenCom and ITF Inspections
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Abuja Office Inspection Drama, Split-Screen Contrast & ComplianceHub Dashboard Walkthrough

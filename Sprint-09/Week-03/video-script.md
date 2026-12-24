@@ -1,6 +1,6 @@
 # 🎬 Video Script: The Boardroom Deadlock: Unrecorded CAMA 2020 Changes That Freeze Corporate Accounts
 
-* **Title:** The Boardroom Deadlock: How Unrecorded Director Changes and Share Allotments Freeze Corporate Bank Accounts Under CAMA 2020
+* **Title:** The Boardroom Deadlock: Unrecorded CAMA 2020 Changes That Freeze Corporate Accounts
 * **Sprint & Week:** Sprint 09 (CAC Governance) · Week 03 (The Tangible Pains)
 * **Topic:** Reconciling Live CAC Electronic Status Reports, Regularizing Form CAC 7A/2A/3 & Section 119 PSC Arrears, and Resolving Director BVN Mismatches
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Ikoyi Corporate Group Drama, Split-Screen Contrast & ComplianceHub Regularization Engine Walkthrough

@@ -1,6 +1,6 @@
 # 🎬 Video Script: The March 15 Audit Shock: Replacing Static Privacy Policies with a Living RoPA
 
-* **Title:** The March 15 Audit Shock: Why Static Website Privacy Policies Fail and How Nigerian CTOs Build a Living RoPA
+* **Title:** The March 15 Audit Shock: Replacing Static Privacy Policies with a Living RoPA
 * **Sprint & Week:** Sprint 12 (Enterprise Governance & Data Privacy) · Week 02 (The Core Vision)
 * **Topic:** Transitioning From Outdated Privacy Spreadsheets to an Automated Living Record of Processing Activities (RoPA), Vendor DPA Registry, and 1-Click DPCO Audit Vault
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Victoria Island Tech-Hub Drama & HubPrivacy Console Walkthrough

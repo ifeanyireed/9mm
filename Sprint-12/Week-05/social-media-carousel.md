@@ -1,8 +1,8 @@
-# 📱 Social Media & Carousel Pack: 3 Staging & Support Ticket Leaks That Fail NDPC Audits
+# 📱 Social Media & Carousel Pack: 3 Staging, SDK & DCMI Leaks That Fail NDPC Audits
 
 * **Sprint**: 12 — Enterprise Governance & Data Privacy (NDPA 2023)
 * **Week**: 05 — The Warning Signs
-* **Campaign Focus**: Why Nigerian Tech Scaleups Trigger ₦10M NDPC Enforcement Actions: 10 Ways to Secure Data Privacy
+* **Campaign Focus**: 3 Engineering Habits That Trigger NDPC Enforcement Actions (And 10 Staging Data Safeguards)
 * **Featured Product**: **ComplianceHub HubPrivacy & NDPA Enterprise Suite** (`https://www.compliancehub.ng/modules/hubprivacy`, `https://www.compliancehub.ng/onboarding?module=hubprivacy`)
 * **Target Audience**: Tech Scaleup Founders, Fintech CTOs, General Counsel, Data Protection Officers (DPOs) (`ch-group-e`)
 

@@ -1,7 +1,7 @@
 # 🎬 Video Script: The 3-Minute Tender Trap (How the Statutory Quad Kills Multimillion-Naira Bids)
 
 * **Sprint & Week**: Sprint 10 (Statutory Quad & Tender Readiness) · Week 01 (The Core Problem)
-* **Title**: The 3-Minute Rejection: Why 85% of Nigerian Contractors Fail at Tender Opening
+* **Title**: The 3-Minute Tender Trap (How the Statutory Quad Kills Multimillion-Naira Bids)
 * **Production Format**: Dual-Track Production (Track A: Spoken Audio / Authority Host & Drama Dialogue · Track B: Visual Scene, Drama & UI Telemetry)
 * **Target Audience**: Federal & State Bidding Contractors, Infrastructure Consortiums, Corporate HR Directors, Chief Financial Officers, Managing Directors (`ch-group-c`)
 * **Primary Call to Action**: `https://www.compliancehub.ng/onboarding?module=hubcalendar` ("Run Statutory Tender Diagnostic on ComplianceHub.ng")

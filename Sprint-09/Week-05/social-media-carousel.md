@@ -2,7 +2,7 @@
 
 * **Sprint**: 09 — CAC Corporate Governance (CAMA 2020)
 * **Week**: 05 — Risk, Vulnerability & Churn Diagnostic
-* **Campaign Focus**: Why 100,000+ Nigerian Companies Slip Into CAC Inactive Status: 10 Ways to Prevent Bank Account Freezes and Strike-Off
+* **Campaign Focus**: 3 Warning Signs Your Company Is Headed for CAC Delisting and Strike-Off (And 10 Safeguards)
 * **Featured Product**: **ComplianceHub Corporate Governance Suite** (`https://www.compliancehub.ng/corporate-audit`, `https://www.compliancehub.ng/modules/cac-governance`)
 * **Target Audience**: SME Founders, Managing Directors, Company Secretaries, Legal Advisers, and CFOs (`ch-group-a`, `ch-group-b`)
 

@@ -1,6 +1,6 @@
 # 🎬 Video Script: Frozen After a ₦45M Sale: Why Wall-Framed SCUML Certificates Fail
 
-* **Title:** Frozen After a ₦45M Sale: Why Wall-Framed SCUML Certificates Fail and How Top DNFBPs Build an Institutional AML Office
+* **Title:** Frozen After a ₦45M Sale: Why Wall-Framed SCUML Certificates Fail
 * **Sprint & Week:** Sprint 11 (High-Scrutiny Sector Clearances) · Week 02 (The Core Vision)
 * **Topic:** Moving Beyond Paper SCUML Certificates to Automated PEP Screening, UBO Verification, 7-Day NFIU CTR Staging, and Proactive Bank KYC Packets
 * **Format:** Dual-Track Talking Head (TH) cut with Narrative Lekki Real Estate Boardroom Drama & HubAML Console Walkthrough

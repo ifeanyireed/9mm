@@ -1,7 +1,7 @@
 # 🎬 Video Script: The March 15 Privacy Cliff: Why Nigerian Tech Scaleups Face ₦10M NDPC Penalties
 
 * **Sprint & Week**: Sprint 12 (Enterprise Governance & Data Privacy) · Week 01 (The Core Problem)
-* **Title**: The Privacy Delusion: Why a Website Privacy Policy Won’t Save Your Enterprise from ₦10M NDPC Fines
+* **Title**: The March 15 Privacy Cliff: Why Nigerian Tech Scaleups Face ₦10M NDPC Penalties
 * **Production Format**: Two-Track Hybrid Production Script (Track A: Spoken Dialogue & Authority Monologue / Track B: Visual Scene Direction, Actor Blocking & Software Telemetry)
 * **Target Audience**: Enterprise General Counsel, Data Protection Officers (DPOs), Tech Scaleup Founders, Chief Technology Officers, Managing Directors of Data-Intensive Companies (`ch-group-e`)
 * **Primary Call to Action**: `https://www.compliancehub.ng/onboarding?module=hubprivacy` ("Run Free NDPA 2023 Statutory Privacy Diagnostic at ComplianceHub.ng")
