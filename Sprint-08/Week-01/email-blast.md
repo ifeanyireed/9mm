@@ -60,12 +60,12 @@ Dear {{first_name}},
 
 Barr. Nkechi Eze, Company Secretary at a 140-staff Lagos logistics and trading group, used to manage CAC, FIRS, PenCom, ITF, NSITF, and NDPA deadlines on colour-coded wall calendars—until one missed filing triggered a ₦2.8M penalty and a bank KYC query.
 
-By moving her team onto ComplianceHub `HubCalendar` (https://www.compliancehub.ng/modules), her group gained:
+By moving her team onto ComplianceHub **HubCalendar** (https://www.compliancehub.ng/modules), her group gained:
 * One master statutory calendar covering CAC CRP, FIRS TaxPro-Max, PenCom, ITF, NSITF, and NDPC
 * Progressive T-30, T-14, T-7, and T-1 day escalation alerts with named primary and backup owners
 * Mandatory Remita RRR and acknowledgment vaulting before any filing closes
 
-We are offering {{company}} a live walkthrough of `HubCalendar` this January. View the module suite at https://www.compliancehub.ng/modules or reply to schedule a session.
+We are offering {{company}} a live walkthrough of **HubCalendar** this January. View the module suite at https://www.compliancehub.ng/modules or reply to schedule a session.
 
 Best regards,
 **Ifeanyi Felix**
@@ -109,7 +109,7 @@ For established enterprises, the lesson is equally sharp: peak commercial season
 > *"Commercial momentum means very little if one overlooked statutory deadline triggers a ₦2.8 million penalty or stalls your bank KYC clearance."*
 
 > **► WHAT THIS MEANS FOR COMPANY SECRETARIES, CFOS & LEGAL HEADS:**
-> Lock every 2027 CAC, FIRS, PenCom, ITF, NSITF, and NDPC cutoff into one automated master calendar before Q1 operations accelerate. Explore `HubCalendar` at https://www.compliancehub.ng/modules.
+> Lock every 2027 CAC, FIRS, PenCom, ITF, NSITF, and NDPC cutoff into one automated master calendar before Q1 operations accelerate. Explore **HubCalendar** at https://www.compliancehub.ng/modules.
 
 ---
 
@@ -153,18 +153,18 @@ As reported in Punch Nigeria's coverage of Anambra State First Lady Dr Nonye Sol
 ### PRIMARY CALL TO ACTION
 
 **[READ WHY WALL CALENDARS CAUSE MISSED STATUTORY FILINGS →](https://www.compliancehub.ng/blog/hubcalendar-master-statutory-filing-calendar)**
-*See how Lagos Company Secretary Barr. Nkechi Eze eliminated a ₦2.8M penalty risk and bank KYC disruption—and the 10 ways `HubCalendar` automates Nigerian compliance deadlines.*
+*See how Lagos Company Secretary Barr. Nkechi Eze eliminated a ₦2.8M penalty risk and bank KYC disruption—and the 10 ways HubCalendar automates Nigerian compliance deadlines.*
 
 ---
 
 ### PRODUCT SPOTLIGHT & FOUNDING PARTNER OFFER
 
-#### ComplianceHub `HubCalendar` — Master Statutory Filing Calendar
-Built by **ComplianceHub Regulatory Technologies Limited** to give Company Secretaries, CFOs, and Legal Heads automated deadline telemetry across CAC CRP, FIRS TaxPro-Max, PenCom, ITF, NSITF, and NDPC, complete with progressive T-30/T-14/T-7/T-1 alerts and mandatory Remita RRR evidence vaulting ([Explore `HubCalendar` & Modules](https://www.compliancehub.ng/modules)).
+#### ComplianceHub HubCalendar — Master Statutory Filing Calendar
+Built by **ComplianceHub Regulatory Technologies Limited** to give Company Secretaries, CFOs, and Legal Heads automated deadline telemetry across CAC CRP, FIRS TaxPro-Max, PenCom, ITF, NSITF, and NDPC, complete with progressive T-30/T-14/T-7/T-1 alerts and mandatory Remita RRR evidence vaulting ([Explore HubCalendar & Modules](https://www.compliancehub.ng/modules)).
 
-> **Founding 2027 Enterprise Offer:** Start January with zero blind spots—book a live `HubCalendar` setup session to map all 2027 statutory deadlines for your group entities this quarter.
+> **Founding 2027 Enterprise Offer:** Start January with zero blind spots—book a live HubCalendar setup session to map all 2027 statutory deadlines for your group entities this quarter.
 
-[Explore `HubCalendar` at ComplianceHub.ng →](https://www.compliancehub.ng/modules)
+[Explore HubCalendar at ComplianceHub.ng →](https://www.compliancehub.ng/modules)
 
 — **Ifeanyi Felix**
 *Head of Regulatory Affairs & Corporate Compliance, ComplianceHub.ng*

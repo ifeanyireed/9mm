@@ -131,15 +131,6 @@ As documented in Punch Nigeria's coverage of the PEARLs academic quiz reaching 5
 
 ---
 
-### Real Sourced Nigerian WAEC & JAMB Exam Data
-
-* **2026 WAEC 5-Credit General (Any Subjects)**: `86.50% (WAEC Official)`
-* **JAMB UTME Candidates Scoring Below 200**: `70.7% (JAMB Official)`
-* **2026 WAEC 5-Credit Incl. Maths & English**: `61.54% (1,200,514 of 1,950,726)`
-* **JAMB UTME Candidates Scoring 200+**: `29.3% (565,988 of 1.93M)`
-
----
-
 ### Section 5: Curated Industry Intelligence & 3-Pillar Briefs
 
 * **1. Practitioner Case Study: [Six Lagos Schools Bag ₦2.85M in Academic Agric Quiz Challenge](https://punchng.com/six-schools-bag-n2-85m-at-lagos-agric-quiz/)**

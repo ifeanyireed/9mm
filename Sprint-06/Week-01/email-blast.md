@@ -1,7 +1,7 @@
 # Email Campaign & Newsletter Dispatch: The ResultsPro Institutional Dispatch — Edition #01 (2027 Series)
 
 **Brand:** ResultsPro.ng (`ResultsPro Educational Support`)
-**Sprint & Week:** Sprint 06 · Week 01 (Campaign 01 · Jan 2027 — `UniversityPro` Digital Admissions & Matriculation)
+**Sprint & Week:** Sprint 06 · Week 01 (Campaign 01 · Jan 2027 — UniversityPro Digital Admissions & Matriculation)
 **Edition:** Edition #01 (2027 Series) · January 4, 2027
 **Title:** The ResultsPro Institutional Dispatch — Edition #01: Eliminating Two-Week Freshman Registration Queues
 **Blog Post Link:** `https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation`
@@ -50,9 +50,9 @@ When physical screening drags into Week Three of the semester, the fallout hits 
 Three warning signs inside manual Registry operations:
 1. **Duplicate admission files:** Course transfers and supplementary lists create conflicting folders across departments.
 2. **Manual O'Level checks:** Clerks squinting at paper printouts miss subtle credential discrepancies under peak crowd pressure.
-3. **Delayed matriculation numbers:** Without instant numbering, freshmen cannot register courses or receive `/examspro` seating allocations on time.
+3. **Delayed matriculation numbers:** Without instant numbering, freshmen cannot register courses or receive ExamsPro seating allocations on time.
 
-See how **ResultsPro UniversityPro** unifies `/admissions`, `/screening`, `/matriculation`, and `/dashboard` into one auditable console: [Explore UniversityPro →](https://www.resultspro.ng/solutions)
+See how **ResultsPro UniversityPro** unifies Digital Admissions, Automated Screening, Matriculation, and Registry Dashboard into one auditable console: [Explore UniversityPro →](https://www.resultspro.ng/solutions)
 
 Best regards,
 **Ifeanyi Felix**
@@ -68,7 +68,7 @@ Dear {{first_name}},
 
 When **Prof. Chidi Nwosu**, Academic Registrar at a 26,000-student Nigerian university, audited his January intake delays, he found freshmen visiting four separate buildings before a single matriculation number could be issued.
 
-By moving onto **ResultsPro UniversityPro** (`/admissions`, `/screening`, `/matriculation`, `/dashboard`, and `/examspro`), candidates upload credentials before arrival, Bursary payments sync automatically, and matriculation numbers generate the moment clearance turns green.
+By moving onto **ResultsPro UniversityPro** (Digital Admissions, Automated Screening, Matriculation, Registry Dashboard, and ExamsPro), candidates upload credentials before arrival, Bursary payments sync automatically, and matriculation numbers generate the moment clearance turns green.
 
 We would be glad to walk {{company}} through a live **UniversityPro** Registry demonstration this week.
 
@@ -119,7 +119,7 @@ When admissions verification, fee reconciliation, and faculty screening run on s
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/oou-postpones-2026-2027-matriculation-ceremony-indefinitely/)
 
 > **► WHAT THIS MEANS FOR VICE-CHANCELLORS, REGISTRARS & ICT DIRECTORS:**
-> Move O'Level verification and Bursary fee matching online before freshmen travel to campus. With `/admissions`, `/screening`, and `/matriculation` unified inside **UniversityPro**, matriculation numbers generate automatically the moment clearance turns green.
+> Move O'Level verification and Bursary fee matching online before freshmen travel to campus. With **Digital Admissions**, **Automated Screening**, and **Matriculation** unified inside **UniversityPro**, matriculation numbers generate automatically the moment clearance turns green.
 
 ---
 
@@ -129,19 +129,19 @@ When admissions verification, fee reconciliation, and faculty screening run on s
   * ![Babcock University President/Vice-Chancellor Professor Afolarin Ojewole with top JAMB scorer Adeoti Ayobami and JUPEB top scorer Dada John Adesuyi at the 2026/2027 matriculation ceremony](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/20144004/IMG_20261120_100923_914_1795182004-scaled.webp&w=800&output=jpg)
   * *Photo: Babcock University President/Vice-Chancellor Professor Afolarin Ojewole alongside highest JAMB scorer Adeoti Ayobami (369) and JUPEB top scorer Dada John Adesuyi (16 points) during the 2026/2027 matriculation of 3,820 students in Ilisan Remo, Ogun State. Source: Punch Nigeria.*
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/babcock-varsity-matriculates-3820-warns-against-drug-abuse/)
-  * As pictured in Punch Nigeria's coverage of **Babcock University President/Vice-Chancellor Professor Afolarin Ojewole** with top scorers **Adeoti Ayobami** and **Dada John Adesuyi** (featured thumbnail above), matriculating 3,820 students smoothly depends on clean pre-ceremony screening and verified JAMB/JUPEB records inside `/admissions` and `/matriculation`.
+  * As pictured in Punch Nigeria's coverage of **Babcock University President/Vice-Chancellor Professor Afolarin Ojewole** with top scorers **Adeoti Ayobami** and **Dada John Adesuyi** (featured thumbnail above), matriculating 3,820 students smoothly depends on clean pre-ceremony screening and verified JAMB/JUPEB records inside **Digital Admissions** and **Matriculation**.
 
 * **2. [STEP-BY-STEP: How to apply for Mastercard Foundation scholarships to study abroad](https://punchng.com/step-by-step-how-to-apply-for-mastercard-foundation-scholarships-to-study-abroad/)**
   * ![Aircraft in flight illustrating international university scholarship mobility for Nigerian undergraduates and postgraduates](https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/skynews-boeing-737-plane_5435020_1782648560.webp&w=800&output=jpg)
   * *Photo: International air travel illustration accompanying Punch Nigeria's step-by-step guide on Mastercard Foundation undergraduate and postgraduate scholarships. Source: Sky News / Punch Nigeria.*
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/step-by-step-how-to-apply-for-mastercard-foundation-scholarships-to-study-abroad/)
-  * As highlighted alongside Punch Nigeria's international scholarship guide (featured thumbnail above), global academic mobility requires structured digital transcripts and verifiable enrollment records—standards that `/dashboard` and `/matriculation` maintain from Day One.
+  * As highlighted alongside Punch Nigeria's international scholarship guide (featured thumbnail above), global academic mobility requires structured digital transcripts and verifiable enrollment records—standards that the **Registry Dashboard** and **Matriculation** maintain from Day One.
 
 * **3. [Foundation supports 300 students with N75m](https://punchng.com/foundation-supports-300-students-with-n75m/)**
   * ![Sohcahtoa Foundation representatives and Nigerian undergraduate scholarship beneficiaries](https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/20041217/Sohcahtoa-Foundation_1795144337.webp&w=800&output=jpg)
   * *Photo: Sohcahtoa Foundation officials and Nigerian undergraduate beneficiaries following the disbursement of ₦75m in scholarships across 300 students. Source: Punch Nigeria.*
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/foundation-supports-300-students-with-n75m/)
-  * As documented in Punch Nigeria's report on the Sohcahtoa Foundation's ₦75m support for 300 undergraduates (featured thumbnail above), scholarship sponsors and Bursaries need instant, fraud-free confirmation of genuine matriculated status via `/admissions` and `/dashboard`.
+  * As documented in Punch Nigeria's report on the Sohcahtoa Foundation's ₦75m support for 300 undergraduates (featured thumbnail above), scholarship sponsors and Bursaries need instant, fraud-free confirmation of genuine matriculated status via **Digital Admissions** and the **Registry Dashboard**.
 
 ---
 
@@ -170,7 +170,7 @@ As underscored in Punch Nigeria's coverage of Nigerian academic **Sheriff Lamidi
 
 ### Institutional Governance Spotlight: ResultsPro UniversityPro
 
-Built by **ResultsPro Educational Support** to help Nigerian universities and Ministries of Education eliminate registration queues with digital intake (`/admissions`), automated O'Level verification (`/screening`), instant matriculation numbering (`/matriculation`), live Registry oversight (`/dashboard`), and exam readiness (`/examspro`).
+Built by **ResultsPro Educational Support** to help Nigerian universities and Ministries of Education eliminate registration queues with **Digital Admissions**, **Automated Screening**, instant **Matriculation** numbering, live **Registry Dashboard** oversight, and **ExamsPro** readiness.
 
 [**Book a UniversityPro Registry Demo at ResultsPro.ng →**](https://www.resultspro.ng/solutions)
 

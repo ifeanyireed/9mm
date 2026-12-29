@@ -159,7 +159,7 @@ As reported in Punch Nigeria's coverage featuring Senator Adams Oshiomhole, repr
 ### PRODUCT SPOTLIGHT & FOUNDING PARTNER OFFER
 
 #### ComplianceHub AEC Sector Suite
-Built by **ComplianceHub Regulatory Technologies Limited** to give Nigerian construction, architecture, and engineering firms automated Statutory Quad tracking (`HubCalendar`), version-locked certificate vaults (`HubDocs`), individual COREN/ARCON licence monitoring (`HubPeople`), and pre-bid JV partner vetting (`HubVendors`) ([AEC Solutions](https://www.compliancehub.ng/solutions) | [Modules](https://www.compliancehub.ng/modules)).
+Built by **ComplianceHub Regulatory Technologies Limited** to give Nigerian construction, architecture, and engineering firms automated Statutory Quad tracking (**HubCalendar**), version-locked certificate vaults (**HubDocs**), individual COREN/ARCON licence monitoring (**HubPeople**), and pre-bid JV partner vetting (**HubVendors**) ([AEC Solutions](https://www.compliancehub.ng/solutions) | [Modules](https://www.compliancehub.ng/modules)).
 
 > **Founding Partner Offer:** Run a 72-hour Stage 1 readiness audit across your active RC numbers, Statutory Quad certificates, and key-personnel COREN/ARCON licences before your next federal tender submission.
 

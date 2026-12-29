@@ -18,7 +18,7 @@ Produces `Sprint-[XX]/Week-[YY]/blog-post.md` (~1,500–2,400 prose words) readi
 1. **Write the complete blog narrative first** using clean executive module names (zero raw route/API slugs or code backticks).
 2. **Author a Visual Slot Brief for every image slot** (`Slot 1` Hero, `Slot 2` Market/Case Study, `Slot 3` & `Slot 4` Practical Fixes / Product Bridge):
    - Specify exact subject & action proving/clarifying that paragraph, modern Nigerian/African setting & mood, and disqualifiers (zero event-backdrop crowds, zero cheque-handover ceremonies, zero informal roadside stalls for modern studios/offices, zero watermarks, zero isolated logos/seals, zero AI illustrations, zero politician/monarch headshots, zero portrait orientation `height > width`).
-3. **Run targeted web searches per slot** (`search_web`, Wikimedia Commons, approved Nigerian/African publications) to find the single best-fitting real landscape/square (`width >= height`) photo for that specific slot.
+3. **Run targeted web searches per slot** (`search_web` targeting crisp, real, publicly available Nigerian/African corporate, architectural, institutional, fashion, education, and verified news media photography — banning amateur Wikimedia Commons tourist/roadside/lagoon snapshots, Unsplash, Pexels, Shutterstock, AI illustrations, and `techpoint.africa` which 404s on `wsrv.nl`) to find the single best-fitting real landscape/square (`width >= height`) photo for that specific slot.
 4. **Verify HTTP 200, `pixelWidth >= pixelHeight` (`sips`), and inspect via `read_file`** directly against the Visual Slot Brief before embedding. Reject and re-search any weak fit.
 
 ## Mandatory 8-Section Blueprint

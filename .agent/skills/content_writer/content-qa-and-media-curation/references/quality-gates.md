@@ -15,12 +15,12 @@ This reference defines the strict, non-negotiable verification criteria that eve
 * [ ] **Anti-Fluff Enforcement (`VOX-01`)**: Zero occurrences of banned buzzwords (*revolutionize, seamless, seamlessly, game-changer, delve into, in today's fast-paced digital world, supercharge, unlock the power of, tapestry, beacon*).
 * [ ] **Sprint Product Positioning (`PRD-01`)** & **Screen Route Fidelity (`SLG-01`)**: Accurately pitches the designated sprint product and authentic routes in [`brand-and-sprint-matrix.md`](../../content-lead-orchestrator/references/brand-and-sprint-matrix.md).
 * [ ] **Blog Featured Image Prompt Gate (`IMG-01`)**: Every `blog-post.md` includes the 3D Disney Pixar visual prompt block right below the Hero provocative question.
-* [ ] **Real News, Correlated Photojournalism, Zero AI Images & Zero Logos Gate (`IMG-02`)**: Approved Nigerian media domains only (`wsrv.nl` + `referrerpolicy="no-referrer"`, HTTP-200 verified), strictly on-topic to the sprint industry (zero off-topic sports/crime/filler), zero AI-generated images, zero Unsplash/Pexels/Shutterstock, zero isolated logos/crests/badges/maps/posters, exact source article URLs.
+* [ ] **Real News, Correlated Photojournalism, Zero AI Images & Zero Logos Gate (`IMG-02`)**: Verified Nigerian institutional, corporate, architectural, fashion, education, and approved Nigerian media domains only (`wsrv.nl` + `referrerpolicy="no-referrer"`, HTTP-200 verified), strictly on-topic to the sprint industry (zero off-topic sports/crime/filler), zero amateur Wikimedia Commons tourist/roadside/lagoon snapshots, zero AI-generated images, zero Unsplash/Pexels/Shutterstock, zero isolated logos/crests/badges/maps/posters, exact source article URLs.
 * [ ] **Zero Image Repetition Gate (`IMG-03`)**: Strictly zero URL-decoded image URL OR filename basename reuse across the entire repository or between a week's blog and email.
 * [ ] **Blog Visual Allocation & Write-First 3rd-Level Reference Gate (`IMG-04`)**: Minimum **4 visually inspected, landscape or square (`width >= height`) `wsrv.nl` photos** per blog post in `max-width: 540px; max-height: 390px; object-fit: cover; border-radius: 8px;` containers + real-sourced HTML/CSS data chart (zero portrait images, zero HTML Before-and-After boxes, zero raw route/API slugs, zero irrelevant news detours or politician photos).
 * [ ] **Mandatory Narrative Image Integration Gate (`IMG-05`)**: Every Hero photo, inline blog figure, Email Cover Story photo, Curated Brief thumbnail (all 3), and Industry News Spotlight photo is explicitly cited in surrounding prose in BOTH `.md` and `.html`.
 * [ ] **Named-Person Photojournalism Identification Gate (`IMG-06`)**: Whenever a photo depicts an identifiable, named individual, BOTH `alt` AND the visible `<p>` caption beneath the image explicitly state full name and title/role. Every editorial image in `email-blast.html` includes a visible `<p>` caption matching `email-blast.md`.
-* [ ] **Slot-Brief Visual Fit Gate (`IMG-07`)**: Every embedded image has an explicit Visual Slot Brief written during drafting, was sourced via targeted web search for that slot, and passed visual inspection (`read_file`) confirming it genuinely depicts the brief (zero event-backdrop crowds, zero cheque-handover stages, zero watermarks, zero mismatched informal stalls).
+* [ ] **Slot-Brief Visual Fit Gate (`IMG-07`)**: Every embedded image has an explicit Visual Slot Brief written during drafting, was sourced via targeted web search for that slot, and passed visual inspection (`read_file`) confirming it genuinely depicts the brief (zero amateur Wikimedia Commons tourist/roadside/lagoon snapshots, zero event-backdrop crowds, zero cheque-handover stages, zero watermarks, zero mismatched informal stalls).
 * [ ] **HTML Email Architecture Parity Gate (`EML-01`)**: 100% `.md` ↔ `.html` parity across all 10 sections.
 * [ ] **Native Markdown Tables Gate (`TAB-01`)**: Native GFM tables only; zero ASCII box art or fenced code block tables.
 * [ ] **Zero Calculations & Rich Industry Citations Gate (`CALC-00`)**: Strictly zero `$$`, `calculating`, `calculation`, `calculations`, `the math showing`, `mathematics`, or algebraic formulas (even in HTML comments).
@@ -54,13 +54,13 @@ This reference defines the strict, non-negotiable verification criteria that eve
 * **E-01**: Brand publication identity, edition #, date, read time, live domain link.
 * **E-02**: 3 `at {{company}}` subject lines + Preview Text + 3-touch Cold Outreach (Days 1, 4, 8) + `Dear {{first_name|Valued Partner}},`.
 * **E-03**: Lead Cover Story + unique photo cited in prose + pull-quote + persona callout.
-* **E-04**: Section 5 Curated Intelligence Briefs (exactly 3 items across all 8 sprints).
+* **E-04**: Section 5 Curated Intelligence Briefs (exactly 3 compact 2-column `width="90"` (`90×70px`) horizontal cards with visible `<p>` captions across all 8 sprints; **no embedded stat bar charts in emails**).
 * **E-05**: Industry News Spotlight in BOTH `.md` AND `.html` (`height: 180px; object-fit: cover; border-radius: 0px !important;`).
 * **E-06**: Zero-radius primary CTA button to live HTTPS blog URL.
 * **E-07**: Product Spotlight, Founding Offer & brand author signature (`— Grace Jude` for Ofia.ng; `— Ifeanyi Felix` for ResultsPro/ComplianceHub).
-* **E-08**: Inline CSS, 600px layout, physical address, 4 merge tags (`{{name}}`, `{{email}}`, `{{company}}`, `{{unsubscribe_url}}`).
+* **E-08**: Inline CSS, 600px classic Archive-2026 Light Executive card (`box-shadow: 0 4px 20px rgba(0,0,0,0.04);`, `32px` padding), secondary brand-accent CTA button in tinted Product Spotlight, centered footer with physical address, 4 merge tags (`{{name}}`, `{{email}}`, `{{company}}`, `{{unsubscribe_url}}`), and `0` `<code>` tags.
 * **E-09**: Official Cloudinary logos (44×44px header, 22×22px footer).
-* **E-10**: `Dropa-Regular.woff2` `@font-face`.
+* **E-10**: Local `Dropa-Regular.woff2` `@font-face` (`url('Dropa-Regular.woff2')`, `url('../../Dropa-Regular.woff2')` — never `cdn.ofia.ng/fonts`).
 * **E-11**: Strict brand palette & `border-radius: 0px !important;`.
 * **E-12**: Light Executive UI (zero `#0F172A`, `#000000`, `#1E293B` background blocks).
 * **E-13**: Sync `content-data.js` and `content-data.json` via `sync-hub.sh`.

@@ -52,7 +52,7 @@ Three warning signs inside growing coaching academies:
 2. **WhatsApp notice burial:** Crucial Zoom links and rubric deadlines disappear under casual chat stickers.
 3. **Manual Paystack checks:** Staff spend 14 hours a week verifying transfer screenshots in DMs instead of mentoring students.
 
-See how **CoursesPro** (`/coursespro`) replaces all three with module drip schedules, prerequisite gates, and instant Paystack enrollment: [Explore CoursesPro →](https://www.resultspro.ng/coursespro)
+See how **CoursesPro** replaces all three with module drip schedules, prerequisite gates, and instant Paystack enrollment: [Explore CoursesPro →](https://www.resultspro.ng/coursespro)
 
 Best regards,
 **Ifeanyi Felix**
@@ -68,7 +68,7 @@ Dear {{first_name}},
 
 When **Damilola Ogunleye**, Founder of a Yaba product-design and data-analytics coaching academy, audited why 45% of her 400-learner cohorts stalled by Week 3, she found her instructors were fighting broken Google Drive folders and noisy WhatsApp groups every single day.
 
-By moving her cohorts onto **CoursesPro** (`/coursespro`), she replaced manual DM checks with automated Paystack enrollment, paced weekly lessons with module drip schedules and prerequisite gates, and tracked every at-risk learner on a single cohort dashboard.
+By moving her cohorts onto **CoursesPro**, she replaced manual DM checks with automated Paystack enrollment, paced weekly lessons with module drip schedules and prerequisite gates, and tracked every at-risk learner on a single cohort dashboard.
 
 We would be glad to walk {{company}} through a live CoursesPro cohort demonstration this week.
 
@@ -119,7 +119,7 @@ For private coaching academies and tech bootcamps, the lesson is identical: you 
 * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fg-unveils-blue-economy-innovation-hub-at-uniuyo/)
 
 > **► WHAT THIS MEANS FOR ACADEMY FOUNDERS & TRAINING DIRECTORS:**
-> Stop asking learners to hunt for PDFs in WhatsApp threads or request Google Drive permissions at midnight. Consolidate your cohort onto **CoursesPro** (`/coursespro`) with automated Paystack enrollment, weekly module drip schedules, prerequisite gates, and real-time cohort progress tracking.
+> Stop asking learners to hunt for PDFs in WhatsApp threads or request Google Drive permissions at midnight. Consolidate your cohort onto **CoursesPro** with automated Paystack enrollment, weekly module drip schedules, prerequisite gates, and real-time cohort progress tracking.
 
 ---
 
@@ -129,7 +129,7 @@ For private coaching academies and tech bootcamps, the lesson is identical: you 
   * ![Catholic Archbishop of Abuja Diocese Cardinal John Onaiyekan alongside Veritas University officials at the Skills and Innovation Hub groundbreaking ceremony](https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/Veritas-Photo_1784560743.webp&w=800&output=jpg)
   * *Photo: Catholic Archbishop of Abuja Diocese, Cardinal John Onaiyekan, alongside officials of Veritas University, Abuja at the groundbreaking ceremony for the ₦1.3 billion Skills and Innovation Hub. Source: Punch Nigeria.*
   * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/veritas-varsity-to-equip-students-with-tech-entrepreneurship-skills/)
-  * As shown in Punch Nigeria's report featuring **Cardinal John Onaiyekan** and Veritas University leaders launching a ₦1.3 billion Skills and Innovation Hub (featured thumbnail above), traditional universities are investing heavily in structured tech training—raising the bar for private coaching academies to deliver organized, portal-based cohorts via `/coursespro`.
+  * As shown in Punch Nigeria's report featuring **Cardinal John Onaiyekan** and Veritas University leaders launching a ₦1.3 billion Skills and Innovation Hub (featured thumbnail above), traditional universities are investing heavily in structured tech training—raising the bar for private coaching academies to deliver organized, portal-based cohorts on **CoursesPro**.
 
 * **2. [Abia gets Nigeria’s first university innovation hub for manufacturing](https://punchng.com/abia-gets-nigerias-first-university-innovation-hub-for-manufacturing/)**
   * ![Minister of Education Olatunji Alausa and Abia State Governor Alex Otti unveiling Nigeria's first Manufacturing Technology University Innovation Pod in Abia State](https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/07/1000239930_1783411711.webp&w=800&output=jpg)
@@ -170,7 +170,7 @@ As highlighted in Punch Nigeria's coverage of **Nigerian international forward P
 
 ### Institutional Governance Spotlight: CoursesPro by ResultsPro.ng
 
-Built by **ResultsPro Educational Support** to help Nigerian coaching academies, tech bootcamps, and training institutes replace messy Drive folders with automated module drip schedules, prerequisite gates, live cohort dashboards, and instant Paystack enrollment (`/coursespro`).
+Built by **ResultsPro Educational Support** to help Nigerian coaching academies, tech bootcamps, and training institutes replace messy Drive folders with automated module drip schedules, prerequisite gates, live cohort dashboards, and instant Paystack enrollment inside **CoursesPro**.
 
 [**Explore CoursesPro Cohort Architecture at ResultsPro.ng →**](https://www.resultspro.ng/coursespro)
 

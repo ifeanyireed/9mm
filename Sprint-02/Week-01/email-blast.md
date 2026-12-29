@@ -131,15 +131,6 @@ As documented in Punch Nigeria's coverage of Mo'Afrique's mass-market expansion 
 
 ---
 
-### Real Sourced Nigerian Fashion & Social Commerce Data
-
-* **WhatsApp Chat Selling Reliance (TRAN Nigerian Fashion SME Study)**: `75%`
-* **Facebook Channel Reliance (TRAN Nigerian Fashion SME Study)**: `69%`
-* **Apparel & Footwear Share of Online Fashion Revenue (ECDB Nigeria)**: `58%`
-* **Nigeria Fashion E-Commerce Market Scale (Ken Research / ECDB)**: `$423M–$544M (10%–12.4% CAGR)`
-
----
-
 ### Section 5: Curated Industry Intelligence & 3-Pillar Briefs
 
 * **1. Practitioner Case Study: [Ananse Center for Design Opens to Power Creative Economy](https://punchng.com/ananse-center-for-design-opens-to-power-creative-economy/)**

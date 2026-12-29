@@ -131,14 +131,6 @@ As documented in Punch Nigeria's coverage of Lagos State's digital learning brie
 
 ---
 
-### Real Sourced Nigerian Private School Data
-
-* **Private Share of Lagos State Schools (UNESCO / DNEMIS Census)**: `80%–90% (1.1M–1.2M+ Learners)`
-* **National Private Basic Education Enrollment (UBEC Data)**: `13.7M+ Learners`
-* **Public Share Nationally (UNESCO IIEP Sector Analysis)**: `70%`
-
----
-
 ### Section 5: Curated Industry Intelligence & 3-Pillar Briefs
 
 * **1. Practitioner Case Study: [Egbin Power Donates Furniture to Lagos School, Supplies to Orphanages](https://punchng.com/egbin-power-donates-furniture-to-lagos-school-supplies-to-orphanages/)**
