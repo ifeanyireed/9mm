@@ -1,7 +1,7 @@
 # Video Script: Why 400-Learner Nigerian Cohorts Collapse by Week 3
 
 - **Sprint & Week:** Sprint 05 · Week 01 (Campaign 01 · Jan 2027)
-- **Brand & Product:** ResultsPro.ng · CoursesPro (`/coursespro`)
+- **Brand & Product:** ResultsPro.ng · CoursesPro
 - **Format:** Dual-Track Talking Head (TH) + Drama Skit (~4:15 runtime · ~620 spoken words)
 - **CTA URL:** `https://www.resultspro.ng/coursespro`
 
@@ -37,7 +37,7 @@
 ### 2:40–3:20 · TH: Operational Economics & Impact
 | Visual | Spoken Audio (TH + Clean Lower-Thirds) |
 | :--- | :--- |
-| **TH:** Host walks across studio frame; clean lower-third callouts appear: `400 Learners`, `45% Week 3 Drop-Off`, `14 Hrs/Wk Manual Admin`. | "Look at the operational cost of running a 400-learner cohort on Drive and WhatsApp. Your operations team burns 14 hours every week manually verifying Paystack screenshots and fixing folder permissions. Worse, losing 45% of your cohort by Week 3 means nearly 180 students never finish a portfolio project—which quietly kills your referrals and employer partnerships." |
+| **TH:** Host walks across studio frame; clean lower-third callouts appear: **400 Learners**, **45% Week 3 Drop-Off**, **14 Hrs/Wk Manual Admin**. | "Look at the operational cost of running a 400-learner cohort on Drive and WhatsApp. Your operations team burns 14 hours every week manually verifying Paystack screenshots and fixing folder permissions. Worse, losing 45% of your cohort by Week 3 means nearly 180 students never finish a portfolio project—which quietly kills your referrals and employer partnerships." |
 
 ### 3:20–4:00 · Scene 3: The Rewind
 | Visual | Spoken Audio (Drama + UI Walkthrough) |

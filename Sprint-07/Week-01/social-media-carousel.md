@@ -28,10 +28,10 @@ Across Nigerian Architecture, Engineering, and Construction (AEC) firms, Stage 1
 When one document lapses by even a few days, six weeks of estimating cost and bid security vanish.
 
 In our latest breakdown, we share 10 ways AEC leaders can automate BPP Interim Registration Report (IRR), Statutory Quad, and personnel licence readiness—including:
-1. Centralising FIRS, PenCom, ITF, and NSITF on `HubCalendar`
-2. Tracking individual COREN/ARCON seals inside `HubPeople`
-3. Replacing WhatsApp PDFs with a version-locked `HubDocs` vault
-4. Pre-vetting JV partners and subcontractors in `HubVendors`
+1. Centralising FIRS, PenCom, ITF, and NSITF on **HubCalendar**
+2. Tracking individual COREN/ARCON seals inside **HubPeople**
+3. Replacing WhatsApp PDFs with a version-locked **HubDocs** vault
+4. Pre-vetting JV partners and subcontractors in **HubVendors**
 5. Enforcing a strict 72-hour pre-bid readiness gate
 
 Read the full 10-step playbook: https://www.compliancehub.ng/blog/compliancehub-aec-federal-tender-readiness
@@ -49,9 +49,9 @@ Stop trusting million-Naira tenders to WhatsApp PDFs and memory. Automate your B
 * **Slide 1 (Cover):** **4 Rules for AEC Tender Compliance** — How to Stop Stage 1 Disqualifications on ₦1B+ Federal Bids
 * **Slide 2 (The Stakes):** **The 3-Minute Trap** — Engr. Segun Ogunbiyi's Abuja EPC firm lost a ₦1.4B road tender because NSITF and COREN expired 11 days before opening.
 * **Slide 3 (Rule 1):** **Rule 1: Unify the Statutory Quad** — Never let FIRS TCC, PenCom, ITF, and NSITF sit in four different departments. Put all four on one automated 90/60/30-day calendar.
-* **Slide 4 (Rule 2):** **Rule 2: Track Individual Seals** — BPP screens key personnel, not just corporate papers. Verify every COREN and ARCON practising licence in `HubPeople` before locking bid CVs.
-* **Slide 5 (Rule 3):** **Rule 3: Kill WhatsApp PDFs** — Old scans slip into new binders. Store only current certificates and Remita RRR receipts inside `HubDocs`.
-* **Slide 6 (Rule 4):** **Rule 4: Pre-Vet Every JV Partner** — One subcontractor's lapsed certificate disqualifies the entire consortium. Screen partners via `HubVendors` before signing MoUs.
+* **Slide 4 (Rule 2):** **Rule 2: Track Individual Seals** — BPP screens key personnel, not just corporate papers. Verify every COREN and ARCON practising licence in **HubPeople** before locking bid CVs.
+* **Slide 5 (Rule 3):** **Rule 3: Kill WhatsApp PDFs** — Old scans slip into new binders. Store only current certificates and Remita RRR receipts inside **HubDocs**.
+* **Slide 6 (Rule 4):** **Rule 4: Pre-Vet Every JV Partner** — One subcontractor's lapsed certificate disqualifies the entire consortium. Screen partners via **HubVendors** before signing MoUs.
 * **Slide 7 (CTA):** **Protect Your Next Tender** — Enforce a 72-hour pre-bid gate with ComplianceHub AEC Sector Suite: https://www.compliancehub.ng/solutions
 
 ### D. LinkedIn Poll & First-Comment Strategy
@@ -101,7 +101,7 @@ That is exactly what happened to Engr. Segun Ogunbiyi's firm on a ₦1.4 billion
 
 When FIRS TCC, PenCom, ITF, NSITF, BPP IRR, and staff licences are scattered across different desks and WhatsApp folders, lapses are inevitable.
 
-With **ComplianceHub AEC Sector Suite** (`HubCalendar`, `HubDocs`, `HubPeople`, and `HubVendors`), engineering and construction firms automate 90/60/30-day alerts, verify every engineer's seal, screen JV partners, and enforce a 72-hour pre-bid readiness gate.
+With **ComplianceHub AEC Sector Suite** (**HubCalendar**, **HubDocs**, **HubPeople**, and **HubVendors**), engineering and construction firms automate 90/60/30-day alerts, verify every engineer's seal, screen JV partners, and enforce a 72-hour pre-bid readiness gate.
 
 Read our full 10-way guide here: https://www.compliancehub.ng/blog/compliancehub-aec-federal-tender-readiness
 

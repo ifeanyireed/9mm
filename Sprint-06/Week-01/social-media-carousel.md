@@ -2,7 +2,7 @@
 
 * **Brand:** ResultsPro.ng (`ResultsPro Educational Support`)
 * **Sprint & Week:** Sprint 06 · Week 01 (Campaign 01 · Jan 2027)
-* **Product:** **UniversityPro** (`/admissions`, `/screening`, `/matriculation`, `/dashboard`, `/examspro`)
+* **Product:** **UniversityPro** (Digital Admissions, Automated Screening, Matriculation, Registry Dashboard, ExamsPro)
 * **Blog URL:** `https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation`
 * **Product URL:** `https://www.resultspro.ng/solutions`
 
@@ -22,11 +22,11 @@ When **Prof. Chidi Nwosu**, Academic Registrar at a 26,000-student Nigerian univ
 • **Central Registry** waited for physical folders to cross the quadrangle before issuing a single matriculation number.
 
 Here is what happens when universities connect those four offices inside **ResultsPro UniversityPro**:
-1. Candidates upload O'Level and birth records in `/admissions` before boarding a bus to campus.
-2. Automated `/screening` verifies WAEC, NECO, and NABTEB sittings in seconds.
+1. Candidates upload O'Level and birth records in Digital Admissions before boarding a bus to campus.
+2. Automated Screening verifies WAEC, NECO, and NABTEB sittings in seconds.
 3. Bursary payment webhooks flip clearance to green without paper tellers.
-4. `/matriculation` generates sequential IDs automatically and syncs straight into `/examspro`.
-5. Vice-Chancellors and Registrars spot faculty backlogs live on `/dashboard`.
+4. Matriculation generates sequential IDs automatically and syncs straight into ExamsPro.
+5. Vice-Chancellors and Registrars spot faculty backlogs live on the Registry Dashboard.
 
 Read the full 10-step blueprint on running zero-queue digital admissions and matriculation:
 → https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation
@@ -42,7 +42,7 @@ Your university already admitted 6,500 brilliant freshmen. Why force them to spe
 
 Paper clearance folders create duplicate files, stall Bursary reconciliation, and lock students out of Week One lectures.
 
-See how **UniversityPro** cuts clearance queues by over 80% with digital `/admissions`, automated `/screening`, and instant `/matriculation`:
+See how **UniversityPro** cuts clearance queues by over 80% with Digital Admissions, Automated Screening, and instant Matriculation:
 → https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation
 
 #ResultsProNG #UniversityPro #EdTechNigeria #HigherEducation
@@ -59,7 +59,7 @@ See how **UniversityPro** cuts clearance queues by over 80% with digital `/admis
   * **Body:** Separate spreadsheets across Admissions, Bursary, and Faculties create duplicate files and delay Week One lectures.
 * **Slide 3 (Rule 1):**
   * **Headline:** Rule 1 — Screen Credentials Before Travel
-  * **Body:** Let candidates upload O'Level and JAMB slips in `/admissions` from home, and run automated `/screening` checks before they board a bus.
+  * **Body:** Let candidates upload O'Level and JAMB slips in Digital Admissions from home, and run automated O'Level screening checks before they board a bus.
 * **Slide 4 (Rule 2):**
   * **Headline:** Rule 2 — Sync Bursary Payments in Real Time
   * **Body:** Replace stamped bank tellers with automatic payment webhooks so faculty officers see cleared fees immediately.
@@ -68,7 +68,7 @@ See how **UniversityPro** cuts clearance queues by over 80% with digital `/admis
   * **Body:** Eliminate duplicate folders during course transfers and supplementary lists with one master candidate record.
 * **Slide 6 (Rule 4):**
   * **Headline:** Rule 4 — Auto-Issue Matriculation Numbers
-  * **Body:** Once screening and fees turn green, `/matriculation` generates IDs automatically and syncs freshmen into `/examspro`.
+  * **Body:** Once screening and fees turn green, Matriculation generates IDs automatically and syncs freshmen into ExamsPro.
 * **Slide 7 (CTA):**
   * **Headline:** Get Freshmen Into Lecture Halls on Day One
   * **Body:** Read all 10 steps at resultspro.ng/blog/universitypro-digital-admissions-matriculation or book a UniversityPro demo at resultspro.ng/solutions.
@@ -84,7 +84,7 @@ See how **UniversityPro** cuts clearance queues by over 80% with digital `/admis
 * Waiting for matriculation numbers (15%)
 
 **First Comment:**
-We broke down how Academic Registrar Prof. Chidi Nwosu eliminated two-week clearance queues across a 26,000-student campus using `/admissions`, `/screening`, and `/matriculation`: https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation
+We broke down how Academic Registrar Prof. Chidi Nwosu eliminated two-week clearance queues across a 26,000-student campus using Digital Admissions, Automated Screening, and Matriculation: https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation
 
 ---
 
@@ -103,15 +103,15 @@ Families already stretch every Naira for tuition. Forcing students to pay for tw
 
 **4/7**
 Here is how **UniversityPro** fixes the bottleneck:
-• Pre-arrival uploads in `/admissions`
-• Automated WAEC/NECO checks in `/screening`
+• Pre-arrival uploads in Digital Admissions
+• Automated WAEC/NECO checks in Automated Screening
 • Real-time Bursary fee webhooks
 
 **5/7**
-Once a candidate's academic, fee, and medical checks turn green, `/matriculation` issues their matriculation number automatically—and syncs their profile straight into `/examspro` for Week One readiness.
+Once a candidate's academic, fee, and medical checks turn green, Matriculation issues their matriculation number automatically—and syncs their profile straight into ExamsPro for Week One readiness.
 
 **6/7**
-Deans and Registrars also get a live `/dashboard` showing exact faculty backlogs, eliminating duplicate transfer files and late Friday memos.
+Deans and Registrars also get a live Registry Dashboard showing exact faculty backlogs, eliminating duplicate transfer files and late Friday memos.
 
 **7/7**
 Your admission list brings bright students to your gates. Your connected digital registry gets them into lecture halls on Day One.
@@ -122,7 +122,7 @@ https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation
 ---
 
 ### B. Standalone Tweet (< 280 Characters)
-Stop forcing freshmen to spend 14 days queuing with paper folders. Unify `/admissions`, automated `/screening`, and instant `/matriculation` inside UniversityPro so lectures start on Day One: https://www.resultspro.ng/solutions
+Stop forcing freshmen to spend 14 days queuing with paper folders. Unify Digital Admissions, Automated Screening, and instant Matriculation inside UniversityPro so lectures start on Day One: https://www.resultspro.ng/solutions
 
 ---
 
@@ -147,10 +147,10 @@ Registrars, parents, and students—what was the longest clearance queue you eve
 Freshmen should be in lecture halls on Day One—not stuck in a 14-day clearance queue. 🎓
 
 Swipe through the 4 rules Nigerian universities are using to run zero-queue digital admissions and matriculation:
-• Pre-arrival document uploads in `/admissions`
-• Automated WAEC/NECO verification in `/screening`
+• Pre-arrival document uploads in Digital Admissions
+• Automated WAEC/NECO verification in Automated Screening
 • Real-time Bursary payment syncing
-• Instant ID numbering in `/matriculation` + `/examspro` readiness
+• Instant ID numbering in Matriculation + ExamsPro readiness
 
 Read the full 10-step breakdown via the link in our bio or visit:
 https://www.resultspro.ng/blog/universitypro-digital-admissions-matriculation

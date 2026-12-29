@@ -1,6 +1,6 @@
 # 🎬 Video Script: Why Nigerian AEC Firms Lose Project Margins on Spreadsheets
 
-* **Sprint & Week**: Sprint 01 (Ofia AEC Practice Manager — `ofia_erp`) · Week 01 (Campaign 01 · Jan 2027)
+* **Sprint & Week**: Sprint 01 (Ofia AEC Practice Manager — Ofia ERP) · Week 01 (Campaign 01 · Jan 2027)
 * **Runtime**: ~4:15 (~625 spoken words at 145 WPM) · **Format**: Dual-Track Talking Head + Studio Drama Skit
 * **Author**: `@Grace Jude` · **Brand CTA**: `https://www.ofia.ng/products`
 * **Casting & Wardrobe**:
@@ -39,12 +39,12 @@
 
 ## 4. Scene 3: The Rewind & Split-Screen Solution (1:45 – 3:35)
 
-**[SFX: Tape rewind whoosh | Split Screen: Left = Manual Excel + WhatsApp + Foreign USD tools; Right = Ofia AEC Practice Manager (`ofia_erp`) clean UI]**
+**[SFX: Tape rewind whoosh | Split Screen: Left = Manual Excel + WhatsApp + Foreign USD tools; Right = Ofia AEC Practice Manager (Ofia ERP) clean UI]**
 > **TH (Direct to Camera):** "Rewind. Watch what changes when Olumide moves all nine AEC submodules onto Ofia ERP:"
 >
 > **1. Deal-to-RIBA Conversion:** "Signed CRM proposals convert in one click into RIBA 0 to 7 stages inside Ofia AEC Projects."
 >
-> **2. QR Drawing Control:** "Drawings move cleanly from `WIP` to `Approved for Construction` in Ofia Drawing Control. Site teams scan the stamped QR code to verify they hold the latest sheet—zero superseded builds."
+> **2. QR Drawing Control:** "Drawings move cleanly from WIP to Approved for Construction in Ofia Drawing Control. Site teams scan the stamped QR code to verify they hold the latest sheet—zero superseded builds."
 >
 > **3. Fee Schedules, Variation Orders & IPCs:** "In Ofia Fee Schedules, ARCON and COREN fee milestones plus costed Variation Orders sync straight to Accounting Receivables with 7.5% FIRS VAT and WHT—while Quantity Surveyors certify contractor valuations in Ofia IPC Certification."
 >

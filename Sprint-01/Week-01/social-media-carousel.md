@@ -1,6 +1,6 @@
 # 📱 Social Media & Carousel Pack: Protecting Nigerian AEC Project Margins
 
-* **Sprint & Week**: Sprint 01 (Ofia AEC Practice Manager — `ofia_erp`) · Week 01 (Campaign 01 · Jan 2027)
+* **Sprint & Week**: Sprint 01 (Ofia AEC Practice Manager — Ofia ERP) · Week 01 (Campaign 01 · Jan 2027)
 * **Theme**: Why Nigerian architecture and engineering practices lose 18% of project margins on spreadsheets—and how to unify all 9 AEC submodules on Ofia ERP
 * **Author**: `@Grace Jude`
 * **Call to Action**: `https://www.ofia.ng/blog/ofia-erp-architecture-engineering-consultancies` (`https://www.ofia.ng/products`)
@@ -24,7 +24,7 @@ The culprit is rarely technical quality. It is operational fragmentation across 
 
 Inside Ofia AEC Practice Manager, practices unify all 9 submodules on one Nigerian ledger:
 • Won CRM Deals → RIBA 0–7 Projects
-• `WIP → AFC → Superseded` Drawing Control + QR verification
+• **WIP → AFC → Superseded** Drawing Control + QR verification
 • ARCON/COREN/NIQS Fee Schedules + 7.5% FIRS VAT & WHT invoice sync
 • Geo-tagged Site RFIs, AI/EI, QS IPCs, live Utilization P&L, and LASBCA/FCDA compliance
 
@@ -53,7 +53,7 @@ See how Ofia AEC Practice Manager unifies RIBA 0–7 delivery, QR drawings, IPCs
   * *Body*: Seed project deliverables and fee caps directly from Won CRM Deals into Ofia AEC Projects.
 * **Slide 4 (Rule 2 — QR Drawing Control)**:
   * *Headline*: End Superseded Site Drawings Forever
-  * *Body*: Enforce `WIP → Review → Shared → AFC` in Ofia Drawing Control with instant site QR verification.
+  * *Body*: Enforce **WIP → Review → Shared → AFC** in Ofia Drawing Control with instant site QR verification.
 * **Slide 5 (Rule 3 — Variation Orders & FIRS Sync)**:
   * *Headline*: Gate Every Change Before CAD Rework
   * *Body*: Price Variation Orders in Ofia Fee Schedules and sync 7.5% VAT + WHT invoices straight to Accounting Receivables.
@@ -83,7 +83,7 @@ Read the full 8-section operational teardown—including real NBS/Agusto data ch
 ### 7-Tweet Thread
 1. **Tweet 1**: NBS data shows Nigerian construction output hit ₦13.83T across Q1–Q3 2025 (+18.35% YoY). Yet many Nigerian AEC firms still lose 18% of margins on spreadsheets. Here is why—and how to fix it. 🧵
 2. **Tweet 2**: Leak #1: Mid-build client revisions arrive on WhatsApp. Architects update CAD drawings and send PDFs to site before finance raises a costed Variation Order.
-3. **Tweet 3**: Leak #2: Unversioned `Final_v3.pdf` sheets cause costly site rework. Fix it with `WIP → AFC → Superseded` transmittals and stamped QR drawing verification.
+3. **Tweet 3**: Leak #2: Unversioned Final_v3.pdf sheets cause costly site rework. Fix it with WIP → AFC → Superseded transmittals and stamped QR drawing verification.
 4. **Tweet 4**: Leak #3: Practice admins waste 14+ hours monthly chasing Excel timesheets. Linking the Employee AEC Workspace to the Studio Utilization Grid exposes real-time stage burn.
 5. **Tweet 5**: Leak #4: Generic Trello + QuickBooks or USD foreign suites miss ARCON/COREN fee scales, 7.5% FIRS VAT + WHT, and LASBCA/FCDA permit tracking.
 6. **Tweet 6**: Ofia AEC Practice Manager unifies all 9 AEC submodules—Projects, Drawings, Fees, Site RFIs, IPCs, Utilization, Sub-Consultants, Compliance, and Client Portal—on one ledger.
@@ -102,7 +102,7 @@ Running an architecture, civil engineering, or quantity surveying firm in Lagos 
 
 When Arc. Olumide Adeyinka audited his 28-person Victoria Island studio, the technical work was world-class—but mid-build client revisions were happening on WhatsApp, timesheets lived in personal Excel sheets, and milestone invoices lagged weeks behind site progress.
 
-With Ofia AEC Practice Manager inside `ofia_erp`, Nigerian practices connect Won CRM Deals to RIBA 0–7 stages, verify Approved for Construction drawings by QR code, certify contractor IPCs, and sync ARCON/COREN fee milestones with 7.5% FIRS VAT and WHT automatically.
+With Ofia AEC Practice Manager inside Ofia ERP, Nigerian practices connect Won CRM Deals to RIBA 0–7 stages, verify Approved for Construction drawings by QR code, certify contractor IPCs, and sync ARCON/COREN fee milestones with 7.5% FIRS VAT and WHT automatically.
 
 Read the full 10-step guide here: https://www.ofia.ng/blog/ofia-erp-architecture-engineering-consultancies
 ```
