@@ -857,11 +857,14 @@ def cmd_crawl_websites(args):
 
 
 def check_mx_domain(domain):
-    proc = subprocess.run(["dig", "+short", "MX", domain], capture_output=True, text=True, timeout=10)
-    if proc.returncode == 0 and proc.stdout.strip():
-        return domain, True
-    proc_a = subprocess.run(["dig", "+short", "A", domain], capture_output=True, text=True, timeout=10)
-    return domain, bool(proc_a.returncode == 0 and proc_a.stdout.strip())
+    try:
+        proc = subprocess.run(["dig", "+short", "+time=3", "+tries=1", "MX", domain], capture_output=True, text=True, timeout=6)
+        if proc.returncode == 0 and proc.stdout.strip():
+            return domain, True
+        proc_a = subprocess.run(["dig", "+short", "+time=3", "+tries=1", "A", domain], capture_output=True, text=True, timeout=6)
+        return domain, bool(proc_a.returncode == 0 and proc_a.stdout.strip())
+    except (subprocess.TimeoutExpired, OSError):
+        return domain, False
 
 
 def cmd_export(args):
