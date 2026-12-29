@@ -1,0 +1,7 @@
+{
+  "entries": [
+    { "path": ".agent/skills/content_writer" },
+    { "path": ".agent/skills/technical_writer" },
+    { "path": ".agent/skills/prospect_enricher" }
+  ]
+}
