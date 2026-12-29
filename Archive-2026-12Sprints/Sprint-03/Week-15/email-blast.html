@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ofia Commerce Brief — Edition #80: What We Learned From Migrating Brands Off Aggregators</title>
+  <style>
+    @font-face {
+      font-family: 'Dropa';
+      src: url('Dropa-Regular.woff2') format('woff2'),
+           url('../../Dropa-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F6;
+      font-family: 'Dropa', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #14151F;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #2A6BE0;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button, .btn, img, table, td, div, span {
+      border-radius: 0px !important;
+    }
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        padding: 16px !important;
+      }
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 24px 0; background-color: #FAF9F6;">
+
+  <!-- Hidden Preheader -->
+  <div style="display: none; font-size: 1px; color: #FAF9F6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+    Three operational lessons from Damilola Adebisi's 10,000-customer migration off commission-heavy aggregators—plus how native escrow and live tracking protect repeat sales.
+  </div>
+
+  <!-- Email Wrapper -->
+  <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6;">
+    <tr>
+      <td align="center" style="padding: 12px;">
+        
+        <!-- Main Card Container (600px Max) -->
+        <table role="presentation" class="email-container" width="600" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border-radius: 0px !important; border: 1px solid #E7E4DC; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.04);">
+          
+          <!-- Top Utility Bar -->
+          <tr>
+            <td style="padding: 12px 32px; background-color: #F8F7F3; border-bottom: 1px solid #E7E4DC; font-size: 11px; color: #7B7D8C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>Edition #80 · January 18, 2027</td>
+                  <td align="right">4-min operational read · <a href="https://www.ofia.ng" target="_blank" style="color: #2A6BE0; font-weight: 600;">Ofia.ng</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Publication Header Banner: Light Executive UI -->
+          <tr>
+            <td style="padding: 20px 28px; background-color: #FFFFFF; text-align: left; border-bottom: 3px solid #EF8B3C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td valign="middle" style="width: 48px; padding-right: 14px;">
+                    <img referrerpolicy="no-referrer" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia" width="44" height="44" style="width: 44px; height: 44px; display: block; border-radius: 0px !important; object-fit: contain;">
+                  </td>
+                  <td valign="middle">
+                    <span style="font-size: 11px; font-weight: 700; color: #EF8B3C; text-transform: uppercase; letter-spacing: 1.5px; display: block; line-height: 1.3;">OFIA ENTERPRISE GROWTH · COMMERCE BRIEFING</span>
+                    <h1 style="margin: 2px 0 2px 0; font-size: 20px; font-weight: 800; color: #2A6BE0; letter-spacing: -0.5px; line-height: 1.25;">The Ofia Commerce Brief</h1>
+                    <p style="margin: 0; font-size: 12px; color: #64748B; line-height: 1.3;">Edition #80 · What We Learned From Migrating Brands Off Aggregators</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Editor's Opening Letter -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; border-bottom: 1px solid #F0EDE4;">
+              <p style="margin: 0 0 12px 0; font-size: 15px; font-weight: 700; color: #14151F;">
+                Dear {{first_name|Valued Partner}},
+              </p>
+              <p style="margin: 0 0 12px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">When a Nigerian brand gains traction on third-party marketplaces, the early orders feel like effortless growth. Within months, however, founders notice a painful pattern: commissions eat into every restock, settlement payouts lag behind supplier deadlines, and the marketplace hides the buyer's real contact details behind an internal relay.</p>
+              <p style="margin: 0 0 12px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">This week, we examine how <strong>Damilola Adebisi</strong>, founder of a Lagos consumer electronics and home-lifestyle brand in Ikeja, successfully migrated 10,000 repeat customers onto an independent storefront—and the <strong>three operational lessons</strong> that kept conversion rates high after turning off marketplace ads.</p>
+              <p style="margin: 0 0 12px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">Read on for Nigerian manufacturing and credit intelligence, plus the exact workflow behind zero-commission retention.</p>
+            </td>
+          </tr>
+
+          <!-- COVER STORY -->
+          <tr>
+            <td style="padding: 32px 32px 24px 32px;">
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #2A6BE0; display: block; margin-bottom: 8px;">Lead News Cover Story · Domestic Production &amp; Margin Ownership</span>
+              <h2 style="margin: 0 0 16px 0; font-size: 20px; font-weight: 800; line-height: 1.3; color: #14151F;">
+                <a href="https://punchng.com/coleman-advocates-reforms-to-boost-manufacturing-capacity/" target="_blank" style="color: #14151F; text-decoration: none;">
+                  Coleman advocates reforms to boost manufacturing capacity
+                </a>
+              </h2>
+              
+              <!-- Lead News Photo -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 16px;">
+                <tr>
+                  <td>
+                    <a href="https://punchng.com/coleman-advocates-reforms-to-boost-manufacturing-capacity/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/06010443/3_1791245083.webp&w=800&output=jpg" alt="Nigerian manufacturing leaders at Coleman Technical Industries advocating reforms to strengthen local production capacity and margin retention" width="536" style="border-radius: 0px !important; border: 1px solid #E7E4DC; width: 100%; height: 220px; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">
+                      Photo: Nigerian industrial leaders at Coleman Technical Industries calling for structural reforms to help local manufacturers utilize full production capacity. Source: Punch Nigeria.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin: 0 0 14px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">
+                <strong>LAGOS</strong> — As reported in Punch Nigeria's coverage of Coleman Technical Industries calling for urgent reforms to help Nigerian producers utilize full capacity (featured photo above), domestic operators are fighting to protect thin operating margins in a high-cost environment.
+              </p>
+
+              <p style="margin: 0 0 14px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">
+                For independent brands like Damilola Adebisi's Ikeja electronics business, surrendering 12 to 18 percent of every repeat sale to third-party aggregators makes capacity growth nearly impossible. Migrating repeat buyers onto an owned storefront preserves the margin needed to fund inventory, faster dispatch, and warranty support.
+              </p>
+              
+              <div style="background-color: #F8F7F3; border-left: 3px solid #2A6BE0; padding: 14px 18px; margin: 0 0 16px 0; font-style: italic; font-size: 14px; color: #2A2B35; line-height: 1.6;">
+                "You do not build a lasting Nigerian brand by paying rent to an aggregator every time a loyal customer comes back to buy."
+              </div>
+
+              <p style="margin: 0 0 16px 0; font-size: 12px;">
+                <a href="https://punchng.com/coleman-advocates-reforms-to-boost-manufacturing-capacity/" target="_blank" style="color: #2A6BE0; font-weight: 700;">Read full story at Punch Nigeria →</a>
+              </p>
+
+              <div style="background-color: #F0F4FC; border-left: 4px solid #2A6BE0; padding: 16px; border-radius: 0px !important; margin-bottom: 24px;">
+                <h4 style="margin: 0 0 6px 0; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #2A6BE0;">► WHAT THIS MEANS FOR INDEPENDENT MERCHANTS &amp; MARKETPLACE OPERATORS:</h4>
+                <p style="margin: 0; font-size: 13.5px; color: #14151F; line-height: 1.55;">
+                  Route post-delivery warranty cards to your own niche storefront (<code>ofia.ng/[niche]</code>), protect first-time direct buyers with native escrow (<code>/book/nexa-verified</code>), and eliminate "Where is my rider?" calls with live tracking (<code>/booking/[ref]/track</code>).
+                </p>
+              </div>
+
+              <hr style="border: 0; border-top: 1px solid #E7E4DC; margin: 28px 0;">
+
+              <!-- SECTION 5: CURATED INTELLIGENCE BRIEFS -->
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #7B7D8C; display: block; margin-bottom: 18px;">Curated Intelligence Briefs</span>
+
+              <!-- News Item 1 -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px; border: 1px solid #E2E8F0; padding: 12px; border-radius: 0px !important;">
+                <tr>
+                  <td width="90" valign="top" style="padding-right: 14px;">
+                    <a href="https://punchng.com/pricing-risk-ending-blanket-interest-rates-in-retail-lending/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/02201204/winston_1788376324.webp&w=800&output=jpg" alt="Financial and retail credit analysts examining risk-based pricing models for Nigerian small businesses" width="90" height="70" style="border-radius: 0px !important; border: 1px solid #E7E4DC; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">Risk-based retail credit pricing</p>
+                  </td>
+                  <td valign="top">
+                    <span style="font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase;">Intelligence Brief</span>
+                    <h3 style="margin: 2px 0 6px 0; font-size: 14px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/pricing-risk-ending-blanket-interest-rates-in-retail-lending/" target="_blank" style="color: #14151F; text-decoration: none;">1. Pricing risk: Ending blanket interest rates in retail lending</a>
+                    </h3>
+                    <p style="margin: 0 0 6px 0; font-size: 12px; color: #3A3B45; line-height: 1.5;">
+                      As highlighted in Punch Nigeria's analysis of ending blanket interest rates in Nigerian retail lending (featured thumbnail above), merchants who maintain clean, first-party transaction ledgers qualify for fairer credit pricing than businesses trapped inside opaque aggregator accounts.
+                    </p>
+                    <a href="https://punchng.com/pricing-risk-ending-blanket-interest-rates-in-retail-lending/" target="_blank" style="font-size: 11px; color: #2A6BE0; font-weight: 600;">Read full story at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- News Item 2 -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px; border: 1px solid #E2E8F0; padding: 12px; border-radius: 0px !important;">
+                <tr>
+                  <td width="90" valign="top" style="padding-right: 14px;">
+                    <a href="https://punchng.com/dangotes-fmcg-arm-appoints-new-board-member/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/07/09055916/Dangotes-FMCG-arm.jpg&w=800&output=jpg" alt="Corporate governance and FMCG leadership briefing at NASCON Allied Industries in Nigeria" width="90" height="70" style="border-radius: 0px !important; border: 1px solid #E7E4DC; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">FMCG governance and expansion</p>
+                  </td>
+                  <td valign="top">
+                    <span style="font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase;">Intelligence Brief</span>
+                    <h3 style="margin: 2px 0 6px 0; font-size: 14px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/dangotes-fmcg-arm-appoints-new-board-member/" target="_blank" style="color: #14151F; text-decoration: none;">2. Dangote’s FMCG arm appoints new board member</a>
+                    </h3>
+                    <p style="margin: 0 0 6px 0; font-size: 12px; color: #3A3B45; line-height: 1.5;">
+                      As reported in Punch Nigeria's coverage of NASCON Allied Industries strengthening its board leadership (featured thumbnail above), disciplined Nigerian consumer brands treat governance and direct distribution visibility as core growth pillars.
+                    </p>
+                    <a href="https://punchng.com/dangotes-fmcg-arm-appoints-new-board-member/" target="_blank" style="font-size: 11px; color: #2A6BE0; font-weight: 600;">Read full story at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- News Item 3 -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px; border: 1px solid #E2E8F0; padding: 12px; border-radius: 0px !important;">
+                <tr>
+                  <td width="90" valign="top" style="padding-right: 14px;">
+                    <a href="https://punchng.com/afreximbank-earmarks-2bn-for-projects-in-cross-river-others/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2017/01/09134045/Afreximbank.jpg&w=800&output=jpg" alt="Afreximbank headquarters representing $2 billion in regional trade and enterprise infrastructure financing" width="90" height="70" style="border-radius: 0px !important; border: 1px solid #E7E4DC; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">Afreximbank $2bn regional trade facility</p>
+                  </td>
+                  <td valign="top">
+                    <span style="font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase;">Intelligence Brief</span>
+                    <h3 style="margin: 2px 0 6px 0; font-size: 14px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/afreximbank-earmarks-2bn-for-projects-in-cross-river-others/" target="_blank" style="color: #14151F; text-decoration: none;">3. Afreximbank earmarks $2bn for projects in Cross River, others</a>
+                    </h3>
+                    <p style="margin: 0 0 6px 0; font-size: 12px; color: #3A3B45; line-height: 1.5;">
+                      As covered in Punch Nigeria's report on Afreximbank earmarking $2 billion for sub-national trade and bankable projects (featured thumbnail above), regional infrastructure expansion rewards merchants who already own direct digital channels and clean buyer records.
+                    </p>
+                    <a href="https://punchng.com/afreximbank-earmarks-2bn-for-projects-in-cross-river-others/" target="_blank" style="font-size: 11px; color: #2A6BE0; font-weight: 600;">Read full story at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Industry News Spotlight -->
+          <tr>
+            <td style="padding: 0 32px 28px 32px;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 0px !important; padding: 20px; color: #14151F;">
+                <tr>
+                  <td>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">Industry News Spotlight: Sector Intelligence Worthy of Note</span>
+                    <h3 style="margin: 4px 0 12px 0; font-size: 16px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/npa-plans-ports-inventory-to-tackle-emission/" target="_blank" style="color: #14151F; text-decoration: none;">NPA plans ports inventory to tackle emission</a>
+                    </h3>
+                    <a href="https://punchng.com/npa-plans-ports-inventory-to-tackle-emission/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2022/04/19111438/NPA-2.jpg&w=800&output=jpg" alt="Nigerian Ports Authority logistics operations where structured inventory tracking drives operational accountability" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; margin-bottom: 6px; border: 1px solid #E2E8F0;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">
+                      Photo: Nigerian Ports Authority (NPA) maritime and cargo operations implementing structured inventory tracking across port corridors. Source: Punch Nigeria.
+                    </p>
+                    <p style="margin: 0 0 10px 0; font-size: 12px; color: #3A3B45; line-height: 1.6;">
+                      As reported in Punch Nigeria's coverage of the Nigerian Ports Authority launching a comprehensive ports inventory (photo above), major Nigerian logistics institutions are tightening visibility across every stage of cargo movement.
+                    </p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #3A3B45; line-height: 1.6;">
+                      <strong>Why It Matters to Independent Merchants &amp; Marketplace Operators:</strong> Just as port authorities rely on structured tracking to eliminate blind spots, independent brands retain customers off aggregators when buyers can verify every step of their order in real time at <code>/booking/[ref]/track</code>.
+                    </p>
+                    <a href="https://punchng.com/npa-plans-ports-inventory-to-tackle-emission/" target="_blank" style="font-size: 12px; font-weight: 700; color: #2A6BE0; text-decoration: none;">Read Full Report at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary Call to Action Button -->
+          <tr>
+            <td align="center" style="padding: 0 32px 32px 32px;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td align="center" style="border-radius: 0px !important; background-color: #2A6BE0;">
+                    <a href="https://www.ofia.ng/blog/3-lessons-from-brand-migrated-10000-customers-off-aggregators" target="_blank" style="display: inline-block; padding: 14px 28px; font-size: 14px; font-weight: 700; color: #FFFFFF; text-decoration: none; border-radius: 0px !important; letter-spacing: 0.3px;">
+                      Read 3 Lessons From a Brand That Successfully Migrated 10,000 Customers →
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 10px 0 0 0; font-size: 11px; color: #64748B;">
+                Full 10-step operational blueprint from Damilola Adebisi's Ikeja electronics brand—covering QR warranty onboarding, /book/nexa-verified escrow, and /booking/[ref]/track.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Product Spotlight: Brand Name Only -->
+          <tr>
+            <td style="padding: 24px 32px 32px 32px; background-color: #F8F7F3; border-top: 1px solid #E7E4DC;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>
+                    <span style="font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #2A6BE0; display: block; margin-bottom: 6px;">Infrastructure Spotlight</span>
+                    <h4 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 800; color: #14151F;">
+                      Ofia Niche Marketplace &amp; Escrow Booking
+                    </h4>
+                    <p style="margin: 0 0 16px 0; font-size: 13px; color: #5C5E6B; line-height: 1.6;">
+                      Built by <strong>Ofia</strong> to help growing Nigerian brands retain repeat buyers without aggregator commissions—combining zero-commission storefronts (<code>ofia.ng/[niche]</code>), verified escrow (<code>/book/nexa-verified</code>), and live order tracking (<code>/booking/[ref]/track</code>).
+                    </p>
+                    
+                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px;">
+                      <tr>
+                        <td align="center" style="border-radius: 0px !important; background-color: #EF8B3C;">
+                          <a href="https://www.ofia.ng/products" target="_blank" style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-decoration: none; padding: 12px 24px; display: inline-block; border-radius: 0px !important;">
+                            Claim Founding Plan (₦5,000/mo) at Ofia.ng →
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <div style="font-size: 13px; color: #14151F; margin-bottom: 16px;">
+                      — <strong>Ifeanyi Felix</strong><br>
+                      <span style="color: #7B7D8C; font-size: 12px;">Head of Commerce Editorial, Ofia.ng</span>
+                    </div>
+
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding-top: 20px; border-top: 1px solid #E7E4DC; font-size: 11px; color: #9A9CAA; line-height: 1.5; text-align: center;">
+                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" align="center" style="margin: 0 auto 10px auto;">
+                      <tr>
+                        <td valign="middle" style="padding-right: 8px;">
+                          <img referrerpolicy="no-referrer" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia" width="22" height="22" style="width: 22px; height: 22px; display: block; border-radius: 0px !important;">
+                        </td>
+                        <td valign="middle" style="font-size: 12px; font-weight: 700; color: #14151F; letter-spacing: 0.2px;">
+                          Ofia Enterprise Growth
+                        </td>
+                      </tr>
+                    </table>
+                    © 2027 Ofia Enterprise Growth. All rights reserved.<br>
+                    Unified Commerce Operating Infrastructure · Victoria Island, Lagos, Nigeria.<br>
+                    <p style="margin: 12px 0 0 0; font-size: 10px; color: #94A3B8; line-height: 1.5;">
+                      This dispatch was sent to {{name}} (<a href="mailto:{{email}}" style="color: #64748B; text-decoration: underline;">{{email}}</a>) at {{company}}.<br>
+                      If you no longer wish to receive these briefings, you can <a href="{{unsubscribe_url}}" style="color: #64748B; text-decoration: underline;">unsubscribe here</a>.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

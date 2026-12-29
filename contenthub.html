@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Content Hub</title>
@@ -75,7 +78,7 @@ a:hover {
 }
 
 /* STRICT ZERO CORNER RADIUS MANDATE ACROSS ALL CONTROLS */
-button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, .tool-text-btn, .view-btn, .brand-toggle-btn, .sync-action-btn, .nav-arrow-btn, input, .search-input, .hub-hero, .hub-stat-card, .hub-toolbar, .hub-card, .hub-asset-sidebar, .asset-viewer-nav, .cluster-pill, .stream-pill, .sidebar-item-week {
+button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, .tool-text-btn, .view-btn, .brand-toggle-btn, .sync-action-btn, .nav-arrow-btn, .toolbar-toggle-btn, .toolbar-summary-pill, input, .search-input, .hub-hero, .hub-stat-card, .hub-toolbar, .hub-card, .hub-asset-sidebar, .asset-viewer-nav, .cluster-pill, .stream-pill, .sidebar-item-week {
   border-radius: 0px !important;
 }
 
@@ -340,6 +343,93 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
   display: flex;
   flex-direction: column;
   gap: 12px;
+  transition: padding 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hub-toolbar.is-collapsed {
+  padding: 10px 20px;
+  gap: 0;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+
+.toolbar-collapsible {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: hidden;
+  max-height: 1200px;
+  opacity: 1;
+  transition: max-height 0.24s ease, opacity 0.18s ease;
+}
+
+.hub-toolbar.is-collapsed .toolbar-collapsible {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+  margin: 0;
+}
+
+.toolbar-compact-meta {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hub-toolbar.is-collapsed .toolbar-compact-meta {
+  display: inline-flex;
+}
+
+.hub-toolbar.is-collapsed .brand-filter-group {
+  display: none;
+}
+
+.toolbar-summary-pill {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 9px;
+  background: #F1F5F9;
+  border: 1px solid var(--line);
+  color: var(--text-heading);
+}
+
+.toolbar-summary-count {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  padding: 0 4px;
+}
+
+.toolbar-toggle-btn {
+  background: #F8FAFC;
+  border: 1px solid var(--line-dark);
+  color: var(--text-heading);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.toolbar-toggle-btn:hover {
+  background: var(--text-heading);
+  color: #FFFFFF;
+  border-color: var(--text-heading);
+}
+
+.toolbar-chevron {
+  transition: transform 0.2s ease;
+  transform: rotate(180deg);
+}
+
+.hub-toolbar.is-collapsed .toolbar-chevron {
+  transform: rotate(0deg);
 }
 
 .toolbar-row {
@@ -975,6 +1065,21 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
   margin-top: 24px;
   margin-bottom: 8px;
 }
+.formatted-preview.demo-script-preview h4 {
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  background: var(--bg-alt);
+  border-left: 4px solid var(--rp-primary);
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 14px;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
 .formatted-preview pre {
   background: #F8FAFC;
   color: #0F172A;
@@ -1022,10 +1127,12 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
 
 .formatted-preview img {
   display: block;
-  max-width: 560px;
+  max-width: 540px;
   width: 100%;
   height: auto;
-  margin: 24px auto;
+  max-height: 390px;
+  object-fit: cover;
+  margin: 20px auto;
   border-radius: 8px;
   border: 1px solid var(--line);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
@@ -1144,8 +1251,8 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
   }
 }
 </style>
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.6/dist/purify.min.js"></script>
+<script src="vendor/marked.min.js"></script>
+<script src="vendor/purify.min.js"></script>
 </head>
 <body>
 
@@ -1192,7 +1299,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
       <div class="live-sync-banner">
         <div class="live-sync-info">
           <span class="pulse-dot"></span>
-          <span id="liveSyncText"><strong>Live Content Store:</strong> Verified deliverables loaded across Sprints 01 to 12.</span>
+          <span id="liveSyncText"><strong>Live Content Store:</strong> Verified deliverables loaded across Sprints 01 to 08 (2027 Mission Plan).</span>
         </div>
         <div class="live-sync-actions">
           <button class="sync-action-btn" onclick="fetchLiveDirectory(true)">
@@ -1203,9 +1310,9 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
       
       <div class="hub-stats-grid">
         <div class="hub-stat-card">
-          <span class="hub-stat-num">12 Sprints</span>
-          <span class="hub-stat-label">Campaign Matrix</span>
-          <span class="hub-stat-sub">S1–S4 Ofia · S5–S8 ResultsPro · S9–S12 ComplianceHub</span>
+          <span class="hub-stat-num">8 Sprints</span>
+          <span class="hub-stat-label">2027 Campaign Matrix</span>
+          <span class="hub-stat-sub">S1–S2 Ofia · S3–S6 ResultsPro · S7–S8 ComplianceHub</span>
         </div>
         <div class="hub-stat-card">
           <span class="hub-stat-num">3 Brands</span>
@@ -1215,7 +1322,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
         <div class="hub-stat-card">
           <span class="hub-stat-num">Deliverables</span>
           <span class="hub-stat-label">Production Assets</span>
-          <span class="hub-stat-sub">Blogs, Emails, Scripts, Carousels</span>
+          <span class="hub-stat-sub">Blogs, Emails, Scripts, Carousels, Demos</span>
         </div>
         <div class="hub-stat-card">
           <span class="hub-stat-num">Dropa</span>
@@ -1231,26 +1338,31 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
     </header>
 
     <!-- Sticky Filter & Search Toolbar -->
-    <section class="hub-toolbar" aria-label="Content Filters">
+    <section class="hub-toolbar" id="hubToolbar" aria-label="Content Filters">
       <!-- Row 1: Brand & Search -->
       <div class="toolbar-row">
-        <div class="filter-cluster-group">
+        <div class="filter-cluster-group brand-filter-group">
           <button class="filter-btn active" data-brand="all" onclick="setBrandFilter('all')">
             <span>All Brands</span>
             <span class="filter-count">0</span>
           </button>
           <button class="filter-btn" data-brand="ofia" onclick="setBrandFilter('ofia')">
-            <span>Ofia (Sprints 1-4)</span>
+            <span>Ofia (Sprints 1-2)</span>
             <span class="filter-count">0</span>
           </button>
           <button class="filter-btn" data-brand="resultspro" onclick="setBrandFilter('resultspro')">
-            <span>ResultsPro (Sprints 5-8)</span>
+            <span>ResultsPro (Sprints 3-6)</span>
             <span class="filter-count">0</span>
           </button>
           <button class="filter-btn" data-brand="compliancehub" onclick="setBrandFilter('compliancehub')">
-            <span>ComplianceHub (Sprints 9-12)</span>
+            <span>ComplianceHub (Sprints 7-8)</span>
             <span class="filter-count">0</span>
           </button>
+        </div>
+
+        <div class="toolbar-compact-meta" id="toolbarCompactMeta" aria-live="polite">
+          <span class="toolbar-summary-pill" id="compactFilterSummary">All Brands · All Sprints · All Weeks</span>
+          <span class="toolbar-summary-count" id="compactResultsCount">0 assets</span>
         </div>
 
         <div class="search-box-wrap">
@@ -1258,24 +1370,26 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
           <input type="text" id="hubSearchInput" class="search-input" placeholder="Search deliverables by keyword, sprint, metric, or persona..." autocomplete="off" oninput="handleSearch(this.value)">
           <button id="searchClear" class="search-clear" onclick="clearSearch()">&times;</button>
         </div>
+
+        <button type="button" class="toolbar-toggle-btn" id="toolbarToggleBtn" onclick="toggleToolbarFilters()" aria-expanded="true" aria-controls="toolbarCollapsible">
+          <span id="toolbarToggleLabel">Hide Filters</span>
+          <svg class="toolbar-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
       </div>
 
+      <div class="toolbar-collapsible" id="toolbarCollapsible">
       <!-- Row 2: Sprints -->
       <div class="toolbar-row" style="border-top: 1px solid var(--line); padding-top: 10px;">
         <div class="filter-cluster-group" id="sprint-filter-pills">
           <button class="filter-btn active" data-sprint="all" onclick="setSprintFilter('all')">All Sprints</button>
-          <button class="filter-btn" data-sprint="sprint-01" onclick="setSprintFilter('sprint-01')">S1: Impulse Buy</button>
-          <button class="filter-btn" data-sprint="sprint-02" onclick="setSprintFilter('sprint-02')">S2: Wholesale</button>
-          <button class="filter-btn" data-sprint="sprint-03" onclick="setSprintFilter('sprint-03')">S3: Marketplaces</button>
-          <button class="filter-btn" data-sprint="sprint-04" onclick="setSprintFilter('sprint-04')">S4: POS &amp; Retail</button>
-          <button class="filter-btn" data-sprint="sprint-05" onclick="setSprintFilter('sprint-05')">S5: K-12 Admin</button>
-          <button class="filter-btn" data-sprint="sprint-06" onclick="setSprintFilter('sprint-06')">S6: Campus Portals</button>
-          <button class="filter-btn" data-sprint="sprint-07" onclick="setSprintFilter('sprint-07')">S7: EdTech Scale</button>
-          <button class="filter-btn" data-sprint="sprint-08" onclick="setSprintFilter('sprint-08')">S8: Compliance</button>
-          <button class="filter-btn" data-sprint="sprint-09" onclick="setSprintFilter('sprint-09')">S9: CAC Governance</button>
-          <button class="filter-btn" data-sprint="sprint-10" onclick="setSprintFilter('sprint-10')">S10: Statutory Quad</button>
-          <button class="filter-btn" data-sprint="sprint-11" onclick="setSprintFilter('sprint-11')">S11: SCUML &amp; Licensing</button>
-          <button class="filter-btn" data-sprint="sprint-12" onclick="setSprintFilter('sprint-12')">S12: NDPA &amp; Enterprise</button>
+          <button class="filter-btn" data-sprint="sprint-01" onclick="setSprintFilter('sprint-01')">S1: Ofia ERP Industries</button>
+          <button class="filter-btn" data-sprint="sprint-02" onclick="setSprintFilter('sprint-02')">S2: Ofia Storefronts</button>
+          <button class="filter-btn" data-sprint="sprint-03" onclick="setSprintFilter('sprint-03')">S3: RP Schools &amp; CampusPro</button>
+          <button class="filter-btn" data-sprint="sprint-04" onclick="setSprintFilter('sprint-04')">S4: RP Families &amp; Tutors</button>
+          <button class="filter-btn" data-sprint="sprint-05" onclick="setSprintFilter('sprint-05')">S5: RP Coaches (CoursesPro)</button>
+          <button class="filter-btn" data-sprint="sprint-06" onclick="setSprintFilter('sprint-06')">S6: Universities &amp; StatePro</button>
+          <button class="filter-btn" data-sprint="sprint-07" onclick="setSprintFilter('sprint-07')">S7: Compliance Verticals</button>
+          <button class="filter-btn" data-sprint="sprint-08" onclick="setSprintFilter('sprint-08')">S8: Compliance Modules</button>
         </div>
       </div>
 
@@ -1285,17 +1399,8 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
           <span style="font-weight:700; color:var(--text-heading); margin-right:4px; font-size:0.8rem; align-self:center;">Week:</span>
           <button class="filter-btn active" data-week="all" onclick="setWeekFilter('all')">All Weeks</button>
           <button class="filter-btn" data-week="Week 01" onclick="setWeekFilter('Week 01')">Week 01</button>
-          <button class="filter-btn" data-week="Week 02" onclick="setWeekFilter('Week 02')">Week 02</button>
-          <button class="filter-btn" data-week="Week 03" onclick="setWeekFilter('Week 03')">Week 03</button>
-          <button class="filter-btn" data-week="Week 04" onclick="setWeekFilter('Week 04')">Week 04</button>
-          <button class="filter-btn" data-week="Week 05" onclick="setWeekFilter('Week 05')">Week 05</button>
-          <button class="filter-btn" data-week="Week 06" onclick="setWeekFilter('Week 06')">Week 06</button>
-          <button class="filter-btn" data-week="Week 07" onclick="setWeekFilter('Week 07')">Week 07</button>
-          <button class="filter-btn" data-week="Week 08" onclick="setWeekFilter('Week 08')">Week 08</button>
-          <button class="filter-btn" data-week="Week 09" onclick="setWeekFilter('Week 09')">Week 09</button>
-          <button class="filter-btn" data-week="Week 10" onclick="setWeekFilter('Week 10')">Week 10</button>
-          <button class="filter-btn" data-week="Week 11" onclick="setWeekFilter('Week 11')">Week 11</button>
-          <button class="filter-btn" data-week="Week 12" onclick="setWeekFilter('Week 12')">Week 12</button>
+          <button class="filter-btn" data-week="Module 01" onclick="setWeekFilter('Module 01')">Module 01</button>
+          <button class="filter-btn" data-week="Module 02" onclick="setWeekFilter('Module 02')">Module 02</button>
         </div>
       </div>
 
@@ -1309,14 +1414,16 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
           <button class="stream-btn" data-stream="email-md" onclick="setStreamFilter('email-md')">Stream 2: Email Strategy</button>
           <button class="stream-btn" data-stream="video" onclick="setStreamFilter('video')">Stream 3: Video Script</button>
           <button class="stream-btn" data-stream="carousel" onclick="setStreamFilter('carousel')">Stream 4: Carousel Pack</button>
+          <button class="stream-btn" data-stream="demo-script" onclick="setStreamFilter('demo-script')">Stream 5: Product Demo Script</button>
         </div>
 
         <div class="toolbar-actions">
-          <span id="hubResultsCount" style="font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--text-heading);">Showing 720 assets</span>
+          <span id="hubResultsCount" style="font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--text-heading);">Showing 44 assets</span>
           <button class="tool-text-btn active" id="btn-view-single" onclick="setHubViewMode('single')">Single Asset</button>
           <button class="tool-text-btn" id="btn-view-feed" onclick="setHubViewMode('feed')">All Assets</button>
           <button class="tool-text-btn" onclick="resetFilters()">Reset</button>
         </div>
+      </div>
       </div>
     </section>
 
@@ -1329,7 +1436,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
 </main>
 
 <!-- External Data Cache (Enables file:/// browsing with zero CORS restrictions & instant sync) -->
-<script src="content-data.js?v=20261124-1908"></script>
+<script src="content-data.js?v=1798555036"></script>
 <script>
 const INITIAL_FALLBACK_FILES = (typeof window !== 'undefined' && window.CONTENT_HUB_FILES) ? window.CONTENT_HUB_FILES : [];
 
@@ -1340,14 +1447,14 @@ const SPRINT_METADATA = {
     "brandName": "Ofia",
     "brandDomain": "https://www.ofia.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg",
-    "name": "Sprint 1: Impulse Buy (Social Commerce & Instant Checkout)",
-    "short": "S1: Impulse Buy",
+    "name": "Sprint 1: Ofia ERP for Different Industries",
+    "short": "S1: Ofia ERP Industries",
     "color": "#2A6BE0",
     "bg": "#EAF1FD",
     "border": "#BFDBFE",
-    "theme": "Social Commerce & D2C Retail",
-    "persona": "Instagram Boutique Owners, Social Sellers, D2C Founders",
-    "thesis": "Eliminating the 100-DM manual typing ceiling with instant checkout links"
+    "theme": "12 Industry ERP Deployments (AEC to Conglomerates)",
+    "persona": "AEC Principals, Retail Directors, Fleet Owners, Clinic & Hotel Heads",
+    "thesis": "Packaging Ofia ERP's modular workflows for 12 distinct Nigerian industries"
   },
   "sprint-02": {
     "id": "sprint2",
@@ -1355,44 +1462,44 @@ const SPRINT_METADATA = {
     "brandName": "Ofia",
     "brandDomain": "https://www.ofia.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg",
-    "name": "Sprint 2: Supply Chain (B2B Wholesale & Distribution)",
-    "short": "S2: B2B Wholesale",
-    "color": "#2A6BE0",
-    "bg": "#EAF1FD",
-    "border": "#BFDBFE",
-    "theme": "Wholesale & B2B Distribution",
-    "persona": "Wholesalers, FMCG Distributors, B2B Merchants, Warehouse Ops",
-    "thesis": "Automating wholesale tier pricing, merchant credit, and bulk replenishment"
-  },
-  "sprint-03": {
-    "id": "sprint3",
-    "brand": "ofia",
-    "brandName": "Ofia",
-    "brandDomain": "https://www.ofia.ng",
-    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg",
-    "name": "Sprint 3: Marketplaces (Multi-Vendor Operations)",
-    "short": "S3: Marketplaces",
-    "color": "#0F2038",
-    "bg": "#F1F5F9",
-    "border": "#CBD5E1",
-    "theme": "Multi-Vendor Commerce Hubs",
-    "persona": "Marketplace Founders, Commercial Trade Leads, Hub Operators",
-    "thesis": "Multi-vendor onboarding, automated split settlement, and central catalog control"
-  },
-  "sprint-04": {
-    "id": "sprint4",
-    "brand": "ofia",
-    "brandName": "Ofia",
-    "brandDomain": "https://www.ofia.ng",
-    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg",
-    "name": "Sprint 4: Omnichannel Retail & POS Operations",
-    "short": "S4: Omnichannel POS",
+    "name": "Sprint 2: Ofia Storefront for Different Verticals",
+    "short": "S2: Ofia Storefronts",
     "color": "#EF8B3C",
     "bg": "#FEF3C7",
     "border": "#FDE68A",
-    "theme": "Brick-and-Mortar Retail & POS Integration",
-    "persona": "Store Managers, Supermarket Operators, Retail Chain Directors",
-    "thesis": "Unifying physical counter sales with online stock and automated bookkeeping"
+    "theme": "12 Storefront Verticals (Fashion, Gadgets, Food, Beauty, Pharmacy, Solar)",
+    "persona": "Specialty Merchants, Retailers, Service Studios, Agro & Auto Sellers",
+    "thesis": "Turning vertical-specific storefronts and Protected Escrow into direct sales"
+  },
+  "sprint-03": {
+    "id": "sprint3",
+    "brand": "resultspro",
+    "brandName": "ResultsPro",
+    "brandDomain": "https://www.resultspro.ng",
+    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
+    "name": "Sprint 3: ResultsPro for Schools (ResultsPro + 21 CampusPro Submodules)",
+    "short": "S3: RP Schools & CampusPro",
+    "color": "#1A48B6",
+    "bg": "#EFF6FF",
+    "border": "#BFDBFE",
+    "theme": "K-12 School Operations, AI Marksheets & 21 CampusOS Submodules",
+    "persona": "School Proprietors, Principals, Bursars, Academic & Campus Ops Heads",
+    "thesis": "Unifying school admissions, grading, bursary, transport, clinic, and parent comms"
+  },
+  "sprint-04": {
+    "id": "sprint4",
+    "brand": "resultspro",
+    "brandName": "ResultsPro",
+    "brandDomain": "https://www.resultspro.ng",
+    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
+    "name": "Sprint 4: ResultsPro for Families & Tutors (TutorsPro, ClassroomPro, PuzzlePro, ExamsPro)",
+    "short": "S4: RP Families & Tutors",
+    "color": "#0F3282",
+    "bg": "#EFF6FF",
+    "border": "#BFDBFE",
+    "theme": "Home Revision, Verified Tutors, Kids STEM & CBT Exam Readiness",
+    "persona": "Parents, K-12 & WAEC/JAMB/ICAN Candidates, Independent Tutors, Coaching Centres",
+    "thesis": "Connecting school diagnostics to structured home revision, vetted tutors, and CBT mastery"
   },
   "sprint-05": {
     "id": "sprint5",
@@ -1400,14 +1507,14 @@ const SPRINT_METADATA = {
     "brandName": "ResultsPro",
     "brandDomain": "https://www.resultspro.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
-    "name": "Sprint 5: K-12 School Administration & Gradebooks",
-    "short": "S5: K-12 Admin",
+    "name": "Sprint 5: ResultsPro for Coaches & Academies (CoursesPro)",
+    "short": "S5: RP Coaches (CoursesPro)",
     "color": "#1A48B6",
     "bg": "#EFF6FF",
     "border": "#BFDBFE",
-    "theme": "K-12 Primary & Secondary School ERP",
-    "persona": "School Proprietors, Principals, Headteachers, Bursars",
-    "thesis": "Terminal report sheet calculation, continuous assessment audits, fee tracking"
+    "theme": "Cohort Curricula, Paystack Monetization, Autograders & B2B L&D",
+    "persona": "Course Creators, Coding Bootcamps, Vocational Academies, Corporate Trainers",
+    "thesis": "Scaling independent coaches from WhatsApp groups to 5,000-student academies"
   },
   "sprint-06": {
     "id": "sprint6",
@@ -1415,104 +1522,89 @@ const SPRINT_METADATA = {
     "brandName": "ResultsPro",
     "brandDomain": "https://www.resultspro.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
-    "name": "Sprint 6: Tertiary & Campus Exam Portals",
-    "short": "S6: Tertiary & Campus",
-    "color": "#0F3282",
-    "bg": "#EFF6FF",
-    "border": "#BFDBFE",
-    "theme": "University, Polytechnic & College Academics",
-    "persona": "Vice-Chancellors, Deans, Academic Registrars, Campus ICT Leads",
-    "thesis": "High-concurrency transcript audits, senate grade approval, portal stability"
-  },
-  "sprint-07": {
-    "id": "sprint7",
-    "brand": "resultspro",
-    "brandName": "ResultsPro",
-    "brandDomain": "https://www.resultspro.ng",
-    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
-    "name": "Sprint 7: EdTech Scale & LMS Platforms",
-    "short": "S7: EdTech LMS",
-    "color": "#1A48B6",
-    "bg": "#EFF6FF",
-    "border": "#BFDBFE",
-    "theme": "Online Academies & Professional Training",
-    "persona": "EdTech Founders, Certification Bodies, Corporate Training Directors",
-    "thesis": "Cohort progress tracking, automated test grading, verifiable digital certificates"
-  },
-  "sprint-08": {
-    "id": "sprint8",
-    "brand": "resultspro",
-    "brandName": "ResultsPro",
-    "brandDomain": "https://www.resultspro.ng",
-    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
-    "name": "Sprint 8: Government & Corporate Compliance Matrix",
-    "short": "S8: Gov & Corp",
+    "name": "Sprint 6: ResultsPro for Universities & Ministries of Education (UniversityPro & StatePro)",
+    "short": "S6: Universities & StatePro",
     "color": "#FE0B10",
     "bg": "#FEF2F2",
     "border": "#FECACA",
-    "theme": "Ministries of Education & Enterprise Auditing",
-    "persona": "Commissioners of Education, Permanent Secretaries, State Auditors",
-    "thesis": "Eliminating ghost teachers, cross-district compliance, sovereign audit ledgers"
+    "theme": "Tertiary Academic Governance (UniversityPro) & State EMIS/SUBEB Oversight (StatePro)",
+    "persona": "Vice-Chancellors, Registrars, Senate Chairs, Education Commissioners, SUBEB Chairs",
+    "thesis": "Tamper-proof university transcripts and real-time state-wide biometric & grant ledgers"
   },
-  "sprint-09": {
-    "id": "sprint9",
+  "sprint-07": {
+    "id": "sprint7",
     "brand": "compliancehub",
     "brandName": "ComplianceHub",
     "brandDomain": "https://www.compliancehub.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png",
-    "name": "Sprint 9: Corporate Integrity & CAC Annual Returns",
-    "short": "S9: CAC Governance",
-    "color": "#0D5C3A",
-    "bg": "#ECFDF5",
-    "border": "#A7F3D0",
-    "theme": "Corporate Affairs Commission & Banking Continuity",
-    "persona": "SME Founders, Managing Directors, Company Secretaries, Legal Advisers",
-    "thesis": "Preventing bank account freezes, annual return arrears, and PSC penalties"
-  },
-  "sprint-10": {
-    "id": "sprint10",
-    "brand": "compliancehub",
-    "brandName": "ComplianceHub",
-    "brandDomain": "https://www.compliancehub.ng",
-    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png",
-    "name": "Sprint 10: The Statutory Quad & Tender Readiness",
-    "short": "S10: Statutory Quad",
+    "name": "Sprint 7: ComplianceHub for Different Industry Verticals",
+    "short": "S7: Compliance Verticals",
     "color": "#064E3B",
     "bg": "#ECFDF5",
     "border": "#A7F3D0",
-    "theme": "PenCom, ITF, NSITF & Tax Clearance Certificates",
-    "persona": "Bidding Contractors, HR Heads, CFOs, Procurement Officers",
-    "thesis": "Securing the Big 4 statutory clearances for public and corporate tenders"
+    "theme": "Sector-Specific Statutory & Regulatory Governance Across 12 Nigerian Industries",
+    "persona": "MDs, CFOs & Compliance Leads in FinTech, DNFBPs, Logistics, Healthcare, AEC & Real Estate",
+    "thesis": "Eliminating sector-specific regulatory freezes, tender disqualifications, and audit penalties"
   },
-  "sprint-11": {
-    "id": "sprint11",
+  "sprint-08": {
+    "id": "sprint8",
     "brand": "compliancehub",
     "brandName": "ComplianceHub",
     "brandDomain": "https://www.compliancehub.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png",
-    "name": "Sprint 11: High-Scrutiny Sector Clearances (SCUML, FCCPC & NAFDAC)",
-    "short": "S11: SCUML & Licensing",
+    "name": "Sprint 8: ComplianceHub 12 Specialized Modules (HubCalendar to HubVendors)",
+    "short": "S8: Compliance Modules",
     "color": "#D97706",
     "bg": "#FFFBEB",
     "border": "#FDE68A",
-    "theme": "Anti-Money Laundering (SCUML) & Regulated Verticals",
-    "persona": "Real Estate Developers, Auto Dealers, Digital Lenders, FMCG Operators",
-    "thesis": "Accelerated SCUML certificates, DNFBP cash reporting, and FCCPC digital licensing"
+    "theme": "Deep-Dive Use Cases Across All 12 ComplianceHub Modules",
+    "persona": "Company Secretaries, DPOs, AML Officers, HR Heads & Procurement Leads",
+    "thesis": "Everything Compliance. One Workspace — twelve specialized modules on one shared audit trail"
   },
-  "sprint-12": {
-    "id": "sprint12",
+  "demo-ofia": {
+    "id": "demo-ofia",
+    "brand": "ofia",
+    "brandName": "Ofia",
+    "brandDomain": "https://www.ofia.ng",
+    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg",
+    "name": "Ofia Monthly Product Demo & Course",
+    "short": "Product Demo",
+    "color": "#2A6BE0",
+    "bg": "#EAF1FD",
+    "border": "#BFDBFE",
+    "theme": "Commerce ERP, POS & Omnichannel Walkthroughs",
+    "persona": "Merchants, Store Managers, Wholesale Operators",
+    "thesis": "Repo-grounded 16:9 product demos and course modules"
+  },
+  "demo-resultspro": {
+    "id": "demo-resultspro",
+    "brand": "resultspro",
+    "brandName": "ResultsPro",
+    "brandDomain": "https://www.resultspro.ng",
+    "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png",
+    "name": "ResultsPro Monthly Product Demo & Course",
+    "short": "Product Demo",
+    "color": "#1A48B6",
+    "bg": "#EFF6FF",
+    "border": "#BFDBFE",
+    "theme": "School ERP, Campus & EdTech Walkthroughs",
+    "persona": "Proprietors, Registrars, Bursars, EdTech Leads",
+    "thesis": "Repo-grounded 16:9 product demos and course modules"
+  },
+  "demo-compliancehub": {
+    "id": "demo-compliancehub",
     "brand": "compliancehub",
     "brandName": "ComplianceHub",
     "brandDomain": "https://www.compliancehub.ng",
     "logo": "https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png",
-    "name": "Sprint 12: Enterprise Governance & Data Privacy (NDPA 2023)",
-    "short": "S12: NDPA & Enterprise",
+    "name": "ComplianceHub Monthly Product Demo & Course",
+    "short": "Product Demo",
     "color": "#0D5C3A",
     "bg": "#ECFDF5",
     "border": "#A7F3D0",
-    "theme": "Nigeria Data Protection Act, Expatriate Quotas & Board Compliance",
-    "persona": "Enterprise General Counsel, Data Protection Officers, Tech Scaleup Founders",
-    "thesis": "NDPC audit filings by March 15, DPO appointments, and NOTAP tech transfer certifications"
+    "theme": "CAC Governance, AML/SCUML & NDPA Walkthroughs",
+    "persona": "MDs, Company Secretaries, CFOs, DPOs",
+    "thesis": "Repo-grounded 16:9 product demos and course modules"
   }
 };
 
@@ -1527,8 +1619,103 @@ let selectedAssetId = null;
 
 function normalizeWeek(val) {
   if (!val) return 'Week 01';
-  const m = String(val).match(/Week[-_ ]?(\d+)/i);
-  return m ? `Week ${parseInt(m[1], 10).toString().padStart(2, '0')}` : String(val);
+  const s = String(val);
+  const m = s.match(/Week[-_ ]?(\d+)/i);
+  if (m) return `Week ${parseInt(m[1], 10).toString().padStart(2, '0')}`;
+  const mod = s.match(/Module[-_ ]?(\d+)/i);
+  if (mod) return `Module ${parseInt(mod[1], 10).toString().padStart(2, '0')}`;
+  const mon = s.match(/Month[-_ ]?(\d+)/i);
+  if (mon) return `Month ${parseInt(mon[1], 10).toString().padStart(2, '0')}`;
+  return s;
+}
+
+let isToolbarCollapsed = false;
+let toolbarPinnedOpen = false;
+let toolbarTransitionLockUntil = 0;
+let lastScrollY = 0;
+
+function setToolbarCollapsed(collapsed, fromUser = false) {
+  const toolbar = document.getElementById('hubToolbar');
+  const toggleBtn = document.getElementById('toolbarToggleBtn');
+  const toggleLabel = document.getElementById('toolbarToggleLabel');
+  if (!toolbar) return;
+  if (isToolbarCollapsed === collapsed && !fromUser) return;
+
+  isToolbarCollapsed = collapsed;
+  toolbar.classList.toggle('is-collapsed', collapsed);
+  if (toggleBtn) toggleBtn.setAttribute('aria-expanded', String(!collapsed));
+  if (toggleLabel) toggleLabel.textContent = collapsed ? 'Show Filters' : 'Hide Filters';
+  toolbarTransitionLockUntil = Date.now() + 280;
+
+  if (fromUser) {
+    toolbarPinnedOpen = !collapsed;
+  }
+}
+
+function toggleToolbarFilters() {
+  setToolbarCollapsed(!isToolbarCollapsed, true);
+}
+
+function updateCompactFilterSummary(filteredCount, totalCount) {
+  const summaryEl = document.getElementById('compactFilterSummary');
+  const countEl = document.getElementById('compactResultsCount');
+  if (summaryEl) {
+    const parts = [];
+    if (currentBrandFilter !== 'all') {
+      const brandMap = { ofia: 'Ofia', resultspro: 'ResultsPro', compliancehub: 'ComplianceHub' };
+      parts.push(brandMap[currentBrandFilter] || currentBrandFilter);
+    }
+    if (currentSprintFilter !== 'all') {
+      const meta = (typeof SPRINT_METADATA !== 'undefined' && SPRINT_METADATA[currentSprintFilter]) ? SPRINT_METADATA[currentSprintFilter] : null;
+      parts.push(meta ? meta.short : currentSprintFilter.toUpperCase());
+    }
+    if (currentWeekFilter !== 'all') {
+      parts.push(currentWeekFilter);
+    }
+    if (currentStreamFilter !== 'all') {
+      const streamMap = { blog: 'Blog', email: 'HTML Email', 'email-md': 'Email Strategy', video: 'Video', carousel: 'Social', 'demo-script': 'Product Demo' };
+      parts.push(streamMap[currentStreamFilter] || currentStreamFilter);
+    }
+    summaryEl.textContent = parts.length > 0 ? parts.join(' · ') : 'All Filters';
+  }
+  if (countEl) {
+    countEl.textContent = `${filteredCount} / ${totalCount} assets`;
+  }
+}
+
+function initToolbarScrollBehavior() {
+  let ticking = false;
+  lastScrollY = window.scrollY || window.pageYOffset || 0;
+
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(() => {
+      ticking = false;
+      const y = window.scrollY || window.pageYOffset || 0;
+      if (Date.now() < toolbarTransitionLockUntil) {
+        lastScrollY = y;
+        return;
+      }
+
+      const searchInput = document.getElementById('hubSearchInput');
+      if (searchInput && document.activeElement === searchInput) {
+        lastScrollY = y;
+        return;
+      }
+
+      if (y <= 90) {
+        toolbarPinnedOpen = false;
+        if (isToolbarCollapsed) {
+          setToolbarCollapsed(false, false);
+        }
+      } else if (!isToolbarCollapsed && !toolbarPinnedOpen && y > 220 && (y - lastScrollY) > 14) {
+        setToolbarCollapsed(true, false);
+      }
+
+      lastScrollY = y;
+    });
+  }, { passive: true });
 }
 
 function initApp() {
@@ -1546,6 +1733,7 @@ function initApp() {
   } else if (typeof INITIAL_FALLBACK_FILES !== 'undefined' && INITIAL_FALLBACK_FILES.length > 0) {
     loadFilesArray(INITIAL_FALLBACK_FILES);
   }
+  initToolbarScrollBehavior();
   fetchLiveDirectory();
 }
 
@@ -1579,16 +1767,17 @@ function loadFilesArray(files) {
   allDeliverables = files.map((item, idx) => {
     const rawSprint = String(item.sprint || item.sprintFolder || 'sprint-01');
     const sprintKey = rawSprint.toLowerCase();
+    const fallbackBrand = item.brand || (sprintKey.includes('resultspro') ? 'resultspro' : (sprintKey.includes('compliancehub') ? 'compliancehub' : ((sprintKey <= 'sprint-02' || sprintKey.includes('ofia')) ? 'ofia' : ((sprintKey <= 'sprint-06') ? 'resultspro' : 'compliancehub'))));
     const sprintMeta = SPRINT_METADATA[sprintKey] || {
       name: item.sprintName || 'Sprint',
       short: item.sprintShort || 'Sprint',
-      brand: (sprintKey <= 'sprint-04') ? 'ofia' : ((sprintKey <= 'sprint-08') ? 'resultspro' : 'compliancehub'),
-      brandName: (sprintKey <= 'sprint-04') ? 'Ofia' : ((sprintKey <= 'sprint-08') ? 'ResultsPro' : 'ComplianceHub'),
-      brandDomain: (sprintKey <= 'sprint-04') ? 'https://www.ofia.ng' : ((sprintKey <= 'sprint-08') ? 'https://www.resultspro.ng' : 'https://www.compliancehub.ng'),
-      logo: (sprintKey <= 'sprint-04') ? 'https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg' : ((sprintKey <= 'sprint-08') ? 'https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png' : 'https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png'),
-      color: (sprintKey <= 'sprint-04') ? '#2A6BE0' : ((sprintKey <= 'sprint-08') ? '#1A48B6' : '#0D5C3A'),
-      bg: (sprintKey <= 'sprint-04') ? '#EAF1FD' : ((sprintKey <= 'sprint-08') ? '#EFF6FF' : '#ECFDF5'),
-      border: (sprintKey <= 'sprint-04') ? '#BFDBFE' : ((sprintKey <= 'sprint-08') ? '#BFDBFE' : '#A7F3D0'),
+      brand: fallbackBrand,
+      brandName: fallbackBrand === 'ofia' ? 'Ofia' : (fallbackBrand === 'resultspro' ? 'ResultsPro' : 'ComplianceHub'),
+      brandDomain: fallbackBrand === 'ofia' ? 'https://www.ofia.ng' : (fallbackBrand === 'resultspro' ? 'https://www.resultspro.ng' : 'https://www.compliancehub.ng'),
+      logo: fallbackBrand === 'ofia' ? 'https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg' : (fallbackBrand === 'resultspro' ? 'https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png' : 'https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png'),
+      color: fallbackBrand === 'ofia' ? '#2A6BE0' : (fallbackBrand === 'resultspro' ? '#1A48B6' : '#0D5C3A'),
+      bg: fallbackBrand === 'ofia' ? '#EAF1FD' : (fallbackBrand === 'resultspro' ? '#EFF6FF' : '#ECFDF5'),
+      border: fallbackBrand === 'ofia' ? '#BFDBFE' : (fallbackBrand === 'resultspro' ? '#BFDBFE' : '#A7F3D0'),
       theme: '',
       persona: '',
       thesis: ''
@@ -1625,10 +1814,14 @@ function loadFilesArray(files) {
         stream = 'carousel';
         streamLabel = 'Stream 4: Social Media / Carousel Pack';
         streamOrder = 5;
+      } else if (fnLower.includes('demo-script')) {
+        stream = 'demo-script';
+        streamLabel = 'Stream 5: Product Demo Script (16:9)';
+        streamOrder = 6;
       } else {
         stream = 'general';
         streamLabel = 'General Deliverable';
-        streamOrder = 6;
+        streamOrder = 7;
       }
     }
 
@@ -1702,7 +1895,32 @@ function loadFilesArray(files) {
   }
 
   updateGlobalCounters();
+  renderWeekFilterPills();
   renderHubView();
+}
+
+function sortWeekLabels(a, b) {
+  const rank = v => (/^week\b/i.test(v) ? 0 : (/^module\b/i.test(v) ? 1 : (/^month\b/i.test(v) ? 2 : 3)));
+  const ra = rank(a);
+  const rb = rank(b);
+  if (ra !== rb) return ra - rb;
+  const na = parseInt((String(a).match(/\d+/) || [999])[0], 10);
+  const nb = parseInt((String(b).match(/\d+/) || [999])[0], 10);
+  if (na !== nb) return na - nb;
+  return String(a).localeCompare(String(b));
+}
+
+function renderWeekFilterPills() {
+  const container = document.getElementById('week-filter-pills');
+  if (!container) return;
+  const availableWeeks = Array.from(new Set(allDeliverables.map(d => d.week))).sort(sortWeekLabels);
+  container.innerHTML = `
+    <span style="font-weight:700; color:var(--text-heading); margin-right:4px; font-size:0.8rem; align-self:center;">Week:</span>
+    <button class="filter-btn ${currentWeekFilter === 'all' ? 'active' : ''}" data-week="all" onclick="setWeekFilter('all')">All Weeks</button>
+    ${availableWeeks.map(w => `
+      <button class="filter-btn ${currentWeekFilter === w ? 'active' : ''}" data-week="${w}" onclick="setWeekFilter('${w}')">${w}</button>
+    `).join('')}
+  `;
 }
 
 async function fetchLiveDirectory(forceRescan = false) {
@@ -1758,7 +1976,29 @@ async function fetchLiveDirectory(forceRescan = false) {
     // Expected on file:///
   }
 
-  // 3. Fallback notice
+  // 3. Fallback: reload content-data.js dynamically when forceRescan is requested (works on file:///)
+  if (forceRescan) {
+    const oldScript = document.getElementById('dynamic-content-data-script');
+    if (oldScript) oldScript.remove();
+    const s = document.createElement('script');
+    s.id = 'dynamic-content-data-script';
+    s.src = 'content-data.js?t=' + Date.now();
+    s.onload = () => {
+      if (Array.isArray(window.CONTENT_HUB_FILES) && window.CONTENT_HUB_FILES.length > 0) {
+        loadFilesArray(window.CONTENT_HUB_FILES);
+        const syncText = document.getElementById('liveSyncText');
+        if (syncText) {
+          syncText.innerHTML = `<strong>Local Disk Rescanned:</strong> ${window.CONTENT_HUB_FILES.length} verified assets loaded from content-data.js.`;
+        }
+        const badge = document.getElementById('sync-status');
+        if (badge) {
+          badge.textContent = `Local File Protocol (${window.CONTENT_HUB_FILES.length} Assets)`;
+        }
+      }
+    };
+    document.body.appendChild(s);
+    return;
+  }
   if (!window.CONTENT_HUB_FILES || window.CONTENT_HUB_FILES.length === 0) {
     console.log('Running on bundled fallback JSON files');
   }
@@ -1922,6 +2162,7 @@ function renderHubView() {
   if (countEl) {
     countEl.textContent = `Showing ${filtered.length} of ${allDeliverables.length} deliverables`;
   }
+  updateCompactFilterSummary(filtered.length, allDeliverables.length);
 
   if (filtered.length === 0) {
     mainContent.innerHTML = `
@@ -1943,12 +2184,12 @@ function renderHubView() {
     const currentIndex = filtered.findIndex(d => d.id === selectedAssetId);
 
     // Collect available weeks in current filtered set
-    const availableWeeks = Array.from(new Set(allDeliverables.map(d => d.week))).sort();
+    const availableWeeks = Array.from(new Set(allDeliverables.map(d => d.week))).sort(sortWeekLabels);
 
     const weekButtonsHtml = `
-      <button class="sidebar-week-btn ${currentWeekFilter === 'all' ? 'active' : ''}" onclick="setWeekFilter('all')">All</button>
+      <button class="sidebar-week-btn ${currentWeekFilter === 'all' ? 'active' : ''}" data-week="all" onclick="setWeekFilter('all')">All</button>
       ${availableWeeks.map(w => `
-        <button class="sidebar-week-btn ${currentWeekFilter === w ? 'active' : ''}" onclick="setWeekFilter('${w}')">${w}</button>
+        <button class="sidebar-week-btn ${currentWeekFilter === w ? 'active' : ''}" data-week="${w}" onclick="setWeekFilter('${w}')">${w}</button>
       `).join('')}
     `;
 
@@ -2015,6 +2256,7 @@ function createCardHtml(item, isSingleView) {
   const isHtml = item.isHtml;
   const isRp = item.brand === 'resultspro';
   const isCh = item.brand === 'compliancehub';
+  const baseDir = (item.path && item.path.includes('/')) ? item.path.slice(0, item.path.lastIndexOf('/') + 1) : '';
 
   const viewTabs = isHtml ? `
     <button class="view-mode-tab active" id="tab-btn-email-${item.id}" onclick="switchCardTab('${item.id}', 'email')">Live Email Preview</button>
@@ -2044,6 +2286,7 @@ function createCardHtml(item, isSingleView) {
           <span class="card-tag persona">Persona: <strong>${item.persona}</strong></span>
           <span class="card-tag">Theme: <strong>${item.theme}</strong></span>
           <span class="card-tag thesis">Solution: <strong>${item.thesis}</strong></span>
+          ${item.targetRepo ? `<span class="card-tag">Repo: <strong>${escapeHtml(item.targetRepo)}</strong></span>` : ''}
         </div>
       </div>
 
@@ -2056,6 +2299,7 @@ function createCardHtml(item, isSingleView) {
             <button class="device-toggle-btn active" id="dev-desk-${item.id}" onclick="setDeviceView('${item.id}', 'desktop')">Desktop (640px)</button>
             <button class="device-toggle-btn" id="dev-mob-${item.id}" onclick="setDeviceView('${item.id}', 'mobile')">Mobile (375px)</button>
           ` : ''}
+          ${item.stream === 'demo-script' ? `<button class="tool-text-btn" onclick="copyMonologue('${item.id}', this)">Copy Monologue</button>` : ''}
           <button class="copy-btn ${isRp ? 'copy-btn-rp' : ''} ${isCh ? 'copy-btn-ch' : ''}" onclick="copyFull('${item.id}', this)">Copy Full Asset</button>
         </div>
       </div>
@@ -2063,12 +2307,12 @@ function createCardHtml(item, isSingleView) {
       <div class="preview-pane">
         ${isHtml ? `
           <div class="email-iframe-wrapper" id="pane-email-${item.id}">
-            <iframe class="email-iframe" id="iframe-${item.id}" srcdoc="${escapeAttr(prepareEmailSrcdoc(item.content))}" frameborder="0"></iframe>
+            <iframe class="email-iframe" id="iframe-${item.id}" srcdoc="${escapeAttr(prepareEmailSrcdoc(item.content, baseDir))}" frameborder="0"></iframe>
           </div>
         ` : ''}
 
-        <div class="formatted-preview" id="pane-fmt-${item.id}" style="display: ${isHtml ? 'none' : 'block'};">
-          ${renderFormattedContent(item.content, item.isHtml)}
+        <div class="formatted-preview ${item.stream === 'demo-script' ? 'demo-script-preview' : ''}" id="pane-fmt-${item.id}" style="display: ${isHtml ? 'none' : 'block'};">
+          ${renderFormattedContent(item.content, item.isHtml, baseDir)}
         </div>
 
         <div class="raw-code-container" id="pane-raw-${item.id}" style="display: none;">
@@ -2147,9 +2391,12 @@ function buildWeservMirror(originUrl) {
   return 'https://images.weserv.nl/?url=' + encodeURIComponent(originUrl) + '&w=800&output=jpg';
 }
 
-function prepareEmailSrcdoc(html) {
+function prepareEmailSrcdoc(html, baseDir = '') {
   if (!html) return '';
   let out = html;
+  if (baseDir) {
+    out = out.replace(/(<img\b[^>]*?\bsrc=["'])assets\//gi, `$1${baseDir}assets/`);
+  }
   if (!/name=["']referrer["']/i.test(out)) {
     out = out.replace(/<head([^>]*)>/i, '<head$1>\n  <meta name="referrer" content="no-referrer">');
   }
@@ -2196,15 +2443,72 @@ function attachImageFallbacks(rootEl) {
   });
 }
 
-function renderFormattedContent(content, isHtml) {
+function fallbackMarkdownToHtml(md) {
+  if (!md) return '';
+  let out = md.replace(/\r\n/g, '\n');
+  out = out.replace(/```[^\n]*\n([\s\S]*?)```/g, (_, code) => `<pre><code>${escapeHtml(code)}</code></pre>`);
+  out = out.replace(/^####\s+(.+)$/gm, '<h4>$1</h4>')
+           .replace(/^###\s+(.+)$/gm, '<h3>$1</h3>')
+           .replace(/^##\s+(.+)$/gm, '<h2>$1</h2>')
+           .replace(/^#\s+(.+)$/gm, '<h1>$1</h1>')
+           .replace(/^---+\s*$/gm, '<hr>')
+           .replace(/^>\s+(.+)$/gm, '<blockquote>$1</blockquote>')
+           .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+           .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
+           .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+           .replace(/`([^`]+)`/g, '<code>$1</code>');
+  return out;
+}
+
+function renderFormattedContent(content, isHtml, baseDir = '') {
+  const withAssets = baseDir
+    ? (content || '').replace(/(src=["'])assets\//gi, `$1${baseDir}assets/`).replace(/(\]\()assets\//gi, `$1${baseDir}assets/`)
+    : content;
   if (isHtml) {
-    return `<div style="font-family: var(--sans);"><p><strong>HTML Email Template:</strong> To view the visual rendered email, select the <em>Live Email Preview</em> tab above.</p><div style="border: 1px solid var(--line); padding: 20px; background: #FAF9F6;">${prepareEmailSrcdoc(content)}</div></div>`;
+    return `<div style="font-family: var(--sans);"><p><strong>HTML Email Template:</strong> To view the visual rendered email, select the <em>Live Email Preview</em> tab above.</p><div style="border: 1px solid var(--line); padding: 20px; background: #FAF9F6;">${prepareEmailSrcdoc(withAssets, baseDir)}</div></div>`;
   }
-  const cleaned = cleanMath(content);
-  if (typeof marked !== 'undefined' && typeof DOMPurify !== 'undefined') {
-    return DOMPurify.sanitize(marked.parse(cleaned), { ADD_ATTR: ['referrerpolicy', 'loading'] });
+  const cleaned = cleanMath(withAssets);
+  let parsed = '';
+  if (typeof marked !== 'undefined') {
+    parsed = (typeof marked.parse === 'function')
+      ? marked.parse(cleaned, { gfm: true, breaks: false })
+      : marked(cleaned);
+  } else {
+    parsed = fallbackMarkdownToHtml(cleaned);
   }
-  return `<pre style="white-space: pre-wrap; font-family: var(--mono);">${escapeHtml(cleaned)}</pre>`;
+  if (typeof DOMPurify !== 'undefined' && typeof DOMPurify.sanitize === 'function') {
+    return DOMPurify.sanitize(parsed, { ADD_ATTR: ['referrerpolicy', 'loading', 'target', 'rel', 'style'] });
+  }
+  return parsed;
+}
+
+function copyMonologue(itemId, btn) {
+  const item = allDeliverables.find(d => d.id === itemId);
+  if (!item || !item.content) return;
+  const quotes = [];
+  const lines = item.content.split(/\r?\n/);
+  let inMonologue = false;
+  for (const line of lines) {
+    if (/^\*\*Narrator Monologue:\*\*/i.test(line.trim())) {
+      inMonologue = true;
+      continue;
+    }
+    if (inMonologue && /^>\s*/.test(line)) {
+      quotes.push(line.replace(/^>\s*/, '').trim());
+    } else if (inMonologue && line.trim() !== '') {
+      inMonologue = false;
+    }
+  }
+  const textToCopy = quotes.length > 0 ? quotes.join('\n\n') : item.content;
+  navigator.clipboard.writeText(textToCopy).then(() => {
+    const originalText = btn.textContent;
+    btn.textContent = 'Monologue Copied!';
+    setTimeout(() => {
+      btn.textContent = originalText;
+    }, 2000);
+  }).catch(err => {
+    alert('Copy failed: ' + err);
+  });
 }
 
 function copyFull(itemId, btn) {

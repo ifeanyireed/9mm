@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ofia Commerce Brief — Edition #81: What We Learned From Automating High-Foot-Traffic Retail</title>
+  <style>
+    @font-face {
+      font-family: 'Dropa';
+      src: url('Dropa-Regular.woff2') format('woff2'),
+           url('../../Dropa-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F6;
+      font-family: 'Dropa', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #14151F;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #2A6BE0;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button, .btn, img, table, td, div, span {
+      border-radius: 0px !important;
+    }
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        padding: 16px !important;
+      }
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 24px 0; background-color: #FAF9F6;">
+
+  <!-- Hidden Preheader -->
+  <div style="display: none; font-size: 1px; color: #FAF9F6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+    What Uchechukwu Eze learned syncing 50,000 SKUs across Lagos and Abuja supermarket aisles and online delivery orders in real time.
+  </div>
+
+  <!-- Email Wrapper -->
+  <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6;">
+    <tr>
+      <td align="center" style="padding: 12px;">
+        
+        <!-- Main Card Container (600px Max) -->
+        <table role="presentation" class="email-container" width="600" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border-radius: 0px !important; border: 1px solid #E7E4DC; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.04);">
+          
+          <!-- Top Utility Bar -->
+          <tr>
+            <td style="padding: 12px 32px; background-color: #F8F7F3; border-bottom: 1px solid #E7E4DC; font-size: 11px; color: #7B7D8C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>Edition #81 · January 18, 2027</td>
+                  <td align="right">4-min operational read · <a href="https://www.ofia.ng" target="_blank" style="color: #2A6BE0; font-weight: 600;">Ofia.ng</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Publication Header Banner: Light Executive UI -->
+          <tr>
+            <td style="padding: 20px 28px; background-color: #FFFFFF; text-align: left; border-bottom: 3px solid #EF8B3C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td valign="middle" style="width: 48px; padding-right: 14px;">
+                    <img referrerpolicy="no-referrer" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia" width="44" height="44" style="width: 44px; height: 44px; display: block; border-radius: 0px !important; object-fit: contain;">
+                  </td>
+                  <td valign="middle">
+                    <span style="font-size: 11px; font-weight: 700; color: #EF8B3C; text-transform: uppercase; letter-spacing: 1.5px; display: block; line-height: 1.3;">OFIA ENTERPRISE GROWTH · COMMERCE BRIEFING</span>
+                    <h1 style="margin: 2px 0 2px 0; font-size: 20px; font-weight: 800; color: #2A6BE0; letter-spacing: -0.5px; line-height: 1.25;">The Ofia Commerce Brief</h1>
+                    <p style="margin: 0; font-size: 12px; color: #64748B; line-height: 1.3;">Edition #81 · What We Learned From Automating High-Foot-Traffic Retail</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Editor's Opening Letter -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; border-bottom: 1px solid #F0EDE4;">
+              <p style="margin: 0 0 12px 0; font-size: 15px; font-weight: 700; color: #14151F;">
+                Dear {{first_name|Valued Partner}},
+              </p>
+              <p style="margin: 0 0 12px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">Running one busy checkout counter is hard enough. Running twelve lanes across Lagos and Abuja while fulfilling same-day online delivery orders across 50,000 SKUs exposes every crack in disconnected retail software.</p>
+              <p style="margin: 0 0 12px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">This week, we share the <strong>3 hard-won operational lessons</strong> from <strong>Uchechukwu Eze</strong>, Chief Operating Officer of a high-foot-traffic Lagos and Abuja supermarket group—and the <strong>10 practical automations</strong> that keep physical aisles, online pickers, and central accounting aligned in real time.</p>
+              <p style="margin: 0 0 12px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">Read on for energy resilience intelligence, retail compliance updates, and the full 50,000-SKU operational teardown.</p>
+            </td>
+          </tr>
+
+          <!-- COVER STORY -->
+          <tr>
+            <td style="padding: 32px 32px 24px 32px;">
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #2A6BE0; display: block; margin-bottom: 8px;">Lead News Cover Story · Power &amp; Operational Resilience</span>
+              <h2 style="margin: 0 0 16px 0; font-size: 20px; font-weight: 800; line-height: 1.3; color: #14151F;">
+                <a href="https://punchng.com/nigerias-energy-crisis-killing-business/" target="_blank" style="color: #14151F; text-decoration: none;">
+                  Nigeria's energy crisis killing business
+                </a>
+              </h2>
+              
+              <!-- Lead News Photo -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 16px;">
+                <tr>
+                  <td>
+                    <a href="https://punchng.com/nigerias-energy-crisis-killing-business/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/03/18000545/electricity-station.jpg&w=800&output=jpg" alt="Nigerian electricity substation infrastructure highlighting energy reliability challenges for high-foot-traffic supermarkets and retail chains" width="536" style="border-radius: 0px !important; border: 1px solid #E7E4DC; width: 100%; height: 220px; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">
+                      Photo: Electricity transmission and substation infrastructure in Nigeria, underscoring the power reliability pressures forcing retail chains to build offline-resilient checkout systems. Source: Punch Nigeria.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin: 0 0 14px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">
+                <strong>LAGOS</strong> — As reported in Punch Nigeria's investigation into Nigeria's energy crisis (featured photo above), unreliable grid supply continues to drive up diesel and petrol spending for manufacturers, supermarkets, and SMEs nationwide.
+              </p>
+
+              <p style="margin: 0 0 14px 0; font-size: 14.5px; color: #3A3B45; line-height: 1.65;">
+                For high-foot-traffic retail operators like Uchechukwu Eze syncing 50,000 SKUs across Lagos and Abuja, power instability is more than a diesel line item—it is a checkout continuity test. Whenever generators cycle or fiber links dip mid-rush, cloud-only registers freeze queues. True omnichannel retail software must cache catalogs locally on <code>/erp/admin/pos</code>, keep scanning offline, and sync every basket automatically the second signal returns.
+              </p>
+              
+              <div style="background-color: #F8F7F3; border-left: 3px solid #2A6BE0; padding: 14px 18px; margin: 0 0 16px 0; font-style: italic; font-size: 14px; color: #2A2B35; line-height: 1.6;">
+                "High-foot-traffic retail cannot pause for grid switchovers or nightly spreadsheets; your POS and inventory ledger must stay resilient at the counter and live in the cloud."
+              </div>
+
+              <p style="margin: 0 0 16px 0; font-size: 12px;">
+                <a href="https://punchng.com/nigerias-energy-crisis-killing-business/" target="_blank" style="color: #2A6BE0; font-weight: 700;">Read full story at Punch Nigeria →</a>
+              </p>
+
+              <div style="background-color: #F0F4FC; border-left: 4px solid #2A6BE0; padding: 16px; border-radius: 0px !important; margin-bottom: 24px;">
+                <h4 style="margin: 0 0 6px 0; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #2A6BE0;">► WHAT THIS MEANS FOR MULTI-BRANCH RETAILERS &amp; SUPERMARKET DIRECTORS:</h4>
+                <p style="margin: 0; font-size: 13.5px; color: #14151F; line-height: 1.55;">
+                  Test your retail software under real Nigerian power and network conditions. Ensure <code>/erp/admin/pos</code> supports offline-first scanning, real-time 50,000-SKU stock deduction, and automatic posting into <code>/erp/accountant/ledger</code> and <code>/erp/accountant/reconcile</code>.
+                </p>
+              </div>
+
+              <hr style="border: 0; border-top: 1px solid #E7E4DC; margin: 28px 0;">
+
+              <!-- SECTION 5: CURATED INTELLIGENCE BRIEFS -->
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #7B7D8C; display: block; margin-bottom: 18px;">Curated Intelligence Briefs</span>
+
+              <!-- News Item 1 -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px; border: 1px solid #E2E8F0; padding: 12px; border-radius: 0px !important;">
+                <tr>
+                  <td width="90" valign="top" style="padding-right: 14px;">
+                    <a href="https://punchng.com/cooking-gas-scarcity-persists-despite-fresh-imports/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2022/01/07162249/Cooking-Gas-Depot.png&w=800&output=jpg" alt="Cooking gas depot operations in Nigeria amid supply chain bottlenecks and retail price volatility" width="90" height="70" style="border-radius: 0px !important; border: 1px solid #E7E4DC; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">Cooking gas depot supply operations</p>
+                  </td>
+                  <td valign="top">
+                    <span style="font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase;">Intelligence Brief</span>
+                    <h3 style="margin: 2px 0 6px 0; font-size: 14px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/cooking-gas-scarcity-persists-despite-fresh-imports/" target="_blank" style="color: #14151F; text-decoration: none;">1. Cooking gas scarcity persists despite fresh imports</a>
+                    </h3>
+                    <p style="margin: 0 0 6px 0; font-size: 12px; color: #3A3B45; line-height: 1.5;">
+                      As covered in Punch Nigeria's report on cooking gas depot bottlenecks pushing prices up to ₦2,400/kg (featured thumbnail above), supply shocks hit essential consumer goods fast. Multi-branch supermarkets need centralized ERP price governance so approved cost adjustments update every lane and web catalog simultaneously without margin leakage.
+                    </p>
+                    <a href="https://punchng.com/cooking-gas-scarcity-persists-despite-fresh-imports/" target="_blank" style="font-size: 11px; color: #2A6BE0; font-weight: 600;">Read full story at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- News Item 2 -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px; border: 1px solid #E2E8F0; padding: 12px; border-radius: 0px !important;">
+                <tr>
+                  <td width="90" valign="top" style="padding-right: 14px;">
+                    <a href="https://punchng.com/nmdpra-warns-lpg-retailers-on-safety-threatens-sanctions-for-violations/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/01144818/IMG_20260331_152126_760.jpg&w=800&output=jpg" alt="NMDPRA safety compliance inspection of retail gas operations in Ogun State" width="90" height="70" style="border-radius: 0px !important; border: 1px solid #E7E4DC; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">NMDPRA retail compliance inspection</p>
+                  </td>
+                  <td valign="top">
+                    <span style="font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase;">Intelligence Brief</span>
+                    <h3 style="margin: 2px 0 6px 0; font-size: 14px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/nmdpra-warns-lpg-retailers-on-safety-threatens-sanctions-for-violations/" target="_blank" style="color: #14151F; text-decoration: none;">2. NMDPRA warns LPG retailers on safety, threatens sanctions for violations</a>
+                    </h3>
+                    <p style="margin: 0 0 6px 0; font-size: 12px; color: #3A3B45; line-height: 1.5;">
+                      As documented in Punch Nigeria's report on NMDPRA warning Ogun State retailers against unsafe practices (featured thumbnail above), regulatory enforcement across physical retail is tightening. Whether managing regulated household goods, consumables, or pharmacy lines, batch-level intake logging protects stores from costly sanctions.
+                    </p>
+                    <a href="https://punchng.com/nmdpra-warns-lpg-retailers-on-safety-threatens-sanctions-for-violations/" target="_blank" style="font-size: 11px; color: #2A6BE0; font-weight: 600;">Read full story at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- News Item 3 -->
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px; border: 1px solid #E2E8F0; padding: 12px; border-radius: 0px !important;">
+                <tr>
+                  <td width="90" valign="top" style="padding-right: 14px;">
+                    <a href="https://punchng.com/retailers-urge-fg-to-resume-petrol-imports/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/04/16010606/Untitled.jpg&w=800&output=jpg" alt="Nigerian retail fuel operators calling for competitive supply and price stability" width="90" height="70" style="border-radius: 0px !important; border: 1px solid #E7E4DC; object-fit: cover;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">Fuel retail supply and pricing</p>
+                  </td>
+                  <td valign="top">
+                    <span style="font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase;">Intelligence Brief</span>
+                    <h3 style="margin: 2px 0 6px 0; font-size: 14px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/retailers-urge-fg-to-resume-petrol-imports/" target="_blank" style="color: #14151F; text-decoration: none;">3. Retailers urge FG to resume petrol imports</a>
+                    </h3>
+                    <p style="margin: 0 0 6px 0; font-size: 12px; color: #3A3B45; line-height: 1.5;">
+                      As reported in Punch Nigeria's coverage of fuel retailers urging competitive supply policies to stabilize pump prices (featured thumbnail above), rising logistics and fleet fuel costs squeeze delivery margins. Syncing aisle stock before dispatch eliminates wasted rider trips caused by out-of-stock online orders.
+                    </p>
+                    <a href="https://punchng.com/retailers-urge-fg-to-resume-petrol-imports/" target="_blank" style="font-size: 11px; color: #2A6BE0; font-weight: 600;">Read full story at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Industry News Spotlight -->
+          <tr>
+            <td style="padding: 0 32px 28px 32px;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 0px !important; padding: 20px; color: #14151F;">
+                <tr>
+                  <td>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #EF8B3C; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">Industry News Spotlight: Sector Intelligence Worthy of Note</span>
+                    <h3 style="margin: 4px 0 12px 0; font-size: 16px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/christmas-nigerians-throng-beaches-cinemas-leisure-centres/" target="_blank" style="color: #14151F; text-decoration: none;">Christmas: Nigerians throng beaches, cinemas, leisure centres</a>
+                    </h3>
+                    <a href="https://punchng.com/christmas-nigerians-throng-beaches-cinemas-leisure-centres/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/08/30025419/Nigerians_1788054859.webp&w=800&output=jpg" alt="Crowds of Nigerian shoppers and families visiting commercial and leisure centres during peak holiday foot traffic" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; margin-bottom: 6px; border: 1px solid #E2E8F0;">
+                    </a>
+                    <p style="font-size: 11px; color: #7B7D8C; margin: 0 0 10px 0; font-style: italic; line-height: 1.45;">
+                      Photo: High-foot-traffic crowds across Nigerian commercial and leisure centres during peak seasonal demand, illustrating why physical-to-digital inventory sync must hold under surge volume. Source: Punch Nigeria.
+                    </p>
+                    <p style="margin: 0 0 10px 0; font-size: 12px; color: #3A3B45; line-height: 1.6;">
+                      As reported in Punch Nigeria's coverage of massive holiday foot traffic across commercial and leisure centres (photo above), peak-season demand surges test every operational link in Nigerian retail simultaneously.
+                    </p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #3A3B45; line-height: 1.6;">
+                      <strong>Why It Matters to Multi-Branch Retailers &amp; Supermarket Directors:</strong> When hundreds of walk-in shoppers hit your aisles at once while online orders spike from home, nightly spreadsheets fail immediately. Only real-time SKU synchronization keeps walk-in checkout, delivery pickers, and central accounting moving in lockstep.
+                    </p>
+                    <a href="https://punchng.com/christmas-nigerians-throng-beaches-cinemas-leisure-centres/" target="_blank" style="font-size: 12px; font-weight: 700; color: #2A6BE0; text-decoration: none;">Read Full Report at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary Call to Action Button -->
+          <tr>
+            <td align="center" style="padding: 0 32px 32px 32px;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td align="center" style="border-radius: 0px !important; background-color: #2A6BE0;">
+                    <a href="https://www.ofia.ng/blog/3-lessons-from-supermarket-syncing-50000-skus-real-time" target="_blank" style="display: inline-block; padding: 14px 28px; font-size: 14px; font-weight: 700; color: #FFFFFF; text-decoration: none; border-radius: 0px !important; letter-spacing: 0.3px;">
+                      Read 3 Lessons From a Supermarket Syncing 50,000 SKUs in Real Time →
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 10px 0 0 0; font-size: 11px; color: #64748B;">
+                Full operational teardown: how Uchechukwu Eze unified Lagos and Abuja aisles, offline-resilient POS lanes, and automated ledger reconciliation.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Product Spotlight: Brand Name Only -->
+          <tr>
+            <td style="padding: 24px 32px 32px 32px; background-color: #F8F7F3; border-top: 1px solid #E7E4DC;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>
+                    <span style="font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #2A6BE0; display: block; margin-bottom: 6px;">Infrastructure Spotlight</span>
+                    <h4 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 800; color: #14151F;">
+                      Ofia POS Terminal &amp; Enterprise ERP
+                    </h4>
+                    <p style="margin: 0 0 16px 0; font-size: 13px; color: #5C5E6B; line-height: 1.6;">
+                      Built by <strong>Ofia</strong> for high-foot-traffic supermarkets and multi-branch retailers—connecting <code>/erp/admin/pos</code>, <code>/erp/accountant/ledger</code>, and <code>/erp/accountant/reconcile</code> into one real-time operating engine across physical aisles and online delivery.
+                    </p>
+                    
+                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 20px;">
+                      <tr>
+                        <td align="center" style="border-radius: 0px !important; background-color: #EF8B3C;">
+                          <a href="https://www.ofia.ng/products" target="_blank" style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-decoration: none; padding: 12px 24px; display: inline-block; border-radius: 0px !important;">
+                            Claim Founding Plan (₦5,000/mo) at Ofia.ng →
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <div style="font-size: 13px; color: #14151F; margin-bottom: 16px;">
+                      — <strong>Ifeanyi Felix</strong><br>
+                      <span style="color: #7B7D8C; font-size: 12px;">Head of Commerce Editorial, Ofia.ng</span>
+                    </div>
+
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding-top: 20px; border-top: 1px solid #E7E4DC; font-size: 11px; color: #9A9CAA; line-height: 1.5; text-align: center;">
+                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" align="center" style="margin: 0 auto 10px auto;">
+                      <tr>
+                        <td valign="middle" style="padding-right: 8px;">
+                          <img referrerpolicy="no-referrer" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia" width="22" height="22" style="width: 22px; height: 22px; display: block; border-radius: 0px !important;">
+                        </td>
+                        <td valign="middle" style="font-size: 12px; font-weight: 700; color: #14151F; letter-spacing: 0.2px;">
+                          Ofia Enterprise Growth
+                        </td>
+                      </tr>
+                    </table>
+                    © 2027 Ofia Enterprise Growth. All rights reserved.<br>
+                    Unified Commerce Operating Infrastructure · Victoria Island, Lagos, Nigeria.<br>
+                    <p style="margin: 12px 0 0 0; font-size: 10px; color: #94A3B8; line-height: 1.5;">
+                      This dispatch was sent to {{name}} (<a href="mailto:{{email}}" style="color: #64748B; text-decoration: underline;">{{email}}</a>) at {{company}}.<br>
+                      If you no longer wish to receive these briefings, you can <a href="{{unsubscribe_url}}" style="color: #64748B; text-decoration: underline;">unsubscribe here</a>.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

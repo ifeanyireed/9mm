@@ -1,243 +1,198 @@
-# Omnichannel Retail Intelligence & Operations Briefing: Sprint 04 Week 01
+# Email Blast: The ResultsPro Institutional Dispatch — Edition #01 (2027 Series · Sprint 04)
 
-## Part 1: Subject Line Matrix
-
-* **Option 1 (Pain Hook):** Why 82% of walk-in shoppers never buy again at {{company}}
-* **Option 2 (Curiosity / Warning Hook):** The hidden leak inside your showroom card machines at {{company}}
-* **Option 3 (Metric / SLA Hook):** Turning walk-in foot traffic into 3.8x repeat online orders at {{company}}
+* **Sprint & Week**: Sprint 04 (Scholars.ng for Families & Tutors — TutorsPro, ClassroomPro, PuzzlePro, ExamsPro) · Week 01 (Campaign 01 · Jan 2027)
+* **HTML Version**: `email-blast.html` (Production-ready responsive Light Executive HTML with inline CSS)
+* **Author**: `@Ifeanyi Felix` · **Brand**: ResultsPro (`https://www.resultspro.ng`)
+* **Target Audience**: Nigerian Parents, Private Home Tutors, and Academic Study Coordinators
+* **Primary Brand CTA**: `https://www.resultspro.ng` ("Explore Scholars.ng Study Suite at ResultsPro.ng")
 
 ---
 
-## Part 2: Cold Outreach Sequence
+## Subject Line Matrix
+* **Option 1 (Pain Hook)**: Stopping WhatsApp PDF cramming for exam candidates at {{company}}
+* **Option 2 (Curiosity Hook)**: Why 70.7% of UTME candidates score below 200 at {{company}}'s level
+* **Option 3 (Metric Hook)**: Pairing TutorsPro, ClassroomPro, PuzzlePro, and ExamsPro at {{company}}
+* **Preview Text**: Official WAEC (61.54% 5-credit Maths & English) and JAMB (29.3% at 200+) data show why scattered PDFs fail—and how a NERDC-aligned study hub builds exam mastery.
 
-### Touchpoint 1 (Day 1: Pain Hook — The 82% Walk-In Retention Leak)
+---
 
-**Subject:** Why 82% of walk-in shoppers never buy again at {{company}}
+## Direct 1-to-1 Cold Outreach Sequence (3-Touch Cadence: Days 1, 4, 8)
 
-Hi {{first_name}},
+* **To**: Academic Coordinators / Tutoring Network Leads / Parent Associations
 
-Your physical showroom works hard to attract qualified walk-in buyers every single weekend—yet if your cashiers are handing out thermal paper receipts from standalone bank POS terminals, over 82% of those shoppers walk out the door as untrackable ghosts.
+### Touch 1 (Day 1 — Pain Hook)
+* **Subject**: Stopping WhatsApp PDF cramming for exam candidates at {{company}}
 
-When a standalone card machine processes a payment, it collects the Naira—but it fails to capture the shopper's phone number, fails to link their warranty or purchase history, and fails to update your online catalog. Three months later, when that same customer wants matching accessories or a restock, {{company}} has no way to reach them digitally.
+```text
+Dear {{first_name|Valued Partner}},
 
-At Ofia, we built an integrated SmartPOS and Omnichannel ERP that connects your showroom counters directly to your digital storefront. Every physical checkout sends a branded WhatsApp/SMS digital receipt with a one-tap online reorder link while syncing branch inventory in real time.
+I have been following {{company}}'s commitment to student exam readiness—your focus on real academic outcomes stands out.
 
-Are you open to seeing how leading Lagos showrooms convert weekend walk-in traffic into recurring online sales?
+Quick question: when your students revise at home for BECE, WAEC WASSCE, or JAMB UTME, are their daily lessons, timed CBT mocks, and tutor sessions connected in one NERDC-aligned hub—or scattered across WhatsApp PDFs and unlinked booklets?
+
+We just documented how Nigerian families and tutors bridge that gap using the Scholars.ng suite:
+1. Structured NERDC lessons in ClassroomPro paired with active recall drills in PuzzlePro.
+2. Real timed BECE, WAEC, NECO, and JAMB CBT mocks inside ExamsPro.
+3. Diagnostic weak-topic reports shared directly with vetted mentors in TutorsPro.
+
+Open to seeing how {{company}} can lift exam readiness before the next sitting?
 
 Best regards,
 
-**@Ifeanyi Felix**  
-Head of Commerce Editorial, Ofia.ng  
-Ofia Enterprise Growth Limited  
-{{unsubscribe_url}}
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
+Phone: +234 (0) 800-RESULTS-PRO | Email: families@resultspro.ng
+https://www.resultspro.ng
 
 ---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
 
-### Touchpoint 2 (Day 4: Warning Signs & Credibility — Three Leaks Draining High-Rent Showrooms)
+### Touch 2 (Day 4 — Warning Signs / Credibility)
+* **Subject**: 3 signs scattered revision is hurting exam scores at {{company}}
 
-**Subject:** The hidden leak inside your showroom card machines at {{company}}
+```text
+Dear {{first_name|Valued Partner}},
 
-Hi {{first_name}},
+Following up on my earlier note: most parents assume low mock scores mean a child isn't studying hard enough, when the real issue is unstructured home revision.
 
-Prime retail rent and showroom energy costs in Lagos leave zero room for disconnected operations. Yet most multi-branch physical showrooms quietly suffer from three avoidable leaks every week:
+Three warning signs show up first:
+• Students read 40-page WhatsApp PDFs passively without timed CBT pacing practice.
+• Private tutors spend the first 45 minutes guessing what the learner struggled with all week.
+• Weak topics in Maths and English stay hidden until official results arrive.
 
-* **Anonymous Walk-Ins:** Fading paper thermal receipts capture zero contact data, forcing you to pay for ads repeatedly while ignoring high-spending buyers who already visited your floor.
-* **Outdated Web Stock:** Standalone bank POS terminals never notify your website when the last showroom unit sells, causing embarrassing refund calls to online buyers.
-* **Post-Closing Reconciliation Marathons:** Store managers lose 2 to 3 hours every night matching thermal slips, bank transfer alerts, and website payouts by hand.
+With ClassroomPro, PuzzlePro, ExamsPro, and TutorsPro, {{company}} gives learners and parents real-time diagnostic mastery tracking.
 
-Ofia replaces dumb standalone card terminals with cloud SmartPOS registers that capture verified WhatsApp profiles in three seconds, keep branch and web stock aligned in real time, and automate daily NIBSS bank settlement checks.
-
-Would Thursday at 2:00 PM work for a brief 10-minute look at how Ofia connects physical footfall to digital checkout?
+Read our full 10-step home revision guide here: https://www.resultspro.ng/blog/scholars-home-revision-study-hub
 
 Best regards,
 
-**@Ifeanyi Felix**  
-Head of Commerce Editorial, Ofia.ng  
-Ofia Enterprise Growth Limited  
-{{unsubscribe_url}}
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng
 
 ---
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
+```
 
-### Touchpoint 3 (Day 8: Case Study Proof & Value Offer — 3.8x Repeat Revenue Multiplier)
+### Touch 3 (Day 8 — Case Study Proof / Value Offer)
+* **Subject**: Closing the WAEC and JAMB readiness gap at {{company}}'s scale
 
-**Subject:** Turning walk-in foot traffic into 3.8x repeat online orders at {{company}}
+```text
+Dear {{first_name|Valued Partner}},
 
-Hi {{first_name}},
+Final note on preparing exam candidates at {{company}} with measurable clarity.
 
-When *Royale Living Homeware & Furniture*—a multi-floor Victoria Island and Lekki showroom—switched from standalone bank card machines to Ofia SmartPOS and Enterprise ERP, three measurable shifts followed within 90 days:
+Official 2026 WAEC data shows 61.54% of candidates earned five credits including Maths and English, while JAMB UTME data shows only 29.3% scored 200 and above out of 2.24M+ registered candidates. Combining ClassroomPro, PuzzlePro, ExamsPro, and TutorsPro turns passive study hours into measurable exam readiness.
 
-1. **78% Walk-In Digital Capture:** Branded WhatsApp receipts captured verified phone profiles and purchase histories right at the showroom counter.
-2. **3.8x Repeat Online Purchases:** Automated post-visit WhatsApp links turned one-off furniture visitors into recurring digital buyers of decor and accessories.
-3. **5-Minute Evening Reconciliation:** Unified SmartPOS and online gateway feeds eliminated three hours of nightly thermal slip matching across branches.
+Explore the full breakdown and tool review here: https://www.resultspro.ng/blog/scholars-home-revision-study-hub
 
-We are onboarding a select cohort of Nigerian multi-branch showrooms onto our **Ofia Founding Retailer Program**, giving {{company}}:
-* Complimentary Android SmartPOS hardware demo deployment at your flagship counter.
-* Full SKU barcode standardization and online storefront synchronization.
-* 90 days of zero platform setup fees with on-site floor staff onboarding.
+Best regards,
 
-Reply with "SHOWROOM" and I will schedule a live SmartPOS walkthrough for your team this week.
-
-Warm regards,
-
-**@Ifeanyi Felix**  
-Head of Commerce Editorial, Ofia.ng  
-Ofia Enterprise Growth Limited  
-{{unsubscribe_url}}
+Ifeanyi Felix
+Head of Institutional Governance, ResultsPro.ng
+https://www.resultspro.ng
 
 ---
-
-## Part 3: Executive Email Newsletter
-
-### Top Utility Bar & Executive Masthead
-
-* **EDITION #31** | April 2026 | 4 Min Read | [www.ofia.ng](https://www.ofia.ng)
-
-```html
-<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 24px;">
-  <tr>
-    <td valign="middle" style="width: 52px;">
-      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia Logo" width="44" height="44" style="display: block; border: 0;" />
-    </td>
-    <td valign="middle" style="padding-left: 14px;">
-      <div style="font-size: 20px; font-weight: 800; color: #0f172a; letter-spacing: -0.5px; font-family: 'Dropa', sans-serif;">OFIA OMNICHANNEL INTELLIGENCE</div>
-      <div style="font-size: 12px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px;">Executive Briefing for Modern Multi-Branch Retailers</div>
-    </td>
-  </tr>
-</table>
+Sent to {{name}} ({{email}}) at {{company}}
+Unsubscribe: {{unsubscribe_url}}
 ```
 
 ---
 
-### Editor's Opening Letter
+## Newsletter Edition #01 — *The ResultsPro Institutional Dispatch* (Jan 2027 · Sprint 04)
 
-**Dear {{first_name|Valued Partner}},**
+* **Utility Bar**: Edition #01 · Jan 2027 · 5 min read · [Read Online](https://www.resultspro.ng)
+* **Masthead**: ResultsPro.ng (`https://res.cloudinary.com/iqwyufpt/image/upload/v1795139977/9mm/resultspro_logo.png`) — *The ResultsPro Institutional Dispatch*
 
-Walk through Victoria Island, Lekki Phase 1, or Ikeja GRA on any busy Saturday afternoon and you will see showrooms bursting with commercial life. Parking bays are full, lighting is crisp, and customers are swiping cards at the checkout counter.
+Dear {{first_name|Valued Partner}},
 
-Yet when retail managing directors open their monthly e-commerce analytics, an uncomfortable gap stares back at them: **physical footfall is thriving, while the online store sits nearly silent.**
-
-The culprit is not weak demand or poor merchandise. It is the **Walk-In Identity Void**. Because 91% of Nigerian physical retail counters still rely on standalone bank card machines and fading thermal paper receipts, over 82% of walk-in buyers exit the showroom as untrackable strangers—never captured into a digital CRM, never invited back via WhatsApp, and disconnected from live online inventory.
-
-In Edition #31, we unpack why Nigerian commercial cost pressures make anonymous walk-in retail unsustainable—and share the exact 10-step playbook to transform physical foot traffic into predictable online revenue.
+With over 2.24 million candidates registering for JAMB UTME and nearly 2 million sitting WASSCE each year, Nigerian families cannot afford unstructured WhatsApp PDF cramming. In this Sprint 04 dispatch, we pair verified Nigerian student exam news and official WAEC/JAMB statistics with a practical blueprint for connected home mastery.
 
 ---
 
-### Lead News Cover Story
+### Lead Cover Story
 
-**HEADLINE: [Fiscal Discipline, Retail Margins & The Walk-In Digital Imperative: Why Nigerian Showrooms Must Monetize Every Footfall Online](https://www.ofia.ng/blog/massive-physical-showrooms-struggle-sell-online)**
+**HEADLINE: [57,000 Edo and Delta Students Impacted by PEARLs Academic Quiz – Organisers](https://punchng.com/57000-edo-delta-students-impacted-by-pearls-quiz-organisers/)**
 
-<div style="max-width: 600px; margin: 16px 0; text-align: center;">
-  <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/01/28003611/Taiwo-Oyedele.jpg&w=800&output=jpg" alt="Presidential Fiscal Policy and Tax Reforms Chairman Taiwo Oyedele addressing economic efficiency and transparent Nigerian business operations" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  <p style="font-size: 12px; color: #64748b; margin-top: 6px; text-align: left; font-style: italic;">Presidential Fiscal Policy and Tax Reforms Chairman Taiwo Oyedele emphasizing cost efficiency and transparent commercial accountability, photographed in Punch Nigeria’s economic coverage. (Photo: Punch Nigeria)</p>
-</div>
+![Nigerian secondary school winners holding trophies and prize cheques at the PEARLs academic quiz finals](https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F07%2FIMG-20260706-WA0044_1783562104.webp&w=800&output=jpg)
 
-* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/fuel-discount-wont-cost-government-public-funds-fg-insists/)
+*Caption: Secondary school finalists celebrating with trophies and prize cheques at the PEARLs academic quiz, which has reached 57,000 students across Edo and Delta states. (Photo: Punch Nigeria)*
 
-As illustrated in Punch Nigeria’s fiscal policy coverage featuring Presidential Tax Reforms Chairman Taiwo Oyedele (featured photo above), Nigeria’s economic climate is forcing both public institutions and private commercial operators to squeeze out structural waste and operate with auditable digital precision. Whether navigating logistics overhead, power costs, or tighter tax and pricing transparency, physical retail showrooms can no longer absorb the hidden cost of anonymous paper checkout.
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/57000-edo-delta-students-impacted-by-pearls-quiz-organisers/)
 
-Retail diagnostics across Lagos show that over **82% of walk-in showroom shoppers never return for a second purchase** when physical POS registers fail to capture a verified customer identity. Meanwhile, high-rent showrooms keep paying premium fixed overheads while leaving their online storefronts starved of traffic, customer data, and synchronized stock counts.
+As documented in Punch Nigeria's coverage of the PEARLs academic quiz reaching 57,000 students (featured photo above), active, timed recall builds far sharper exam mastery than passive textbook re-reading. Families who move evening study from loose WhatsApp PDFs into structured daily drills and CBT mocks build that same competition-grade readiness at home.
 
-> *"Every walk-in shopper who leaves your showroom clutching only a fading paper slip is a customer acquisition cost you just threw in the trash."*
+> "Your child does not need ten more WhatsApp PDFs—they need one connected system that shows what they know, tests them under timed CBT conditions, and alerts their tutor where to help."
 
-> **► WHAT THIS MEANS FOR SHOWROOM DIRECTORS & RETAIL OPERATORS:**  
-> Treat your physical checkout counter as the gateway to your digital business. Replace standalone card terminals with cloud SmartPOS registers that issue branded WhatsApp digital receipts in three seconds, bind every walk-in transaction to a permanent customer profile, and sync showroom inventory to your web store in real time.
+> **► WHAT THIS MEANS FOR PARENTS & HOME TUTORS:** Pair ClassroomPro NERDC lessons, PuzzlePro drills, ExamsPro timed mocks, and TutorsPro mentorship before exam season peaks.
 
 ---
 
-### Section 5: Curated Industry Intelligence Briefs
+### Real Sourced Nigerian WAEC & JAMB Exam Data
 
-* **1. [Retail Battlefield: Economic Complexities Between Lagos Traders and Chinese Merchants](https://punchng.com/retail-battlefield-economic-complexities-between-lagos-traders-and-chinese-merchants/)**
-  <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/10/02073905/trade-fair_1790923145.webp&w=800&output=jpg" alt="Bustling Lagos commercial trade corridor highlighting intense retail competition among physical store operators" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  </div>
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/retail-battlefield-economic-complexities-between-lagos-traders-and-chinese-merchants/)
-  * **Operational Takeaway:** As captured in Punch Nigeria’s Lagos trade corridor photo above, intensifying price and supply competition across Lagos commercial hubs means Nigerian physical showrooms can no longer compete on floor space alone. Owning direct digital customer relationships via WhatsApp CRM and unified loyalty tiers is the ultimate moat against low-margin rivals.
+* **2026 WAEC 5-Credit General (Any Subjects)**: `86.50% (WAEC Official)`
+* **JAMB UTME Candidates Scoring Below 200**: `70.7% (JAMB Official)`
+* **2026 WAEC 5-Credit Incl. Maths & English**: `61.54% (1,200,514 of 1,950,726)`
+* **JAMB UTME Candidates Scoring 200+**: `29.3% (565,988 of 1.93M)`
 
-* **2. [PETROAN Seeks Reliable Fuel Supply for Nigerians' Benefit](https://punchng.com/petroan-seeks-fuel-supply-for-nigerians-benefit/)**
-  <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/06/Fuel.webp&w=800&output=jpg" alt="Fuel distribution and retail energy logistics impacting Nigerian store operations and courier delivery costs" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  </div>
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/petroan-seeks-fuel-supply-for-nigerians-benefit/)
-  * **Operational Takeaway:** As depicted in Punch Nigeria’s energy supply coverage above, fuel availability directly governs both showroom generator overheads and last-mile delivery pricing. Deploying "Click and Collect" (BOPIS) and proximity-based branch fulfillment lets showrooms cut intra-city dispatch costs dramatically while driving repeat walk-in visits.
+---
 
-* **3. [PETROAN Seeks Direct Fuel Supply Deal with Azikel Refinery](https://punchng.com/petroan-seeks-direct-fuel-supply-deal-with-azikel-refinery/)**
-  <div style="max-width: 600px; margin: 12px 0;">
-    <img src="https://wsrv.nl/?url=https://punchng.com/wp-content/uploads/2026/08/National-President-Petroleum-Products-Retail-Outlets-Owners-Association-of-Nigeria-Billy-Gillis-Harry_1786663958.webp&w=800&output=jpg" alt="Retail outlet association leadership advocating direct supply chain integration for Nigerian merchants" referrerpolicy="no-referrer" style="width: 100%; height: auto; border-radius: 0px !important; display: block;" />
-  </div>
-  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/petroan-seeks-direct-fuel-supply-deal-with-azikel-refinery/)
-  * **Operational Takeaway:** Just as retail outlet operators pictured above are cutting out supply middlemen to protect margins, modern multi-branch showrooms are eliminating fragmented manual tools—connecting central depots, showroom POS counters, and direct web checkout into a single streamlined ledger.
+### Section 5: Curated Industry Intelligence & 3-Pillar Briefs
+
+* **1. Practitioner Case Study: [Six Lagos Schools Bag ₦2.85M in Academic Agric Quiz Challenge](https://punchng.com/six-schools-bag-n2-85m-at-lagos-agric-quiz/)**
+  * ![Lagos secondary school students and educators celebrating ₦2.85m academic quiz awards at Fountain Heights](https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F05%2F08034229%2FFountain-heights.jpg&w=800&output=jpg)
+  * *Caption: Lagos secondary school students and teachers receiving honours at the ₦2.85 million inter-school academic quiz challenge. (Photo: Punch Nigeria)*
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/six-schools-bag-n2-85m-at-lagos-agric-quiz/)
+  * **Operational Takeaway**: Just as active quiz competition sharpens recall for Lagos learners (photo above), households using PuzzlePro active drills and ExamsPro timed mocks spot weak Maths and Science topics months before WAEC and UTME day.
+
+* **2. Market Opportunity: [Kwara Students Win ₦850,000 in Inter-Local Government Academic Quiz](https://punchng.com/kwara-students-win-n850000-in-inter-lg-quiz/)**
+  * ![Kwara State secondary school student receiving an academic quiz certificate and award](https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2F1-4.webp&w=800&output=jpg)
+  * *Caption: A Kwara State student receiving an award certificate after winning honours in an inter-local government academic quiz competition. (Photo: Punch Nigeria)*
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/kwara-students-win-n850000-in-inter-lg-quiz/)
+  * **Operational Takeaway**: With 2.24M+ candidates sitting JAMB UTME in 2026 and only 29.3% scoring 200+ (photo above), parents across Nigeria are actively investing in structured digital revision that turns effort into scholarship-grade scores.
+
+* **3. Practical Tool Review: [MFM Awards Scholarships to 22 Indigent Students Across Four States](https://punchng.com/mfm-awards-scholarships-to-22-indigent-students-across-four-states/)**
+  * ![Nigerian student receiving a scholarship award cheque during an educational support presentation](https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F12%2F23195846%2Fe157bbfc-1286-4172-9981-50abc3aeaa8a_1798052326.webp&w=800&output=jpg)
+  * *Caption: A Nigerian student receiving scholarship support during a four-state educational empowerment ceremony. (Photo: Punch Nigeria)*
+  * **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/mfm-awards-scholarships-to-22-indigent-students-across-four-states/)
+  * **Operational Takeaway**: Turning scholarship support into university admission (photo above) requires more than WhatsApp PDFs or static offline CBT CDs. Scholars.ng outperforms both by uniting ClassroomPro, PuzzlePro, ExamsPro, and TutorsPro around live topic diagnostics.
 
 ---
 
 ### Industry News Spotlight
 
-<div style="border: 1px solid #e2e8f0; padding: 20px; background-color: #f8fafc; margin: 24px 0;">
-  <div style="font-size: 11px; font-weight: 700; color: #2563eb; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">INDUSTRY SPOTLIGHT</div>
-  <div style="font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 12px;">
-    <a href="https://punchng.com/stakeholders-call-for-credit-plans-for-women-young-entrepreneurs/" style="color: #0f172a; text-decoration: none;">Stakeholders Call for Structured Credit Plans for Women and Young Nigerian Retail Entrepreneurs</a>
-  </div>
-  <div style="width: 100%; height: 180px; overflow: hidden; margin-bottom: 14px;">
-    <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/09/02115852/791312558_1077862174617556_3418333242109967214_n_1788346732.webp&w=800&output=jpg" alt="Nigerian entrepreneurs and retail business stakeholders advocating structured digital credit access" referrerpolicy="no-referrer" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; display: block;" />
-  </div>
-  <p style="font-size: 13px; color: #475569; line-height: 1.6; margin-bottom: 10px;">
-    As highlighted in Punch Nigeria’s stakeholder gathering (pictured above), expanding accessible growth credit for Nigerian entrepreneurs requires more than goodwill—it requires clean, verifiable sales ledgers. Retailers running cloud-integrated SmartPOS systems produce instant, bankable turnover records and verified customer retention histories that unlock working capital faster than paper-bound competitors.
-  </p>
-  <p style="font-size: 12px; color: #64748b; margin-bottom: 0;">
-    <strong>Source:</strong> Punch Nigeria · <a href="https://punchng.com/stakeholders-call-for-credit-plans-for-women-young-entrepreneurs/" style="color: #2563eb; text-decoration: underline;">Read Full Story →</a>
-  </p>
-</div>
+**HEADLINE: [NCDMB Celebrates Excellence at 9th Science Quiz in Bayelsa](https://punchng.com/ncdmb-celebrates-excellence-at-9th-science-quiz-in-bayelsa/)**
+
+![Nigerian secondary school students holding laptops and a trophy at the 9th NCDMB science quiz in Bayelsa](https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2F11074503%2FIMG-20260611-WA0037.webp&w=800&output=jpg)
+
+*Caption: Nigerian secondary school students holding laptops and their winning trophy at the 9th NCDMB science quiz in Bayelsa State. (Photo: Punch Nigeria)*
+
+As shown in Punch Nigeria's coverage of the Bayelsa STEM science quiz (spotlight photo above), rewarding students with laptops and digital tools works best when paired with structured daily practice.
+
+**Why It Matters:** Pairing daily PuzzlePro challenges with weekly ExamsPro CBT mocks keeps students engaged and gives TutorsPro mentors exact weak-topic visibility.
+
+* **Source**: Punch Nigeria · [Read Full Story →](https://punchng.com/ncdmb-celebrates-excellence-at-9th-science-quiz-in-bayelsa/)
 
 ---
 
 ### Primary Call to Action
-
-<div style="text-align: center; margin: 32px 0;">
-  <a href="https://www.ofia.ng/blog/massive-physical-showrooms-struggle-sell-online" style="background-color: #0f172a; color: #ffffff; padding: 14px 28px; font-size: 14px; font-weight: 700; text-decoration: none; display: inline-block; letter-spacing: 0.5px;">READ THE COMPLETE 10-WAY SHOWROOM PLAYBOOK →</a>
-</div>
+**[Read the Full 10-Step Home Revision & Exam Mastery Guide →](https://www.resultspro.ng/blog/scholars-home-revision-study-hub)**
 
 ---
 
 ### Product Spotlight & Founding Offer
+**Scholars.ng on ResultsPro.ng** unites ClassroomPro (NERDC lessons), PuzzlePro (active drills), ExamsPro (timed BECE/WAEC/NECO/JAMB CBT mocks), and TutorsPro (vetted Nigerian tutors) in one home study hub.
 
-<div style="border-left: 4px solid #0f172a; padding: 18px 22px; background-color: #f1f5f9; margin: 28px 0;">
-  <div style="font-size: 15px; font-weight: 800; color: #0f172a; margin-bottom: 6px;">INTRODUCING: OFIA SMARTPOS &amp; OMNICHANNEL ERP</div>
-  <p style="font-size: 13px; color: #334155; line-height: 1.6; margin-bottom: 12px;">
-    Turn every walk-in showroom visit into a trackable, recurring digital customer relationship. Purpose-built for high-growth Nigerian showrooms and multi-branch retailers:
-  </p>
-  <ul style="font-size: 13px; color: #334155; line-height: 1.6; padding-left: 18px; margin-bottom: 14px;">
-    <li><strong>Instant WhatsApp Digital Receipts:</strong> Capture verified shopper profiles and trigger one-tap online reorders at the till.</li>
-    <li><strong>Real-Time Branch &amp; Web Sync:</strong> Barcode checkout updates online stock across all branches in under a second.</li>
-    <li><strong>Click &amp; Collect + 5-Min Reconciliation:</strong> Unify BOPIS express pickup with automated NIBSS bank settlement audits.</li>
-  </ul>
-  <div style="font-size: 13px; font-weight: 700; color: #0f172a; margin-bottom: 6px;">Exclusive Founding Showroom Offer:</div>
-  <p style="font-size: 13px; color: #475569; line-height: 1.5; margin-bottom: 0;">
-    Receive complimentary Android SmartPOS demo deployment, full SKU migration, and 90 days of zero setup fees. <a href="https://www.ofia.ng/products" style="color: #2563eb; font-weight: 700; text-decoration: underline;">Book Your Showroom Demo →</a>
-  </p>
-</div>
+*Founding Family Offer:* Start a diagnostic weak-topic assessment for your child before the next exam term and connect directly with a vetted TutorsPro mentor. [Explore Scholars.ng →](https://www.resultspro.ng)
 
-Warm regards,
-
-**@Ifeanyi Felix**  
-Head of Commerce Editorial, Ofia.ng
+— **Ifeanyi Felix**
+Head of Institutional Governance, ResultsPro.ng
 
 ---
 
-### Light Executive Footer
-
-```html
-<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top: 1px solid #e2e8f0; padding-top: 20px; margin-top: 32px;">
-  <tr>
-    <td valign="middle" style="width: 32px;">
-      <img src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139974/9mm/ofia_logo.svg" alt="Ofia Icon" width="22" height="22" style="display: block; border: 0;" />
-    </td>
-    <td valign="middle" style="padding-left: 10px; font-size: 11px; color: #64748b; font-family: 'Dropa', sans-serif;">
-      <strong>Ofia Enterprise Growth Limited</strong> · Admiralty Way, Lekki Phase 1, Lagos, Nigeria
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" style="padding-top: 10px; font-size: 10px; color: #94a3b8; line-height: 1.5;">
-      You are receiving this intelligence report as a registered commerce executive or retail partner at {{company}} ({{email}}). To update your delivery preferences or unsubscribe, please click <a href="{{unsubscribe_url}}" style="color: #64748b; text-decoration: underline;">here</a>.
-    </td>
-  </tr>
-</table>
-```
+### Footer
+ResultsPro Educational Support · 18 Isaac John Street, Ikeja GRA, Lagos, Nigeria
+Sent to {{name}} ({{email}}) at {{company}} · [Unsubscribe]({{unsubscribe_url}})

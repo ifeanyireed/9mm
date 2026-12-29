@@ -46,8 +46,10 @@ BUSINESSLIST_CATEGORIES = [
     ("civil-engineering", "Civil Engineering"),
     ("construction-services", "Construction"),
     ("construction", "Construction"),
+    ("contractors", "Construction"),
     ("engineering", "Engineering"),
     ("building-materials", "Building Materials"),
+    ("property-development", "Real Estate Development"),
 ]
 
 IGNORED_EMAIL_DOMAINS = (
@@ -308,10 +310,52 @@ def query_hash(q):
 
 
 def build_xray_queue():
-    """Build 100+ disjoint Nigerian AEC X-Ray queries across LinkedIn + Firm Websites."""
+    """Build 120+ disjoint Nigerian AEC X-Ray queries prioritized by firm/email yield."""
     queue = []
 
-    # Group A: Named LinkedIn AEC Professionals with public emails in snippets
+    # Priority 1 — Group C: Nigerian TLD (.com.ng / .ng) AEC Websites & Contact Pages
+    ng_sectors = [
+        ('"architecture" OR "architects"', "Architecture & Planning"),
+        ('"architectural"', "Architecture & Planning"),
+        ('"construction"', "Construction"),
+        ('"civil engineering"', "Civil Engineering"),
+        ('"structural engineering"', "Civil Engineering"),
+        ('"mechanical engineering"', "Mechanical or Industrial Engineering"),
+        ('"electrical engineering"', "MEP Engineering"),
+        ('"engineering"', "Engineering"),
+        ('"quantity surveying" OR "quantity surveyors"', "Quantity Surveying"),
+        ('"building contractors" OR "builders"', "Construction"),
+        ('"geotechnical"', "Civil Engineering"),
+        ('"real estate development"', "Real Estate Development"),
+        ('"project management" "construction"', "Construction"),
+    ]
+    for s_q, subsector in ng_sectors:
+        for tld in ("site:.com.ng", "site:.ng"):
+            q = f'{tld} {s_q} ("info@" OR "contact@" OR "projects@" OR "enquiries@" OR "admin@" OR "@gmail.com")'
+            queue.append({"query": q, "subsector": subsector, "city": "", "group": "ng_tld"})
+
+    # Priority 2 — Group B: Official Firm Contact/Email Pages across Nigerian Cities & Sub-sectors
+    firm_types = [
+        ('"architecture firm" OR "architects"', "Architecture & Planning"),
+        ('"construction company" OR "building contractor"', "Construction"),
+        ('"civil engineering" OR "structural engineering"', "Civil Engineering"),
+        ('"engineering company" OR "engineering services"', "Engineering"),
+        ('"quantity surveyors"', "Quantity Surveying"),
+        ('"MEP engineering" OR "mechanical electrical"', "MEP Engineering"),
+        ('"real estate developer" "construction"', "Real Estate Development"),
+        ('"geotechnical" OR "surveying"', "Civil Engineering"),
+    ]
+    cities = [
+        "Lagos", "Abuja", "Port Harcourt", "Ibadan", "Kano", "Enugu", "Kaduna",
+        "Benin City", "Abeokuta", "Uyo", "Warri", "Owerri", "Asaba", "Calabar", "Jos", "Ilorin", "Awka",
+    ]
+    email_cue = '("info@" OR "contact@" OR "projects@" OR "enquiries@" OR "office@" OR "studio@" OR "@gmail.com")'
+    for f_q, subsector in firm_types:
+        for city in cities:
+            q = f'{f_q} {email_cue} "{city}" Nigeria'
+            queue.append({"query": q, "subsector": subsector, "city": city, "group": "firm_city"})
+
+    # Priority 3 — Group A: Named LinkedIn AEC Professionals with public emails in snippets
     li_roles = [
         ('"Principal Architect" OR "Architect"', "Architecture & Planning"),
         ('"Civil Engineer" OR "Structural Engineer"', "Civil Engineering"),
@@ -332,42 +376,6 @@ def build_xray_queue():
         for geo in li_geos:
             q = f'site:linkedin.com/in/ {role_q} ("@gmail.com" OR "@yahoo.com" OR "email") "{geo}"'
             queue.append({"query": q, "subsector": subsector, "city": "" if geo == "Nigeria" else geo, "group": "linkedin"})
-
-    # Group B: Official Firm Contact/Email Pages across Nigerian Cities & Sub-sectors
-    firm_types = [
-        ('"architecture firm" OR "architects"', "Architecture & Planning"),
-        ('"construction company" OR "building contractor"', "Construction"),
-        ('"civil engineering" OR "structural engineering"', "Civil Engineering"),
-        ('"engineering company" OR "engineering services"', "Engineering"),
-        ('"quantity surveyors"', "Quantity Surveying"),
-        ('"MEP engineering" OR "mechanical electrical"', "MEP Engineering"),
-        ('"real estate developer" "construction"', "Real Estate Development"),
-        ('"geotechnical" OR "surveying"', "Civil Engineering"),
-    ]
-    cities = [
-        "Lagos", "Abuja", "Port Harcourt", "Ibadan", "Kano", "Enugu", "Kaduna",
-        "Benin City", "Abeokuta", "Uyo", "Warri", "Owerri", "Asaba", "Calabar", "Jos", "Ilorin", "Awka",
-    ]
-    email_cue = '("info@" OR "contact@" OR "projects@" OR "enquiries@" OR "admin@" OR "office@" OR "@gmail.com")'
-    for f_q, subsector in firm_types:
-        for city in cities:
-            q = f'{f_q} {email_cue} "{city}" Nigeria'
-            queue.append({"query": q, "subsector": subsector, "city": city, "group": "firm_city"})
-
-    # Group C: Nigerian TLD (.com.ng / .ng) AEC Websites & Contact Pages
-    ng_sectors = [
-        ('"architecture" OR "architects"', "Architecture & Planning"),
-        ('"construction"', "Construction"),
-        ('"civil engineering" OR "structural engineering"', "Civil Engineering"),
-        ('"engineering"', "Engineering"),
-        ('"quantity surveying"', "Quantity Surveying"),
-        ('"builders" OR "contractors"', "Construction"),
-        ('"real estate development"', "Real Estate Development"),
-    ]
-    for s_q, subsector in ng_sectors:
-        for tld in ("site:.com.ng", "site:.ng"):
-            q = f'{tld} {s_q} ("contact" OR "info@" OR "projects@" OR "enquiries@")'
-            queue.append({"query": q, "subsector": subsector, "city": "", "group": "ng_tld"})
 
     return queue
 
@@ -649,7 +657,7 @@ def cmd_seed_businesslist(args):
 
     for i in range(0, len(to_fetch), chunk_size):
         chunk = to_fetch[i : i + chunk_size]
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
             for comp_url, res in ex.map(parse_businesslist_detail, chunk):
                 if res == "BLOCKED":
                     blocked = True
@@ -771,10 +779,11 @@ def crawl_single_site(site_info):
 
     for p in paths:
         url = base + p
-        code, text = curl_html(url, timeout=7)
+        code, text = curl_html(url, timeout=6)
         if code != 200 or not text:
             continue
-        for match in EMAIL_RE.findall(text):
+        candidates = re.findall(r"mailto:([^\"\'?\s>]+)", text, flags=re.I) + EMAIL_RE.findall(text)
+        for match in candidates:
             em = sanitize_email(match)
             if em and em not in found_emails:
                 em_dom = em.split("@", 1)[1]

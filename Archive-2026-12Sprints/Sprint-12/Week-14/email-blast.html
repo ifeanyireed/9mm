@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The ComplianceHub Regulatory Brief — Edition #14: Can Your Privacy Tool Detect an Unencrypted PII Column in a Pull Request?</title>
+  <style>
+    @font-face {
+      font-family: 'Dropa';
+      src: url('Dropa-Regular.woff2') format('woff2'),
+           url('../../Dropa-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F6;
+      font-family: 'Dropa', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #14151F;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #064E3B;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button, .btn, img, table, td, div, span {
+      border-radius: 0px !important;
+    }
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        padding: 16px !important;
+      }
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 24px 0; background-color: #FAF9F6;">
+
+  <!-- Hidden Preheader -->
+  <div style="display: none; font-size: 1px; color: #FAF9F6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+    See how Nigerian fintech engineering teams catch unmasked BVN, NIN, and log leaks inside GitHub pull requests before they reach production.
+  </div>
+
+  <!-- Email Wrapper -->
+  <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6;">
+    <tr>
+      <td align="center" style="padding: 12px;">
+        
+        <!-- Main Card Container (600px Max) -->
+        <table role="presentation" class="email-container" width="600" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border-radius: 0px !important; border: 1px solid #E7E4DC; overflow: hidden;">
+          
+          <!-- Top Utility Bar -->
+          <tr>
+            <td style="padding: 12px 32px; background-color: #FAF9F6; border-bottom: 1px solid #E7E4DC; font-size: 11px; color: #7B7D8C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>Edition #14 · February 8, 2027 · 4-min read</td>
+                  <td align="right"><a href="https://www.compliancehub.ng" style="color: #064E3B; font-weight: 700; text-decoration: none;">ComplianceHub.ng</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Masthead & Header Logo -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; border-bottom: 2px solid #064E3B; background-color: #FFFFFF;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 14px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="44" height="44" style="width: 44px !important; max-width: 44px !important; height: 44px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <span style="font-size: 11px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1.5px; display: block;">COMPLIANCEHUB · REGULATORY GOVERNANCE BRIEFING</span>
+                    <strong style="font-size: 20px; color: #064E3B; display: block; line-height: 1.2;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Editorial Opening -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; background-color: #FFFFFF;">
+              <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #14151F;">
+                <strong>Dear {{first_name|Valued Partner}},</strong>
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                Your compliance dashboard shows green, your annual NDPA policy templates are signed, and your staff completed their quarterly training. Yet on a busy Thursday afternoon in Lagos, a single pull request can still merge an unencrypted <code>bvn</code> column or log a customer's NIN in plaintext—and a static policy portal will never see it.
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                That was the exact wake-up call facing <strong>Seyi Ogunleye</strong>, VP of Engineering and Lead Data Architect at a Lagos digital payments and credit fintech, when a routine security review uncovered an unencrypted KYC column that had been sitting in production for three sprints.
+              </p>
+              <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                In this week's briefing, we examine why static compliance portals fail fast-shipping engineering teams—and the four automated GitHub CI/CD checks that turn NDPA 2023 into deterministic code-level guardrails.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style="padding: 0 32px;"><hr style="border: none; border-top: 1px solid #E7E4DC; margin: 0;" /></td>
+          </tr>
+
+          <!-- Cover Story -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">LEAD PRIVACY ENGINEERING COVER STORY</span>
+              <h2 style="margin: 0 0 16px 0; font-size: 18px; line-height: 1.4; color: #14151F;">
+                <a href="https://punchng.com/cybersecurity-expert-honoured-in-las-vegas/" style="color: #14151F; text-decoration: none;">Cybersecurity expert honoured in Las Vegas</a>
+              </h2>
+
+              <div style="margin-bottom: 16px;">
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F06%2FEmmanuel-Omoke.webp&w=800&output=jpg" alt="Nigerian cybersecurity expert Emmanuel Omoke receiving the Outstanding Chapter Leader Award at the 2026 ISACA North America Conference in Las Vegas" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 6px 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Nigerian cybersecurity expert Emmanuel Omoke, honoured with the Outstanding Chapter Leader Award at the 2026 ISACA North America Conference in Las Vegas for advancing enterprise security and governance standards. Source: Punch Nigeria.
+                </p>
+              </div>
+
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                <strong>LAGOS</strong> — As documented in Punch Nigeria's report on <strong>Nigerian cybersecurity expert Emmanuel Omoke</strong> earning the Outstanding Chapter Leader Award at the 2026 ISACA North America Conference in Las Vegas (featured photo above), Nigerian security and governance practitioners are gaining global recognition for raising technical audit standards.
+              </p>
+
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                For fintech CTOs, CISOs, and Data Protection Officers back home, that same engineering rigor is now mandatory under the Nigeria Data Protection Act (NDPA) 2023. Static policy portals and annual PDF checklists cannot inspect database migrations, verify field-level encryption, or catch unmasked BVN and NIN payloads inside GitHub pull requests. Real privacy governance requires automated checks inside the CI/CD pipeline where code actually ships.
+              </p>
+
+              <blockquote style="margin: 16px 0; padding: 12px 16px; background-color: #D1FAE5; border-left: 4px solid #064E3B; font-size: 13px; color: #14151F; font-style: italic;">
+                "Paper policies tell regulators what you intend to protect; automated CI/CD schema checks prove what your engineering team actually enforces in every pull request."
+              </blockquote>
+
+              <!-- Operational Takeaway Box -->
+              <div style="padding: 14px; background-color: #FAF9F6; border: 1px solid #E7E4DC; margin-top: 14px;">
+                <strong style="font-size: 11px; color: #064E3B; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px;">► WHAT THIS MEANS FOR FINTECH CTOS, CISOS &amp; DATA PROTECTION OFFICERS:</strong>
+                <p style="margin: 0; font-size: 13px; color: #14151F; line-height: 1.5;">
+                  Stop relying on quarterly spreadsheets to track production PII. Embed automated schema, log-redaction, and cross-border SDK checks directly into GitHub Actions with <a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-weight: 700;">ComplianceHub HubPrivacy</a> and test your first repository at <a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-weight: 700;">HubPrivacy Onboarding</a>.
+                </p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Section 5: Curated Industry Intelligence Briefs -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC; border-bottom: 1px solid #E7E4DC;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 16px;">SECTION 5: CURATED INDUSTRY INTELLIGENCE BRIEFS</span>
+              
+              <!-- Item 1 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  1. <a href="https://punchng.com/nin-for-domestic-flights-sparks-privacy-access-concerns/" style="color: #14151F; text-decoration: none;">NIN for domestic flights sparks privacy, access concerns</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F11%2F25004034%2Fimages-58_1795563634.webp&w=800&output=jpg" alt="Nigerian aviation passengers and biometric identity verification debates surrounding mandatory NIN checks for domestic flights" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Nigerian domestic aviation operations amid public privacy and access debates over mandatory NIN verification under the VPASS biometric system. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/nin-for-domestic-flights-sparks-privacy-access-concerns/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As illustrated in Punch Nigeria's coverage of the VPASS biometric NIN mandate (photo above), expanding national identity collection across Nigerian consumer platforms increases scrutiny on how engineering teams encrypt, store, and purge NIN records in production databases.
+                </p>
+              </div>
+
+              <!-- Item 2 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  2. <a href="https://punchng.com/nigerian-developers-build-app-to-tackle-insecurity/" style="color: #14151F; text-decoration: none;">Nigerian developers build app to tackle insecurity</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F12%2F23001703%2FNigerian-developers_1797981423.webp&w=800&output=jpg" alt="Nigerian software developers presenting a Lagos-built mobile safety application handling real-time location and contact data" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Nigerian software developers in Lagos unveiling a real-time safety application that processes sensitive location and emergency contact records. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/nigerian-developers-build-app-to-tackle-insecurity/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As shown in Punch Nigeria's report on Lagos developers launching real-time safety software (photo above), high-trust consumer apps handling location and personal contact data need automated CI/CD checks so sensitive user payloads are never logged in plaintext during rapid feature releases.
+                </p>
+              </div>
+
+              <!-- Item 3 -->
+              <div>
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  3. <a href="https://punchng.com/fintech-deepens-global-expansion-after-40m-strategic-raise/" style="color: #14151F; text-decoration: none;">Fintech deepens global expansion after $40m strategic raise</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchng.com%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-12-at-5.54.50-PM_1786599641.webp&w=800&output=jpg" alt="African fintech leadership expanding cross-border payment infrastructure and regulatory footprint after a $40 million raise" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Pan-African fintech leadership scaling cross-border payment infrastructure and multi-jurisdiction regulatory compliance following a $40 million Series C raise. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/fintech-deepens-global-expansion-after-40m-strategic-raise/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As highlighted in Punch Nigeria's coverage of cross-border fintech expansion (photo above), scaling into new jurisdictions requires automated tracking of third-party SDKs and cross-border data transfers inside GitHub before code ever deploys.
+                </p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Industry News Spotlight -->
+          <tr>
+            <td style="padding: 24px 32px 0 32px; background-color: #FFFFFF;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6; border: 1px solid #E7E4DC; border-radius: 0px !important; padding: 20px; color: #14151F;">
+                <tr>
+                  <td>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">Industry News Spotlight: Sector Intelligence Worthy of Note</span>
+                    <h3 style="margin: 4px 0 12px 0; font-size: 16px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/google-backs-african-game-developers-with-free-certification/" target="_blank" style="color: #14151F; text-decoration: none;">Google backs African game developers with free certification</a>
+                    </h3>
+                    <a href="https://punchng.com/google-backs-african-game-developers-with-free-certification/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.punchng.com%2Fwp-content%2Fuploads%2F2026%2F12%2F07001209%2FWhatsApp-Image-2026-12-07-at-00.11.29_1796598729.webp&w=800&output=jpg" alt="African software and game developers participating in a technical certification initiative backed by Google Play and Unity" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; margin-bottom: 8px; border: 1px solid #E7E4DC;">
+                    </a>
+                    <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                      Photo: African software and game developers benefiting from a five-month Google Play and Unity technical certification programme across Nigeria, Kenya, and South Africa. Source: Punch Nigeria.
+                    </p>
+                    <p style="margin: 0 0 10px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      As reported in Punch Nigeria's coverage of Google Play and Unity launching a free five-month certification programme for developers in Nigeria, Kenya, and South Africa (photo above), Nigeria's developer ecosystem is expanding rapidly across mobile, gaming, and consumer fintech.
+                    </p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      <strong>Why It Matters to Fintech CTOs, CISOs &amp; Data Protection Officers:</strong> As more junior and mid-level engineers ship mobile and backend features at high velocity, embedding automated PII schema and log-redaction checks directly into GitHub ensures privacy compliance scales alongside engineering headcount.
+                    </p>
+                    <a href="https://punchng.com/google-backs-african-game-developers-with-free-certification/" target="_blank" style="font-size: 12px; font-weight: 700; color: #064E3B; text-decoration: none;">Read Full Report at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary CTA Button -->
+          <tr>
+            <td style="padding: 28px 32px; text-align: center; background-color: #FFFFFF;">
+              <a href="https://www.compliancehub.ng/blog/four-cicd-checks-separate-real-privacy-engineering-from-policy-portals" style="background-color: #064E3B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 14px 28px; display: inline-block; text-decoration: none; border-radius: 0px !important;">
+                READ THE FULL 4-CHECK CI/CD PRIVACY TEARDOWN →
+              </a>
+              <p style="margin: 10px 0 0 0; font-size: 12px; color: #64748B;">
+                See how Seyi Ogunleye replaced manual RoPA spreadsheets and 19-hour DSAR repo hunts with deterministic GitHub pull-request gates.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Enterprise Spotlight & Retainer -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC;">
+              <h4 style="margin: 0 0 8px 0; font-size: 14px; color: #14151F;">ComplianceHub HubPrivacy</h4>
+              <p style="margin: 0 0 12px 0; font-size: 13px; line-height: 1.5; color: #14151F;">
+                Built by <strong>ComplianceHub Regulatory Technologies Limited</strong> to give fintech CTOs, CISOs, and DPOs automated GitHub CI/CD PII schema scanning (<a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-weight: 700;">/modules/hubprivacy</a>), live RoPA synchronization, log-redaction linting, and instant DSAR lineage mapping (<a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-weight: 700;">/onboarding?module=hubprivacy</a>).
+              </p>
+              <p style="margin: 0 0 12px 0; font-size: 12px; line-height: 1.5; color: #064E3B; background-color: #D1FAE5; padding: 10px 12px; border-left: 3px solid #064E3B;">
+                <strong>Founding Partner Offer:</strong> Connect your primary GitHub organization this quarter and receive a complimentary automated PII schema &amp; migration stress-test across up to five production repositories.
+              </p>
+              <a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-size: 13px; font-weight: 700; text-decoration: underline;">
+                Explore HubPrivacy at ComplianceHub.ng →
+              </a>
+              <p style="margin: 14px 0 0 0; font-size: 13px; color: #14151F;">
+                — <strong>Ifeanyi Felix</strong><br>
+                <span style="font-size: 11px; color: #64748B;">Head of Regulatory Affairs &amp; Corporate Compliance, ComplianceHub.ng</span>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer & CAN-SPAM -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF; border-top: 1px solid #E7E4DC; font-size: 11px; color: #64748B; line-height: 1.5;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 12px;">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 8px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="22" height="22" style="width: 22px !important; max-width: 22px !important; height: 22px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <strong style="color: #14151F; font-size: 11px;">ComplianceHub Regulatory Technologies Limited</strong>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 0 0 6px 0;">
+                You are receiving this operational dispatch because your enterprise is registered in our corporate governance research network or requested regulatory briefings.
+              </p>
+              <p style="margin: 0 0 8px 0;">
+                Sent to {{name}} ({{email}}) at {{company}}. If you wish to stop receiving these briefings, you can <a href="{{unsubscribe_url}}" style="color: #064E3B; text-decoration: underline;">unsubscribe here</a>.
+              </p>
+              <p style="margin: 0; color: #7B7D8C;">
+                © 2027 ComplianceHub Regulatory Technologies Limited. Federal Capital Territory, Abuja &amp; Victoria Island, Lagos, Nigeria.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

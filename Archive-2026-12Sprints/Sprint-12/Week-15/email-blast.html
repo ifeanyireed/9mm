@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The ComplianceHub Regulatory Brief — Edition #15: 74% of Audited Apps Shared PII With Third-Party SDKs Silently</title>
+  <style>
+    @font-face {
+      font-family: 'Dropa';
+      src: url('Dropa-Regular.woff2') format('woff2'),
+           url('../../Dropa-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F6;
+      font-family: 'Dropa', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #14151F;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #064E3B;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button, .btn, img, table, td, div, span {
+      border-radius: 0px !important;
+    }
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        padding: 16px !important;
+      }
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 24px 0; background-color: #FAF9F6;">
+
+  <!-- Hidden Preheader -->
+  <div style="display: none; font-size: 1px; color: #FAF9F6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+    Two hundred Nigerian app audits exposed silent PII leaks through analytics and crash-reporting SDKs. See how a Yaba VP of Engineering closed every gap ahead of an NDPC DCMI audit.
+  </div>
+
+  <!-- Email Wrapper -->
+  <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6;">
+    <tr>
+      <td align="center" style="padding: 12px;">
+        
+        <!-- Main Card Container (600px Max) -->
+        <table role="presentation" class="email-container" width="600" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border-radius: 0px !important; border: 1px solid #E7E4DC; overflow: hidden;">
+          
+          <!-- Top Utility Bar -->
+          <tr>
+            <td style="padding: 12px 32px; background-color: #FAF9F6; border-bottom: 1px solid #E7E4DC; font-size: 11px; color: #7B7D8C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>Edition #15 · February 15, 2027 · 4-min read</td>
+                  <td align="right"><a href="https://www.compliancehub.ng" style="color: #064E3B; font-weight: 700; text-decoration: none;">ComplianceHub.ng</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Masthead & Header Logo -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; border-bottom: 2px solid #064E3B; background-color: #FFFFFF;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 14px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="44" height="44" style="width: 44px !important; max-width: 44px !important; height: 44px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <span style="font-size: 11px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1.5px; display: block;">COMPLIANCEHUB · REGULATORY GOVERNANCE BRIEFING</span>
+                    <strong style="font-size: 20px; color: #064E3B; display: block; line-height: 1.2;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Editorial Opening -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; background-color: #FFFFFF;">
+              <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #14151F;">
+                <strong>Dear {{first_name|Valued Partner}},</strong>
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                Most Nigerian engineering teams assume that because their backend databases are encrypted and their API keys are rotated, their customer data is safe. Yet across two hundred recent Nigerian mobile app audits, 74% were quietly leaking personally identifiable information (PII) through third-party analytics, attribution, and crash-reporting SDKs.
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                That was the exact wake-up call facing <strong>Tunde Balogun</strong>, VP of Engineering and acting Data Protection Officer at a Yaba-based consumer fintech and digital lending app serving 850,000 Nigerian users ahead of an NDPC Data Controller of Major Importance (DCMI) audit.
+              </p>
+              <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                In this week's briefing, we examine what those two hundred audits exposed, how Nigerian telecom, AI, and fintech developments are raising the bar for data accountability, and ten practical engineering controls to close SDK leaks for good.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style="padding: 0 32px;"><hr style="border: none; border-top: 1px solid #E7E4DC; margin: 0;" /></td>
+          </tr>
+
+          <!-- Cover Story -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">LEAD STATUTORY GOVERNANCE COVER STORY</span>
+              <h2 style="margin: 0 0 16px 0; font-size: 18px; line-height: 1.4; color: #14151F;">
+                <a href="https://nairametrics.com/2026/06/21/fgs-36000-ai-training-plan-too-small-for-nigeria-abel-aboh/" style="color: #14151F; text-decoration: none;">FG’s 36,000 AI training plan too small for Nigeria – Abel Aboh</a>
+              </h2>
+
+              <div style="margin-bottom: 16px;">
+                <img src="https://wsrv.nl/?url=https://media.nairametrics.com/2025/02/Abel-Aboh1.png&w=800&output=jpg" alt="Data governance and AI leadership specialist Abel Aboh commenting on Nigeria's digital talent capacity and responsible data governance" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 6px 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Data governance and AI leadership specialist Abel Aboh highlighting why Nigeria's expanding digital and AI ecosystem requires deeper local data-governance capacity to protect citizen and enterprise records. Source: Nairametrics.
+                </p>
+              </div>
+
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                <strong>LAGOS</strong> — As reported in Nairametrics' coverage featuring data governance and AI leadership specialist <strong>Abel Aboh</strong> (featured photo above), Nigeria's push to scale AI and digital financial services depends heavily on having skilled practitioners who understand data stewardship—not just raw software velocity.
+              </p>
+
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                For fintech CTOs, scaleup founders, and Data Protection Officers, that skills gap shows up directly inside mobile app binaries. Growth and product teams routinely drop third-party AI scoring, attribution, and crash-reporting SDKs into production builds without mapping where Nigerian users' NIN, BVN, or device telemetry actually lands. When 74% of audited apps silently share PII with external SDK vendors, closing that gap requires automated engineering guardrails—not just an annual legal policy update.
+              </p>
+
+              <blockquote style="margin: 16px 0; padding: 12px 16px; background-color: #D1FAE5; border-left: 4px solid #064E3B; font-size: 13px; color: #14151F; font-style: italic;">
+                "Backend encryption cannot protect user trust if fourteen unvetted third-party SDKs inside your mobile binary are exporting PII before the user even taps consent."
+              </blockquote>
+
+              <!-- Operational Takeaway Box -->
+              <div style="padding: 14px; background-color: #FAF9F6; border: 1px solid #E7E4DC; margin-top: 14px;">
+                <strong style="font-size: 11px; color: #064E3B; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px;">► WHAT THIS MEANS FOR FINTECH CTOS, SCALEUP FOUNDERS &amp; DPOS:</strong>
+                <p style="margin: 0; font-size: 13px; color: #14151F; line-height: 1.5;">
+                  Audit your live mobile SDK dependencies and NDPA 2023 DCMI posture before your next release cycle at <a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-weight: 700;">/modules/hubprivacy</a> and configure automated privacy workflows at <a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-weight: 700;">/onboarding?module=hubprivacy</a>.
+                </p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Section 5: Curated Industry Intelligence Briefs -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC; border-bottom: 1px solid #E7E4DC;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 16px;">SECTION 5: CURATED INDUSTRY INTELLIGENCE BRIEFS</span>
+              
+              <!-- Item 1 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  1. <a href="https://punchng.com/ncc-urges-telecom-operators-to-prioritise-service-quality-affordability/" style="color: #14151F; text-decoration: none;">NCC urges telecom operators to prioritise service quality, affordability</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/12/17122441/WhatsApp-Image-2026-12-17-at-11.25.26_1797506681.webp&w=800&output=jpg" alt="Nigerian Communications Commission and telecom industry stakeholders discussing service quality, consumer protection, and digital infrastructure accountability" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Nigerian Communications Commission (NCC) and telecom industry stakeholders meeting on consumer protection and network accountability, reinforcing stricter regulatory expectations around subscriber data handling. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/ncc-urges-telecom-operators-to-prioritise-service-quality-affordability/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As illustrated in Punch Nigeria's coverage of the NCC's consumer-protection directive (photo above), Nigerian sector regulators are tightening oversight on digital service providers. Fintechs relying on telecom-linked KYC and USSD/mobile channels must prove that third-party SDKs do not silently harvest subscriber phone numbers or device identifiers.
+                </p>
+              </div>
+
+              <!-- Item 2 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  2. <a href="https://punchng.com/fg-targets-telecom-access-for-all-delta-communities-by-2027/" style="color: #14151F; text-decoration: none;">FG targets telecom access for all Delta communities by 2027</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/11/16210010/IMG-20261116-WA0146_1794859210.webp&w=800&output=jpg" alt="Federal telecom expansion and rural connectivity infrastructure rollout across Nigerian communities" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Nigerian telecom infrastructure expansion bringing broadband connectivity to underserved communities, expanding the mobile user base subject to NDPA 2023 consent and data-minimization rules. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/fg-targets-telecom-access-for-all-delta-communities-by-2027/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As shown in Punch Nigeria's report on expanding broadband access across Delta communities (photo above), millions of first-time mobile banking and lending users are coming online. Scaling into new regions multiplies your DCMI compliance exposure if low-bandwidth mobile builds continue shipping bloated, unvetted tracking SDKs.
+                </p>
+              </div>
+
+              <!-- Item 3 -->
+              <div>
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  3. <a href="https://punchng.com/talent-scarcity-a-rejoinder-to-moniepoint-ceo/" style="color: #14151F; text-decoration: none;">Talent scarcity: A rejoinder to Moniepoint CEO</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2024/05/17092822/Tosin-Eniolorunda-Group-CEO-Moniepoint-Inc.png&w=800&output=jpg" alt="Moniepoint Inc. Group Chief Executive Officer Tosin Eniolorunda speaking on engineering talent, scale, and operational discipline in Nigerian fintech" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Moniepoint Inc. Group Chief Executive Officer Tosin Eniolorunda, whose remarks on Nigerian engineering talent scarcity sparked industry debate on how lean teams sustain high-reliability fintech systems. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/talent-scarcity-a-rejoinder-to-moniepoint-ceo/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As Moniepoint Inc. Group Chief Executive Officer <strong>Tosin Eniolorunda</strong> highlighted in the talent debate covered by Punch Nigeria (photo above), lean Nigerian engineering teams cannot afford manual compliance bottlenecks. Embedding automated SDK scanning and RoPA updates directly into CI/CD lets small teams maintain enterprise-grade NDPA 2023 governance.
+                </p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Industry News Spotlight -->
+          <tr>
+            <td style="padding: 24px 32px 0 32px; background-color: #FFFFFF;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6; border: 1px solid #E7E4DC; border-radius: 0px !important; padding: 20px; color: #14151F;">
+                <tr>
+                  <td>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">Industry News Spotlight: Sector Intelligence Worthy of Note</span>
+                    <h3 style="margin: 4px 0 12px 0; font-size: 16px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://nairametrics.com/2026/02/04/meet-the-10-african-startup-ceos-who-raised-over-1-6-billion-in-2025/" target="_blank" style="color: #14151F; text-decoration: none;">Meet the 10 African startup CEOs who raised over $1.6 billion in 2025</a>
+                    </h3>
+                    <a href="https://nairametrics.com/2026/02/04/meet-the-10-african-startup-ceos-who-raised-over-1-6-billion-in-2025/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://media.nairametrics.com/2026/02/Featured.jpg&w=800&output=jpg" alt="African startup founders and technology executives leading high-growth ventures that raised over $1.6 billion in institutional capital" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; margin-bottom: 8px; border: 1px solid #E7E4DC;">
+                    </a>
+                    <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                      Photo: African startup founders featured in Nairametrics' capital-raising review, demonstrating that institutional investors conducting technical due diligence increasingly scrutinize NDPA 2023 data governance and third-party SDK risk. Source: Nairametrics.
+                    </p>
+                    <p style="margin: 0 0 10px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      As reported in Nairametrics' review of African startup CEOs who raised over $1.6 billion in 2025 (photo above), institutional capital flows toward technology companies with defensible, audit-ready operations. During Series A and Series B technical due diligence, global investors no longer stop at revenue metrics—they inspect mobile binaries, vendor DPAs, and NDPC compliance filings for hidden regulatory liabilities.
+                    </p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      <strong>Why It Matters to Fintech CTOs, Scaleup Founders &amp; DPOs:</strong> Eliminating silent third-party SDK leaks and maintaining live RoPA and cross-border transfer logs protects both your NDPC standing and your next institutional funding round.
+                    </p>
+                    <a href="https://nairametrics.com/2026/02/04/meet-the-10-african-startup-ceos-who-raised-over-1-6-billion-in-2025/" target="_blank" style="font-size: 12px; font-weight: 700; color: #064E3B; text-decoration: none;">Read Full Report at Nairametrics →</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary CTA Button -->
+          <tr>
+            <td style="padding: 28px 32px; text-align: center; background-color: #FFFFFF;">
+              <a href="https://www.compliancehub.ng/blog/what-200-nigerian-app-audits-exposed-third-party-sdk-data-leaks" style="background-color: #064E3B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 14px 28px; display: inline-block; text-decoration: none; border-radius: 0px !important;">
+                READ WHAT 200 APP AUDITS EXPOSED ABOUT SDK DATA LEAKS →
+              </a>
+              <p style="margin: 10px 0 0 0; font-size: 12px; color: #64748B;">
+                See how Yaba VP of Engineering &amp; acting DPO Tunde Balogun uncovered silent PII leaks across 14 SDKs—and the 10 engineering fixes that prepared his 850,000-user fintech for an NDPC DCMI audit.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Enterprise Spotlight & Retainer -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC;">
+              <h4 style="margin: 0 0 8px 0; font-size: 14px; color: #14151F;">ComplianceHub HubPrivacy</h4>
+              <p style="margin: 0 0 12px 0; font-size: 13px; line-height: 1.5; color: #14151F;">
+                Built by <strong>ComplianceHub Regulatory Technologies Limited</strong> to give fintech CTOs, scaleup founders, and Data Protection Officers automated CI/CD SDK scanning, live RoPA ledgers, signed DPA vaults, and NDPC DCMI audit readiness (<a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-weight: 700;">/modules/hubprivacy</a> | <a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-weight: 700;">/onboarding?module=hubprivacy</a>).
+              </p>
+              <p style="margin: 0 0 12px 0; font-size: 12px; line-height: 1.5; color: #064E3B; background-color: #D1FAE5; padding: 10px 12px; border-left: 3px solid #064E3B;">
+                <strong>Founding Enterprise Offer:</strong> Audit your mobile app's third-party SDK footprint and NDPA 2023 DCMI readiness with a complimentary binary &amp; RoPA diagnostic this quarter.
+              </p>
+              <a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-size: 13px; font-weight: 700; text-decoration: underline;">
+                Explore HubPrivacy at ComplianceHub.ng →
+              </a>
+              <p style="margin: 14px 0 0 0; font-size: 13px; color: #14151F;">
+                — <strong>Ifeanyi Felix</strong><br>
+                <span style="font-size: 11px; color: #64748B;">Head of Regulatory Affairs &amp; Corporate Compliance, ComplianceHub.ng</span>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer & CAN-SPAM -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF; border-top: 1px solid #E7E4DC; font-size: 11px; color: #64748B; line-height: 1.5;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 12px;">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 8px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="22" height="22" style="width: 22px !important; max-width: 22px !important; height: 22px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <strong style="color: #14151F; font-size: 11px;">ComplianceHub Regulatory Technologies Limited</strong>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 0 0 6px 0;">
+                You are receiving this operational dispatch because your enterprise is registered in our corporate governance research network or requested regulatory briefings.
+              </p>
+              <p style="margin: 0 0 8px 0;">
+                Sent to {{name}} ({{email}}) at {{company}}. If you wish to stop receiving these briefings, you can <a href="{{unsubscribe_url}}" style="color: #064E3B; text-decoration: underline;">unsubscribe here</a>.
+              </p>
+              <p style="margin: 0; color: #7B7D8C;">
+                © 2027 ComplianceHub Regulatory Technologies Limited. Federal Capital Territory, Abuja &amp; Victoria Island, Lagos, Nigeria.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

@@ -14,6 +14,7 @@ import re
 import json
 import glob
 import html
+import time
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -45,13 +46,59 @@ def detect_stream(filename):
         return {'stream': 'video', 'streamLabel': 'Stream 3: Dual-Track Video Script', 'streamOrder': 4}
     elif fn == 'social-media-carousel.md':
         return {'stream': 'carousel', 'streamLabel': 'Stream 4: Social Media / Carousel Pack', 'streamOrder': 5}
-    return {'stream': 'general', 'streamLabel': 'General Deliverable', 'streamOrder': 6}
+    elif fn == 'demo-script.md' or 'demo-script' in fn:
+        return {'stream': 'demo-script', 'streamLabel': 'Stream 5: Product Demo Script (16:9)', 'streamOrder': 6}
+    return {'stream': 'general', 'streamLabel': 'General Deliverable', 'streamOrder': 7}
 
 def normalize_week(week_folder):
     m = re.search(r'week[-_ ]?(\d+)', week_folder, re.IGNORECASE)
     if m:
         return f"Week {int(m.group(1)):02d}"
+    m_mod = re.search(r'module[-_ ]?(\d+)', week_folder, re.IGNORECASE)
+    if m_mod:
+        return f"Module {int(m_mod.group(1)):02d}"
+    m_mon = re.search(r'month[-_ ]?(\d+)', week_folder, re.IGNORECASE)
+    if m_mon:
+        return f"Month {int(m_mon.group(1)):02d}"
     return week_folder
+
+def extract_demo_metadata(content, rel_path):
+    """Extract sprint, brand, module/month label, targetRepo, and courseTitle from a demo-script."""
+    combined = f"{rel_path}\n{content[:3000]}"
+    brand = 'ofia'
+    if re.search(r'compliancehub_ng|compliancehub', combined, re.IGNORECASE):
+        brand = 'compliancehub'
+    elif re.search(r'resultspro-suite|resultspro', combined, re.IGNORECASE):
+        brand = 'resultspro'
+    elif re.search(r'ofia_ng|ofia', combined, re.IGNORECASE):
+        brand = 'ofia'
+
+    sprint_key = f"demo-{brand}"
+
+    mod_match = re.search(r'\|\s*\*\*Module Number\*\*\s*\|\s*Module\s*0?(\d+)', content, re.IGNORECASE)
+    if mod_match:
+        week_label = f"Module {int(mod_match.group(1)):02d}"
+    else:
+        mon_match = re.search(r'(?:Month|Campaign)[-_ ]?0?(\d+)', combined, re.IGNORECASE)
+        if mon_match:
+            week_label = f"Month {int(mon_match.group(1)):02d}"
+        else:
+            parts = rel_path.replace('\\', '/').split('/')
+            week_label = parts[-2] if len(parts) >= 2 else 'Product Demo'
+
+    repo_match = re.search(r'(/Volumes/ReedBreedCC/(?:ofia_ng|compliancehub_ng|resultspro-suite))', content)
+    target_repo = repo_match.group(1) if repo_match else ''
+
+    course_match = re.search(r'\|\s*\*\*Course Title\*\*\s*\|\s*([^|\n]+)\|', content, re.IGNORECASE)
+    course_title = course_match.group(1).strip() if course_match else ''
+
+    return {
+        'brand': brand,
+        'sprint': sprint_key,
+        'week': week_label,
+        'targetRepo': target_repo,
+        'courseTitle': course_title,
+    }
 
 def main():
     print(f"Scanning 9MM repository at: {ROOT_DIR}")
@@ -99,6 +146,7 @@ def main():
                 stream_info = detect_stream(file)
                 title = extract_title(content, file, is_html)
                 week_normalized = normalize_week(week_folder)
+                demo_meta = extract_demo_metadata(content, rel_path) if stream_info['stream'] == 'demo-script' else {}
                 
                 # Slug ID
                 clean_id = re.sub(r'[^a-zA-Z0-9]+', '-', f"{sprint_folder}-{week_folder}-{file}").lower().strip('-')
@@ -112,7 +160,7 @@ def main():
                 
                 stat = os.stat(full_path)
                 
-                results.append({
+                entry = {
                     'id': clean_id,
                     'path': rel_path.replace('\\', '/'),
                     'fileName': file,
@@ -135,7 +183,69 @@ def main():
                     'wordCount': word_count,
                     'lastModified': int(stat.st_mtime),
                     'content': content
-                })
+                }
+                if demo_meta.get('targetRepo'):
+                    entry['targetRepo'] = demo_meta['targetRepo']
+                if demo_meta.get('courseTitle'):
+                    entry['courseTitle'] = demo_meta['courseTitle']
+                results.append(entry)
+
+    # Scan Campaign-Demos/ for standalone monthly product demo scripts
+    campaign_demos_dir = os.path.join(ROOT_DIR, 'Campaign-Demos')
+    if os.path.isdir(campaign_demos_dir):
+        for root, dirs, files in os.walk(campaign_demos_dir):
+            dirs[:] = sorted([d for d in dirs if not d.startswith('.')])
+            for file in sorted(files):
+                if file.startswith('.') or file.lower() == 'readme.md':
+                    continue
+                if os.path.splitext(file)[1].lower() != '.md':
+                    continue
+                full_path = os.path.join(root, file)
+                rel_path = os.path.relpath(full_path, ROOT_DIR).replace('\\', '/')
+                try:
+                    with open(full_path, 'r', encoding='utf-8', errors='ignore') as f:
+                        content = f.read()
+                except Exception as e:
+                    print(f"Error reading {full_path}: {e}")
+                    continue
+                stream_info = detect_stream(file)
+                if stream_info['stream'] == 'general':
+                    stream_info = {'stream': 'demo-script', 'streamLabel': 'Stream 5: Product Demo Script (16:9)', 'streamOrder': 6}
+                demo_meta = extract_demo_metadata(content, rel_path)
+                title = extract_title(content, file, False)
+                clean_id = re.sub(r'[^a-zA-Z0-9]+', '-', rel_path).lower().strip('-')
+                word_count = len(re.findall(r'\b\w+\b', content))
+                stat = os.stat(full_path)
+                entry = {
+                    'id': clean_id,
+                    'path': rel_path,
+                    'fileName': file,
+                    'filename': file,
+                    'cleanLabel': file,
+                    'sprint': demo_meta['sprint'],
+                    'sprintFolder': demo_meta['sprint'],
+                    'cluster': demo_meta['sprint'],
+                    'clusterFolder': demo_meta['sprint'],
+                    'brand': demo_meta['brand'],
+                    'week': demo_meta['week'],
+                    'weekRaw': os.path.basename(os.path.dirname(full_path)),
+                    'weekFolder': os.path.basename(os.path.dirname(full_path)),
+                    'stream': stream_info['stream'],
+                    'streamLabel': stream_info['streamLabel'],
+                    'streamOrder': stream_info['streamOrder'],
+                    'isHtml': False,
+                    'title': title,
+                    'size': stat.st_size,
+                    'charCount': len(content),
+                    'wordCount': word_count,
+                    'lastModified': int(stat.st_mtime),
+                    'content': content,
+                }
+                if demo_meta['targetRepo']:
+                    entry['targetRepo'] = demo_meta['targetRepo']
+                if demo_meta['courseTitle']:
+                    entry['courseTitle'] = demo_meta['courseTitle']
+                results.append(entry)
 
     # Sort results consistently
     results.sort(key=lambda x: (x['sprint'], x['week'], x.get('streamOrder', 99)))
@@ -175,13 +285,46 @@ def main():
                 if s_idx != -1 and e_idx != -1 and e_idx > s_idx:
                     clean_header = "<script>\nconst INITIAL_FALLBACK_FILES = (typeof window !== 'undefined' && window.CONTENT_HUB_FILES) ? window.CONTENT_HUB_FILES : [];\n\n"
                     cleaned = content[:s_idx] + clean_header + content[e_idx:]
+                    cache_bust = int(time.time())
+                    cleaned = re.sub(
+                        r'<script src="content-data\.js(?:\?v=[^"]*)?"></script>',
+                        f'<script src="content-data.js?v={cache_bust}"></script>',
+                        cleaned
+                    )
+                    def _week_sort_key(w):
+                        wl = str(w).lower()
+                        rank = 0 if wl.startswith('week') else (1 if wl.startswith('module') else (2 if wl.startswith('month') else 3))
+                        m_num = re.search(r'\d+', str(w))
+                        num = int(m_num.group(0)) if m_num else 999
+                        return (rank, num, str(w))
+                    unique_weeks = sorted({x['week'] for x in results if x.get('week')}, key=_week_sort_key)
+                    week_pills_lines = [
+                        '        <div class="filter-cluster-group" id="week-filter-pills">',
+                        '          <span style="font-weight:700; color:var(--text-heading); margin-right:4px; font-size:0.8rem; align-self:center;">Week:</span>',
+                        '          <button class="filter-btn active" data-week="all" onclick="setWeekFilter(\'all\')">All Weeks</button>'
+                    ]
+                    for w_lbl in unique_weeks:
+                        week_pills_lines.append(f'          <button class="filter-btn" data-week="{w_lbl}" onclick="setWeekFilter(\'{w_lbl}\')">{w_lbl}</button>')
+                    week_pills_lines.append('        </div>')
+                    cleaned = re.sub(
+                        r'^[ \t]*<div class="filter-cluster-group" id="week-filter-pills">[\s\S]*?^[ \t]*</div>',
+                        '\n'.join(week_pills_lines),
+                        cleaned,
+                        count=1,
+                        flags=re.MULTILINE
+                    )
+                    cleaned = re.sub(
+                        r'(<span id="hubResultsCount"[^>]*>)Showing \d+ assets(</span>)',
+                        rf'\g<1>Showing {len(results)} assets\g<2>',
+                        cleaned
+                    )
                     with open(target_path, 'w', encoding='utf-8') as f:
                         f.write(cleaned)
-                    print(f"✓ Cleaned and verified {html_file}")
+                    print(f"✓ Cleaned and verified {html_file} (cache-buster v={cache_bust})")
             except Exception as e:
                 print(f"⚠️ Could not verify {html_file}: {e}")
 
-    print("\n✅ Sync Complete! All 400 deliverables are fully refreshed in content-data.js.")
+    print(f"\n✅ Sync Complete! All {len(results)} deliverables are fully refreshed in content-data.js.")
     print("👉 Open contenthub.html or index.html directly in your web browser.")
 
 if __name__ == '__main__':

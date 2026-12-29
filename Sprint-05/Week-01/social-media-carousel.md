@@ -1,285 +1,160 @@
-# Social Media & Omnichannel Content Pack: Sprint 05 Week 01
+# Omnichannel Social Media & Carousel Pack: CoursesPro Cohort & Curriculum Architecture
 
-* **Sprint & Week:** Sprint 05 (K-12 Admin) · Week 01 (The Core Problem)
-* **Brand:** ResultsPro.ng (`https://www.resultspro.ng`)
-* **Theme:** Ending Term-End Manual Grading and Bursary Burnout in Multi-Branch Private Schools
-* **Author:** @Ifeanyi Felix (Head of Institutional Governance / Public Sector Strategy, ResultsPro.ng)
-* **Primary Blog Link:** `https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration`
-* **Target Audience:** Private school proprietors, principals, headteachers, bursars, multi-branch academic directors (`rp-group-k12`)
+- **Sprint & Week:** Sprint 05 · Week 01 (Campaign 01 · Jan 2027)
+- **Brand & Product:** ResultsPro.ng · CoursesPro (`https://www.resultspro.ng/coursespro`)
+- **Blog Post URL:** `https://www.resultspro.ng/blog/coursespro-cohort-curriculum-architecture`
 
 ---
 
-## 1. LinkedIn Suite (B2B Executive & School Governance)
+## 1. LinkedIn Suite
 
-### A. Long-Form Thought Leadership Post
+### Long-Form Thought Leadership Post
+Your Nigerian coaching academy sold out 400 seats on launch weekend.
+Every transfer cleared. Everyone was hyped on Saturday morning.
 
-```text
-Walk into an elite private school in Lekki or Ikeja GRA during Week 3 of the term and you will be blown away.
+So why did 45% of your learners go completely silent by Week 3?
 
-Interactive smartboards. Robotics labs. Immaculate classrooms.
+When **Damilola Ogunleye**, Founder of a Yaba product-design and data-analytics coaching academy, audited her mid-cohort drop-off, she found the curriculum wasn't the problem. The delivery backbone was:
 
-Now walk into that same school's staff room and bursary office at 11:30 PM during Week 12.
+• A learner clicked the Week 2 Figma folder at 10:00 p.m. and hit "Access Denied" on Google Drive.
+• Assignment deadlines and Zoom links got buried under 280 casual WhatsApp stickers before noon.
+• Her operations team spent 14 hours a week verifying Paystack screenshots in DMs instead of mentoring struggling students.
 
-It looks like a 1980s clerical emergency:
-• Teachers hunched over desktop calculators tallying paper mark sheets for 1,100 learners.
-• Bursars scrolling through PDF bank statements trying to guess which parent sent ₦950,000 labeled "School Fees."
-• Principals fielding angry parent calls over arithmetic mistakes on printed cardboard booklets.
-• Class announcements buried across 40 chaotic WhatsApp groups.
+Marketing fills the room. Curriculum architecture carries learners to graduation.
 
-Over 68% of Nigerian private school teachers experience severe term-end clinical burnout—and 74% of school bursaries waste 12 to 18 hours every single week matching ambiguous bank transfer slips by hand.
+Here is how high-completion academies fix the Week 3 cliff:
+1. Replace shared Google Drive folders with sequenced module libraries.
+2. Automate weekly module drip schedules so learners don't burn out on Day 1.
+3. Enforce prerequisite gates before unlocking advanced projects.
+4. Connect Paystack enrollment directly to instant portal access.
+5. Track inactive learners on a live cohort dashboard before they vanish.
 
-You cannot scale a multi-branch school from 250 students to 1,200+ students on grit, calculators, and WhatsApp screenshots.
+Read the full 10-step playbook here:
+→ https://www.resultspro.ng/blog/coursespro-cohort-curriculum-architecture
 
-Leading Nigerian multi-branch schools are ending Week-12 chaos with five core shifts:
-1. Real-time Cloud Continuous Assessment entered weekly from tablets—no Week-12 backlog.
-2. Locked WAEC/IGCSE rubrics that rank classes and calculate averages in milliseconds.
-3. Dedicated virtual bank accounts per student so tuition reconciles automatically the second a parent pays.
-4. Automated fee-gated digital report cards delivered via Parent Portal & WhatsApp with QR verification.
-5. One live executive dashboard tracking all campuses simultaneously.
+How are you managing cohort access right now—dedicated portal or Drive + WhatsApp?
 
-Your teachers inspire the next generation in the classroom. Don't turn them into midnight data-entry clerks every term end.
-
-Read the complete 10-way school operations guide:
-👉 https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
-
-#SchoolERP #PrivateSchoolsNigeria #ResultsPro #EdTechNigeria #AcademicGovernance #LagosSchools #SchoolAdministration
-```
+#NigerianEdTech #CoachingAcademies #CoursesPro #ResultsProNG #CohortLearning #LagosTech
 
 ---
 
-### B. Short-Form Tactical Post
+### Short Punchy Alternative Post
+If 45% of your 400-learner cohort drops off by Week 3, stop blaming student motivation.
 
-```text
-68% of private school teachers in Nigeria suffer term-end burnout from manual paper grading—while 74% of bursaries lose 15+ hours a week matching vague "School Fees" bank alerts.
+Check your Google Drive permissions at 10:00 p.m. and count how many casual WhatsApp messages buried your Week 2 assignment link.
 
-Smartboards don't fix broken administration. Connected software does:
-• Weekly cloud Continuous Assessment (zero Week-12 backlog)
-• Dedicated student virtual bank accounts (instant fee matching)
-• Fee-gated QR-verified digital report cards in one click
+Structured cohorts need module drip schedules, prerequisite gates, and instant Paystack onboarding—not messy folders.
 
-Read all 10 ways to modernize multi-branch school operations:
-👉 https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
-
-#EdTechNigeria #SchoolERP #ResultsPro #PrivateSchools
-```
+Explore how Nigerian academies fix this with CoursesPro:
+→ https://www.resultspro.ng/coursespro
 
 ---
 
-### C. 6-Slide Executive Carousel Breakdown
+### 6-to-8 Slide LinkedIn Carousel: "4 Rules for High-Completion Curricula"
 
-#### Slide 1: Hook & Cover
-* **Headline:** Why Elite Multi-Branch Schools Collapse Every Week 12
-* **Sub-headline:** Smartboards in the classroom, 1980s paperwork in the bursary—and 10 fixes to end term-end burnout.
-* **Visual Anchor:** Crisp dark-navy executive layout with ResultsPro logo mark.
-* **Footer:** Swipe to see the 10-way fix ➔
+* **Slide 1 (Cover):**
+  * **Headline:** 4 Rules for High-Completion Curricula
+  * **Body:** Why 400-learner Nigerian coaching cohorts stall in Week 3—and how to fix it without hiring extra admins.
 
-#### Slide 2: The Week-12 Grading Marathon
-* **Headline:** 68% of Private School Teachers Face Term-End Burnout
-* **Body:**
-  • Thousands of CA scores tallied on paper sheets and calculators at 11:30 PM.
-  • Handwritten remarks across hundreds of cardboard booklets.
-  • One tired decimal mistake triggers angry open-day parent confrontations.
-* **Footer:** Slide 2/6 · The Academic Bottleneck
+* **Slide 2 (The Problem):**
+  * **Headline:** The Week 3 Drop-Off Trap
+  * **Body:** 45% of learners quit when broken Google Drive links, 280 daily WhatsApp messages, and 14 hrs/wk of manual DM checks kill their momentum.
 
-#### Slide 3: The Bursary Detective Game
-* **Headline:** 74% of Bursaries Waste 15+ Hours Weekly on Bank Slips
-* **Body:**
-  • Parents transfer fees from corporate accounts labeled simply "School Fees."
-  • Staff manually match blurry WhatsApp screenshots against enrollment sheets.
-  • Cleared VIP parents accidentally receive awkward debt reminders.
-* **Footer:** Slide 3/6 · The Revenue Leak
+* **Slide 3 (Rule 1):**
+  * **Headline:** Rule 1 — Drip Content Weekly
+  * **Body:** Never dump 12 weeks of files on Day 1. Use automated module drip schedules so every learner moves at the same pace.
 
-#### Slide 4: The Connected Academic Engine
-* **Headline:** Cloud CA + Locked Rubrics = Zero Midnight Marathons
-* **Body:**
-  • Teachers enter weekly quizzes and tests in 2 minutes from tablets.
-  • Centrally locked WAEC/IGCSE rubrics compute averages and positions in milliseconds.
-  • Curated pedagogical comment templates personalize feedback in seconds.
-* **Footer:** Slide 4/6 · Academic Automation
+* **Slide 4 (Rule 2):**
+  * **Headline:** Rule 2 — Gate Every Milestone
+  * **Body:** Lock Module 3 behind Module 2's assignment or check. Prerequisite gates ensure beginners master fundamentals before advancing.
 
-#### Slide 5: Virtual Accounts & Automated Fee Gating
-* **Headline:** Instant Reconciliation Without Awkward Confrontations
-* **Body:**
-  ✓ Every student gets a dedicated permanent virtual bank account.
-  ✓ Bank transfers auto-reconcile the exact child’s ledger immediately.
-  ✓ Fee-cleared families unlock QR-verified digital report cards in one click.
-  ✓ Teachers stay 100% outside tuition collection friction.
-* **Footer:** Slide 5/6 · Bursary Transformation
+* **Slide 5 (Rule 3):**
+  * **Headline:** Rule 3 — Automate Paystack Onboarding
+  * **Body:** Wire Paystack payments straight into portal access. Zero screenshot checks in DMs, zero 48-hour orientation delays.
 
-#### Slide 6: Product Bridge & Call to Action
-* **Headline:** Scale Your Campuses Calmly with ResultsPro ERP
-* **Body:**
-  Unify Continuous Assessment, virtual bursary reconciliation, CBT testing, and official Parent Portals across every branch.
-* **Call to Action:** Read all 10 fixes and book a campus demo at www.resultspro.ng.
-* **Footer:** Slide 6/6 · ResultsPro Technologies Limited
+* **Slide 6 (Rule 4):**
+  * **Headline:** Rule 4 — Watch the Cohort Dashboard
+  * **Body:** Spot inactive learners on Day 10—not Day 45. Break 400-seat intakes into 25-learner mentor pods for real accountability.
+
+* **Slide 7 (CTA):**
+  * **Headline:** Move Off Messy Drive Folders
+  * **Body:** Launch structured, high-completion cohorts on CoursesPro. Read the full 10-step guide at resultspro.ng/coursespro.
 
 ---
 
-### D. LinkedIn Poll
-
-**Poll Question:** What creates the biggest Week-12 operational headache at your school right now?
-
-* **Option 1:** Manual grading & report card compilation (Recommended)
-* **Option 2:** Matching ambiguous "School Fees" bank transfers
-* **Option 3:** Unmanaged parent WhatsApp group chaos
-* **Option 4:** Tracking multi-branch compliance & arrears
-
-**Accompanying Context:**  
-Scaling from one campus to multiple branches transforms minor clerical tasks into massive end-of-term bottlenecks. Which operational pressure point is your leadership team prioritizing before next term?
+### LinkedIn Poll & First-Comment Strategy
+* **Poll Question:** What causes the biggest learner drop-off in your coaching cohorts?
+  * Option 1: Messy Drive links & buried chats
+  * Option 2: No weekly deadlines / drip pacing
+  * Option 3: Zero mentor check-ins after Week 2
+  * Option 4: Manual onboarding delays
+* **First Comment (posted immediately after publishing):**
+  Full 10-step breakdown from Yaba academy founder Damilola Ogunleye's turnaround is live here → https://www.resultspro.ng/blog/coursespro-cohort-curriculum-architecture (and explore CoursesPro at https://www.resultspro.ng/coursespro).
 
 ---
 
-### E. First Comment Copy
+## 2. X (Twitter) Suite
 
-```text
-Read the full 10-way playbook to eliminate term-end grading and bursary burnout across multi-branch private schools:
-👉 https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
+### 7-Tweet Viral Thread
+1/ Your Nigerian coaching academy sold out 400 seats on launch weekend. Every Paystack alert cleared. So why are 45% of your learners silent by Week 3? A thread on the real culprit 🧵
 
-Drop "CAMPUS" below if you would like a complimentary ResultsPro ERP walkthrough for your school leadership and bursary team.
-```
+2/ When Yaba founder Damilola Ogunleye audited her mid-cohort drop-off, it wasn't the teaching. It was:
+• "Access Denied" on Google Drive at 10 p.m.
+• Assignment links buried under 280 WhatsApp stickers
+• 14 hrs/wk wasted checking transfer screenshots in DMs
 
----
+3/ Marketing fills 400 seats. Curriculum architecture carries them to graduation. When content, community, and payments live in disconnected silos, learners fight your tools before they learn the skill.
 
-## 2. Twitter / X Suite (Fast-Paced Commentary & Thread)
+4/ Fix #1: Replace shared Drive folders with sequenced module libraries and automated weekly drip schedules. Nobody binges and burns out on Day 1.
 
-### A. 7-Tweet Executive Teardown Thread
+5/ Fix #2: Add prerequisite gates. Lock Module 3 until Module 2's deliverable is submitted. Beginners never get stranded in advanced projects with missing basics.
 
-```text
-1/7 Elite Nigerian private schools invest millions in smartboards, robotics labs, and Lekki campuses.
+6/ Fix #3: Wire Paystack enrollment straight to instant portal access, and track inactivity on a live cohort dashboard across 25-learner mentor pods. Spot silent learners in Week 2—not Week 6.
 
-Yet every Week 12, their administration collapses into a 1980s clerical emergency.
-
-Why do premier multi-branch schools struggle to scale? 🧵👇
-
-2/7 First: The 11:30 PM Grading Marathon.
-
-Over 68% of private school teachers suffer severe term-end burnout calculating thousands of paper CA scores by hand and handwriting remarks onto cardboard booklets.
-
-Top STEM teachers quit out of pure clerical exhaustion.
-
-3/7 Second: The Bursary Detective Game.
-
-74% of school bursaries waste 12–18 hours weekly decoding bank alerts labeled "School Fees" from corporate accounts and blurry WhatsApp screenshots.
-
-Worse: VIP parents who already paid get sent awkward debt alerts.
-
-4/7 Third: Unmanaged Class WhatsApp Chaos.
-
-40+ unofficial parent groups bury official notices, flood teachers' private phones at night, and leak private concerns into public chats.
-
-5/7 How modern multi-branch Nigerian schools end Week-12 chaos:
-
-1️⃣ Real-time Cloud CA entered weekly (zero Week-12 backlog).
-2️⃣ Centrally locked WAEC/IGCSE rubrics that compute averages & rankings in milliseconds.
-3️⃣ Student-specific virtual bank accounts for instant auto-reconciliation.
-
-6/7 4️⃣ Automated fee-gated digital report cards with cryptographic QR codes delivered via Parent Portal & WhatsApp.
-5️⃣ Curated pedagogical comment banks & integrated CBT testing.
-6️⃣ One executive dashboard overseeing all campuses live.
-
-7/7 Your teachers inspire learners in the classroom—stop turning them into midnight calculators every term end.
-
-Read the complete 10-way school operations playbook:
-👉 https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
-```
+7/ Ready to move your academy off messy Google Drive folders? Read all 10 ways to structure high-completion cohorts here → https://www.resultspro.ng/blog/coursespro-cohort-curriculum-architecture
 
 ---
 
-### B. Standalone Punchy Tweet (<280 Characters)
-
-```text
-68% of Nigerian private school teachers face Week-12 grading burnout while bursars spend 15+ hrs/week decoding vague "School Fees" bank alerts.
-
-Automate CA gradebooks, virtual bank accounts & fee-gated QR report cards:
-👉 https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
-```
+### Standalone Tweet (Strictly < 280 Characters)
+45% of learners in Nigerian coaching cohorts drop off by Week 3—not because the lessons are hard, but because broken Google Drive links and noisy WhatsApp groups kill momentum. Structure your cohorts on CoursesPro: https://www.resultspro.ng/coursespro
 
 ---
 
-## 3. Facebook Community Suite (School Proprietors & Educators)
+## 3. Facebook Suite
 
-### A. Community Discussion Post
+Running a 400-learner coaching cohort in Nigeria is exciting on launch weekend—until Week 3 hits and half the class goes quiet.
 
-```text
-Attention Private School Proprietors, Principals, Headteachers & Bursars across Lagos, Abuja & Port Harcourt:
+If you're still sharing Google Drive folders and pasting Zoom links into one giant WhatsApp group, you're losing good students to broken permissions and buried messages. Meanwhile, your ops team is burning 14 hours a week verifying Paystack screenshots in DMs.
 
-Be honest—what does Week 12 look like at your school every term?
+Damilola Ogunleye faced this exact bottleneck in her Yaba product-design and data-analytics academy. Here are 10 practical ways she rebuilt her cohorts for high completion using module drip schedules, prerequisite gates, and a live cohort dashboard.
 
-• Exhausted teachers calculating paper broadsheets past midnight?
-• Bursars squinting at bank statements trying to figure out who sent a transfer with narration "School Fees"?
-• Form teachers stuck in awkward conversations withholding paper report booklets over unpaid tuition?
-• Parents complaining on unofficial class WhatsApp groups?
+Read the full story and 10-step guide → https://www.resultspro.ng/blog/coursespro-cohort-curriculum-architecture
 
-Growing from 200 students to 1,000+ across branches should grow your impact—not burn out your staff!
-
-With ResultsPro Multi-Branch School ERP:
-• Teachers log Continuous Assessment weekly in 2 minutes—broadsheets compile in milliseconds with zero math errors.
-• Every child gets a dedicated virtual bank account so tuition reconciles automatically with instant parent receipts.
-• Cleared parents receive QR-verified digital report cards straight on the Parent Portal and WhatsApp.
-• Proprietors see academic completion and fee collection live across all branches on one screen.
-
-Read our full 10-way guide to ending grading and bursary burnout:
-👉 https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
-
-Comment "CAMPUS" below to request a live ResultsPro walkthrough for your school!
-```
-
----
-
-### B. Open Discussion Prompt
-
-```text
-School leaders & proprietors: Which Week-12 bottleneck drains the most hours at your campus right now?
-
-A) Teachers calculating paper CA & broadsheets late into the night
-B) Bursars matching unclear bank transfers & WhatsApp receipts
-C) Printing, signing, and fixing errors on paper report cards
-D) Managing parent communication across endless WhatsApp groups
-
-Drop your letter below and share how your team handles closing week! 👇
-```
+Academy founders: what's the hardest part of keeping learners active past Week 3?
 
 ---
 
 ## 4. Meta Ecosystem Suite (Instagram & Threads)
 
-### A. Instagram Feed Post & Carousel Copy
+### Instagram Carousel Caption
+400 learners paid on launch weekend. So why did 45% disappear by Week 3? 📉
 
-```text
-Your classrooms have smartboards and robotics labs—so why does Week 12 still feel like a 1980s clerical emergency? 📚💻
+Swipe through the 4 rules Nigerian coaching academies use to replace broken Google Drive links and noisy WhatsApp chats with high-completion cohorts 👉
 
-Every single term, multi-branch private schools across Nigeria hit the exact same scaling wall:
-❌ 68% of teachers burn out tallying paper scores past midnight
-❌ 74% of bursaries waste 15+ hours weekly decoding vague "School Fees" bank transfers
-❌ One tired decimal mistake triggers open-day parent confrontations
-❌ Official school updates disappear inside chaotic WhatsApp groups
+• Drip modules weekly instead of dumping files on Day 1
+• Use prerequisite gates so beginners never get lost
+• Sync Paystack straight to portal access
+• Track at-risk learners on a live cohort dashboard
 
-Swipe through our 6-slide playbook to see how premier Nigerian school networks run calm, error-free closing weeks:
+Read the full 10-step guide via link in bio or at resultspro.ng/coursespro
 
-Slide 1: Why Elite Multi-Branch Schools Collapse Every Week 12
-Slide 2: The 68% Teacher Burnout Crisis
-Slide 3: The Bursary Bank-Slip Detective Game
-Slide 4: Cloud CA & Locked Grading Rubrics
-Slide 5: Virtual Bank Accounts & Fee-Gated Digital Report Cards
-Slide 6: Scale Calmly with ResultsPro ERP
-
-🔗 Link in bio for the full 10-way guide: https://www.resultspro.ng/blog/elite-multi-branch-schools-struggle-scale-administration
-
-DM us "CAMPUS" to schedule an executive demonstration for your school group!
-
-#SchoolERP #ResultsPro #LagosPrivateSchools #EdTechNigeria #SchoolAdministration #AcademicExcellence #BursaryAutomation #PrivateSchoolsNigeria #TeachersMatter
-```
+#CoursesPro #ResultsProNG #NigerianTech #YabaTech #CoachingAcademy #EdTechNigeria #BootcampLife #LagosFounders
 
 ---
 
-### B. Threads Standalone Post (<500 Characters)
+### Threads Post (Strictly < 500 Characters)
+Selling out 400 seats is easy compared to getting 400 learners to Week 6.
 
-```text
-Smartboards in the classroom don't fix 1980s paperwork in the staff room.
+If your academy runs on Google Drive folders and one noisy WhatsApp group, broken permissions and buried links will wipe out 45% of your cohort by Week 3.
 
-When great teachers spend Week 12 calculating paper broadsheets at 11:30 PM and bursars spend 15 hours decoding bank transfers labeled "School Fees," multi-branch schools hit a brick wall.
-
-Automate weekly Cloud CA, give every student a virtual bank account, and release QR-verified report cards automatically upon fee clearance.
-
-Let teachers teach again.
-```
+Use weekly drip schedules, prerequisite gates, and instant Paystack onboarding instead: https://www.resultspro.ng/coursespro

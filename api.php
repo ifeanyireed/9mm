@@ -43,7 +43,109 @@ function detectStream($filename) {
     if ($fn === 'social-media-carousel.md') {
         return ['stream' => 'carousel', 'streamLabel' => 'Stream 4: Social Media / Carousel Pack', 'streamOrder' => 5];
     }
-    return ['stream' => 'general', 'streamLabel' => 'General Deliverable', 'streamOrder' => 6];
+    if ($fn === 'demo-script.md' || strpos($fn, 'demo-script') !== false) {
+        return ['stream' => 'demo-script', 'streamLabel' => 'Stream 5: Product Demo Script (16:9)', 'streamOrder' => 6];
+    }
+    return ['stream' => 'general', 'streamLabel' => 'General Deliverable', 'streamOrder' => 7];
+}
+
+function extractDemoMetadata($content, $relPath) {
+    $combined = $relPath . "\n" . substr($content, 0, 3000);
+    $brand = 'ofia';
+    if (preg_match('/compliancehub_ng|compliancehub/i', $combined)) {
+        $brand = 'compliancehub';
+    } elseif (preg_match('/resultspro-suite|resultspro/i', $combined)) {
+        $brand = 'resultspro';
+    } elseif (preg_match('/ofia_ng|ofia/i', $combined)) {
+        $brand = 'ofia';
+    }
+
+    $sprintKey = 'demo-' . $brand;
+
+    if (preg_match('/\|\s*\*\*Module Number\*\*\s*\|\s*Module\s*0?(\d+)/i', $content, $mm)) {
+        $weekLabel = 'Module ' . str_pad((string)(int)$mm[1], 2, '0', STR_PAD_LEFT);
+    } elseif (preg_match('/(?:Month|Campaign)[-_ ]?0?(\d+)/i', $combined, $monm)) {
+        $weekLabel = 'Month ' . str_pad((string)(int)$monm[1], 2, '0', STR_PAD_LEFT);
+    } else {
+        $parts = explode('/', str_replace('\\', '/', $relPath));
+        $weekLabel = count($parts) >= 2 ? $parts[count($parts) - 2] : 'Product Demo';
+    }
+
+    $targetRepo = '';
+    if (preg_match('/(\/Volumes\/ReedBreedCC\/(?:ofia_ng|compliancehub_ng|resultspro-suite))/', $content, $rm)) {
+        $targetRepo = $rm[1];
+    }
+
+    $courseTitle = '';
+    if (preg_match('/\|\s*\*\*Course Title\*\*\s*\|\s*([^|\n]+)\|/i', $content, $cm)) {
+        $courseTitle = trim($cm[1]);
+    }
+
+    return [
+        'brand' => $brand,
+        'sprint' => $sprintKey,
+        'week' => $weekLabel,
+        'targetRepo' => $targetRepo,
+        'courseTitle' => $courseTitle
+    ];
+}
+
+function scanCampaignDemos($dir, &$results) {
+    if (!is_dir($dir)) return;
+    $items = scandir($dir);
+    if ($items === false) return;
+    sort($items);
+    foreach ($items as $item) {
+        if ($item === '.' || $item === '..' || $item[0] === '.') continue;
+        $fullPath = $dir . '/' . $item;
+        if (is_dir($fullPath)) {
+            scanCampaignDemos($fullPath, $results);
+        } elseif (is_file($fullPath)) {
+            $ext = strtolower(pathinfo($fullPath, PATHINFO_EXTENSION));
+            if ($ext !== 'md' || strtolower($item) === 'readme.md') continue;
+            $content = @file_get_contents($fullPath);
+            if ($content === false) continue;
+            $streamInfo = detectStream($item);
+            if ($streamInfo['stream'] === 'general') {
+                $streamInfo = ['stream' => 'demo-script', 'streamLabel' => 'Stream 5: Product Demo Script (16:9)', 'streamOrder' => 6];
+            }
+            $demoMeta = extractDemoMetadata($content, $fullPath);
+            $title = extractTitle($content, $item, false);
+            $cleanId = trim(strtolower(preg_replace('/[^a-zA-Z0-9]+/', '-', $fullPath)), '-');
+            $entry = [
+                'id' => $cleanId,
+                'path' => str_replace('\\', '/', $fullPath),
+                'fileName' => $item,
+                'filename' => $item,
+                'cleanLabel' => $item,
+                'sprint' => $demoMeta['sprint'],
+                'sprintFolder' => $demoMeta['sprint'],
+                'cluster' => $demoMeta['sprint'],
+                'clusterFolder' => $demoMeta['sprint'],
+                'brand' => $demoMeta['brand'],
+                'week' => $demoMeta['week'],
+                'weekRaw' => basename(dirname($fullPath)),
+                'weekFolder' => basename(dirname($fullPath)),
+                'stream' => $streamInfo['stream'],
+                'streamLabel' => $streamInfo['streamLabel'],
+                'streamOrder' => $streamInfo['streamOrder'],
+                'isHtml' => false,
+                'title' => $title,
+                'size' => filesize($fullPath),
+                'charCount' => strlen($content),
+                'wordCount' => str_word_count(strip_tags($content)),
+                'lastModified' => filemtime($fullPath),
+                'content' => $content
+            ];
+            if ($demoMeta['targetRepo'] !== '') {
+                $entry['targetRepo'] = $demoMeta['targetRepo'];
+            }
+            if ($demoMeta['courseTitle'] !== '') {
+                $entry['courseTitle'] = $demoMeta['courseTitle'];
+            }
+            $results[] = $entry;
+        }
+    }
 }
 
 // Recursively scan all Sprint-* directories for .md and .html files
@@ -133,6 +235,10 @@ if (!empty($sprintDirs)) {
         $relSprintDir = basename($fullSprintDir);
         scanDirectory($relSprintDir, $results);
     }
+}
+
+if (is_dir(__DIR__ . '/Campaign-Demos')) {
+    scanCampaignDemos('Campaign-Demos', $results);
 }
 
 // Sort results consistently by Sprint, Week, Stream Order

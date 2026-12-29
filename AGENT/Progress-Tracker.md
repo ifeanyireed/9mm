@@ -1,268 +1,172 @@
-# 📊 Progress-Tracker.md: 12-Sprint Content Production & Re-Evaluation Matrix
+# 📊 Progress-Tracker.md: 8-Sprint × 12-Campaign 2027 Mission Plan Matrix
 
-This document tracks content generation and re-evaluation progress across all **12 Sprints × 10 Weeks (120 Production Weeks / 600 Master Deliverables)** organized under our **Three-Brand Strategic Architecture (Ofia.ng, ResultsPro.ng, and ComplianceHub.ng)** in alignment with [`AGENTS.md`](file:///Volumes/ReedBreedCC/9mm/AGENTS.md).
+This document tracks content production across the **8-Sprint × 12-Month Campaign Matrix (96 Production Weeks / 480 Master Deliverables)** aligned with the **2027 Master Execution Calendar (₦100M Mission: Ofia ₦65M · ResultsPro/Scholars ₦30M · ComplianceHub ₦5M)** and grounded in [`ofia_ng`](file:///Volumes/ReedBreedCC/ofia_ng/), [`resultspro-suite`](file:///Volumes/ReedBreedCC/resultspro-suite/), and [`compliancehub_ng`](file:///Volumes/ReedBreedCC/compliancehub_ng/).
 
----
-
-## 1. Executive Campaign Dashboard
-
-* **Three-Brand Structure**: **Ofia.ng** (Sprints 01–04: Commerce & ERP) | **ResultsPro.ng** (Sprints 05–08: Education & Governance) | **ComplianceHub.ng** (Sprints 09–12: Corporate Governance & RegTech)
-* **Active Repository Scope**: 12 Sprints × 12 Weeks = **144 Production Weeks** (**720 Master Content Files** synced into [`content-data.js`](file:///Volumes/ReedBreedCC/9mm/content-data.js) & [`content-data.json`](file:///Volumes/ReedBreedCC/9mm/content-data.json))
-* **Content Units per Week**: 5 Files across 4 Streams (`blog-post.md`, `email-blast.html`, `email-blast.md`, `video-script.md`, `social-media-carousel.md`)
-* **Re-Evaluation Status (Full `AGENTS.md` + 8-Section Blueprint Standard)**:
-  - **Weeks 01–04 across Sprints 01–12 & Week 05 across Sprints 01–05, 07–10**: `[x] Re-Evaluated & Delivered` (57 Weeks / 285 Files compliant with Cloudinary logos, 8-Section Blueprint, 3-touch cold outreach, unique Nigerian photojournalism, and Content Hub sync)
-  - **Remaining Weeks (Sprint 06 W05, Sprints 11–12 W05, & W06–W10 across Sprints 01–12)**: `[~] Drafted — Pending Re-Evaluation` (63 Weeks / 315 Files exist on disk in legacy format, awaiting full re-evaluation)
+> **Legacy 2026 Archive**: The prior 12-sprint archive (980 files across `Sprint-01`–`Sprint-12`) is preserved intact inside [`Archive-2026-12Sprints/`](file:///Volumes/ReedBreedCC/9mm/Archive-2026-12Sprints/). Global `IMG-03` image deduplication spans both `Archive-2026-12Sprints/` and active `Sprint-01`–`Sprint-08`.
 
 ---
 
-## 2. Master Sprints & Brand Overview
+## 1. Master 8-Sprint & 3-Brand Overview
 
-| Brand | Sprint ID | Focus Group | Target Audience & Leads | Active Scope | Re-Evaluation Status |
+| Brand | Sprint ID | Focus & Use-Case Progression | Target Audience | Repo & Product Anchors | 2027 Scope | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **OFIA** (₦65M) | `sprint-01` | **Sprint 01: Ofia ERP for Different Industries** | AEC firms, Retail/Wholesale, Logistics, Healthcare, Real Estate, Hospitality, Auto, Manufacturing, Finance, Construction, Agro-Processing, Conglomerates | `ofia_ng/ofia_erp`: `/erp/admin`, `Shop Manager`, `Fleet/Dispatch`, `Hospital`, `Facility`, `Hotel`, `Voice Agent` | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **OFIA** (₦65M) | `sprint-02` | **Sprint 02: Ofia Storefront for Different Verticals** | Fashion, Gadgets, Food, Beauty, Home & Living, Cars, Pharmacy, Property, Hardware/Solar, Dispatch, Retail/Books, Agro/Gifts | `ofia_ng/ofia_storefront`: `/<vertical>`, `/checkout` (Protected Escrow), `SRV-*` booking flows | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **RESULTSPRO** (₦30M) | `sprint-03` | **Sprint 03: ResultsPro for Schools (`ResultsPro` + 21 `CampusPro` Submodules)** | School Proprietors, Principals, Bursars, Academic & Campus Ops Heads | `resultspro-suite`: `/resultspro`, `/campuspro`, `/admin/campus-os/*` (all 21 submodules) | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **RESULTSPRO** (₦30M) | `sprint-04` | **Sprint 04: ResultsPro for Families & Tutors** | Parents, K-12 & Exam Students, Independent Tutors, Coaching Centres | `resultspro-suite`: `/classroompro`, `/tutorspro`, `/puzzlepro`, `/examspro`, `/ads/ican` | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **RESULTSPRO** (₦30M) | `sprint-05` | **Sprint 05: ResultsPro for Coaches & Academies (`CoursesPro`)** | Course Creators, Bootcamps, Vocational Academies, Corporate L&D Trainers | `resultspro-suite/coursespro`: `/coursespro`, Paystack checkout, capstone autograders, certificates | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **RESULTSPRO** (₦30M) | `sprint-06` | **Sprint 06: ResultsPro for Universities & Ministries (`UniversityPro` & `StatePro [NEW]`)** | Vice-Chancellors, Registrars, Senate Chairs, State Education Commissioners, SUBEB Chairs | `UniversityPro` (admissions, GPA/Senate, transcripts, clearance) & `StatePro [NEW]` (EMIS, biometrics, SUBEB ledger) | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **COMPLIANCEHUB** (₦5M) | `sprint-07` | **Sprint 07: ComplianceHub for Different Industry Verticals** | MDs, CFOs & Compliance Leads across 12 Nigerian regulated industries | `compliancehub_ng/web_app`: `/solutions`, `/pricing` (FinTech, DNFBPs, Logistics, Healthcare, AEC, Real Estate, etc.) | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+| **COMPLIANCEHUB** (₦5M) | `sprint-08` | **Sprint 08: ComplianceHub 12 Specialized Modules** | Company Secretaries, DPOs, AML Officers, HR & Procurement Leads | `compliancehub_ng/web_app`: `/modules` (`HubCalendar`, `HubDocs`, `HubDue`, `HubPeople`, `HubAudit`, `HubPrivacy`, `HubAML`, `HubAcademy`, `HubAlerts`, `HubReport`, `HubNotify`, `HubVendors`) | Weeks 01–12 (Jan–Dec 2027) | `[ ] Queued (W01–W12)` |
+
+---
+
+## 2. Sprint 01: Ofia ERP for Different Industries (Brand: Ofia · Weeks 01–12)
+
+| Week (2027 Campaign) | Industry Case Study | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **OFIA** | `sprint01` | **Sprint 01: Impulse Buy** | Social sellers, Instagram boutiques (`shop-instagram`, `shop-ads`, `shop-tiktok`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **OFIA** | `sprint02` | **Sprint 02: Supply Chain (B2B)** | Distributors, logistics fleets, manufacturers (`ofia-distributors`, `ofia-logistics`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **OFIA** | `sprint03` | **Sprint 03: Marketplaces** | Multi-vendor markets, verified pros (`ofia-markets`, `shop-marketplaces`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **OFIA** | `sprint04` | **Sprint 04: Omnichannel Retail** | Retail stores, multi-branch SMEs (`ofia-retail`, `ofia-midmarket`, `shop-maps`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **RESULTSPRO** | `sprint05` | **Sprint 05: K-12 Admin** | Private schools, school networks (`rp-group-b`, `rp-group-c`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **RESULTSPRO** | `sprint06` | **Sprint 06: Tertiary & Campus** | Universities, polytechnics, colleges (`rp-group-d`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **RESULTSPRO** | `sprint07` | **Sprint 07: EdTech Scale** | Coding bootcamps, exam prep centers, course creators (`rp-group-e`, `rp-group-j`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **RESULTSPRO** | `sprint08` | **Sprint 08: Gov & Corp Matrix** | Ministries of education, state boards, SUBEB (`rp-group-g`, `rp-group-h`) | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **COMPLIANCEHUB** | `sprint09` | **Sprint 09: CAC Corporate Governance** | SME founders, MDs, Company Secretaries, CFOs | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **COMPLIANCEHUB** | `sprint10` | **Sprint 10: Statutory Quad & Tender Readiness** | Federal contractors, EPC firms, procurement CFOs | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **COMPLIANCEHUB** | `sprint11` | **Sprint 11: High-Scrutiny Sector Clearances (AML)** | Real estate developers, auto dealers, jewellers, DNFBPs | Weeks 01–12 | `[x] W01–W12 Delivered` |
-| **COMPLIANCEHUB** | `sprint12` | **Sprint 12: Enterprise Governance & Data Privacy** | Fintech CTOs, scaleup founders, Data Protection Officers (DPOs) | Weeks 01–12 | `[x] W01–W12 Delivered` |
+| **Week 01 (Jan · ₦2.7m)** | **Architecture & Engineering Consultancies** | Project Accounting, Milestone Billing & CRM on One ERP | Eliminating unbilled hours and Excel project tracking at {{company}} | Demo/Carousel: 4 Rules for AEC Project Margin Control | `[x] Delivered` ([`Sprint-01/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **Retail & Wholesale Distribution** | Multi-Branch `Shop Manager`, Purchasing & Double-Entry Ledger | Unifying branch POS and wholesale stock at {{company}} | Demo/Carousel: 4 Rules for Multi-Branch Inventory Control | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **Logistics, Courier & Interstate Haulage** | `Fleet Manager`, `Dispatch Manager` & Digital Waybill Control | Stopping freight margin leakage and paper waybills at {{company}} | Demo/Carousel: 4 Rules for Profitable Fleet Dispatch | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **Hospitals, Clinics & Diagnostics** | `Hospital Manager`: Appointments, Patient Billing & Shift Workforce | Ending clinic billing leaks and pharmacy stockouts at {{company}} | Demo/Carousel: 4 Rules for Connected Clinic Operations | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **Real Estate & Property Management** | `Facility Manager`: Tenant Portfolios, Rent Schedules & Maintenance | Tracking rent arrears and service charges cleanly at {{company}} | Demo/Carousel: 4 Rules for Automated Estate Management | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **Hospitality, Hotels & Serviced Apartments** | `Hotel Manager`: Reservations, Housekeeping, Bar POS & Payroll | Closing room-revenue leaks and kitchen shrinkage at {{company}} | Demo/Carousel: 4 Rules for High-Margin Hospitality | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **Automotive Dealerships & Service Workshops** | Vehicle Inventory, 150-Point Inspection & Service Bay Billing | Managing bay turnaround and spare-part shrinkage at {{company}} | Demo/Carousel: 4 Rules for Modern Auto Workshop ERP | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **Manufacturing & Production SMEs** | Raw-Material BOMs, Production Batches & Costing Accuracy | Stopping raw-material variance on the factory floor at {{company}} | Demo/Carousel: 4 Rules for SME Production Costing | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **Financial Services & Advisory Practices** | Client CRM, Retainer Invoicing, HR & Statutory Accounting | Automating client retainers and partner utilization at {{company}} | Demo/Carousel: 4 Rules for Advisory Firm Operations | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **Construction & Civil Engineering Contractors** | Site Procurement, Materials Control & BOQ Expense Tracking | Stopping site material diversion and BOQ overruns at {{company}} | Demo/Carousel: 4 Rules for Construction Cost Control | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **Food Processing & Agro-Allied Distributors** | Batch/Expiry Inventory, Cold-Chain Dispatch & Distributor Credit | Eliminating expired batch write-offs and credit leaks at {{company}} | Demo/Carousel: 4 Rules for Agro-Allied Distribution | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **Multi-Branch Conglomerates & Enterprise Groups** | Consolidated Multi-Tenant ERP, `Workforce`, `Strategy` & `Voice Agent` | Giving group CEOs live multi-subsidiary visibility at {{company}} | Demo/Carousel: 4 Rules for Group-Wide ERP Governance | `[ ] Queued` |
 
 ---
 
-## 3. Sprint 1: Impulse Buy (Brand: Ofia) — 9 Months / 36 Weeks Ledger
+## 3. Sprint 02: Ofia Storefront for Different Verticals (Brand: Ofia · Weeks 01–12)
 
-> **Primary Audience**: Instagram/TikTok boutique owners, social sellers, Meta ads advertisers  
-> **Core Thesis**: *"You are paying Mark Zuckerberg for traffic, but losing the sale because your checkout requires human intervention."*  
-> **Product Pitch**: **Ofia Shop Manager & Shopfront** (`client_slug.ofia.shop`, `https://www.ofia.ng/products`)
-
-### 📅 Month 1
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 1**: The Core Problem | TOFU (Foundation) | Why Instagram brands struggle to scale... | Are you losing viral sales in th... | Skit/Narration: The panic of goi... | Carousel: The true cost of 'DM f... | `[x] Re-Evaluated` | [`Sprint-01/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-01/) |
-| **Week 2**: The Core Vision | TOFU (Foundation) | One automated checkout system across W... | Unifying your social traffic. | Whiteboard: Routing 3 different ... | Diagram: The unified social chec... | `[x] Re-Evaluated` | [`Sprint-01/Week-02/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-02/) |
-| **Week 3**: The Tangible Pains | MOFU (Authority) | 3 manual variant tracking bottlenecks ... | Still tracking colors and sizes ... | Screen recording: Fixing the var... | Infographic: 3 signs your varian... | `[x] Re-Evaluated` | [`Sprint-01/Week-03/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-03/) |
-| **Week 4**: Authority / Process | MOFU (Authority) | Why Social Commerce Brands Lose 60% of... | How we build for impulse buyers. | Founder Story: The architecture ... | Single Image: The anatomy of a h... | `[x] Re-Evaluated` | [`Sprint-01/Week-04/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-04/) |
-
-### 📅 Month 2
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 5**: The Warning Signs | TOFU (Foundation) | Why Instagram Brands Struggle to Handl... | Are you losing 60% of viral sale... | Skit/Narration: The exhaustion o... | Carousel: 3 signs your Instagram... | `[x] Re-Evaluated` | [`Sprint-01/Week-05/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-05/) |
-| **Week 6**: The Trust Deficit & Payment Abandonment | TOFU (Foundation) | Why 40% of First-Time Social Buyers Ghost You at Payment... | The Ofia Commerce Brief — Edition #47 | Skit/Narration: The Screenshot Trap... | Carousel: Why 40% of Social Shoppers Ghost You... | `[x] Re-Evaluated` | [`Sprint-01/Week-06/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-06/) |
-| **Week 7**: The Solution Demo | MOFU (Authority) | Mini case study: Automating a 5,000-or... | See how [Brand] survived a viral... | Screen recording: Watch an escro... | Diagram: The viral traffic survi... | `[ ] Queued` | `Sprint-01/Week-07/` |
-| **Week 8**: First-Party CRM & Cart Recovery | MOFU (Authority) | Why Relying on Social Algorithms Costs Boutiques Repeat Sales: 10 Ways... | The Ofia Commerce Brief — Edition #49 | Skit/Narration: The Algorithm Trap... | Carousel: First-Party CRM & Cart Recovery... | `[x] Re-Evaluated` | [`Sprint-01/Week-08/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-08/) |
-
-### 📅 Month 3
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 9**: The Missing Margin Mystery | MOFU (Consideration) | Why Social Commerce Brands Lose Hidden Margins: 10 Ways... | The Ofia Commerce Brief — Edition #50 | Skit/Narration: The Missing Margin Mystery... | Carousel: Unmatched Bank Transfers & Courier Leaks... | `[x] Re-Evaluated` | [`Sprint-01/Week-09/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-09/) |
-| **Week 10**: The Autonomous Boutique | MOFU (Consideration) | Why Social Retail Brands Need an Autonomous Boutique to Hit ₦50M/Month: 10 Ways... | The Ofia Commerce Brief — Edition #51 | Skit/Narration: The Autonomous Boutique... | Carousel: Scaling to ₦50M/Month Without DM Armies... | `[x] Re-Evaluated` | [`Sprint-01/Week-10/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-10/) |
-| **Week 11**: Proof & Walkthrough | BOFU (Conversion) | From DM chaos to automated checkout... | The Ofia Commerce Brief — Edition #52 | Screen recording: Unified dashboard ingesting 3 platforms... | Diagram: Before & After of social commerce automation | `[x] Delivered` | [`Sprint-01/Week-11/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-11/) |
-| **Week 12**: Framework & FAQ | BOFU (Conversion) | The framework to handle 5,000 orders w... | FAQ: How does the payment escrow... | Founder Story: The one framework... | Single Image: The top 5 question... | `[x] Delivered` | [`Sprint-01/Week-12/`](file:///Volumes/ReedBreedCC/9mm/Sprint-01/Week-12/) |
-
-### 📅 Month 4
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 13**: The Real Result | BOFU (Proof) | What changed after [Brand] automated t... | How [Brand] survived a 5,000-ord... | Interview: A founder explaining ... | Carousel: Before & After: The an... | `[ ] Queued` | `Sprint-01/Week-13/` |
-| **Week 14**: How to Evaluate | MOFU (Consideration) | How to evaluate social commerce softwa... | Don't buy a link-in-bio tool unt... | Whiteboard: 3 things your social... | Infographic: The Social Seller's... | `[ ] Queued` | `Sprint-01/Week-14/` |
-| **Week 15**: 3 Lessons Learned | MOFU (Authority) | 3 lessons from a brand that processes ... | What we learned from processing ... | Narration: The biggest mistake s... | Carousel: 3 lessons from the soc... | `[ ] Queued` | `Sprint-01/Week-15/` |
-| **Week 16**: What They Misunderstand | TOFU (Awareness) | What most founders misunderstand about... | Is 'DM for price' actually killi... | Skit: The customer who just want... | Single Image: The hidden cost of... | `[ ] Queued` | `Sprint-01/Week-16/` |
-
-### 📅 Month 5
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 17**: The Advanced Use Case | MOFU (Authority) | How to run a viral flash sale on Insta... | Are you afraid of running out of... | Whiteboard: The fail-safe invent... | Carousel: 4 rules for surviving ... | `[ ] Queued` | `Sprint-01/Week-17/` |
-| **Week 18**: The Core Loop | TOFU (Foundation) | A simple system: From a TikTok view di... | What is the shortest path to a s... | Screen recording: Watch a custom... | Diagram: The perfect social comm... | `[ ] Queued` | `Sprint-01/Week-18/` |
-| **Week 19**: The Objection Handler | BOFU (Conversion) | Why 'talking to customers' in the DMs ... | Do your customers actually want ... | Response Video: 'I don't want to... | Infographic: What buyers mean wh... | `[ ] Queued` | `Sprint-01/Week-19/` |
-| **Week 20**: The Executive View | MOFU (Authority) | How top social commerce founders track... | What metrics are you looking at ... | Founder Story: The dashboard tha... | Single Image: The Social Founder... | `[ ] Queued` | `Sprint-01/Week-20/` |
-
-### 📅 Month 6
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 21**: The Enterprise Standard | MOFU (Authority) | 3 capabilities every 7-figure social c... | Are you building a hobby or an e... | Whiteboard: The 3 pillars of hig... | Carousel: The 7-figure social se... | `[ ] Queued` | `Sprint-01/Week-21/` |
-| **Week 22**: The Before & After | BOFU (Proof) | Before & After: Managing 500 DMs manua... | The true cost of manual DM repli... | Screen recording: Side-by-side c... | Diagram: The 'Before & After' of... | `[ ] Queued` | `Sprint-01/Week-22/` |
-| **Week 23**: The Biggest Mistake | MOFU (Consideration) | The biggest mistake growing Instagram ... | Did your viral reel actually cos... | Narration: The brand that went v... | Infographic: 3 ways to ruin a vi... | `[ ] Queued` | `Sprint-01/Week-23/` |
-| **Week 24**: Ask Us Anything | TOFU (Community) | Ask Us Anything: Social Commerce & Ins... | What's your biggest checkout cha... | Response Video: Rapid-fire answe... | Single Image: Drop your biggest ... | `[ ] Queued` | `Sprint-01/Week-24/` |
-
-### 📅 Month 7
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 25**: The Hard Lesson | MOFU (Authority) | One lesson Instagram brands should lea... | The business lesson we wish we l... | Founder Story: The day we realiz... | Carousel: The 1 lesson that chan... | `[ ] Queued` | `Sprint-01/Week-25/` |
-| **Week 26**: The Phase Recap | TOFU (Community) | What 1,000 social commerce founders ta... | Phase 2 Recap: The state of Inst... | Narration: The most surprising t... | Infographic: 3 trends shaping th... | `[ ] Queued` | `Sprint-01/Week-26/` |
-| **Week 27**: The Direct Pitch | BOFU (Conversion) | Who our automated social checkout is a... | Is your brand ready for automati... | Whiteboard: Qualifying yourself:... | Single Image: Who this is for vs... | `[ ] Queued` | `Sprint-01/Week-27/` |
-| **Week 28**: The Rollout Process | BOFU (Conversion) | How deploying a zero-touch checkout ac... | What happens after you sign up? | Screen recording: Walking throug... | Diagram: The Social Store Rollou... | `[ ] Queued` | `Sprint-01/Week-28/` |
-
-### 📅 Month 8
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 29**: The Ultimate Objection | BOFU (Conversion) | Is an automated social checkout worth ... | Are you afraid of transaction fe... | Whiteboard: Calculating the invi... | Carousel: Transaction Fees vs Ab... | `[ ] Queued` | `Sprint-01/Week-29/` |
-| **Week 30**: The Action Plan | BOFU (Conversion) | How to launch your automated Instagram... | The 3-step launch plan. | Screen recording: Moving from 'D... | Diagram: The 3-step Social Setup... | `[ ] Queued` | `Sprint-01/Week-30/` |
-| **Week 31**: The Expert Deep Dive | MOFU (Authority) | A conversation with a Top 1% social co... | We asked an influencer how they ... | Interview: A 10-minute sit-down ... | Infographic: 3 rules from the To... | `[ ] Queued` | `Sprint-01/Week-31/` |
-| **Week 32**: The Final Checklist | TOFU (Foundation) | The practical checklist for your next ... | Don't launch your next product w... | Narration: Reviewing a failed pr... | Single Image: The Viral Launch C... | `[ ] Queued` | `Sprint-01/Week-32/` |
-
-### 📅 Month 9
-| Week # & Theme | Funnel Focus | Stream 1: Blog & SEO | Stream 2: HTML Email Blast | Stream 3: Video Script | Stream 4: Social & Carousel | Status | Folder / Deliverables |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 33**: The Community Story | TOFU (Community) | How a community of Instagram sellers b... | Are you selling in a silo? | Interview: A roundtable with 3 f... | Carousel: 3 ways to leverage com... | `[ ] Queued` | `Sprint-01/Week-33/` |
-| **Week 34**: The Cost of Inaction | MOFU (Agitation) | The true cost of staying manual when y... | What happens if your reel actual... | Whiteboard: Calculating the chur... | Infographic: The cost of inactio... | `[ ] Queued` | `Sprint-01/Week-34/` |
-| **Week 35**: The Decision Framework | MOFU (Consideration) | How to choose the right social commerc... | Are all 'link in bio' tools the ... | Narration: The mistake we made w... | Single Image: The Social Seller'... | `[ ] Queued` | `Sprint-01/Week-35/` |
-| **Week 36**: The Final Push | BOFU (Conversion) | What exactly happens after you request... | Are you hesitant to book a call? | Screen recording: Behind the sce... | Diagram: From Enquiry to Live Ch... | `[ ] Queued` | `Sprint-01/Week-36/` |
+| Week (2027 Campaign) | Storefront Vertical (`TENANT_VERTICAL_ARCHETYPES`) | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **Fashion & Apparel (`fashion`)** | Sizes, Prints, Bespoke Tailoring Bookings (`SRV-FASH-01`) & Instant Pay | Ending "DM for price" on Instagram fashion drops at {{company}} | Demo/Carousel: 4 Rules for Fashion Storefront Conversion | `[x] Delivered` ([`Sprint-02/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **Gadgets & Electronics (`gadgets`)** | Storage/RAM Specs, Warranty Months & Diagnostics (`SRV-GAD-01`) | Winning buyer trust with Protected Escrow at {{company}} | Demo/Carousel: 4 Rules for Selling Electronics Online | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **Food, Restaurants & Catering (`food`)** | Prep Time, Dietary Badges, VIP Dining & Catering (`SRV-FOOD-02`) | Turning Instagram food cravings into prepaid orders at {{company}} | Demo/Carousel: 4 Rules for Zero-Commission Food Ordering | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **Beauty, Cosmetics & Personal Care (`beauty`)** | Skin/Hair Types, Organic Badges & Salon Bookings (`SRV-BEAU-01`) | Combining skincare SKUs and studio bookings at {{company}} | Demo/Carousel: 4 Rules for Beauty Brand Repeat Sales | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **Home & Living / Furniture (`home-living`)** | Dimensions, Material Specs & White-Glove Assembly (`SRV-HOME-01`) | Closing high-ticket furniture orders with milestone escrow at {{company}} | Demo/Carousel: 4 Rules for High-Ticket Furniture E-Commerce | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **Cars, Auto Parts & Accessories (`cars`)** | Make/Model/VIN Fitment & 150-Point Inspections (`SRV-CAR-01`) | Converting auto-parts enquiries without wrong-fit returns at {{company}} | Demo/Carousel: 4 Rules for Automotive Parts Storefronts | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **Health & Pharmacy (`pharmacy`)** | Active Ingredients, Batch/Expiry, NAFDAC No. & Consults (`SRV-PHARM-01`) | Running compliant digital pharmacy refills at {{company}} | Demo/Carousel: 4 Rules for Safe Online Pharmacy Retail | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **Property Rentals & Short-Lets (`property`)** | Floor Area, Lease Cadence, Guided Viewings (`SRV-PROP-01`) & Title Checks | Turning property listings into verified paid viewings at {{company}} | Demo/Carousel: 4 Rules for Direct Property Storefronts | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **General Retail, Books & Stationery (`retail`)** | Barcode POS Sync, Custom Engraving (`SRV-RET-01`) & Corporate Gifting | Unifying back-to-school bookshop and online stock at {{company}} | Demo/Carousel: 4 Rules for Omnichannel Specialty Retail | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **Hardware, Solar & Building Materials (`hardware`)** | kVA/Battery Specs, Contractor Tiered Pricing & Solar Audits (`SRV-HARD-01`) | Quoting solar & contractor hardware orders in minutes at {{company}} | Demo/Carousel: 4 Rules for Solar & Hardware Storefronts | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **Courier & Fleet Dispatch (`dispatch`)** | Vehicle Class, Max Weight, Corridor SLAs & Merchant Pickups (`SRV-DISP-02`) | Automating parcel booking and ePOD tracking at {{company}} | Demo/Carousel: 4 Rules for Self-Service Dispatch Portals | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **Gifts, Agro-Produce & Seasonal Bundles** | Festive Gift Hampers, Pre-Orders & Bulk Agro Catalogues | Capturing December corporate gift bundles cleanly at {{company}} | Demo/Carousel: 4 Rules for Peak-Season Storefront Drops | `[ ] Queued` |
 
 ---
 
-## 4. Production Master Roadmap: Sprints 2 to 8 (9 Months / 36 Weeks)
+## 4. Sprint 03: ResultsPro for Schools — `ResultsPro` + 21 `CampusPro` Submodules (Brand: ResultsPro · Weeks 01–12)
 
-### 📌 Sprint 2: Supply Chain (B2B) (Brand: OFIA)
-* **Audience**: Wholesale distributors, FMCG suppliers, logistics
-* **Primary Product**: Ofia Inventory IMS & Logistics Command Center
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-05/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-02/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why heavy logistics and w... | Are your apex distributor... | Skit/Narration: The chaos... | Carousel: Paper quoting v... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your wholesale su... | Are paper invoices slowin... | Skit/Narration: The wareh... | Infographic: 3 indicators... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | What enterprise buyers ac... | The modern procurement ch... | Skit/Narration: An enterp... | Carousel: The Beginner's ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Distr... | How [Brand] cut their who... | Interview: A warehouse ma... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to dynamically price ... | Are your logistics margin... | Whiteboard: Routing logis... | Carousel: 4 rules for pro... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities large whol... | What does success look li... | Whiteboard: The 3 pillars... | Carousel: The enterprise ... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson wholesale dist... | The logistics lesson we w... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is digitizing a wholesale... | Are you afraid of the ERP... | Whiteboard: Calculating t... | Carousel: ERP Cost vs Los... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How a network of wholesal... | Are you dispatching in a ... | Interview: A roundtable w... | Carousel: 3 ways enterpri... |
-
-### 📌 Sprint 3: Marketplaces (Brand: OFIA)
-* **Audience**: Multi-merchant markets, local directory pros
-* **Primary Product**: Ofia Niche Marketplace & Escrow Booking
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-05/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why top independent selle... | Are you tired of renting ... | Skit/Narration: The margi... | Carousel: The math behind... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your business has... | Is Jumia capping your gro... | Skit/Narration: A seller ... | Infographic: 3 signs you ... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | Beginner's guide to build... | Ready to stop paying 15% ... | Skit/Narration: A custome... | Carousel: The Anatomy of ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Brand... | How [Brand] recovered the... | Interview: A founder expl... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to run an SMS retarge... | Are you leaving money on ... | Whiteboard: Building a fi... | Carousel: 4 rules for ind... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities every 7-fi... | Are you ready to compete ... | Whiteboard: The 3 pillars... | Carousel: The 7-figure in... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson marketplace se... | The e-commerce lesson we ... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is paying for independent... | Are you afraid of losing ... | Whiteboard: Calculating t... | Carousel: Hosting Fees vs... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How a community of indepe... | Are you migrating in a si... | Interview: A roundtable w... | Carousel: 3 ways independ... |
-
-### 📌 Sprint 4: Omnichannel Retail (Brand: OFIA)
-* **Audience**: Multi-location retail, walk-in showrooms
-* **Primary Product**: Ofia POS Terminal & Enterprise ERP
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-05/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why massive physical show... | 500 Google reviews, but z... | Skit/Narration: The walk-... | Carousel: The disconnect ... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your physical sho... | Are walk-in customers lea... | Skit/Narration: The cashi... | Infographic: 3 signs your... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | What modern walk-in custo... | Why your customers are ch... | Skit/Narration: A custome... | Carousel: The Anatomy of ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Retai... | How [Brand] doubled sales... | Interview: A store manage... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to run a 'Buy Online,... | Are you leveraging your p... | Whiteboard: The inventory... | Carousel: 4 rules for hyb... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities massive ph... | What does success look li... | Whiteboard: The 3 pillars... | Carousel: The enterprise ... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson physical retai... | The retail lesson we wish... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is upgrading a legacy POS... | Are you afraid of the har... | Whiteboard: Calculating t... | Carousel: POS Upgrade Cos... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How a network of supermar... | Are you building your ret... | Interview: A roundtable w... | Carousel: 3 ways hybrid r... |
-
-### 📌 Sprint 5: K-12 Admin (Brand: RESULTSPRO)
-* **Audience**: Private schools, school groups (e.g. Greensprings, Corona)
-* **Primary Product**: ResultsPro K-12 Suite & SchoolHub
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-05/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why elite multi-branch sc... | Is your bursar playing de... | Skit/Narration: The panic... | Carousel: The true cost o... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your multi-branch... | Are you still chasing PTA... | Skit/Narration: The bursa... | Infographic: 3 indicators... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | Beginner's guide to digit... | What modern parents expec... | Skit/Narration: A parent ... | Carousel: The anatomy of ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Schoo... | How [School] eliminated e... | Interview: A bursar expla... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to run an automated d... | Are you still printing ex... | Whiteboard: Mapping the s... | Carousel: 4 rules for sec... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities elite mult... | What does success look li... | Whiteboard: The 3 pillars... | Carousel: The enterprise ... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson school proprie... | The administrative lesson... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is standardizing school s... | Are you afraid of the tea... | Whiteboard: Calculating t... | Carousel: Implementation ... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How a network of school p... | Are you running your scho... | Interview: A roundtable w... | Carousel: 3 ways elite sc... |
-
-### 📌 Sprint 6: Tertiary & Campus (Brand: RESULTSPRO)
-* **Audience**: Universities, polytechnics, colleges
-* **Primary Product**: ResultsPro Campus & ExamsPro
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-04/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why universities are stil... | Are site crashes during r... | Skit/Narration: A student... | Carousel: The manual clea... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your university c... | Are your students queuing... | Skit/Narration: The missi... | Infographic: 3 symptoms o... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | What global employers act... | Can an employer verify yo... | Skit/Narration: An alumni... | Carousel: The anatomy of ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Unive... | How [University] eliminat... | Interview: A Registrar ex... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to issue tamper-proof... | Are your transcripts bein... | Whiteboard: Mapping the c... | Carousel: 4 rules for eli... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities world-clas... | What does success look li... | Whiteboard: The 3 pillars... | Carousel: The modern univ... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson universities s... | The IT lesson we wish we ... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is overhauling a universi... | Are you afraid of the Sen... | Whiteboard: Calculating t... | Carousel: IT Rollout Fric... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How progressive Vice-Chan... | Are you building campus I... | Interview: A roundtable w... | Carousel: 3 ways modern u... |
-
-### 📌 Sprint 7: EdTech Scale (Brand: RESULTSPRO)
-* **Audience**: Independent tutors, exam prep centers, course creators
-* **Primary Product**: CoursesPro, TutorsPro, ClassroomPro
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-05/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why massive coding bootca... | Are you drowning in manua... | Skit/Narration: An instru... | Carousel: The scale limit... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your EdTech infra... | Are you drowning in manua... | Skit/Narration: The instr... | Infographic: 3 indicators... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | Beginner's guide to autom... | What asynchronous learner... | Skit/Narration: A remote ... | Carousel: The anatomy of ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Bootc... | How [EdTech] scaled to 5,... | Interview: A founder expl... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to run an automated t... | Are you manually grading ... | Whiteboard: Mapping the a... | Carousel: 4 rules for sca... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities elite EdTe... | What does success look li... | Whiteboard: The 3 pillars... | Carousel: The massive EdT... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson EdTech founder... | The scaling lesson we wis... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is building automated CI/... | Are you afraid of the eng... | Whiteboard: Calculating t... | Carousel: Automation Cost... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How a network of EdTech f... | Are you scaling your boot... | Interview: A roundtable w... | Carousel: 3 ways EdTech p... |
-
-### 📌 Sprint 8: Gov & Corp Matrix (Brand: RESULTSPRO)
-* **Audience**: Ministries of education, state boards, corporate learning
-* **Primary Product**: Institutional Compliance Matrix & Enterprise Ledger
-* **Horizon**: 9 Months (Weeks 1 to 36)
-* **Status**: `[x] Weeks 01–12 Delivered` (Deliverables: [`Week-01`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-01/), [`Week-02`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-02/), [`Week-03`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-03/), [`Week-04`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-04/), [`Week-05`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-05/), [`Week-06`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-06/), [`Week-07`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-07/), [`Week-08`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-08/), [`Week-09`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-09/), [`Week-10`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-10/), [`Week-11`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-11/), [`Week-12`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-12/))
-| Month | Weeks Covered | Funnel Themes | Stream 1 Focus | Stream 2 Focus | Stream 3 Focus | Stream 4 Focus |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Month 1** | Week 1 – Week 4 | Foundation, Foundation, Authority, Authority | Why ministries of educati... | Are ghost workers drainin... | Skit/Narration: The panic... | Carousel: Manual reportin... |
-| **Month 2** | Week 5 – Week 8 | Foundation, Foundation, Authority, Authority | 3 signs your institutiona... | Are ghost workers hiding ... | Skit/Narration: The audit... | Infographic: 3 symptoms o... |
-| **Month 3** | Week 9 – Week 12 | Consideration, Consideration, Conversion, Conversion | What foreign funders and ... | The modern public-sector ... | Skit/Narration: An enterp... | Carousel: The Beginner's ... |
-| **Month 4** | Week 13 – Week 16 | Proof, Consideration, Authority, Awareness | What changed after [Minis... | How [State] eliminated gh... | Interview: A Director exp... | Carousel: Before & After:... |
-| **Month 5** | Week 17 – Week 20 | Authority, Foundation, Conversion, Authority | How to run a state-wide b... | Are you preparing for a m... | Whiteboard: Mapping the s... | Carousel: 4 rules for sur... |
-| **Month 6** | Week 21 – Week 24 | Authority, Proof, Consideration, Community | 3 capabilities multinatio... | What does success look li... | Whiteboard: The 3 pillars... | Carousel: The enterprise ... |
-| **Month 7** | Week 25 – Week 28 | Authority, Community, Conversion, Conversion | One lesson public-sector ... | The compliance lesson we ... | Founder Story: The day we... | Carousel: The 1 lesson th... |
-| **Month 8** | Week 29 – Week 32 | Conversion, Conversion, Authority, Foundation | Is deploying a real-time ... | Are you afraid of departm... | Whiteboard: Calculating t... | Carousel: Internal Resist... |
-| **Month 9** | Week 33 – Week 36 | Community, Agitation, Consideration, Conversion | How progressive governmen... | Are you managing public d... | Interview: A roundtable w... | Carousel: 3 ways enterpri... |
+| Week (2027 Campaign) | School / CampusPro Focus | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **Admissions & Student Rosters (`/admission`, `/students`)** | Zero-Paper Admissions Pipeline, Tours & Enrolment Conversion | Turning January parent enquiries into enrolled students at {{company}} | Demo/Carousel: 4 Rules for Modern School Admissions | `[x] Delivered` ([`Sprint-03/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-03/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **AI Marksheets, Attendance & Staff HR (`/attendance`, `/staff`)** | Classroom Teachers: AI Handwritten Marksheets & Biometric Attendance | Giving teachers their evenings back during CA entry at {{company}} | Demo/Carousel: 4 Rules for Error-Free Result Processing | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **Parents CRM & Unified Messaging (`/parents`, `/messaging`)** | Broadcast Circulars, Read Receipts & Transparent Parent Portals | Ending WhatsApp rumour loops with verified parent alerts at {{company}} | Demo/Carousel: 4 Rules for High-Trust Parent Comms | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **Academic Ops, Timetables & Exam Scheduling (`/academic`)** | Sessions, Class Arms, Subject Allocation & Clash-Free Timetables | Automating term timetables and exam halls at {{company}} | Demo/Carousel: 4 Rules for Term Academic Scheduling | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **Financials & Institutional Bursary (`/financials`)** | Student Virtual Accounts, Automated Invoices & Zero-Teller Reconciliation | Stopping unverified bank transfer screenshots at {{company}} | Demo/Carousel: 4 Rules for Automated School Bursaries | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **Multi-Campus Principal Pulse, Hostel & Library (`/hostel`, `/library`)** | Consolidated Multi-Campus Oversight, Digital Exeats & Library Circulation | Running three school campuses from one Principal dashboard at {{company}} | Demo/Carousel: 4 Rules for Multi-Campus Governance | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **Payroll, School Transport & Cafeteria (`/transportation`, `/cafeteria`)** | Bus Route Manifests, Cashless Tuck-Shop Wallets & Staff Payroll | Securing school bus pickups and cashless tuck shops at {{company}} | Demo/Carousel: 4 Rules for Safe School Logistics & Wallets | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **Gate Security, Clinic & New Session (`/security`, `/clinic`)** | Visitor Logs, Authorized Pickup Verification & Student Health Passports | Securing campus gates and infirmary records before resumption at {{company}} | Demo/Carousel: 4 Rules for Back-to-School Campus Safety | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **School Group Analytics & Calendar** | Cross-School Benchmarking, Executive Dashboards & Term Events | Giving school-group boards real-time academic intelligence at {{company}} | Demo/Carousel: 4 Rules for School-Group Analytics | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **Discipline, Co-Curricular & HR Leave (`/discipline`, `/co-curricular`)** | Pastoral Care Logs, House/Club Points & Automated Staff Leave Approvals | Tracking student conduct and teacher leave cleanly at {{company}} | Demo/Carousel: 4 Rules for Holistic Campus Operations | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **Debt Recovery, Inventory & Procurement (`/inventory`)** | Fee Arrears Follow-Up, Lab/Asset Stock & Vendor Purchase Approvals | Closing term fee arrears and textbook shrinkage at {{company}} | Demo/Carousel: 4 Rules for Term-End Fee Collections | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **Facilities, Alumni, Mobile App & Voice AI (`/facilities`, `/alumni`, `/mobile-app`, `/voice-ai`)** | Annual Governance, Branded School Apps & Automated Voice AI Outreach | Launching your school's branded parent app for 2028 at {{company}} | Demo/Carousel: 4 Rules for Connected School Ecosystems | `[ ] Queued` |
 
 ---
 
-## 5. ComplianceHub.ng Production Ledger: Sprints 09 to 12 (Weeks 01–12)
+## 5. Sprint 04: ResultsPro for Families & Tutors (Brand: ResultsPro · Weeks 01–12)
 
-| Sprint | Target Audience | Primary Product | Weeks 01–04 Status | Weeks 05–12 Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sprint 09: CAC Corporate Governance** | SME founders, MDs, Company Secretaries, CFOs | ComplianceHub Corporate Governance Suite | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-05/), [`W06`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-06/), [`W07`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-07/), [`W08`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-08/), [`W09`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-09/), [`W10`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-10/), [`W11`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-11/), [`W12`](file:///Volumes/ReedBreedCC/9mm/Sprint-09/Week-12/)) | `[x] Weeks 01–12 Delivered` |
-| **Sprint 10: Statutory Quad & Tender Readiness** | Federal contractors, EPC firms, CFOs | ComplianceHub HubCalendar & Payroll Audit Shield | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-05/), [`W06`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-06/), [`W07`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-07/), [`W08`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-08/), [`W09`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-09/), [`W10`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-10/), [`W11`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-11/), [`W12`](file:///Volumes/ReedBreedCC/9mm/Sprint-10/Week-12/)) | `[x] Weeks 01–12 Delivered` |
-| **Sprint 11: High-Scrutiny Sector Clearances (AML)** | Real estate developers, auto dealers, DNFBPs | ComplianceHub HubAML | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-05/), [`W06`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-06/), [`W07`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-07/), [`W08`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-08/), [`W09`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-09/), [`W10`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-10/), [`W11`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-11/), [`W12`](file:///Volumes/ReedBreedCC/9mm/Sprint-11/Week-12/)) | `[x] Weeks 01–12 Delivered` |
-| **Sprint 12: Enterprise Data Privacy (NDPA 2023)** | Fintech CTOs, scaleup founders, DPOs | ComplianceHub HubPrivacy | `[x] Re-Evaluated` ([`W01`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-01/), [`W02`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-02/), [`W03`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-03/), [`W04`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-04/), [`W05`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-05/), [`W06`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-06/), [`W07`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-07/), [`W08`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-08/), [`W09`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-09/), [`W10`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-10/), [`W11`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-11/), [`W12`](file:///Volumes/ReedBreedCC/9mm/Sprint-12/Week-12/)) | `[x] Weeks 01–12 Delivered` |
+| Week (2027 Campaign) | Product & Family/Tutor Use Case | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **`ClassroomPro`: NERDC-Aligned Study Hub** | Structured Syllabus Notes & Topic Hubs Replacing Scattered PDFs | Giving your child a curriculum-aligned study desk at {{company}} | Demo/Carousel: 4 Rules for Structured Home Revision | `[x] Delivered` ([`Sprint-04/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-04/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **`TutorsPro`: Verified Tutor Discovery** | Vetted Subject Specialists, Transparent Profiles & Parent Reviews | Finding a verified Mathematics or Physics tutor safely at {{company}} | Demo/Carousel: 4 Rules for Vetting Private Tutors | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **`ExamsPro`: WAEC / NECO / JAMB CBT Drills** | Timed Mock CBT Practice & Instant Weak-Topic Diagnostics | Preparing candidates for CBT exam speed before March mocks at {{company}} | Demo/Carousel: 4 Rules for High-Score CBT Prep | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **`TutorsPro` + `ExamsPro`: Coaching-Centre Bundle** | Pairing Live Whiteboard Tutoring with Weekly Automated CBT Diagnostics | Turning coaching centres into data-driven pass engines at {{company}} | Demo/Carousel: 4 Rules for Coaching-Centre Results | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **`ClassroomPro` Active Recall & `PuzzlePro` STEM** | Flashcards, Offline Revision & Gamified Coding/Logic Challenges | Turning screen time into productive STEM mastery at {{company}} | Demo/Carousel: 4 Rules for Active Recall & Kids STEM | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **`ClassroomPro` Voice AI Tutor & Holiday Pods** | 24/7 Voice-Guided Explanations & Guided Summer Learning Pods | Keeping students sharp during the long holiday without tutor burnout | Demo/Carousel: 4 Rules for Productive Holiday Learning | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **`ExamsPro` Professional & Vocational CBT (`/ads/ican`)** | ICAN, Post-UTME & Technical Certification Mock Test Banks | Scaling professional exam prep with timed analytics at {{company}} | Demo/Carousel: 4 Rules for Professional Exam Mastery | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **Back-to-School Family Readiness Loop** | Bridging End-of-Session Weaknesses Before New-Term Resumption | Diagnosing learning gaps before September resumption at {{company}} | Demo/Carousel: 4 Rules for Back-to-School Readiness | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **`TutorsPro` Remedial Pods & Parent Progress Alerts** | Real-Time Parent Dashboards, Attendance & Weekly Mastery Reports | Giving busy parents live visibility into every tutoring hour | Demo/Carousel: 4 Rules for Accountable Home Tutoring | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **`PuzzlePro` STEM Clubs & Logic Competitions** | Inter-School Coding Challenges, Robotics & Critical Thinking Leaderboards | Launching after-school coding clubs that students love at {{company}} | Demo/Carousel: 4 Rules for School STEM Engagement | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **Peak Exam Monetization (`ExamsPro` + `TutorsPro`)** | Year-End Exam Readiness Cohorts & Automated Practice Bundles | Maximizing tutor bookings and exam-prep passes in Q4 at {{company}} | Demo/Carousel: 4 Rules for Exam-Season Conversions | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **The Connected Family Annual Learning Review** | Case Study: `ResultsPro` Diagnostic → `ClassroomPro` → `TutorsPro` → `ExamsPro` | Mapping your child's full 2028 academic growth loop | Demo/Carousel: 4 Rules for Year-Round Student Mastery | `[ ] Queued` |
 
 ---
 
-## 6. Platform Screen & Feature Anchor Cross-Reference
+## 6. Sprint 05: ResultsPro for Coaches & Academies — `CoursesPro` (Brand: ResultsPro · Weeks 01–12)
 
-The multi-agent swarm maps each sprint's content to authentic software workflows documented in [`AGENT/Skills.md §2`](file:///Volumes/ReedBreedCC/9mm/AGENT/Skills.md):
+| Week (2027 Campaign) | `CoursesPro` Capability / Case Study | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **Cohort & Curriculum Architecture** | Structuring Modules, Drip Schedules & Prerequisite Gating Without Drive Chaos | Moving your academy off messy Google Drive folders at {{company}} | Demo/Carousel: 4 Rules for High-Completion Curricula | `[x] Delivered` ([`Sprint-05/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-05/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **Course Storefront & Nigerian Payment Monetization** | Branded Sales Pages, Paystack Checkout, Installments & Launch Coupons | Collecting course fees automatically without manual bank screenshots | Demo/Carousel: 4 Rules for Automated Course Checkout | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **Low-Bandwidth Video & Mobile Media Delivery** | Adaptive Video Streaming & Downloadable Notes for Nigerian Mobile Learners | Stopping student drop-off from heavy, unplayable video files at {{company}} | Demo/Carousel: 4 Rules for Mobile-First Course Delivery | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **Assignments, Capstones & Automated Grading** | Scaling Cohort Feedback Beyond 100 Students Without Instructor Burnout | Ending weekend assignment-grading backlogs at {{company}} | Demo/Carousel: 4 Rules for Scalable Cohort Grading | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **Live Cohort Sessions & Replay Libraries** | Integrated Live Classes, Attendance Logs & Searchable Replay Vaults | Replacing fragmented Zoom links and WhatsApp groups at {{company}} | Demo/Carousel: 4 Rules for Hybrid Cohort Operations | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **Learner Progress Analytics & Drop-Off Intervention** | Identifying Stalled Students at Week 2 Before Cohort Churn Hits | Catching silent student drop-offs early at {{company}} | Demo/Carousel: 4 Rules for Cohort Retention Analytics | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **Vocational & Technical Academy Operations** | Running Multi-Instructor Fashion, Tech & Trade Cohorts on `CoursesPro` | Standardizing practical vocational cohorts across instructors at {{company}} | Demo/Carousel: 4 Rules for Vocational Academy Scale | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **Embedded `ExamsPro` & Verifiable Certificates** | Proctored Milestone Quizzes & Tamper-Proof Completion Credentials | Issuing employer-verifiable certificates automatically at {{company}} | Demo/Carousel: 4 Rules for Credible Online Credentials | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **Affiliate, Referral & Alumni Distribution** | Turning Past Graduates & Partner Tutors Into Commissioned Acquisition Channels | Building a zero-ad-spend referral flywheel at {{company}} | Demo/Carousel: 4 Rules for Academy Referral Loops | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **Corporate L&D & Enterprise Staff Portals** | Packaging Your Course Catalog Into B2B Seat Licences for Nigerian Companies | Winning B2B corporate training contracts with seat dashboards at {{company}} | Demo/Carousel: 4 Rules for B2B Academy Monetization | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **Automated Upsells, Bundles & Alumni Renewals** | Turning Single-Course Buyers Into Multi-Track Annual Members | Increasing lifetime learner revenue before year-end at {{company}} | Demo/Carousel: 4 Rules for Course Bundle Upsells | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **Scaling From 50 WhatsApp Learners to 5,000 Paid Students** | End-to-End Case Study of a Nigerian Academy Scaling on `CoursesPro` | Your 2028 blueprint for a 5,000-student digital academy at {{company}} | Demo/Carousel: 4 Rules for 5,000-Student Academy Scale | `[ ] Queued` |
 
-| Sprint | Target Brand | Featured Module | Core Screen / Route Anchors |
-| :--- | :--- | :--- | :--- |
-| **Sprint 01: Impulse Buy** | **Ofia** | Digital Shopfront & Shop Manager | `client_slug.ofia.shop/shopfront`, `/erp/admin/marketplace`, `/erp/admin/inventory` |
-| **Sprint 02: Supply Chain** | **Ofia** | Inventory IMS & Logistics | `/erp/admin/inventory/warehouses`, `/erp/admin/logistics/dispatch`, `/erp/admin/logistics/fleet` |
-| **Sprint 03: Marketplaces** | **Ofia** | Niche Directory & Escrow | `ofia.ng/[niche]`, `/book/nexa-verified`, `/booking/[ref]/track` |
-| **Sprint 04: Omnichannel** | **Ofia** | POS Register & Accounting | `/erp/admin/pos`, `/erp/accountant/ledger`, `/erp/accountant/reconcile` |
-| **Sprint 05: K-12 Admin** | **ResultsPro** | SchoolHub & Student Gradebooks | `/schoolhub`, `/classroompro`, `/admin/inbox`, `/admin/tickets` |
-| **Sprint 06: Tertiary** | **ResultsPro** | Campus ERP & Transcripts | `/coursespro`, `/examspro`, `/dashboard` |
-| **Sprint 07: EdTech Scale** | **ResultsPro** | LMS & Proctoring Engine | `/tutorspro`, `/coursespro`, `/blog/[slug]` |
-| **Sprint 08: Gov & Corp Matrix** | **ResultsPro** | Institutional Compliance Matrix | `/erp/md`, `/erp/accountant/statutory-remittances`, `/admin/audit-logs` |
-| **Sprint 09: CAC Governance** | **ComplianceHub** | Corporate Governance Suite | `/corporate-audit`, `/modules/cac-governance` |
-| **Sprint 10: Statutory Quad** | **ComplianceHub** | HubCalendar & Payroll Audit Shield | `/modules/hubcalendar`, `/onboarding?module=hubcalendar` |
-| **Sprint 11: DNFBP AML/SCUML** | **ComplianceHub** | HubAML | `/modules/hubaml`, `/onboarding?module=hubaml` |
-| **Sprint 12: NDPA Data Privacy** | **ComplianceHub** | HubPrivacy | `/modules/hubprivacy`, `/onboarding?module=hubprivacy` |
+---
+
+## 7. Sprint 06: ResultsPro for Universities & Ministries — `UniversityPro` & `StatePro [NEW]` (Brand: ResultsPro · Weeks 01–12)
+
+| Week (2027 Campaign) | Platform & Institutional Use Case | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **`UniversityPro`: Digital Admissions & Matriculation** | Zero-Queue Post-UTME Screening, Admission Letters & Matriculation | Eliminating freshman registration queues at {{company}} | Demo/Carousel: 4 Rules for Zero-Queue Campus Intake | `[x] Delivered` ([`Sprint-06/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-06/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **`StatePro [NEW]`: State-Wide EMIS & School Census** | Live Digital Registry of Every Public & Private School Across LGAs | Replacing outdated paper school censuses at {{company}} | Demo/Carousel: 4 Rules for Real-Time State EMIS | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **`UniversityPro`: High-Concurrency Course Registration** | Credit-Unit Rules & Add/Drop Portals That Never Crash Under Peak Load | Ending semester portal crashes during course registration at {{company}} | Demo/Carousel: 4 Rules for Resilient Campus Portals | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **`StatePro [NEW]`: Biometric Teacher Audit & Payroll** | Stopping Ghost Teachers & Unverified Transfers Across State Payrolls | Protecting state education payrolls with biometric audits at {{company}} | Demo/Carousel: 4 Rules for Ghost-Worker Elimination | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **`UniversityPro`: CA, Script Audit & GPA/CGPA Engine** | Immutable Score Entry Eliminating "Missing Script" Exam Crises | Ending missing-script disputes before Senate sitting at {{company}} | Demo/Carousel: 4 Rules for Audit-Proof Exam Scoring | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **`UniversityPro`: Senate Locks & Verifiable Transcripts** | Cryptographic Grade Locks & Instant WES/Employer Transcript Verification | Issuing tamper-proof alumni transcripts in 48 hours at {{company}} | Demo/Carousel: 4 Rules for Eliminating Transcript Fraud | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **`StatePro [NEW]`: SUBEB / UBEC Grant & Infra Ledger** | Tracking Classroom Renovations, Solar & Textbooks Down to Each School | Proving every Naira of UBEC/SUBEB capex on one ledger at {{company}} | Demo/Carousel: 4 Rules for Transparent Capex Ledgers | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **`StatePro [NEW]`: Unified State Exams & Placement** | Digitized Common Entrance, Mock Exams & Merit-Based Placement | Running leak-proof state-wide placement exams at {{company}} | Demo/Carousel: 4 Rules for State Examination Integrity | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **`UniversityPro`: Multi-Desk Graduation Clearance** | Replacing 4-Day Paper Sign-Offs Across Bursary, Library & Hostel | Clearing 5,000 graduating seniors online in minutes at {{company}} | Demo/Carousel: 4 Rules for Digital Graduation Clearance | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **`StatePro [NEW]`: Donor & Partner Audit Dashboards** | World Bank, UNICEF & NGO Grant Reporting With Live School Evidence | Delivering audit-ready donor reports in five minutes at {{company}} | Demo/Carousel: 4 Rules for Donor-Grade Transparency | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **`UniversityPro`: Research Grants & Alumni Endowment** | Tracking Faculty Research Milestones, TETFund Grants & Alumni Giving | Modernizing TETFund grant tracking and alumni outreach at {{company}} | Demo/Carousel: 4 Rules for Campus Grant Governance | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **`StatePro [NEW]`: Commissioner's Command Center** | Unified State-Wide Academic, Attendance & Fiscal Intelligence | Giving Commissioners live visibility across 30+ LGAs at {{company}} | Demo/Carousel: 4 Rules for State Education Command | `[ ] Queued` |
+
+---
+
+## 8. Sprint 07: ComplianceHub for Different Industry Verticals (Brand: ComplianceHub · Weeks 01–12)
+
+| Week (2027 Campaign) | Regulated Industry Vertical | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **Architecture, Engineering & Construction (AEC)** | Federal Tender Readiness, BPP IRR, COREN Licences & Vendor Vetting | Protecting federal tender eligibility from expired certs at {{company}} | Demo/Carousel: 4 Rules for AEC Tender Compliance | `[x] Delivered` ([`Sprint-07/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-07/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **Retail, Wholesale & FMCG Trading** | CAC Annual Returns, FIRS VAT/CIT & NAFDAC/SON Permit Tracking | Preventing bank KYC freezes from unfiled CAC/tax docs at {{company}} | Demo/Carousel: 4 Rules for Retail Statutory Hygiene | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **Logistics, Haulage & Supply Chain** | 120-Truck Permit Calendars, WHT, NSITF & PenCom Across 6 Zones | Stopping interstate haulage impoundments over expired permits at {{company}} | Demo/Carousel: 4 Rules for Fleet Compliance Control | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **Healthcare Providers, Clinics & HMOs** | NDPA Health-Data Protection, NHIA Rules & MDCN Licence Renewals | Securing sensitive patient records under NDPA 2023 at {{company}} | Demo/Carousel: 4 Rules for Healthcare Compliance | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **Real Estate Developers & Property Managers** | MLA 2022 ₦5M/₦10M Cash Rules, SCUML & Title/Buyer KYC | Protecting project escrow accounts from EFCC/SCUML PND holds at {{company}} | Demo/Carousel: 4 Rules for Real Estate AML Readiness | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **Educational Institutions & Training Providers** | NDPA Minor-Data Consent, TRCN Staff Licences & Accreditation | Preparing schools and academies for NDPC privacy audits at {{company}} | Demo/Carousel: 4 Rules for Education Data Governance | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **Automotive Dealers & High-Value DNFBPs** | Tailored SCUML & AML/CFT Controls for Applicable Auto & Luxury Dealers | Screening high-value cash/split-transfer buyers cleanly at {{company}} | Demo/Carousel: 4 Rules for DNFBP AML Screening | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **Manufacturing & Industrial Operators** | NESREA Environmental Permits, SON, ITF Staff Training & Factory Safety | Avoiding plant shutdowns from lapsed environmental/ITF filings at {{company}} | Demo/Carousel: 4 Rules for Industrial Compliance | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **FinTech & Digital Payment Operators** | CBN Circular Tracking, NDPC DCMI Audits, NFIU & FCCPC Readiness | Catching CBN and NDPC rule changes before enforcement at {{company}} | Demo/Carousel: 4 Rules for FinTech RegTech Readiness | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **Professional Services & Consulting Firms** | Board-Ready Audit Packs, Practice Licences (ICAN/NBA) & Client KYC | Delivering one-click board compliance packs at {{company}} | Demo/Carousel: 4 Rules for Advisory Firm Governance | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **Professional Employers & High-Headcount Firms** | Monthly PenCom, PAYE, ITF, NSITF & Automated Deadline Escalations | Eliminating 2% monthly PenCom late-remittance penalties at {{company}} | Demo/Carousel: 4 Rules for Workforce Remittance Control | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **Conglomerates & Multi-Subsidiary Groups** | Group-Wide CAMA 2020 Governance & 12-Module Board Oversight | Giving group boards live compliance visibility across entities at {{company}} | Demo/Carousel: 4 Rules for Group Governance | `[ ] Queued` |
+
+---
+
+## 9. Sprint 08: ComplianceHub 12 Specialized Modules (Brand: ComplianceHub · Weeks 01–12)
+
+| Week (2027 Campaign) | Dedicated Module (`/modules`) | Blog & SEO Focus (`blog-post.md`) | Email Focus (`email-blast.*`) | Video & Social Carousel Focus | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Week 01 (Jan · ₦2.7m)** | **`HubCalendar`** | Master Statutory Filing Calendar (CAC, FIRS, PenCom, ITF, NSITF) | Never missing a statutory filing deadline again at {{company}} | Demo/Carousel: 4 Rules for Statutory Calendar Control | `[x] Delivered` ([`Sprint-08/Week-01/`](file:///Volumes/ReedBreedCC/9mm/Sprint-08/Week-01/)) |
+| **Week 02 (Feb · ₦4.3m)** | **`HubDocs`** | Immutable Compliance Vault & Automated Certificate Expiry Alerts | Stopping lost TCCs and scrambled audit folders at {{company}} | Demo/Carousel: 4 Rules for Audit-Ready Evidence Vaults | `[ ] Queued` |
+| **Week 03 (Mar · ₦7.4m)** | **`HubDue`** | Counterparty & Supplier Due Diligence (CAC, TIN, Sanctions) | Vetting third-party suppliers before signing contracts at {{company}} | Demo/Carousel: 4 Rules for Third-Party Due Diligence | `[ ] Queued` |
+| **Week 04 (Apr · ₦10.4m)** | **`HubPeople`** | Workforce Remittances & Professional Licence Tracking | Tracking every staff certification and pension remittance at {{company}} | Demo/Carousel: 4 Rules for Workforce Compliance | `[ ] Queued` |
+| **Week 05 (May · ₦14.3m)** | **`HubAudit`** | Internal Self-Assessments, Checklists & Remediation Logs | Finding compliance gaps internally before regulators do at {{company}} | Demo/Carousel: 4 Rules for Internal Audit Readiness | `[ ] Queued` |
+| **Week 06 (Jun · ₦14.3m)** | **`HubPrivacy`** | NDPA 2023 RoPA, DSARs, DPIAs & DCMI Audit Readiness | Eliminating ₦10M/2% NDPC privacy exposure at {{company}} | Demo/Carousel: 4 Rules for NDPA 2023 Compliance | `[ ] Queued` |
+| **Week 07 (Jul · ₦10.2m)** | **`HubAML`** | DNFBP BVN/PEP Screening, ₦5M/₦10M Controls & NFIU goAML | Automating CTR/STR trails and cashless escrow gates at {{company}} | Demo/Carousel: 4 Rules for Automated AML/SCUML | `[ ] Queued` |
+| **Week 08 (Aug · ₦10.2m)** | **`HubAcademy`** | Mandatory Regulatory Training & Audit-Proof Completion Logs | Turning staff compliance training into verifiable audit proof at {{company}} | Demo/Carousel: 4 Rules for Compliance Training | `[ ] Queued` |
+| **Week 09 (Sep · ₦10.1m)** | **`HubAlerts`** | Real-Time Nigerian Regulatory Circular Monitoring (CBN, FIRS, CAC, NDPC) | Turning new regulatory circulars into instant action items at {{company}} | Demo/Carousel: 4 Rules for Regulatory Intelligence | `[ ] Queued` |
+| **Week 10 (Oct · ₦10.1m)** | **`HubReport`** | One-Click Board & Regulator Audit-Evidence Binders | Generating boardroom compliance packs in five minutes at {{company}} | Demo/Carousel: 4 Rules for Board Compliance Reporting | `[ ] Queued` |
+| **Week 11 (Nov · ₦10.1m)** | **`HubNotify`** | Multi-Channel WhatsApp, SMS & Email Deadline Escalations | Escalating overdue filings automatically before penalties hit {{company}} | Demo/Carousel: 4 Rules for Compliance Escalations | `[ ] Queued` |
+| **Week 12 (Dec · ₦10.1m)** | **`HubVendors` + Full 12-Module Suite** | Enterprise Vendor Qualification & "Everything Compliance. One Workspace." | Blocking non-compliant POs across all subsidiaries at {{company}} | Demo/Carousel: 4 Rules for Enterprise Suite Integration | `[ ] Queued` |

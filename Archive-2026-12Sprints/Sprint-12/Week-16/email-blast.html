@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The ComplianceHub Regulatory Brief — Edition #16: Encryption-at-Rest and Deletion APIs Live in Code, Not Word Docs</title>
+  <style>
+    @font-face {
+      font-family: 'Dropa';
+      src: url('Dropa-Regular.woff2') format('woff2'),
+           url('../../Dropa-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F6;
+      font-family: 'Dropa', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #14151F;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #064E3B;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button, .btn, img, table, td, div, span {
+      border-radius: 0px !important;
+    }
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        padding: 16px !important;
+      }
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 24px 0; background-color: #FAF9F6;">
+
+  <!-- Hidden Preheader -->
+  <div style="display: none; font-size: 1px; color: #FAF9F6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+    See why NDPA 2023 compliance is a backend engineering deliverable—and how Lagos Principal DevOps Lead Damilola Bakare locked KMS backup encryption and automated DSAR erasure before audit day.
+  </div>
+
+  <!-- Email Wrapper -->
+  <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6;">
+    <tr>
+      <td align="center" style="padding: 12px;">
+        
+        <!-- Main Card Container (600px Max) -->
+        <table role="presentation" class="email-container" width="600" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border-radius: 0px !important; border: 1px solid #E7E4DC; overflow: hidden;">
+          
+          <!-- Top Utility Bar -->
+          <tr>
+            <td style="padding: 12px 32px; background-color: #FAF9F6; border-bottom: 1px solid #E7E4DC; font-size: 11px; color: #7B7D8C;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td>Edition #16 · February 22, 2027 · 4-min read</td>
+                  <td align="right"><a href="https://www.compliancehub.ng" style="color: #064E3B; font-weight: 700; text-decoration: none;">ComplianceHub.ng</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Masthead & Header Logo -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; border-bottom: 2px solid #064E3B; background-color: #FFFFFF;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 14px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="44" height="44" style="width: 44px !important; max-width: 44px !important; height: 44px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <span style="font-size: 11px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1.5px; display: block;">COMPLIANCEHUB · REGULATORY GOVERNANCE BRIEFING</span>
+                    <strong style="font-size: 20px; color: #064E3B; display: block; line-height: 1.2;">THE COMPLIANCEHUB REGULATORY BRIEF</strong>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Editorial Opening -->
+          <tr>
+            <td style="padding: 28px 32px 20px 32px; background-color: #FFFFFF;">
+              <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #14151F;">
+                <strong>Dear {{first_name|Valued Partner}},</strong>
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                Across Nigeria's fast-scaling fintech and health-tech startups, the most dangerous NDPA 2023 compliance gap rarely sits in the legal department. It sits inside cloud storage buckets, database backup scripts, and unredacted application logs.
+              </p>
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                That was the exact discovery made by <strong>Damilola Bakare</strong>, Principal DevOps and Backend Engineering Lead at a Lagos B2B payments and health-tech scaleup. While his legal team had published a polished 22-page privacy policy on the company website, Damilola's pre-audit infrastructure sweep uncovered nightly unencrypted PostgreSQL customer dumps sitting in a misconfigured cloud bucket with zero retention Time-to-Live (TTL) rules and zero automated Data Subject Access Request (DSAR) deletion endpoints.
+              </p>
+              <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                In this week's briefing, we break down why NDPA 2023 compliance is a backend engineering deliverable—and examine what Nigeria's latest payments, financial infrastructure, and digital-regulation news means for CTOs, scaleup founders, and Data Protection Officers.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style="padding: 0 32px;"><hr style="border: none; border-top: 1px solid #E7E4DC; margin: 0;" /></td>
+          </tr>
+
+          <!-- Cover Story -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">LEAD STATUTORY GOVERNANCE COVER STORY</span>
+              <h2 style="margin: 0 0 16px 0; font-size: 18px; line-height: 1.4; color: #14151F;">
+                <a href="https://punchng.com/regulatory-uncertainty-affecting-african-mobile-payment-pawapay-ceo/" style="color: #14151F; text-decoration: none;">Regulatory uncertainty affecting African mobile payment – pawaPay CEO</a>
+              </h2>
+
+              <div style="margin-bottom: 16px;">
+                <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/01/27232827/Barnwell.jpg&w=800&output=jpg" alt="pawaPay Chief Executive Officer Nikolai Barnwell speaking on regulatory uncertainty affecting African mobile payment operators" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 6px 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: pawaPay Chief Executive Officer Nikolai Barnwell, whose warning on regulatory uncertainty across African mobile payments underscores why payment platforms must build verifiable technical compliance into core infrastructure. Source: Punch Nigeria.
+                </p>
+              </div>
+
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                <strong>LAGOS</strong> — As documented in Punch Nigeria's coverage of pawaPay Chief Executive Officer Nikolai Barnwell (featured photo above), regulatory scrutiny across African mobile payment corridors is intensifying, leaving zero margin for informal operational workarounds.
+              </p>
+
+              <p style="margin: 0 0 14px 0; font-size: 14px; line-height: 1.6; color: #14151F;">
+                For fintech CTOs, scaleup founders, and DPOs operating under the Nigeria Data Protection Act (NDPA) 2023, that same reality applies directly to backend architecture. Commercial banking partners and NDPC auditors no longer accept a 22-page privacy policy as proof of compliance. They inspect KMS encryption-at-rest on backups, automated retention TTLs, synthetic staging data, and working DSAR erasure APIs across every microservice.
+              </p>
+
+              <blockquote style="margin: 16px 0; padding: 12px 16px; background-color: #D1FAE5; border-left: 4px solid #064E3B; font-size: 13px; color: #14151F; font-style: italic;">
+                "Legal copy tells customers what you promise. Production code—encrypted backups, automated TTLs, and verifiable deletion APIs—proves what you actually protect."
+              </blockquote>
+
+              <!-- Operational Takeaway Box -->
+              <div style="padding: 14px; background-color: #FAF9F6; border: 1px solid #E7E4DC; margin-top: 14px;">
+                <strong style="font-size: 11px; color: #064E3B; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px;">► WHAT THIS MEANS FOR FINTECH CTOS, SCALEUP FOUNDERS &amp; DPOS:</strong>
+                <p style="margin: 0; font-size: 13px; color: #14151F; line-height: 1.5;">
+                  Turn NDPA 2023 obligations into verifiable backend engineering controls and live RoPA documentation at <a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-weight: 700;">/modules/hubprivacy</a> or start onboarding at <a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-weight: 700;">/onboarding?module=hubprivacy</a>.
+                </p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Section 5: Curated Industry Intelligence Briefs -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC; border-bottom: 1px solid #E7E4DC;">
+              <span style="font-size: 11px; font-weight: 700; color: #064E3B; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 16px;">SECTION 5: CURATED INDUSTRY INTELLIGENCE BRIEFS</span>
+              
+              <!-- Item 1 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  1. <a href="https://punchng.com/fg-unveils-online-portal-to-streamline-citizenship-business-permits/" style="color: #14151F; text-decoration: none;">FG unveils online portal to streamline citizenship, business permits</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2025/05/16132901/Untitled.jpeg&w=800&output=jpg" alt="Federal Government online portal launch for digital citizenship and business permit processing in Nigeria" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Federal Government digital portal rollout for citizenship and business permits, highlighting the growing volume of sensitive identity and corporate records processed online across Nigeria. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/fg-unveils-online-portal-to-streamline-citizenship-business-permits/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As illustrated in Punch Nigeria's report on the Federal Government's digital permit portal (photo above), identity and corporate onboarding workflows are moving rapidly online. Platforms integrating government identity or permit records must enforce field-level encryption, strict IAM boundaries, and automated retention TTLs so sensitive documents never linger in unencrypted buckets.
+                </p>
+              </div>
+
+              <!-- Item 2 -->
+              <div style="margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #E7E4DC;">
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  2. <a href="https://punchng.com/nibss-unveils-free-financial-services-journal/" style="color: #14151F; text-decoration: none;">NIBSS unveils free financial services journal</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2026/08/27193124/PHOTO-2026-08-27-18-05-27_1787855484.webp&w=800&output=jpg" alt="NIBSS leadership and financial-sector stakeholders unveiling the free financial services journal in Nigeria" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Nigeria Inter-Bank Settlement System (NIBSS) officials and industry stakeholders at the financial services journal launch, reflecting the high governance and security bar expected across Nigeria's payment rails. Source: Punch Nigeria.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Punch Nigeria · <a href="https://punchng.com/nibss-unveils-free-financial-services-journal/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As seen in Punch Nigeria's coverage of NIBSS's sector knowledge initiative (photo above), Nigeria's interbank ecosystem expects participating fintechs to match banking-grade data governance. Unredacted BVN logs, plaintext backups, and production dumps on developer laptops will fail partner security reviews long before an NDPC inspection arrives.
+                </p>
+              </div>
+
+              <!-- Item 3 -->
+              <div>
+                <strong style="font-size: 14px; color: #14151F; display: block; margin-bottom: 8px;">
+                  3. <a href="https://nairametrics.com/2026/10/09/what-should-nigerian-businesses-look-for-in-an-international-payments-partner/" style="color: #14151F; text-decoration: none;">What Should Nigerian Businesses Look for in an International Payments Partner?</a>
+                </strong>
+                <img src="https://wsrv.nl/?url=https://media.nairametrics.com/wp-content/uploads/2026/10/Tranzypay-new.jpeg&w=800&output=jpg" alt="Cross-border international payments platform operations serving Nigerian enterprises" referrerpolicy="no-referrer" width="100%" style="width: 100%; height: auto; display: block; margin-bottom: 8px; border: 1px solid #E7E4DC; border-radius: 0px !important;" />
+                <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                  Photo: Cross-border payment operations profiled by Nairametrics, illustrating why international payment integrations trigger strict NDPA 2023 cross-border data transfer and DPA requirements. Source: Nairametrics.
+                </p>
+                <p style="margin: 0 0 6px 0; font-size: 11px; color: #64748B;">
+                  <strong>Source</strong>: Nairametrics · <a href="https://nairametrics.com/2026/10/09/what-should-nigerian-businesses-look-for-in-an-international-payments-partner/" style="color: #064E3B;">Read Full Story →</a>
+                </p>
+                <p style="margin: 0; font-size: 12px; color: #14151F; line-height: 1.5;">
+                  <strong>Operational Takeaway</strong>: As highlighted in Nairametrics' guide to international payment partners (photo above), every cross-border API integration moves Nigerian customer data across jurisdictions. Under Sections 41–43 of the NDPA 2023, engineering and legal teams must maintain signed DPAs and code-enforced vendor egress allowlists before shipping foreign webhooks.
+                </p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Industry News Spotlight -->
+          <tr>
+            <td style="padding: 24px 32px 0 32px; background-color: #FFFFFF;">
+              <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #FAF9F6; border: 1px solid #E7E4DC; border-radius: 0px !important; padding: 20px; color: #14151F;">
+                <tr>
+                  <td>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #D97706; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">Industry News Spotlight: Sector Intelligence Worthy of Note</span>
+                    <h3 style="margin: 4px 0 12px 0; font-size: 16px; font-weight: 700; color: #14151F; line-height: 1.35;">
+                      <a href="https://punchng.com/sterling-bank-marks-one-year-of-zero-transfer-fees-returns-n1-6bn/" target="_blank" style="color: #14151F; text-decoration: none;">Sterling Bank marks one year of zero transfer fees, returns N1.6bn</a>
+                    </h3>
+                    <a href="https://punchng.com/sterling-bank-marks-one-year-of-zero-transfer-fees-returns-n1-6bn/" target="_blank">
+                      <img referrerpolicy="no-referrer" src="https://wsrv.nl/?url=https://cdn.punchng.com/wp-content/uploads/2024/07/02012202/WhatsApp-Image-2024-01-01-at-09.47.07_efc4c488-e1719879722477.jpg&w=800&output=jpg" alt="Sterling Bank corporate banking operations in Nigeria following one year of zero transfer fees" width="100%" style="width: 100%; height: 180px; object-fit: cover; border-radius: 0px !important; margin-bottom: 8px; border: 1px solid #E7E4DC;">
+                    </a>
+                    <p style="margin: 0 0 8px 0; font-size: 11px; color: #64748B; font-style: italic; line-height: 1.45;">
+                      Photo: Sterling Bank corporate banking operations; high-volume digital transaction growth across Nigerian banks and fintechs demands automated encryption, retention TTLs, and real-time breach telemetry. Source: Punch Nigeria.
+                    </p>
+                    <p style="margin: 0 0 10px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      As reported in Punch Nigeria's coverage of Sterling Bank returning N1.6 billion through zero-fee digital transfers (photo above), transaction volumes across Nigerian digital financial platforms are scaling relentlessly. Yet every surge in payment and onboarding traffic also expands the volume of personal data flowing through backend databases, nightly snapshots, and support logs.
+                    </p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #14151F; line-height: 1.6;">
+                      <strong>Why It Matters to Fintech CTOs, Scaleup Founders &amp; DPOs:</strong> High-volume digital platforms cannot rely on manual SQL cleanups or static privacy pages. Shipping KMS-encrypted backups, automated TTL expiration, synthetic staging environments, and event-driven DSAR deletion APIs protects customer trust and prevents ₦10 million or 2% annual turnover NDPC penalties.
+                    </p>
+                    <a href="https://punchng.com/sterling-bank-marks-one-year-of-zero-transfer-fees-returns-n1-6bn/" target="_blank" style="font-size: 12px; font-weight: 700; color: #064E3B; text-decoration: none;">Read Full Report at Punch Nigeria →</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary CTA Button -->
+          <tr>
+            <td style="padding: 28px 32px; text-align: center; background-color: #FFFFFF;">
+              <a href="https://www.compliancehub.ng/blog/why-ndpa-2023-compliance-is-backend-engineering-deliverable" style="background-color: #064E3B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 14px 28px; display: inline-block; text-decoration: none; border-radius: 0px !important;">
+                READ WHY NDPA 2023 IS A BACKEND ENGINEERING DELIVERABLE →
+              </a>
+              <p style="margin: 10px 0 0 0; font-size: 12px; color: #64748B;">
+                See how Principal DevOps Lead Damilola Bakare replaced unencrypted cloud backups and manual deletion scripts with KMS encryption, retention TTLs, and automated DSAR endpoints across microservices.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Enterprise Spotlight & Retainer -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FAF9F6; border-top: 1px solid #E7E4DC;">
+              <h4 style="margin: 0 0 8px 0; font-size: 14px; color: #14151F;">ComplianceHub HubPrivacy</h4>
+              <p style="margin: 0 0 12px 0; font-size: 13px; line-height: 1.5; color: #14151F;">
+                Built by <strong>ComplianceHub Regulatory Technologies Limited</strong> to give fintech CTOs, scaleup founders, and Data Protection Officers NDPA 2023 DCMI audit readiness, live RoPA and retention mapping, automated DSAR workflow tracking, vendor DPA registries, and 72-hour breach response vaults (<a href="https://www.compliancehub.ng/modules/hubprivacy" style="color: #064E3B; font-weight: 700;">/modules/hubprivacy</a> | <a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-weight: 700;">/onboarding?module=hubprivacy</a>).
+              </p>
+              <p style="margin: 0 0 12px 0; font-size: 12px; line-height: 1.5; color: #064E3B; background-color: #D1FAE5; padding: 10px 12px; border-left: 3px solid #064E3B;">
+                <strong>Founding Enterprise Offer:</strong> Map your production data flows and run a complimentary NDPA 2023 technical &amp; RoPA readiness diagnostic across your core microservices this quarter.
+              </p>
+              <a href="https://www.compliancehub.ng/onboarding?module=hubprivacy" style="color: #064E3B; font-size: 13px; font-weight: 700; text-decoration: underline;">
+                Start HubPrivacy Onboarding at ComplianceHub.ng →
+              </a>
+              <p style="margin: 14px 0 0 0; font-size: 13px; color: #14151F;">
+                — <strong>Ifeanyi Felix</strong><br>
+                <span style="font-size: 11px; color: #64748B;">Head of Regulatory Affairs &amp; Corporate Compliance, ComplianceHub.ng</span>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer & CAN-SPAM -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #FFFFFF; border-top: 1px solid #E7E4DC; font-size: 11px; color: #64748B; line-height: 1.5;">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 12px;">
+                <tr>
+                  <td style="vertical-align: middle; padding-right: 8px;">
+                    <img class="brand-logo" src="https://res.cloudinary.com/iqwyufpt/image/upload/v1795139981/9mm/compliancehub_logo.png" alt="ComplianceHub" width="22" height="22" style="width: 22px !important; max-width: 22px !important; height: 22px !important; object-fit: contain !important; display: block !important; margin: 0 !important; border: none !important; border-radius: 0px !important;" />
+                  </td>
+                  <td style="vertical-align: middle;">
+                    <strong style="color: #14151F; font-size: 11px;">ComplianceHub Regulatory Technologies Limited</strong>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 0 0 6px 0;">
+                You are receiving this operational dispatch because your enterprise is registered in our corporate governance research network or requested regulatory briefings.
+              </p>
+              <p style="margin: 0 0 8px 0;">
+                Sent to {{name}} ({{email}}) at {{company}}. If you wish to stop receiving these briefings, you can <a href="{{unsubscribe_url}}" style="color: #064E3B; text-decoration: underline;">unsubscribe here</a>.
+              </p>
+              <p style="margin: 0; color: #7B7D8C;">
+                © 2027 ComplianceHub Regulatory Technologies Limited. Federal Capital Territory, Abuja &amp; Victoria Island, Lagos, Nigeria.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
