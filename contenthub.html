@@ -1399,6 +1399,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
           <span style="font-weight:700; color:var(--text-heading); margin-right:4px; font-size:0.8rem; align-self:center;">Week:</span>
           <button class="filter-btn active" data-week="all" onclick="setWeekFilter('all')">All Weeks</button>
           <button class="filter-btn" data-week="Week 01" onclick="setWeekFilter('Week 01')">Week 01</button>
+          <button class="filter-btn" data-week="Week 02" onclick="setWeekFilter('Week 02')">Week 02</button>
           <button class="filter-btn" data-week="Module 01" onclick="setWeekFilter('Module 01')">Module 01</button>
           <button class="filter-btn" data-week="Module 02" onclick="setWeekFilter('Module 02')">Module 02</button>
         </div>
@@ -1418,7 +1419,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
         </div>
 
         <div class="toolbar-actions">
-          <span id="hubResultsCount" style="font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--text-heading);">Showing 44 assets</span>
+          <span id="hubResultsCount" style="font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--text-heading);">Showing 54 assets</span>
           <button class="tool-text-btn active" id="btn-view-single" onclick="setHubViewMode('single')">Single Asset</button>
           <button class="tool-text-btn" id="btn-view-feed" onclick="setHubViewMode('feed')">All Assets</button>
           <button class="tool-text-btn" onclick="resetFilters()">Reset</button>
@@ -1436,7 +1437,7 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
 </main>
 
 <!-- External Data Cache (Enables file:/// browsing with zero CORS restrictions & instant sync) -->
-<script src="content-data.js?v=1798563972"></script>
+<script src="content-data.js?v=1798565111"></script>
 <script>
 const INITIAL_FALLBACK_FILES = (typeof window !== 'undefined' && window.CONTENT_HUB_FILES) ? window.CONTENT_HUB_FILES : [];
 
