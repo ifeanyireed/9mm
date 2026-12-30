@@ -1253,6 +1253,26 @@ button, .filter-btn, .stream-btn, .sidebar-week-btn, .copy-btn, .view-mode-tab, 
 </style>
 <script src="vendor/marked.min.js"></script>
 <script src="vendor/purify.min.js"></script>
+<script>
+  (function () {
+    function loadFallbackScript(src) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = function () {
+        if (typeof window.__rerenderHubOnParserLoad === 'function') {
+          window.__rerenderHubOnParserLoad();
+        }
+      };
+      document.head.appendChild(s);
+    }
+    if (typeof window.marked === 'undefined') {
+      loadFallbackScript('https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js');
+    }
+    if (typeof window.DOMPurify === 'undefined') {
+      loadFallbackScript('https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js');
+    }
+  })();
+</script>
 </head>
 <body>
 
@@ -2253,6 +2273,12 @@ function renderHubView() {
   attachImageFallbacks(mainContent);
 }
 
+window.__rerenderHubOnParserLoad = function () {
+  if (Array.isArray(allDeliverables) && allDeliverables.length > 0) {
+    renderHubView();
+  }
+};
+
 function createCardHtml(item, isSingleView) {
   const isHtml = item.isHtml;
   const isRp = item.brand === 'resultspro';
@@ -2444,21 +2470,189 @@ function attachImageFallbacks(rootEl) {
   });
 }
 
+function formatInlineMarkdown(text) {
+  if (!text) return '';
+  return text
+    .replace(/`([^`]+)`/g, (_, code) => `<code>${escapeHtml(code)}</code>`)
+    .replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g, (_, alt, url) => `<img src="${escapeAttr(url)}" alt="${escapeAttr(alt)}" referrerpolicy="no-referrer" loading="lazy">`)
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/~~([^~]+)~~/g, '<del>$1</del>')
+    .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+}
+
+function splitTableRow(row) {
+  let trimmed = row.trim();
+  if (trimmed.startsWith('|')) trimmed = trimmed.slice(1);
+  if (trimmed.endsWith('|') && !trimmed.endsWith('\\|')) trimmed = trimmed.slice(0, -1);
+  const cells = [];
+  let current = '';
+  for (let i = 0; i < trimmed.length; i++) {
+    if (trimmed[i] === '\\' && trimmed[i + 1] === '|') {
+      current += '|';
+      i++;
+    } else if (trimmed[i] === '|') {
+      cells.push(current.trim());
+      current = '';
+    } else {
+      current += trimmed[i];
+    }
+  }
+  cells.push(current.trim());
+  return cells;
+}
+
 function fallbackMarkdownToHtml(md) {
   if (!md) return '';
+  const blocks = [];
+  const stashBlock = (html) => {
+    const token = `\x00BLOCK_${blocks.length}\x00`;
+    blocks.push(html);
+    return token;
+  };
+
   let out = md.replace(/\r\n/g, '\n');
-  out = out.replace(/```[^\n]*\n([\s\S]*?)```/g, (_, code) => `<pre><code>${escapeHtml(code)}</code></pre>`);
-  out = out.replace(/^####\s+(.+)$/gm, '<h4>$1</h4>')
-           .replace(/^###\s+(.+)$/gm, '<h3>$1</h3>')
-           .replace(/^##\s+(.+)$/gm, '<h2>$1</h2>')
-           .replace(/^#\s+(.+)$/gm, '<h1>$1</h1>')
-           .replace(/^---+\s*$/gm, '<hr>')
-           .replace(/^>\s+(.+)$/gm, '<blockquote>$1</blockquote>')
-           .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-           .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
-           .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
-           .replace(/`([^`]+)`/g, '<code>$1</code>');
-  return out;
+  // 1. Stash fenced code blocks so inline regexes never touch them
+  out = out.replace(/```[^\n]*\n([\s\S]*?)```/g, (_, code) => stashBlock(`<pre><code>${escapeHtml(code)}</code></pre>`));
+
+  // 2. Parse GFM pipe tables into HTML and stash them
+  const tableSepRe = /^\s*\|?(?:\s*:?-{3,}:?\s*\|)+(?:\s*:?-{3,}:?\s*)?\|?\s*$/;
+  const singleColSepRe = /^\s*\|\s*:?-{3,}:?\s*\|\s*$/;
+  const isSepLine = (line) => tableSepRe.test(line) || singleColSepRe.test(line);
+
+  const lines = out.split('\n');
+  const processedLines = [];
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    const nextLine = lines[i + 1];
+    if (line.includes('|') && nextLine !== undefined && isSepLine(nextLine)) {
+      const headers = splitTableRow(line);
+      const sepCells = splitTableRow(nextLine);
+      const alignments = sepCells.map((cell) => {
+        const starts = cell.startsWith(':');
+        const ends = cell.endsWith(':');
+        if (starts && ends) return 'center';
+        if (ends) return 'right';
+        if (starts) return 'left';
+        return '';
+      });
+      const colCount = headers.length;
+      let thead = '<thead><tr>';
+      headers.forEach((h, idx) => {
+        const align = alignments[idx] ? ` style="text-align:${alignments[idx]};"` : '';
+        thead += `<th${align}>${formatInlineMarkdown(h)}</th>`;
+      });
+      thead += '</tr></thead>';
+
+      i += 2;
+      let tbody = '<tbody>';
+      while (i < lines.length && lines[i].trim() !== '' && lines[i].includes('|')) {
+        const rowCells = splitTableRow(lines[i]);
+        tbody += '<tr>';
+        for (let c = 0; c < colCount; c++) {
+          const align = alignments[c] ? ` style="text-align:${alignments[c]};"` : '';
+          tbody += `<td${align}>${formatInlineMarkdown(rowCells[c] || '')}</td>`;
+        }
+        tbody += '</tr>';
+        i++;
+      }
+      tbody += '</tbody>';
+      processedLines.push(stashBlock(`<table>${thead}${tbody}</table>`));
+      continue;
+    }
+    processedLines.push(line);
+    i++;
+  }
+
+  // 3. Process remaining block structures while leaving raw HTML blocks untouched
+  const htmlParts = [];
+  let listType = null;
+  const closeList = () => {
+    if (listType) {
+      htmlParts.push(`</${listType}>`);
+      listType = null;
+    }
+  };
+  let htmlBlockDepth = 0;
+
+  for (let j = 0; j < processedLines.length; j++) {
+    const rawLine = processedLines[j];
+    const trimmed = rawLine.trim();
+
+    if (/^\x00BLOCK_\d+\x00$/.test(trimmed)) {
+      closeList();
+      htmlParts.push(trimmed);
+      continue;
+    }
+
+    if (htmlBlockDepth > 0 || /^<\/?(?:div|p|img|table|thead|tbody|tr|th|td|ul|ol|li|section|article|header|footer|figure|figcaption|svg|style|blockquote|h[1-6]|hr|br|span)\b/i.test(trimmed)) {
+      closeList();
+      htmlParts.push(rawLine);
+      const opens = (rawLine.match(/<(?:div|table|section|article|header|footer|figure|svg|style|ul|ol|blockquote)\b[^>]*>/gi) || []).length;
+      const selfCloses = (rawLine.match(/<(?:div|table|section|article|header|footer|figure|svg|style|ul|ol|blockquote)\b[^>]*\/>/gi) || []).length;
+      const closes = (rawLine.match(/<\/(?:div|table|section|article|header|footer|figure|svg|style|ul|ol|blockquote)>/gi) || []).length;
+      htmlBlockDepth = Math.max(0, htmlBlockDepth + (opens - selfCloses) - closes);
+      continue;
+    }
+
+    if (trimmed === '') {
+      closeList();
+      continue;
+    }
+
+    const headingMatch = trimmed.match(/^(#{1,4})\s+(.+)$/);
+    if (headingMatch) {
+      closeList();
+      const level = headingMatch[1].length;
+      htmlParts.push(`<h${level}>${formatInlineMarkdown(headingMatch[2])}</h${level}>`);
+      continue;
+    }
+
+    if (/^---+\s*$/.test(trimmed)) {
+      closeList();
+      htmlParts.push('<hr>');
+      continue;
+    }
+
+    const quoteMatch = trimmed.match(/^>\s?(.*)$/);
+    if (quoteMatch) {
+      closeList();
+      htmlParts.push(`<blockquote>${formatInlineMarkdown(quoteMatch[1])}</blockquote>`);
+      continue;
+    }
+
+    const ulMatch = trimmed.match(/^[-*]\s+(.+)$/);
+    if (ulMatch) {
+      if (listType !== 'ul') {
+        closeList();
+        htmlParts.push('<ul>');
+        listType = 'ul';
+      }
+      htmlParts.push(`<li>${formatInlineMarkdown(ulMatch[1])}</li>`);
+      continue;
+    }
+
+    const olMatch = trimmed.match(/^\d+\.\s+(.+)$/);
+    if (olMatch) {
+      if (listType !== 'ol') {
+        closeList();
+        htmlParts.push('<ol>');
+        listType = 'ol';
+      }
+      htmlParts.push(`<li>${formatInlineMarkdown(olMatch[1])}</li>`);
+      continue;
+    }
+
+    closeList();
+    htmlParts.push(`<p>${formatInlineMarkdown(trimmed)}</p>`);
+  }
+  closeList();
+
+  // 4. Restore stashed code blocks and tables
+  let result = htmlParts.join('\n');
+  result = result.replace(/\x00BLOCK_(\d+)\x00/g, (_, idx) => blocks[Number(idx)] || '');
+  return result;
 }
 
 function renderFormattedContent(content, isHtml, baseDir = '') {
